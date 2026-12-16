@@ -19,7 +19,7 @@ otras traducciones, referencias cruzadas, estudios guiados, herramientas para ra
 | `app/js/voz.js` | Audio: lee con las voces que trae el aparato (hebrea, griega o en español). |
 | `app/js/ia.js` | Proveedor de la IA: dentro de Claude usa la página; en el enlace propio, el servidor de `api/`. |
 | `app/js/reglas-ia.js` | Reglas de la IA (siempre varias lecturas, nunca una sola). Las usan la app y el servidor. |
-| `api/edge-functions/ia.js` | Servidor de la IA (Netlify, ruta /api/ia): Gemini gratis y, si se agota, Groq gratis. Llaves en las variables del sitio, nunca en el código. |
+| `api/edge-functions/ia.js` | Servidor de la IA (Netlify, ruta /api/ia): Gemini Flash-Lite gratis y, si se agota, tarda más de 20 s o falla, Groq gratis. La cabecera x-fallos dice por qué falló cada uno. Llaves en las variables del sitio, nunca en el código. |
 | `.github/workflows/publicar.yml` | Corre las pruebas y, si pasan, publica `app/` en GitHub Pages. |
 | `app/data/` | Los textos, generados por el script. No se editan a mano. |
 | `herramientas/armar-datos.mjs` | Descarga las fuentes abiertas y arma `app/data/`. |

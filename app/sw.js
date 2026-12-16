@@ -1,7 +1,7 @@
 // Deja la app y lo ya leído disponibles sin conexión.
 // Cambiar VERSION al publicar cualquier cambio: el código y los índices salen de esa caché, completos y de la misma versión.
 // Cambiar TEXTOS solo si cambió algo en data/v, orig, conc, lex o ref: borra lo leído y lo vuelve a bajar.
-const VERSION = 'una-v20', TEXTOS = 'una-textos-1';
+const VERSION = 'una-v21', TEXTOS = 'una-textos-1';
 const BASE = ['./', 'index.html', 'css/app.css', 'js/app.js', 'js/ia.js', 'js/reglas-ia.js', 'js/voz.js', 'js/hilo.js', 'js/comparar.js', 'js/razonar.js', 'js/pasaje.js', 'js/pron-hebreo.js', 'js/pron-griego.js', 'manifest.webmanifest', 'icono.svg', 'data/indice.json', 'data/estudios.json', 'data/razonar.json'];
 const RUTAS = new Set(BASE.map((u) => new URL(u, self.registration.scope).pathname));
 // Textos bíblicos, letras e íconos: no cambian entre versiones.

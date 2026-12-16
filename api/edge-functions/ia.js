@@ -1,11 +1,12 @@
 // Servidor de la IA de Una (Netlify Edge Function, ruta /api/ia).
 // Recibe la pregunta y los datos del pasaje, les pone las reglas de la app y responde en texto que va llegando.
-// Proveedores gratis, en orden: Gemini y, si se agotó su cupo del día o falla, Groq.
+// Proveedores gratis, en orden: Gemini Flash-Lite (empieza a responder en ~3 s) y, si se agotó su cupo, falla
+// o no empieza a responder en ESPERA ms, Groq. La cabecera x-fallos dice qué le pasó a cada uno (sin datos de la persona).
 // Las llaves viven en las variables de entorno del sitio de Netlify (GEMINI_API_KEY, GROQ_API_KEY), nunca en el código.
 import { REGLAS, MAX_PREGUNTA, MAX_CONTEXTO, armarEntrada } from '../../app/js/reglas-ia.js';
 
 export const ORIGENES = ['https://jeronimoouribe.github.io', 'http://localhost:4610', 'http://127.0.0.1:4610'];
-export const MODELO_GEMINI = 'gemini-flash-latest', MODELO_GROQ = 'openai/gpt-oss-120b';
+export const MODELO_GEMINI = 'gemini-flash-lite-latest', MODELO_GROQ = 'openai/gpt-oss-120b', ESPERA = 20000;
 
 const llave = (n) => globalThis.Netlify?.env?.get(n) || globalThis.process?.env?.[n] || '';
 const cabeceras = (origen) => ({
@@ -13,9 +14,10 @@ const cabeceras = (origen) => ({
   'Access-Control-Allow-Methods': 'POST, OPTIONS',
   'Access-Control-Allow-Headers': 'content-type',
   'Access-Control-Max-Age': '86400',
+  'Access-Control-Expose-Headers': 'x-proveedor, x-fallos',
   Vary: 'Origin',
 });
-const error = (status, codigo, origen) => new Response(JSON.stringify({ error: codigo }), { status, headers: { ...cabeceras(origen), 'content-type': 'application/json' } });
+const error = (status, codigo, origen, fallos = '') => new Response(JSON.stringify({ error: codigo }), { status, headers: { ...cabeceras(origen), 'content-type': 'application/json', ...(fallos && { 'x-fallos': fallos }) } });
 
 // Convierte un flujo SSE del proveedor en texto plano, sacando el pedazo nuevo de cada evento con «pedazo».
 function aTexto(cuerpo, pedazo) {
@@ -74,13 +76,17 @@ export default async function ia(req) {
   const entrada = armarEntrada(pregunta, contexto);
   const fallos = [];
   for (const proveedor of [gemini, groq]) {
+    // Corta si el proveedor no empieza a responder a tiempo o si la persona se va.
+    const corte = new AbortController(), reloj = setTimeout(() => corte.abort(), Number(llave('IA_ESPERA_MS')) || ESPERA);
+    req.signal?.addEventListener('abort', () => corte.abort());
     try {
-      const r = await proveedor(entrada, req.signal);
-      if (r?.flujo) return new Response(r.flujo, { headers: { ...cabeceras(origen), 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'no-store', 'x-proveedor': proveedor.name } });
-      if (r) fallos.push(r.fallo);
-    } catch { fallos.push(0); }
+      const r = await proveedor(entrada, corte.signal);
+      if (r?.flujo) return new Response(r.flujo, { headers: { ...cabeceras(origen), 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'no-store', 'x-proveedor': proveedor.name, ...(fallos.length && { 'x-fallos': fallos.join(',') }) } });
+      if (r) fallos.push(`${proveedor.name}:${r.fallo}`);
+    } catch { fallos.push(`${proveedor.name}:${corte.signal.aborted ? 'espera' : 'red'}`); } finally { clearTimeout(reloj); }
   }
-  return fallos.length && fallos.every((s) => s === 429) ? error(429, 'rate_limited', origen) : error(503, 'sin_ia', origen);
+  const f = fallos.join(',');
+  return fallos.length && fallos.every((x) => x.endsWith(':429')) ? error(429, 'rate_limited', origen, f) : error(503, 'sin_ia', origen, f);
 }
 
 export const config = { path: '/api/ia' };
