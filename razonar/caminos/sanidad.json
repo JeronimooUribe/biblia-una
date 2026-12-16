@@ -1,0 +1,383 @@
+{
+  "id": "sanidad",
+  "t": "¿Dios sana siempre al que tiene fe?",
+  "d": "Santiago dice que la oración de fe salvará al enfermo. Pablo dejó enfermo a un compañero. Cada respuesta deja textos por explicar.",
+  "inicio": "santiago",
+  "nodos": {
+    "santiago": {
+      "x": "Santiago manda llamar a los ancianos de la iglesia para que oren por el enfermo y lo unjan con aceite. Dice que la oración de fe salvará al enfermo y el Señor lo levantará. Los verbos griegos son sósei, salvar, y egueréi, levantar. En el versículo 16, «sanos» es iathéte.",
+      "p": [
+        {
+          "r": "JAS.5.14-16",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G4982",
+            "G1453",
+            "G2390"
+          ]
+        }
+      ],
+      "q": "¿Qué promete Santiago al enfermo por quien se ora con fe?",
+      "op": [
+        {
+          "b": "Que sana: si hay oración de fe, el Señor lo levanta; no pone otra condición",
+          "s": "Si es así, cuando el enfermo no sana falta algo en la fe de alguien. Te toca explicar por qué Pablo, que sanaba enfermos (Hechos 28:8), dejó enfermos a sus compañeros.",
+          "va": "companeros"
+        },
+        {
+          "b": "Un rito: los ancianos ungen, y Dios da su gracia y la salud si le conviene al alma",
+          "s": "Si es así, el aceite y los ancianos son parte de lo que Dios da, y la salud del cuerpo no es segura. Te toca explicar el versículo 16, donde oran todos por todos.",
+          "va": "rito"
+        },
+        {
+          "b": "Que Dios oye: unas veces levanta de la cama y otras no; él decide",
+          "s": "Si es así, la fe pide pero no obliga a Dios. Te toca explicar por qué Mateo dice que Jesús sanó a todos los enfermos para cumplir lo que Isaías dijo del siervo.",
+          "va": "cruz"
+        },
+        {
+          "b": "Que la iglesia ore; el don de sanar imponiendo las manos fue de los apóstoles",
+          "s": "Si es así, Dios sigue sanando cuando se le pide, pero ya nadie tiene el don de sanar. Te toca explicar por qué Marcos promete esa señal «á los que creyeren», sin fecha.",
+          "va": "marcos"
+        }
+      ]
+    },
+    "companeros": {
+      "x": "Pablo deja a Trófimo enfermo en Mileto. Epafrodito estuvo enfermo a punto de morir, «mas Dios tuvo misericordia de él». A Timoteo, que tiene continuas enfermedades, le aconseja un poco de vino por el estómago.",
+      "p": [
+        {
+          "r": "2TI.4.20",
+          "v": [
+            "rv1909",
+            "blm"
+          ]
+        },
+        {
+          "r": "PHP.2.27",
+          "v": [
+            "rv1909",
+            "blm"
+          ]
+        },
+        {
+          "r": "1TI.5.23",
+          "v": [
+            "rv1909",
+            "blm"
+          ]
+        }
+      ],
+      "q": "Si la fe siempre sana, ¿por qué siguen enfermos los compañeros de Pablo?",
+      "op": [
+        {
+          "b": "Algo estorbaba: en Nazaret no hizo muchas maravillas por la incredulidad (Mt 13:58)",
+          "s": "Si es así, la falta de fe puede frenar la sanidad, aun entre los de Pablo. Te toca explicar lo que le pasó a Pablo mismo, que pidió tres veces y no se le quitó.",
+          "va": "aguijon"
+        },
+        {
+          "b": "Porque Dios no siempre sana: Epafrodito vivió porque Dios tuvo misericordia",
+          "s": "Si es así, la sanidad es misericordia que Dios da cuando quiere, no un derecho que se cobra. Te toca explicar por qué Mateo pone las curaciones en la obra que anuncia Isaías 53.",
+          "va": "cruz"
+        },
+        {
+          "b": "Porque el don de sanar ya se iba retirando al final de la vida de Pablo",
+          "s": "Si es así, sanar a voluntad fue una señal de los comienzos y se acabó. Te toca explicar por qué Marcos la promete a los que crean, sin poner fecha.",
+          "va": "marcos"
+        }
+      ]
+    },
+    "aguijon": {
+      "x": "Pablo recibe un aguijón en su carne, «un mensajero de Satanás», y pide tres veces que se le quite. Dios le responde: «Bástate mi gracia». La palabra que la Reina-Valera traduce «flaqueza», asthéneia, es la que en Mateo 8:17 traduce «enfermedades». Qué era el aguijón tiene su propia pregunta en la lectura; aquí importa otra cosa.",
+      "p": [
+        {
+          "r": "2CO.12.7-9",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G4647",
+            "G0769"
+          ]
+        }
+      ],
+      "q": "Pablo pidió tres veces y no se le quitó. ¿Muestra eso a Dios diciendo que no a una sanidad?",
+      "op": [
+        {
+          "b": "No: el aguijón no era una enfermedad; Pablo lo llama «un mensajero de Satanás»",
+          "s": "Si es así, este texto no muestra a Dios negando una sanidad, y la promesa de Santiago queda en pie para el que cree. Los enfermos que quedan se explican por algo que estorba.",
+          "va": "expiacion"
+        },
+        {
+          "b": "Sí: era un mal de su cuerpo, y Dios dijo que no; la fe pide, pero no obliga a Dios",
+          "s": "Si es así, el apóstol de más fe se quedó con su mal, y Dios le dio gracia en vez de cura. La sanidad no depende solo de la fe del que pide.",
+          "va": "soberana"
+        }
+      ]
+    },
+    "cruz": {
+      "x": "Isaías dice que el siervo llevó «nuestras enfermedades», jolayénu en hebreo, y que por su llaga fuimos curados. La Septuaginta griega pone ahí «nuestros pecados». Mateo cita el texto cuando Jesús sana enfermos, antes de la cruz. Pedro lo cita hablando de pecados: «por la herida del cual habéis sido sanados».",
+      "p": [
+        {
+          "r": "ISA.53.4-5",
+          "v": [
+            "rv1909",
+            "lxx"
+          ],
+          "w": [
+            "H2483",
+            "H7495"
+          ]
+        },
+        {
+          "r": "MAT.8.16-17",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G0769"
+          ]
+        },
+        {
+          "r": "1PE.2.24",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G2390"
+          ]
+        }
+      ],
+      "q": "¿Compró la cruz la salud del cuerpo para el que cree?",
+      "op": [
+        {
+          "b": "Sí, y ya: el que cree la puede reclamar hoy, como reclama el perdón",
+          "s": "Si es así, quedar enfermo es no haber tomado lo que ya está pagado. Te toca explicar a los creyentes de fe que siguen enfermos y mueren.",
+          "va": "expiacion"
+        },
+        {
+          "b": "Sí, pero se recibe entera en la resurrección; hoy llega en parte, cuando Dios quiere",
+          "s": "Si es así, la cruz asegura la salud del cuerpo, pero su fecha es el día final, «la redención de nuestro cuerpo» (Romanos 8:23). Mientras, Dios sana a unos y a otros les da gracia.",
+          "va": "soberana"
+        },
+        {
+          "b": "No como promesa para hoy: Mateo lo ve cumplido en Galilea, y Pedro habla de pecados",
+          "s": "Si es así, Isaías 53 no te promete curas hoy, y las de Jesús fueron señales de quién era él. Te toca decir si esas señales siguen con los que creen, como dice Marcos 16.",
+          "va": "marcos"
+        }
+      ]
+    },
+    "marcos": {
+      "x": "Marcos 16:9-20 no está en el Sinaítico ni en el Vaticano, dos códices griegos del siglo IV que terminan en 16:8. Sí está en la gran mayoría de los manuscritos, e Ireneo, hacia 180, cita el versículo 19 como de Marcos. El estudio de los añadidos lo trata. Ahí Jesús promete que los que crean impondrán las manos y los enfermos sanarán.",
+      "p": [
+        {
+          "r": "MRK.16.17-18",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G4592",
+            "G0732"
+          ]
+        }
+      ],
+      "q": "¿Vale para hoy la promesa de Marcos 16:18?",
+      "op": [
+        {
+          "b": "No es base segura: falta en los manuscritos más antiguos; las señales eran de apóstoles",
+          "s": "Si es así, sanar imponiendo las manos fue una señal que confirmó a los primeros testigos, como dice Hebreos 2:3-4. Hoy la iglesia ora, y Dios responde sin dar ese don.",
+          "va": "cesacion"
+        },
+        {
+          "b": "Vale, y Jesús no le puso fecha; pero Dios da la señal cuando quiere",
+          "s": "Si es así, el que cree puede orar e imponer las manos hoy, sin que la sanidad dependa de él. Tampoco todos tienen dones de sanidad (1 Corintios 12:30).",
+          "va": "soberana"
+        },
+        {
+          "b": "Vale para todo el que cree: impone las manos y el enfermo sana",
+          "s": "Si es así, sanar es parte normal de la vida del que cree, y cuando no pasa, lo que falla es la fe. Te quedan por explicar los compañeros enfermos de Pablo.",
+          "va": "expiacion"
+        }
+      ]
+    },
+    "rito": {
+      "x": "Los doce, enviados por Jesús, ungían con aceite a muchos enfermos y sanaban. El Concilio de Trento, en 1551, enseñó que la unción de los enfermos está insinuada en Marcos 6:13 y promulgada por Santiago. Pero Santiago sigue: «confesaos vuestras faltas unos á otros, y rogad los unos por los otros».",
+      "p": [
+        {
+          "r": "MRK.6.13",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G0218"
+          ]
+        },
+        {
+          "r": "JAS.5.16",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G0240"
+          ]
+        }
+      ],
+      "q": "¿Es la unción un rito de los presbíteros o una oración que hacen todos?",
+      "op": [
+        {
+          "b": "Un rito: Santiago llama a los ancianos; el versículo 16 es otra cosa, la oración de todos",
+          "s": "Si es así, la unción es un sacramento que da el presbítero, con gracia para el alma y la salud del cuerpo si conviene. Los demás oran, pero no ungen así.",
+          "va": "sacramento"
+        },
+        {
+          "b": "Una oración de la iglesia: el aceite era medicina o señal, y Dios levanta cuando quiere",
+          "s": "Si es así, no hay rito que obre por sí mismo. La iglesia ora, Dios responde como quiere, y el que no sana no ha fallado en nada.",
+          "va": "soberana"
+        },
+        {
+          "b": "Oración de fe: el aceite acompaña, pero si se cree, el enfermo sana",
+          "s": "Si es así, lo que sana es la fe y no el aceite ni el que unge. Cuando no hay cura, algo falló en la fe, y te quedan por explicar los enfermos de Pablo.",
+          "va": "expiacion"
+        }
+      ]
+    }
+  },
+  "llegadas": {
+    "expiacion": {
+      "t": "Sí: Dios sana siempre al que cree; la cruz ya lo pagó",
+      "a": "F. F. Bosworth, en «Cristo el sanador», de 1924, y la Palabra de fe, con Kenneth Hagin y Kenneth Copeland. Las Asambleas de Dios ponen la sanidad en la expiación, pero no enseñan que todos sanen.",
+      "x": "Isaías dice que el siervo llevó nuestras enfermedades, y Mateo lo aplica a las curaciones. La cruz pagó el pecado y también la enfermedad. Santiago promete que la oración de fe levanta al enfermo, y Jesús dice que lo que se pide creyendo se recibe. Dios siempre quiere sanar. Si alguien no sana, no es que Dios no quiera: algo estorba, como en Nazaret.",
+      "f": "Éxodo 15:26, «yo soy Jehová tu Sanador». Isaías 53:4-5. Mateo 8:16-17. 1 Pedro 2:24. Santiago 5:15. Marcos 11:24 y 6:5-6. 3 Juan 2.",
+      "c": "Les objetan que los compañeros de Pablo quedaron enfermos, que a Pablo no se le quitó el aguijón, y que cuando el enfermo no sana se le carga la culpa.",
+      "pend": [
+        {
+          "r": "2TI.4.20",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Pablo, que había sanado enfermos, deja a Trófimo enfermo en Mileto y lo cuenta sin dar razón.",
+          "c": "Dicen que no se sabe por qué, que tal vez algo estorbaba, y que un caso sin explicar no anula una promesa escrita."
+        },
+        {
+          "r": "1TI.5.23",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Pablo no manda a Timoteo reclamar la sanidad: le aconseja vino para sus continuas enfermedades.",
+          "c": "Dicen que Dios también sana por medios, y que un consejo para mientras tanto no niega la promesa."
+        },
+        {
+          "r": "GAL.4.13",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G0769"
+          ],
+          "x": "Pablo predicó a los gálatas «por flaqueza de carne», asthéneia, la palabra de las enfermedades en Mateo 8:17.",
+          "c": "Dicen que esa flaqueza era el daño de las persecuciones, como cuando lo apedrearon en Listra (Hechos 14:19), y no una enfermedad."
+        }
+      ]
+    },
+    "soberana": {
+      "t": "Dios sana cuando quiere; la fe pide, pero no lo obliga",
+      "a": "Muchos pentecostales, carismáticos y evangélicos. John Wimber, de La Viña, lo explicó en «Power Healing», de 1986: el reino ya llegó, pero no del todo, y no todos sanan todavía.",
+      "x": "La cruz ganó la salud entera, pero llega completa con la resurrección del cuerpo. Mientras, Dios sana a unos aquí y a otros les da gracia, como a Pablo. La fe pide, la iglesia ora e impone las manos, y Dios decide. El que no sana no es menos creyente: Epafrodito vivió por misericordia, y Trófimo quedó enfermo.",
+      "f": "2 Corintios 12:7-9. Filipenses 2:27. Romanos 8:23, «la redención de nuestro cuerpo». 1 Corintios 12:9 y 12:30. Santiago 5:14-15.",
+      "c": "Unos les objetan que Jesús sanó a todos los que le trajeron y prometió que lo pedido con fe se recibe. Otros, que si los dones siguen, deberían verse como en Hechos.",
+      "pend": [
+        {
+          "r": "MRK.11.24",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Jesús dice que todo lo que se pida orando, creyendo que se recibe, vendrá. No añade «si Dios quiere».",
+          "c": "Dicen que se lee junto con 1 Juan 5:14, «conforme á su voluntad», y que Jesús mismo oró «no como yo quiero» (Mateo 26:39)."
+        },
+        {
+          "r": "MAT.8.16",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Jesús sanó a todos los enfermos que le trajeron. No se cuenta que a alguno le dijera que no.",
+          "c": "Dicen que esas curaciones mostraban quién era él y el reino que llega, y que aun entonces no sanó a todos los enfermos de Israel."
+        },
+        {
+          "r": "MAT.13.58",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "En Nazaret Jesús no hizo muchas maravillas por la incredulidad. La fe sí pesa en que haya o no sanidad.",
+          "c": "Dicen que la fe pesa pero no manda: Pablo tenía fe y no se le quitó el aguijón."
+        }
+      ]
+    },
+    "cesacion": {
+      "t": "Dios sana cuando quiere, pero el don de sanar cesó",
+      "a": "Benjamin Warfield, en «Counterfeit Miracles», de 1918. Muchos reformados y bautistas, que oran por los enfermos y creen que Dios sana, pero no que alguien tenga hoy el don.",
+      "x": "Las curaciones de Jesús y de los apóstoles fueron señales que confirmaron su mensaje, como dice Hebreos 2:4. Puesto el fundamento, se retiraron: Pablo ya no sana a Trófimo ni a Timoteo. Dios sigue oyendo la oración y sana cuando quiere, también con médicos y remedios. Lo que cesó es que alguien sane a voluntad imponiendo las manos.",
+      "f": "Hebreos 2:3-4. 2 Corintios 12:12, «las señales de apóstol». 2 Timoteo 4:20. 1 Timoteo 5:23. Santiago 5:14, que llama a los ancianos y no a un sanador.",
+      "c": "Les objetan que ningún texto dice que el don de sanar cesara, que Santiago escribe a iglesias comunes, y que muchos cristianos dicen haber visto sanidades hoy.",
+      "pend": [
+        {
+          "r": "JHN.14.12",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Jesús dice que el que cree en él hará las obras que él hace, y mayores. No habla solo de los apóstoles.",
+          "c": "Dicen que las obras «mayores» son el evangelio llegando a todo el mundo después de la cruz, no curas más grandes."
+        },
+        {
+          "r": "1CO.12.28",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Pablo pone los dones de sanidades entre lo que Dios puso en la iglesia, junto con ayudas y gobernaciones, que nadie dice que cesaron.",
+          "c": "Dicen que en la misma lista van primero los apóstoles, que sí cesaron, y que la lista describe la iglesia de los comienzos."
+        }
+      ]
+    },
+    "sacramento": {
+      "t": "Un sacramento: da gracia, y la salud si conviene al alma",
+      "a": "La Iglesia católica: Trento (1551) la llama sacramento promulgado por Santiago, y el Catecismo (1532) da la salud del cuerpo «si conviene a la salud espiritual». Los ortodoxos tienen la santa unción.",
+      "x": "Santiago manda llamar a los presbíteros, no a cualquiera. Es un sacramento, anunciado en la unción que hacían los doce y promulgado por Santiago. Da consuelo, paz y ánimo al enfermo, perdona sus pecados si no pudo confesarse y, si conviene a la salud espiritual, le devuelve la salud del cuerpo. También lo une a la pasión de Cristo, y su dolor toma sentido.",
+      "f": "Santiago 5:14-15, «si estuviere en pecados, le serán perdonados». Marcos 6:13. Colosenses 1:24, «cumplo en mi carne lo que falta de las aflicciones de Cristo».",
+      "c": "Los protestantes les objetan que Santiago no habla de un sacramento ni de la hora de la muerte, que el versículo 16 pide orar unos por otros, y que la promesa es «lo levantará», sin condición.",
+      "pend": [
+        {
+          "r": "JAS.5.15",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Santiago no dice «si conviene»: dice que la oración de fe salvará al enfermo y el Señor lo levantará.",
+          "c": "Dicen que «salvará» y «levantará» abarcan cuerpo y alma, y que el que muere ungido también es levantado, al final."
+        },
+        {
+          "r": "JAS.5.16",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Enseguida Santiago pide a todos confesarse y orar unos por otros «para que seáis sanos». No reserva la oración por el enfermo a los presbíteros.",
+          "c": "Dicen que todos pueden orar por los enfermos, y que la unción del versículo 14 es aparte, propia de los presbíteros."
+        }
+      ]
+    }
+  }
+}

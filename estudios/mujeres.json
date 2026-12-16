@@ -1,0 +1,40 @@
+{
+  "id": "mujeres",
+  "t": "Febe y Junia: ¿qué cargo tenían?",
+  "d": "Dos nombres de Romanos 16, y las palabras que cada Biblia escoge para decir qué eran.",
+  "pasos": [
+    {
+      "t": "Febe: una palabra, varias traducciones",
+      "x": ["Pablo llama a Febe diákonos de la iglesia de Cencreas. La Reina-Valera 1909 pone «diaconisa» y la Biblia Libre «sierva».", "La misma palabra va para Pablo, para Epafras y para los diáconos de Filipos. La King James pone «servant», sierva, para Febe; «minister» para Pablo y Epafras; y «deacons» en Filipos. La Young pone «ministrant», el que sirve, para todos.", "Puede nombrar a quien sirve o a quien tiene un cargo. La forma es igual para hombre y mujer. Sale 29 veces, y Febe es la única mujer llamada así por su nombre."],
+      "p": [{ "r": "ROM.16.1", "v": ["rv1909", "blm", "kjv", "ylt"], "w": ["G1249"] }, { "r": "EPH.3.7", "v": ["rv1909", "blm", "kjv", "ylt"], "w": ["G1249"] }, { "r": "COL.1.7", "v": ["rv1909", "blm", "kjv", "ylt"], "w": ["G1249"] }, { "r": "PHP.1.1", "v": ["rv1909", "blm", "kjv", "ylt"], "w": ["G1249"] }]
+    },
+    {
+      "t": "La otra palabra de Febe: prostátis",
+      "x": ["En el Nuevo Testamento sale solo aquí. La de 1909 dice que Febe «ha ayudado á muchos». La Young dice «a leader of many», líder de muchos.", "Es de la familia de un verbo que se traduce «presidir» o «gobernar», y en Tito 3:8 «ocuparse» de algo. La forma masculina sale en la Septuaginta, el Antiguo Testamento en griego, para los encargados de los bienes de David.", "En esa época también nombraba a quien protegía a otros con su dinero y su influencia. Pablo dice que Febe lo fue de muchos y de él mismo."],
+      "p": [{ "r": "ROM.16.2", "v": ["rv1909", "blm", "kjv", "ylt"], "w": ["G4368"] }, { "r": "ROM.12.8", "v": ["rv1909", "blm", "ylt"], "w": ["G4291"] }, { "r": "1TI.5.17", "v": ["rv1909", "blm", "ylt"], "w": ["G4291"] }, { "r": "TIT.3.8", "v": ["blm", "bes", "ylt"], "w": ["G4291"] }, { "r": "1CH.27.31", "v": ["rv1909", "lxx", "kjv"] }]
+    },
+    {
+      "t": "Junia: ¿mujer u hombre?",
+      "x": ["La Reina-Valera 1909 y la King James dicen Junia, nombre de mujer. La Sencilla y la Young dicen Junias, nombre de hombre.", "Los manuscritos más antiguos no llevan acentos, y sin acentos la forma iunían sirve para los dos. Por eso el diccionario de esta app anota «nombre masculino» y la Berean, en la misma palabra, escribe Junia.", "Quienes leen Junias lo explican como forma corta de Juniano, pero no se ha encontrado un ejemplo seguro de esa época. Junia sí era común en Roma. Crisóstomo, que predicaba en griego hacia el año 400, la entiende como mujer."],
+      "p": [{ "r": "ROM.16.7", "v": ["rv1909", "bes", "ylt", "bsb"], "w": ["G2458"] }]
+    },
+    {
+      "t": "«Insignes entre los apóstoles»",
+      "x": ["Puede querer decir dos cosas: que eran apóstoles destacados, o que los apóstoles los conocían y estimaban. La frase de 1909 sirve para las dos. Scío escribe «se han señalado en el Apostolado». Etheridge, «known among the apostles», conocidos entre los apóstoles.", "La palabra epísemos, notable, sale otra vez en el Nuevo Testamento: para Barrabás, un preso «famoso».", "Apóstol tampoco es siempre uno de los doce. Pablo llama así a Epafrodito, y ahí la de 1909 traduce «mensajero». Hechos llama apóstol a Bernabé."],
+      "p": [{ "r": "ROM.16.7", "v": ["rv1909", "scio1797", "ta1884", "etheridge"], "w": ["G1978", "G0652"] }, { "r": "MAT.27.16", "v": ["rv1909", "kjv"], "w": ["G1978"] }, { "r": "PHP.2.25", "v": ["rv1909", "ta1884", "ylt"], "w": ["G0652"] }, { "r": "ACT.14.14", "v": ["rv1909", "blm"], "w": ["G0652"] }]
+    },
+    {
+      "t": "Los textos sobre enseñar y callar",
+      "x": ["Primera de Timoteo dice: «no permito á la mujer enseñar, ni tomar autoridad sobre el hombre». Ese verbo, authentéin, sale solo ahí. Scío y Young no ponen «hombre» sino «marido»: la palabra griega sirve para los dos.", "En 3:11, entre los requisitos de los diáconos, aparecen «las mujeres». La King James pone «their wives», sus esposas. El griego dice guináikas, mujeres o esposas, sin «sus».", "En 1 Corintios 11:5 hay mujeres que oran y profetizan, y en 14:34 se les manda callar. En Hechos, Priscila y Aquila le explican el camino de Dios a Apolos."],
+      "p": [{ "r": "1TI.2.12", "v": ["rv1909", "blm", "scio1797", "ylt"], "w": ["G0831", "G0435"] }, { "r": "1TI.3.11", "v": ["rv1909", "rv1865", "kjv", "bsb"], "w": ["G1135"] }, { "r": "1TI.3.12", "v": ["rv1909", "blm"], "w": ["G1249"] }, { "r": "1CO.11.5", "v": ["rv1909", "blm"] }, { "r": "1CO.14.34", "v": ["rv1909", "blm", "kjv"], "w": ["G1135"] }, { "r": "ACT.18.26", "v": ["rv1909", "blm"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "Febe era diácono y Junia apóstol", "a": "Lectura protestante igualitaria, como la metodista, y de buena parte de la academia", "x": "Si la palabra de Febe es la misma de los diáconos de Filipos, se traduce igual. Y Junia es una mujer contada entre los apóstoles, en el sentido amplio de enviados.", "f": "Se apoya en Romanos 16:1, donde Febe es diákonos de una iglesia concreta, en Romanos 16:7, en Filipenses 1:1 y en Crisóstomo, que entendió que Junia merecía el nombre de apóstol.", "c": "El texto no dice qué hacía cada una en la reunión. Crisóstomo mismo, en otro libro, dejaba a los hombres la tarea de presidir la Iglesia. Y hay que explicar 1 Timoteo 2:12, que esta lectura entiende como una orden para un problema de esa iglesia." },
+    { "q": "Servían y eran estimadas, sin autoridad de gobierno", "a": "Lectura protestante complementaria, como la de muchas iglesias reformadas y bautistas conservadoras", "x": "Diákonos muchas veces es solo «servidor». Junia era bien conocida por los apóstoles, o era una enviada como Epafrodito. Enseñar con autoridad en la iglesia queda para los hombres.", "f": "Se apoya en 1 Timoteo 2:12, en 1 Corintios 14:34 y en 1 Timoteo 3:12, donde los diáconos son «maridos de una mujer».", "c": "Dentro de este grupo no hay acuerdo: algunas de estas iglesias sí tienen diaconisas. «Conocida por los apóstoles» es una traducción discutida entre especialistas en griego. Y hay que explicar a las mujeres que profetizan en 1 Corintios 11:5." },
+    { "q": "Un servicio reconocido, distinto del diácono ordenado", "a": "Lectura católica, según el estudio de la Comisión Teológica Internacional de 2002", "x": "Febe tenía un servicio reconocido en Cencreas. Pero en tiempo de Pablo la palabra todavía no nombraba el cargo preciso que tuvo después, y las diaconisas antiguas no eran sin más lo mismo que los diáconos. El sacerdocio se reserva a los hombres.", "f": "Se apoya en el uso amplio de diákonos y en los ritos antiguos de la Iglesia.", "c": "Parte de su argumento viene de la historia posterior, no de Romanos 16. Ese mismo estudio dejó la decisión en manos de la autoridad de la Iglesia." },
+    { "q": "Santa Junia, apóstol", "a": "Lectura ortodoxa", "x": "La Iglesia ortodoxa celebra a Junia junto con Andrónico el 17 de mayo y la cuenta con los apóstoles, en el grupo de los setenta. También reconoce que hubo diaconisas. El sacerdocio lo reserva a los hombres.", "f": "Se apoya en Romanos 16:7, en escritores cristianos griegos como Crisóstomo y en su calendario de santos.", "c": "Que fuera de los setenta de Lucas 10 es tradición: el texto bíblico no da esa lista." }
+  ],
+  "chocan": "Casi todos aceptan hoy que Junia era mujer y que Febe tenía un papel importante. Chocan en si esas palabras nombran un cargo con autoridad, y en si 1 Timoteo 2:12 es una regla para siempre o para un caso.",
+  "pregunta": "Si en Romanos 16:1 lees «diaconisa» o «sierva», ¿te imaginas a la misma Febe?"
+}

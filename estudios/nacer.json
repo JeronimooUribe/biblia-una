@@ -1,0 +1,41 @@
+{
+  "id": "nacer",
+  "t": "Juan 3:3, ¿nacer de nuevo o nacer de arriba?",
+  "d": "El griego usa una palabra que sirve para las dos cosas. Nicodemo responde a una sola.",
+  "pasos": [
+    {
+      "t": "Una palabra, dos sentidos",
+      "x": ["Jesús le dice a Nicodemo que hay que nacer ánothen. Esa palabra griega puede querer decir «de arriba», «desde el principio» o «de nuevo».", "Al traducir toca escoger. La Reina-Valera de 1909 dice «otra vez» y la King James «again». La Vulgata, en latín, dice «denuo», de nuevo.", "En los versículos 3 y 7, la única de esta app que dice «de arriba» en español, inglés o latín es la de Young: «from above»."],
+      "p": [{ "r": "JHN.3.3", "v": ["rv1909", "kjv", "vul", "ylt"], "w": ["G0509"] }, { "r": "JHN.3.7", "v": ["rv1909", "blm", "kjv", "ylt"], "w": ["G0509"] }]
+    },
+    {
+      "t": "Las otras veces que sale",
+      "x": ["Ánothen sale 13 veces. En este mismo capítulo, en 3:31, es «de arriba» o «de lo alto» en todas. También en Juan 19:11 y en Santiago. El velo del templo se rasga ánothen, de arriba abajo.", "En Lucas 1:3 es «desde el principio». En Gálatas 4:9 va junto a pálin, «otra vez», y se trata de volver a algo.", "En Juan, fuera de la charla con Nicodemo, sale tres veces y las tres son «de arriba». Fuera de Juan se ven los otros sentidos."],
+      "p": [{ "r": "JHN.3.31", "v": ["rv1909", "blm", "kjv", "ylt"], "w": ["G0509"] }, { "r": "JHN.19.11", "v": ["rv1909", "kjv"], "w": ["G0509"] }, { "r": "JHN.19.23", "v": ["rv1909", "kjv"], "w": ["G0509"] }, { "r": "JAS.1.17", "v": ["rv1909", "bes", "kjv"], "w": ["G0509"] }, { "r": "MAT.27.51", "v": ["rv1909", "blm"], "w": ["G0509"] }, { "r": "LUK.1.3", "v": ["rv1909", "ylt"], "w": ["G0509"] }, { "r": "GAL.4.9", "v": ["rv1909", "bes", "kjv", "ylt"], "w": ["G3825", "G0509"] }]
+    },
+    {
+      "t": "Qué responde Nicodemo",
+      "x": ["Nicodemo pregunta si un viejo puede entrar otra vez en el vientre. Él no repite ánothen. Dice déuteron, «segunda vez», que no tiene doble sentido.", "La Reina-Valera de 1909 pone «otra vez» en 3:3 y en 3:4, y así parecen la misma palabra. La de 1865 pone «otra vez» en 3:3 y «segunda vez» en 3:4.", "Jesús no sigue por el vientre: habla del Espíritu y de cosas del cielo. En Juan pasa más veces que alguien oye solo lo de este mundo, como con el templo y con el agua de la samaritana."],
+      "p": [{ "r": "JHN.3.4", "v": ["rv1909", "rv1865", "kjv"], "w": ["G1208"] }, { "r": "JHN.3.12", "v": ["rv1909", "blm"] }, { "r": "JHN.2.20", "v": ["rv1909", "blm"] }, { "r": "JHN.4.15", "v": ["rv1909", "blm"] }]
+    },
+    {
+      "t": "De agua y del Espíritu",
+      "x": ["En 3:5 el griego dice solo «nacer», sin ánothen. La Reina-Valera de 1865 pone «renaciere», igual que la Vulgata. Torres Amat añade una explicación dentro del versículo: «por el bautismo del agua».", "Jesús se extraña de que Nicodemo, maestro de Israel, no entienda. Muchos lo unen con Ezequiel 36, que habla de agua limpia, corazón nuevo y espíritu nuevo. Juan no lo cita."],
+      "p": [{ "r": "JHN.3.5", "v": ["rv1909", "rv1865", "ta1884", "vul"], "w": ["G1080", "G5204", "G4151"] }, { "r": "JHN.3.10", "v": ["rv1909", "blm"] }, { "r": "EZK.36.25", "v": ["rv1909", "blm"] }, { "r": "EZK.36.26", "v": ["rv1909", "blm"] }]
+    },
+    {
+      "t": "Las dos ideas, en otros textos",
+      "x": ["1 Pedro usa otro verbo, anaguennáo, «hacer nacer de nuevo». Sale dos veces, las dos en esa carta.", "Juan 1:13 habla de dónde viene el nacimiento: nacidos de Dios, no de voluntad de varón.", "Las dos ideas están en el Nuevo Testamento. La pregunta es cuál dice Juan 3:3, o si dice las dos."],
+      "p": [{ "r": "1PE.1.23", "v": ["rv1909", "blm", "kjv", "ylt"], "w": ["G0313"] }, { "r": "1PE.1.3", "v": ["rv1909", "blm", "kjv"], "w": ["G0313"] }, { "r": "JHN.1.13", "v": ["rv1909", "blm", "kjv"], "w": ["G1080"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "Nacer de nuevo", "a": "Lectura de la Vulgata y de muchas Biblias católicas y protestantes", "x": "Hay que empezar otra vida, como quien nace otra vez. Nicodemo capta bien el «otra vez»; lo que no capta es que no es del vientre.", "f": "Se apoya en Juan 3:4, 1 Pedro 1:23 y Tito 3:5.", "c": "Que Nicodemo lo entienda así no prueba que Jesús lo dijera así. Y en el resto de Juan la palabra es «de arriba»." },
+    { "q": "Nacer de arriba", "a": "Lectura de una parte de los cristianos griegos antiguos, de muchos estudiosos y de algunas Biblias de hoy", "x": "El tema es de dónde viene ese nacimiento: de Dios. Nicodemo se equivoca porque piensa en repetir, no en el origen.", "f": "Se apoya en Juan 3:31, 19:11 y 1:13. Juan Crisóstomo, hacia el año 390, cuenta que unos entendían «del cielo» y otros «desde el principio».", "c": "Si se traduce solo «de arriba», no se ve por qué Nicodemo salta a «segunda vez»." },
+    { "q": "Las dos cosas a la vez", "a": "Lectura de muchos comentaristas académicos, católicos y protestantes", "x": "Juan escoge a propósito una palabra doble. Es un nacimiento nuevo y viene de arriba. Nicodemo se queda con la mitad.", "f": "Se apoya en el doble sentido de ánothen y en los otros malentendidos de Juan, como 2:20 y 4:15. Una Biblia católica, El Libro del Pueblo de Dios, junta las dos: «renace de lo alto».", "c": "El juego de palabras está en griego. Si Jesús y Nicodemo hablaron en arameo, se discute si funcionaba igual o si es de quien escribió." },
+    { "q": "Es el bautismo", "a": "Lectura católica, ortodoxa, luterana y de muchos anglicanos", "x": "Se nace de nuevo, y de arriba, al bautizarse: el agua y el Espíritu actúan juntos.", "f": "Se apoya en Juan 3:5 y Tito 3:5. Justino, hacia el año 150, ya usa palabras muy parecidas a estas al explicar el bautismo.", "c": "El versículo dice «agua», no «bautismo». Y en 3:6 y 3:8 Jesús nombra solo al Espíritu." },
+    { "q": "Es la conversión", "a": "Lectura evangélica, sobre todo bautista y pentecostal", "x": "Nacer de nuevo es el cambio que el Espíritu hace por dentro, y va unido a creer. El bautismo viene después, como señal.", "f": "Se apoya en Juan 3:8, 3:16 y 1 Pedro 1:23.", "c": "Juan 3:5 pone el agua y el Espíritu en la misma frase, y quienes leen así no se ponen de acuerdo en qué es el agua." }
+  ],
+  "chocan": "Casi todas aceptan que ánothen tiene los dos sentidos y que ese nacimiento lo hace el Espíritu. Chocan en cuál sentido va primero y en si el agua de 3:5 es el bautismo.",
+  "pregunta": "Lee Juan 3:3 con «de nuevo» y después con «de arriba». ¿Cómo suena con cada una la pregunta de Nicodemo, y cómo la respuesta de Jesús?"
+}

@@ -1,0 +1,178 @@
+{
+  "id": "perder",
+  "t": "¿Se puede perder la salvación?",
+  "d": "Jesús dice que nadie arrebatará a sus ovejas de su mano. Hebreos habla de gente que tuvo parte en el Espíritu Santo y recayó.",
+  "inicio": "a",
+  "nodos": {
+    "a": {
+      "x": "Jesús habla de sus ovejas. Dice que oyen su voz, que lo siguen y que no perecerán.",
+      "p": [{ "r": "JHN.10.27-29", "v": ["rv1909"], "w": ["G0726", "G0190"] }],
+      "q": "¿A quién le promete que nadie lo arrebatará de su mano?",
+      "op": [
+        { "b": "Al que creyó una vez, pase lo que pase después", "s": "Entonces la promesa no depende de que la persona siga. Te toca explicar a los que, según Jesús, creen por un tiempo y después se apartan.", "va": "b" },
+        { "b": "A los que el Padre le dio, y a esos él los mantiene creyendo", "s": "Entonces ninguno de los suyos se aparta del todo, porque Dios no lo deja. Te toca explicar a gente que tuvo parte en el Espíritu Santo y recayó.", "va": "c" },
+        { "b": "Al que lo sigue. Nadie se lo quita, pero uno mismo puede irse", "s": "Entonces la mano protege de otros, no de uno mismo. Te toca explicar a Juan, que de unos que se fueron dice que nunca habían sido de los suyos.", "va": "d" }
+      ]
+    },
+    "b": {
+      "x": "Jesús explica la semilla que cae en la piedra. Esa gente recibe la palabra con gozo, cree por un tiempo y en la prueba se aparta.",
+      "p": [{ "r": "LUK.8.13", "v": ["rv1909", "bes"], "w": ["G4100", "G0868"] }],
+      "q": "Creyeron un tiempo y se apartaron. ¿Qué pasó con su salvación?",
+      "op": [
+        { "b": "Siguen salvos: el regalo no se devuelve", "s": "Entonces se puede dejar de creer y seguir a salvo. Te toca explicar a los que, después de conocer la verdad, solo pueden esperar juicio.", "va": "e" },
+        { "b": "Nunca la tuvieron: sin raíz no era la fe que salva", "s": "Entonces hay un creer que no salva, y desde afuera se parece al otro. Te toca explicar a gente de la que se dice mucho más: que tuvo parte en el Espíritu Santo.", "va": "c" },
+        { "b": "La perdieron: creían y dejaron de creer", "s": "Entonces la salvación dura lo que dura la fe. Te toca decir qué puede apartar a uno de Dios, si Pablo dice que ninguna criatura puede.", "va": "g" }
+      ]
+    },
+    "c": {
+      "x": "Hebreos dice cosas buenas de esta gente y después dice que recayó. La palabra, parapípto, sale solo aquí en el Nuevo Testamento.",
+      "p": [{ "r": "HEB.6.4-6", "v": ["rv1909"], "w": ["G3895", "G3353"] }],
+      "q": "¿Quiénes son los que recayeron?",
+      "op": [
+        { "b": "Gente muy cerca de la fe que nunca nació de nuevo", "s": "Entonces se puede tener todo eso sin ser salvo, y nadie lo distingue desde afuera. Te toca explicar un aviso de Pablo a uno que sí «por la fe» está en pie.", "va": "f" },
+        { "b": "Creyentes de verdad, y con este aviso Dios evita que caigan", "s": "Entonces Hebreos describe un peligro que en los de Cristo no llega a cumplirse. Te toca explicar a Pablo, que habla de ramas que ya fueron quebradas y avisa a las otras.", "va": "f" },
+        { "b": "Creyentes de verdad que cayeron", "s": "Entonces alguien que tuvo parte en el Espíritu puede perderse. Te toca decir qué puede apartar a uno de Dios, si Pablo dice que ninguna criatura puede.", "va": "g" }
+      ]
+    },
+    "d": {
+      "x": "Juan habla de unos que salieron de la comunidad. En el versículo anterior los llama anticristos.",
+      "p": [{ "r": "1JN.2.19", "v": ["rv1909", "bes"], "w": ["G3306"] }],
+      "q": "¿Vale eso para todo el que se va?",
+      "op": [
+        { "b": "Sí: el que se va del todo muestra que no era", "s": "Entonces el que es de Cristo no se va, y la mano guarda también de uno mismo. Te toca explicar a gente que tuvo parte en el Espíritu Santo y recayó.", "va": "c" },
+        { "b": "No: habla de esos maestros, no de todo el que se aparta", "s": "Entonces otros sí pudieron ser de Cristo y dejarlo. Te toca decir qué puede apartar a uno de Dios, si Pablo dice que ninguna criatura puede.", "va": "g" },
+        { "b": "Nadie puede decirlo todavía: la salvación se acaba de recibir al final", "s": "Entonces no es algo cerrado que se guarda o se pierde: se está recibiendo. Te toca explicar por qué Jesús dice que el que cree ya la tiene.", "va": "h" }
+      ]
+    },
+    "e": {
+      "x": "Hebreos habla del que peca a propósito después de conocer la verdad. Dice que para ese ya no queda sacrificio por el pecado, sino juicio.",
+      "p": [{ "r": "HEB.10.26-27", "v": ["rv1909"] }, { "r": "HEB.10.29", "v": ["rv1909"], "w": ["G0037"] }],
+      "q": "¿Qué le pasa a ese?",
+      "op": [
+        { "b": "Dios lo castiga duro, como Padre, y pierde el premio. No la salvación", "s": "Entonces el «hervor de fuego» es disciplina, no infierno. Quedas obligado a leer de esa manera todos los avisos del Nuevo Testamento a los creyentes.", "va": "P2" },
+        { "b": "Se pierde. Era de Cristo y lo dejó", "s": "Entonces haber creído una vez no basta: hay que seguir. Te toca decir qué puede apartar a uno de Dios, si Pablo dice que ninguna criatura puede.", "va": "g" },
+        { "b": "Ese nunca fue de Cristo, aunque estuviera con ellos", "s": "Entonces «santificado» ahí no quiere decir «salvo», sino apartado por fuera. Te toca explicar un aviso de Pablo a uno que sí «por la fe» está en pie.", "va": "f" }
+      ]
+    },
+    "f": {
+      "x": "Pablo compara al pueblo de Dios con un olivo. Unas ramas fueron quebradas por no creer. Le habla a una de las que fueron injertadas.",
+      "p": [{ "r": "ROM.11.20-22", "v": ["rv1909"], "w": ["G1961", "G1581"] }],
+      "q": "«Tú también serás cortado». ¿Le puede pasar a quien Dios salvó?",
+      "op": [
+        { "b": "No: el aviso es el medio con que Dios lo mantiene en pie", "s": "Entonces avisar y asegurar no chocan: el que es suyo hace caso. Quedas obligado a decir que el que cae y no vuelve nunca fue de Cristo.", "va": "P1" },
+        { "b": "No: habla de pueblos, judíos y gentiles, no de cada persona", "s": "Entonces este texto no decide sobre nadie en particular, y sigue en pie la promesa de Juan 10. Quedas obligado a explicar los avisos que sí van a personas.", "va": "P1" },
+        { "b": "Sí. Si no pudiera pasar, no habría de qué avisar", "s": "Entonces se está en pie por la fe y se cae por dejarla. Te toca leer Hebreos 6 con eso en la mano y decir si el que cayó puede volver.", "va": "i" }
+      ]
+    },
+    "g": {
+      "x": "Pablo dice que ninguna criatura nos podrá apartar del amor de Dios. A los gálatas les dice «de la gracia habéis caído».",
+      "p": [{ "r": "ROM.8.38-39", "v": ["rv1909"], "w": ["G5563"] }, { "r": "GAL.5.4", "v": ["rv1909"], "w": ["G1601"] }],
+      "q": "Si nada de afuera puede apartar a uno, ¿qué puede?",
+      "op": [
+        { "b": "Solo dejar de creer en Cristo. Mientras hay fe, hay salvación", "s": "Entonces un pecado, por grave que sea, no la quita si la fe sigue. Te toca decir si el que dejó de creer puede volver.", "va": "i" },
+        { "b": "También un pecado grave, hecho a sabiendas", "s": "Entonces se puede seguir creyendo y estar por fuera: la fe sin amor no alcanza. Te toca decir cómo vuelve el que cayó así.", "va": "j" }
+      ]
+    },
+    "h": {
+      "x": "Jesús habla del que oye y cree. Dice que tiene vida eterna y que ya pasó de muerte a vida.",
+      "p": [{ "r": "JHN.5.24", "v": ["rv1909", "blm"], "w": ["G2192", "G3327"] }],
+      "q": "¿Cómo se junta eso con que falta el final?",
+      "op": [
+        { "b": "Se tiene de verdad, como una vida que hay que cuidar y se puede apagar", "s": "Entonces fuiste salvado, estás siendo salvado y esperas ser salvo: las tres cosas. Quedas obligado a explicar por qué Efesios habla de un sello y de un adelanto.", "va": "P6" },
+        { "b": "El que ya pasó a la vida llega al final, porque Dios lo lleva", "s": "Entonces lo que falta ya está asegurado. Te toca explicar un aviso de Pablo a uno que «por la fe» está en pie: que también puede ser cortado.", "va": "f" }
+      ]
+    },
+    "i": {
+      "x": "Hebreos dice que es imposible renovar a los que recayeron. Santiago habla de hacer volver al que erró de la verdad, y de salvar así un alma.",
+      "p": [{ "r": "HEB.6.4-6", "v": ["rv1909"], "w": ["G0102", "G3341"] }, { "r": "JAS.5.19-20", "v": ["rv1909"] }],
+      "q": "El que dejó la fe, ¿puede volver?",
+      "op": [
+        { "b": "No: Hebreos dice que es imposible", "s": "Entonces dejar la fe es definitivo, y nadie que la haya dejado de verdad regresa. Quedas obligado a explicar a los que se apartaron y sí volvieron.", "va": "P3" },
+        { "b": "Sí. Lo imposible es renovarlo mientras siga rechazando a Cristo", "s": "Entonces lo de Hebreos dura mientras dura el rechazo, y la puerta sigue abierta. Quedas obligado a explicar por qué el texto dice «imposible» y no pone esa salvedad.", "va": "P5" }
+      ]
+    },
+    "j": {
+      "x": "Juan les dice a creyentes que confiesen sus pecados y Dios los perdona. Jesús les dice a sus discípulos que a quienes ellos perdonen, les queda perdonado.",
+      "p": [{ "r": "1JN.1.9", "v": ["rv1909"] }, { "r": "JHN.20.23", "v": ["rv1909", "blm"], "w": ["G0863", "G2902"] }],
+      "q": "¿Cómo vuelve el que cayó por un pecado grave?",
+      "op": [
+        { "b": "Arrepintiéndose y confesándolo a Dios. Eso basta", "s": "Entonces caer no es el final, y para volver no hace falta un sacerdote. Quedas obligado a explicar por qué Hebreos 6 dice que a algunos es imposible renovarlos.", "va": "P5" },
+        { "b": "Arrepintiéndose, y con el perdón que Jesús dejó en su Iglesia", "s": "Entonces la salvación se puede perder y recuperar más de una vez, y la Iglesia tiene parte en eso. Quedas obligado a explicar cómo puede alguien saber hoy que está a salvo.", "va": "P4" }
+      ]
+    }
+  },
+  "llegadas": {
+    "P1": {
+      "t": "El que es de Cristo llega hasta el final",
+      "a": "Reformados, presbiterianos y muchos bautistas. Lo fijaron el Sínodo de Dort, en 1618 y 1619, y la Confesión de Westminster, hacia 1646.",
+      "x": "Aceptas que Dios guarda a los suyos, y que eso se ve en que siguen creyendo. Pueden caer feo y volver, pero no irse para siempre. El que se va y no vuelve nunca fue de ellos. Los avisos son de verdad: Dios los usa para sostenerlos.",
+      "f": "Se apoya en Juan 6:39 y 10:28-29, Romanos 8:30 y 8:38-39, Filipenses 1:6, 1 Pedro 1:5 y 1 Juan 2:19.",
+      "c": "Si solo el final muestra quién era de verdad, cuesta estar seguro hoy de que mi fe no es la de la piedra. Y hay avisos que describen al que cae con palabras de salvo.",
+      "pend": [
+        { "r": "HEB.10.29", "v": ["rv1909"], "w": ["G0037"], "x": "El que pisotea al Hijo había sido santificado con la sangre del pacto. Suena a uno que sí era.", "c": "Dicen que fue santificado por fuera, por estar en la comunidad, como el marido que no cree en 1 Corintios 7:14. Otros dicen que el santificado es Cristo." },
+        { "r": "GAL.5.4", "v": ["rv1909"], "w": ["G1601"], "x": "Pablo les dice a unos creyentes que de la gracia han caído.", "c": "Dicen que cayeron del camino de la gracia al de la ley: un error grave, no el final. En 5:10 Pablo confía en que van a recapacitar." },
+        { "r": "1CO.9.27", "v": ["rv1909", "blm"], "w": ["G0096"], "x": "Pablo teme quedar adókimos, reprobado. En 2 Corintios 13:5 la misma palabra es para quien no tiene a Cristo.", "c": "Unos dicen que habla del premio, la corona del versículo 25. Otros, que Pablo se toma en serio el aviso, y que así es como Dios lo guarda." }
+      ]
+    },
+    "P2": {
+      "t": "Salvo para siempre, aunque después se aparte",
+      "a": "Muchos bautistas e iglesias bíblicas independientes, y la llamada «gracia libre». Se conoce como seguridad eterna.",
+      "x": "Aceptas que la salvación es un regalo que se recibe al creer y no se devuelve. Si la persona se enfría, peca o deja de creer, sigue siendo hija. Dios la corrige y ella pierde premio, pero no se pierde. Por eso se puede estar seguro desde el primer día.",
+      "f": "Se apoya en Juan 5:24 y 10:28-29, Romanos 8:38-39, Efesios 1:13-14, 1 Corintios 3:15 y 2 Timoteo 2:13.",
+      "c": "El Nuevo Testamento les avisa muchas veces a creyentes, y con palabras de fuego y de muerte. Si nada de eso les puede pasar, cuesta explicar un tono tan fuerte.",
+      "pend": [
+        { "r": "MAT.24.13", "v": ["rv1909"], "x": "El que será salvo es el que persevera hasta el fin.", "c": "Dicen que habla de los que aguantan la tribulación de ese capítulo: serán librados con vida. No trata de cómo se salva el alma." },
+        { "r": "COL.1.22-23", "v": ["rv1909"], "w": ["G1961"], "x": "Pablo pone una condición: que permanezcan «fundados y firmes en la fe».", "c": "Dicen que la condición es para llegar sin mancha y maduro delante de él. La reconciliación, en el versículo 21, ya está hecha." },
+        { "r": "JHN.15.5-6", "v": ["rv1909"], "w": ["G3306"], "x": "El pámpano que no sigue en la vid se seca, y lo echan al fuego.", "c": "Dicen que el tema es dar fruto, no salvarse. Lo que se quema es una vida sin provecho, como la obra quemada de 1 Corintios 3:15." }
+      ]
+    },
+    "P3": {
+      "t": "Se pierde al dejar la fe, y entonces no hay vuelta",
+      "a": "Una parte de los bautistas del libre albedrío y de otros arminianos. En el siglo III los novacianos no readmitían al que negó la fe en la persecución, pero dejaban su perdón a Dios.",
+      "x": "Aceptas que el que cree está a salvo, y que un pecado suelto no lo saca. Solo lo saca renunciar a Cristo. Esa renuncia es una sola y definitiva, porque no queda otro sacrificio. El que tiene miedo de haber caído y quiere volver no ha caído del todo.",
+      "f": "Se apoya en Hebreos 6:4-6, 10:26-29 y 12:16-17, Juan 15:6 y 2 Pedro 2:20-21.",
+      "c": "Deja sin puerta a gente que dejó la fe y hoy quiere volver. Y Pablo y Santiago cuentan con que algunos que se apartaron regresen.",
+      "pend": [
+        { "r": "LUK.22.31-32", "v": ["rv1909"], "x": "Pedro iba a negar a Jesús, y Jesús ya contaba con que volvería.", "c": "Dicen que Pedro tuvo miedo, pero que su fe no faltó: eso fue lo que Jesús pidió por él. Negar por miedo no es renunciar." },
+        { "r": "GAL.4.19", "v": ["rv1909"], "x": "A los mismos que cayeron de la gracia, Pablo los llama hijos y vuelve a pasar por ellos dolores de parto.", "c": "Dicen que los gálatas iban camino de caer y no habían terminado de hacerlo. Por eso Pablo todavía les escribe." },
+        { "r": "ROM.11.23", "v": ["rv1909"], "x": "Dios puede volver a injertar las ramas que cortó por no creer.", "c": "Dicen que habla de Israel como pueblo, y de gente que no había creído en Jesús. No de uno que creyó y después renunció." }
+      ]
+    },
+    "P4": {
+      "t": "Se pierde por pecado grave, y se puede recuperar",
+      "a": "La Iglesia católica. Lo fijó el Concilio de Trento, en el siglo XVI. Habla de pecado mortal y del sacramento de la confesión.",
+      "x": "Aceptas que la gracia se pierde al dejar la fe, y también por un pecado grave hecho a sabiendas y queriendo. Se recupera con arrepentimiento y con el perdón que da la Iglesia. Nadie tiene certeza total de su final, pero sí una esperanza firme.",
+      "f": "Se apoya en 1 Corintios 6:9-10, Gálatas 5:19-21, 1 Juan 5:16, Juan 20:23, Mateo 18:32-35 y Filipenses 2:12.",
+      "c": "La Biblia no da una lista cerrada de qué pecados hacen perder la gracia y cuáles no. Y si la salvación va y viene, cuesta leer los textos que la dan por cierta.",
+      "pend": [
+        { "r": "ROM.8.38-39", "v": ["rv1909"], "x": "Pablo está cierto de que nada creado nos puede apartar del amor de Dios.", "c": "Dicen que nada de afuera puede. El pecado no viene de afuera: es la propia persona la que se aparta, y en esa lista Pablo no lo nombra." },
+        { "r": "JHN.5.24", "v": ["rv1909"], "x": "El que cree tiene vida eterna y no vendrá a condenación.", "c": "Dicen que vale para la fe viva, la que obra por amor. El que peca gravemente puede seguir creyendo, pero con una fe muerta." },
+        { "r": "1JN.5.13", "v": ["rv1909"], "x": "Juan escribe para que sepan que tienen vida eterna. No dice que la esperen.", "c": "Dicen que se puede saber por las señales que Juan mismo da: amar y guardar los mandamientos. Es confianza con base, no certeza de no caer nunca." }
+      ]
+    },
+    "P5": {
+      "t": "Se puede caer, y se puede volver",
+      "a": "Metodistas, pentecostales, nazarenos y otros arminianos. Los luteranos también enseñan que se puede caer y volver, desde la Confesión de Augsburgo, en 1530.",
+      "x": "Aceptas que la salvación se vive creyendo, día a día. El que deja a Cristo queda por fuera de verdad; muchos dicen que también el que se entrega al pecado. Si se arrepiente, Dios lo recibe otra vez, como el padre al hijo que volvió. Nadie te saca de la mano de Dios, pero no estás encerrado en ella.",
+      "f": "Se apoya en Lucas 8:13 y 15:24, Romanos 11:20-23, Santiago 5:19-20, Apocalipsis 3:5 y Colosenses 1:22-23.",
+      "c": "Si depende de que yo siga, la seguridad descansa en parte en mí. Y hay que ponerle a Hebreos 6 una salvedad que el texto no trae escrita.",
+      "pend": [
+        { "r": "JHN.6.39", "v": ["rv1909"], "x": "La voluntad del Padre es que Jesús no pierda nada de lo que le dio.", "c": "Dicen que el versículo 40 aclara para quién: todo el que ve al Hijo y cree en él. Seguir creyendo es parte de la promesa." },
+        { "r": "ROM.8.29-30", "v": ["rv1909"], "x": "Son cinco pasos seguidos, de conocer a glorificar, y en ninguno se queda gente por el camino.", "c": "Dicen que cuenta el plan de Dios para el grupo entero de los que lo aman. No dice que nadie pueda salirse del grupo." },
+        { "r": "HEB.12.16-17", "v": ["rv1909"], "w": ["G3341"], "x": "Esaú quiso volver, lloró, y «no halló lugar de arrepentimiento».", "c": "Dicen que Esaú buscaba con lágrimas la bendición que vendió, no a Dios. Lo que ya no pudo cambiar fue esa decisión." }
+      ]
+    },
+    "P6": {
+      "t": "Se recibe a lo largo de la vida y se completa al final",
+      "a": "Las iglesias ortodoxas. Muchos escritores cristianos de los primeros siglos hablan de un modo parecido.",
+      "x": "Aceptas que salvarse es una relación que crece, no un papel firmado. Recibiste vida de verdad, y se puede apagar si la dejas. También se puede volver a encender con arrepentimiento, mientras vivas. Nadie dice «ya llegué»: se confía en la misericordia de Dios.",
+      "f": "Se apoya en Filipenses 2:12 y 3:12, Romanos 8:24 y 13:11, Mateo 24:13, 1 Pedro 1:9 y Juan 15:5-6.",
+      "c": "Efesios 2:8 dice que ya somos salvos, y Juan escribe para que se sepa. Si nunca se puede decir que sí, esos textos quedan cortos.",
+      "pend": [
+        { "r": "EPH.1.13-14", "v": ["rv1909"], "w": ["G0728"], "x": "El creyente fue sellado con el Espíritu, que es «las arras»: el adelanto que responde por lo que falta.", "c": "Dicen que el sello es real, y que es un adelanto, no el todo. En 4:30 la misma carta pide no contristar a ese Espíritu." },
+        { "r": "1JN.5.13", "v": ["rv1909"], "x": "Juan quiere que sepan que tienen vida eterna. Lo dice en presente.", "c": "Dicen que sí se tiene, y que Juan insiste en toda la carta en permanecer. Saber que la tengo no es saber que no la puedo soltar." },
+        { "r": "PHP.1.6", "v": ["rv1909"], "x": "Pablo confía en que el que empezó la buena obra la va a terminar.", "c": "Dicen que Dios no falla en su parte. En 2:12 Pablo le pide a esa misma gente que se ocupe de su salvación con temor y temblor." }
+      ]
+    }
+  }
+}

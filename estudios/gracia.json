@@ -1,0 +1,46 @@
+{
+  "id": "gracia",
+  "t": "¿Qué es la gracia?",
+  "d": "En hebreo hay dos palabras detrás de «gracia» y en griego una. A veces es un favor que no se merece, a veces una fuerza que cambia a alguien, y a veces la tiene uno que no necesita perdón.",
+  "pasos": [
+    {
+      "t": "Jen: hallar gracia en los ojos",
+      "x": ["La primera vez que sale la palabra hebrea jen es con Noé: «halló gracia en los ojos de Jehová». Sale 69 veces.", "Casi siempre es el favor de alguien más alto. José halla gracia ante su amo. Rut, extranjera, pregunta a Booz por qué ha hallado gracia en sus ojos.", "Justo después Génesis llama a Noé «varón justo, perfecto». Se discute si halló gracia porque era justo, o si se le llama justo después de hallarla."],
+      "p": [{ "r": "GEN.6.8", "v": ["rv1909", "vul"], "w": ["H2580"] }, { "r": "GEN.39.4", "v": ["rv1909"], "w": ["H2580"] }, { "r": "RUT.2.10", "v": ["rv1909"], "w": ["H2580", "H5237"] }, { "r": "GEN.6.9", "v": ["rv1909"], "w": ["H6662", "H8549"] }]
+    },
+    {
+      "t": "Jésed: el amor que no suelta",
+      "x": ["Cuando Dios pasa delante de Moisés se nombra «misericordioso, y piadoso» y «grande en benignidad y verdad». Piadoso es janún, de la familia de jen. Benignidad es jésed, que sale 247 veces.", "Jésed es la lealtad de quien está unido a otro por un pacto: bondad que se mantiene. Oseas dice que Dios quiere jésed y no sacrificio; eso está en el estudio de la sangre.", "En el judaísmo estas palabras de Éxodo 34 se rezan muchas veces el día de la expiación."],
+      "p": [{ "r": "EXO.34.6", "v": ["rv1909", "blm"], "w": ["H2587", "H2617", "H0571"] }, { "r": "HOS.6.6", "v": ["rv1909"], "w": ["H2617"] }]
+    },
+    {
+      "t": "Juan: gracia y verdad",
+      "x": ["En el evangelio de Juan, járis sale solo en el comienzo, 4 veces. Mateo y Marcos no la usan nunca.", "El Verbo habitó entre nosotros «lleno de gracia y de verdad». Muchos lo leen como eco de Éxodo 34:6, «benignidad y verdad».", "Después: «de su plenitud tomamos todos, y gracia por gracia». El griego dice járin antí járitos: puede ser una gracia en lugar de otra, o una encima de otra. Y sigue: la ley por Moisés, la gracia y la verdad por Jesucristo."],
+      "p": [{ "r": "JHN.1.14", "v": ["rv1909", "blm"], "w": ["G5485", "G0225", "G4637"] }, { "r": "JHN.1.16", "v": ["rv1909", "blm", "vul"], "w": ["G5485", "G0473"] }, { "r": "JHN.1.17", "v": ["rv1909"], "w": ["G3551", "G5485"] }]
+    },
+    {
+      "t": "Gracia, no obras",
+      "x": ["Efesios: «por gracia sois salvos por la fe; y esto no de vosotros, pues es don de Dios; no por obras». El versículo siguiente dice que fuimos creados para buenas obras.", "Romanos 11:6 dice que si es por gracia, no es por obras. La segunda mitad del versículo, «y si por las obras, ya no es gracia», está en la 1909, la King James y el Textus Receptus, pero no en la Vulgata ni en el griego palabra por palabra de la app. Los manuscritos antiguos no coinciden.", "Cómo encaja esto con Santiago está en el camino de fe y obras."],
+      "p": [{ "r": "EPH.2.8", "v": ["rv1909", "blm"], "w": ["G5485", "G4102", "G1435"] }, { "r": "EPH.2.9", "v": ["rv1909"], "w": ["G2041"] }, { "r": "EPH.2.10", "v": ["rv1909"], "w": ["G2041", "G0018"] }, { "r": "ROM.11.6", "v": ["rv1909", "kjv", "tr", "vul"], "w": ["G5485", "G2041"] }]
+    },
+    {
+      "t": "Gracia que enseña y que da fuerza",
+      "x": ["Tito dice que la gracia de Dios «que trae salvación á todos los hombres, se manifestó», «enseñándonos» a vivir con templanza y justicia. El verbo es el de educar a un niño.", "A Pablo, que pide que le quiten el aguijón, se le responde: «bástate mi gracia; porque mi potencia en la flaqueza se perfecciona». Ahí la gracia es una fuerza.", "Pablo dice de su trabajo: «no yo, sino la gracia de Dios que fué conmigo»."],
+      "p": [{ "r": "TIT.2.11", "v": ["rv1909", "blm"], "w": ["G5485", "G0444"] }, { "r": "TIT.2.12", "v": ["rv1909"], "w": ["G3811"] }, { "r": "2CO.12.9", "v": ["rv1909", "blm"], "w": ["G5485", "G1411", "G0769"] }, { "r": "1CO.15.10", "v": ["rv1909"], "w": ["G5485"] }]
+    },
+    {
+      "t": "Jesús también tenía gracia",
+      "x": ["Lucas dice del niño Jesús: «la gracia de Dios era sobre él». Y que crecía «en gracia para con Dios y los hombres». La King James pone ahí «favour», favor. Es casi lo mismo que se dice del niño Samuel.", "Esteban dice de David que «halló gracia delante de Dios», con las palabras de Noé.", "En estos textos la gracia no es perdón: es el favor de Dios sobre alguien, y en Lucas puede crecer."],
+      "p": [{ "r": "LUK.2.40", "v": ["rv1909"], "w": ["G5485"] }, { "r": "LUK.2.52", "v": ["rv1909", "kjv"], "w": ["G5485", "G4298"] }, { "r": "1SA.2.26", "v": ["rv1909", "kjv"], "w": ["H2895"] }, { "r": "ACT.7.46", "v": ["rv1909"], "w": ["G2147", "G5485"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "Favor que no se merece", "a": "Lectura de la Reforma y de los evangélicos", "x": "Gracia es la buena voluntad de Dios hacia quien no la merece. No es una fuerza que se mete en uno y lo vuelve digno: es Dios que perdona y acepta por Cristo. Las buenas obras vienen después, como fruto.", "f": "Se apoya en Efesios 2:8-9, Romanos 11:6, Romanos 4:4 («no se le cuenta el salario por merced, sino por deuda») y Romanos 3:24.", "c": "En Lucas 2:52 Jesús crece en gracia, y Hebreos 4:15 dice que no tuvo pecado. En Tito 2:12 y 2 Corintios 12:9 la gracia enseña y da fuerza, no solo perdona." },
+    { "q": "La vida de Dios que transforma", "a": "Lectura ortodoxa", "x": "La gracia es Dios mismo que se da: su vida y su luz, no una cosa creada. Por ella el ser humano se va uniendo a Dios y llega a ser «participante de la naturaleza divina». Salvarse es ese camino de cambio.", "f": "Se apoya en 2 Pedro 1:4, Juan 1:16 y 2 Corintios 12:9. Gregorio Palamas lo explicó en el siglo XIV distinguiendo la esencia de Dios y sus energías, y un concilio en Constantinopla lo aceptó en 1351.", "c": "En Pablo, gracia suele ser favor y regalo, como en Romanos 4:4. La distinción entre esencia y energías no está en el texto, y teólogos de occidente discuten si se sostiene." },
+    { "q": "Gracia que coopera", "a": "Lectura católica", "x": "Todo empieza por la gracia; nadie da el primer paso solo. Pero Dios no anula la voluntad: la mueve, y ella responde y puede rechazar. Agustín lo dijo así: Dios obra para que queramos, y coopera con nosotros cuando queremos.", "f": "Se apoya en 1 Corintios 15:10, Filipenses 2:12-13 y 2 Corintios 6:1, donde Pablo dice sinergúntes, «trabajando juntos», y pide no recibir en vano la gracia. El Concilio de Trento lo enseñó en 1547.", "c": "Romanos 11:6 y Efesios 2:9 separan gracia y obras sin dejar lugar a mezcla. Los protestantes objetan que, si uno coopera, parte de la salvación vuelve a depender de uno." },
+    { "q": "Gracia que no se resiste", "a": "Lectura reformada o calvinista", "x": "Por el pecado nadie quiere venir a Dios. Cuando Dios llama a los que eligió, cambia su voluntad, y vienen libremente porque ya quieren. Si la gracia dependiera de la respuesta, al final decidiría el hombre.", "f": "Se apoya en Juan 6:44, donde el Padre «trae» con hélko, el verbo de arrastrar una red en Juan 21:11, en Juan 6:37 y Ezequiel 36:26. El Sínodo de Dort lo fijó en 1619.", "c": "Hechos 7:51 dice «vosotros resistís siempre al Espíritu Santo», y Jesús dice a Jerusalén «no quisiste». Juan 12:32 usa el mismo verbo para «todos». Wesley respondió con una gracia previa, dada a todos, que se puede rechazar." },
+    { "q": "Jésed: la bondad del pacto, con la ley", "a": "Lectura judía", "x": "Dios es janún y rav jésed desde Éxodo 34. La ley no se opone a la gracia: es parte del regalo del pacto, y el arrepentimiento siempre está abierto. El Talmud dice que hay un pacto con los trece atributos de Éxodo 34:6-7: quien los invoca no vuelve con las manos vacías.", "f": "Se apoya en Éxodo 34:6-7, Salmo 119:77 («tu ley es mi deleite») y en el Talmud de Babilonia, Rosh Hashaná 17b.", "c": "Juan 1:17 pone la ley por Moisés y la gracia por Jesucristo como dos cosas, y Pablo dice en Romanos 3:20 que por las obras de la ley nadie es justificado." }
+  ],
+  "chocan": "Todas aceptan que la gracia viene de Dios y que nadie la gana pagando. Chocan en si es sobre todo un favor o una fuerza que cambia, en si la voluntad puede rechazarla, y en si la ley es parte de ella o lo contrario.",
+  "pregunta": "Lee Efesios 2:8 y Lucas 2:52. Si Jesús crecía en gracia, ¿qué quiere decir gracia en Lucas, y es lo mismo que en Efesios?"
+}

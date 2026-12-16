@@ -1,0 +1,145 @@
+{
+  "id": "ninos",
+  "t": "¿Se bautiza a los niños?",
+  "d": "Ningún texto manda bautizar a un bebé y ninguno lo prohíbe. Todo depende de qué crees que hace el bautismo.",
+  "inicio": "efecto",
+  "nodos": {
+    "efecto": {
+      "x": "Pedro habla a la gente en Jerusalén. Les dice qué hacer y qué van a recibir. En la misma frase junta arrepentirse, bautizarse, el perdón y «vuestros hijos».",
+      "p": [{ "r": "ACT.2.38-39", "v": ["rv1909", "blm"], "w": ["G0907", "G5043"] }],
+      "q": "¿Qué hace el bautismo en quien lo recibe?",
+      "op": [
+        { "b": "Le perdona los pecados y le da vida nueva: ahí actúa Dios", "s": "Si es así, el bautismo da algo que la persona no tenía. Entonces te toca decir si se lo puede dar a quien todavía no puede creer ni arrepentirse.", "va": "bebe" },
+        { "b": "Le pone la señal de que pertenece al pueblo de Dios", "s": "Si es así, el bautismo hace lo que hacía la circuncisión: marcar a los de adentro. Te toca decir quién está adentro y si el hijo entra con sus padres.", "va": "senal" },
+        { "b": "Muestra por fuera la fe que la persona ya tiene por dentro", "s": "Si es así, primero va la fe y después el agua, y quien no puede creer no tiene qué mostrar. Te toca explicar los relatos donde se bautiza una casa entera.", "va": "casas" }
+      ]
+    },
+    "bebe": {
+      "x": "Dices que en el bautismo Dios perdona y da vida. Este dicho de Jesús, en el final largo de Marcos, pone juntos el creer y el bautizarse. Un recién nacido no puede decir que cree.",
+      "p": [{ "r": "MRK.16.16", "v": ["rv1909", "blm"], "w": ["G4100", "G0907"] }],
+      "q": "¿Se le puede dar el bautismo a un bebé?",
+      "op": [
+        { "b": "Sí: Dios da primero. La fe la ponen sus padres y la iglesia, y él crecerá en ella", "s": "Si es así, el bautismo no depende de lo que el niño entienda. «El que creyere» se dirige a quien ya puede oír. Te toca decir qué le falta a un niño para necesitarlo.", "va": "reino" },
+        { "b": "No: sin creer y arrepentirse, el agua no perdona", "s": "Si es así, hacen falta las dos cosas, y en ese orden. El perdón llega al bautizarse, pero solo a quien ya cree. Te toca explicar a los que recibieron el Espíritu antes del agua.", "va": "cornelio" }
+      ]
+    },
+    "senal": {
+      "x": "Dices que el bautismo es señal de pertenencia. A los hijos de Abraham la señal se les ponía a los ocho días. Pablo junta circuncisión y bautismo en una frase, y en ella nombra la fe.",
+      "p": [{ "r": "GEN.17.12", "v": ["rv1909", "blm"] }, { "r": "COL.2.11-12", "v": ["rv1909", "blm"], "w": ["G4061", "G4102"] }],
+      "q": "¿El hijo de un creyente recibe la señal al nacer, como antes?",
+      "op": [
+        { "b": "Sí: la promesa sigue siendo para los hijos; cambió la señal, no la familia", "s": "Si es así, al niño se le bautiza por ser hijo de creyente, antes de que crea, como a Isaac. Te toca explicar por qué Hechos cuenta bautismos de gente que creyó.", "va": "samaria" },
+        { "b": "No: ahora se entra naciendo de Dios y no de unos padres", "s": "Si es así, la señal se pone a quien ya cree, porque Pablo dice «por la fe». Te toca explicar los relatos donde se bautiza una casa entera.", "va": "casas" }
+      ]
+    },
+    "casas": {
+      "x": "Dices que se bautiza a quien ya cree. En Filipos se bautizan dos casas enteras: la de Lidia y la del carcelero. De Lidia se dice que ella oyó. De los del carcelero, que oyeron la palabra. En 16:34 el griego pone «creído» en singular: él.",
+      "p": [{ "r": "ACT.16.15", "v": ["rv1909", "blm"], "w": ["G3624"] }, { "r": "ACT.16.32-34", "v": ["rv1909", "blm"], "w": ["G4100"] }],
+      "q": "¿A quiénes bautizaron en esas casas?",
+      "op": [
+        { "b": "A los que oyeron y creyeron: por eso toda la casa se alegra", "s": "Si es así, «los suyos» son los que podían oír y alegrarse. La regla queda en pie: creer y después bautizarse. Te toca decir de dónde sale esa regla si el texto más directo está en duda.", "va": "eunuco" },
+        { "b": "A todos los de la casa, con los niños que hubiera: entraban con el padre", "s": "Si es así, cambias lo que dijiste: la fe del que manda en la casa abre la puerta a los demás, y la señal no espera a que cada uno crea. Te toca explicar los relatos que solo nombran a los que creyeron.", "va": "samaria" }
+      ]
+    },
+    "reino": {
+      "x": "Dices que a un bebé se le puede bautizar porque Dios da primero. Jesús recibe unos niños, dice que de los tales es el reino, les pone las manos encima y sigue. No se habla de bautizarlos.",
+      "p": [{ "r": "MAT.19.14", "v": ["rv1909", "blm"], "w": ["G3813"] }, { "r": "JHN.3.5", "v": ["rv1909", "blm"] }],
+      "q": "Si de ellos es el reino, ¿para qué bautizarlos?",
+      "op": [
+        { "b": "Para que nazcan de agua y Espíritu: también ellos nacen en la raza de Adán", "s": "Si es así, «no les impidáis» manda llevarlos a Jesús, y el bautismo es el modo de llevarlos. Nadie entra por ser pequeño, sino porque Dios lo hace nacer de nuevo.", "va": "vida" },
+        { "b": "Porque ya son del pueblo de Dios, y esa es la señal", "s": "Si es así, el agua no los mete: reconoce que están adentro por sus padres. Ya no es que les dé la vida, es que los marca. Te toca explicar los relatos que solo nombran a los que creyeron.", "va": "samaria" },
+        { "b": "Entonces no hace falta: Dios los recibe así, y se bautizan cuando crean", "s": "Si es así, cambias lo que dijiste del bebé: sin agua ya está en manos de Dios, y el bautismo espera a su fe. Te toca decir dónde pide el texto esa espera.", "va": "eunuco" }
+      ]
+    },
+    "cornelio": {
+      "x": "Dices que el perdón llega al bautizarse, si hay fe. En casa de Cornelio el Espíritu cae sobre los que oyen a Pedro. Todavía no los han bautizado.",
+      "p": [{ "r": "ACT.10.47-48", "v": ["rv1909", "blm"], "w": ["G4151"] }],
+      "q": "¿Cuándo los perdonó Dios?",
+      "op": [
+        { "b": "En el agua: lo del Espíritu fue una señal para que Pedro aceptara a extranjeros", "s": "Si es así, Cornelio es la excepción y Hechos 2:38 es la regla. Por eso Pedro manda bautizarlos enseguida. El agua sin fe no hace nada, y la fe sin agua está a medio camino.", "va": "perdon" },
+        { "b": "Al creer: el agua vino después, a mostrar lo que ya había pasado", "s": "Si es así, cambias tu primera respuesta: el bautismo no da el perdón, lo muestra. Te toca explicar los relatos donde se bautiza una casa entera.", "va": "casas" }
+      ]
+    },
+    "samaria": {
+      "x": "Dices que el hijo entra con sus padres. En Samaria se bautizan «hombres y mujeres», y cuando creen. No se nombran niños. Pablo, en otra carta, llama «santos» a los hijos de un creyente.",
+      "p": [{ "r": "ACT.8.12", "v": ["rv1909", "blm"], "w": ["G4100"] }, { "r": "1CO.7.14", "v": ["rv1909", "blm"], "w": ["G0040"] }],
+      "q": "¿Qué se hace con los hijos de los que creyeron?",
+      "op": [
+        { "b": "Se les bautiza: Samaria eran los primeros, y a los hijos Pablo los llama santos", "s": "Si es así, el relato cuenta cómo entra el de afuera, no cómo crece el de adentro. El niño recibe la señal por la promesa y la fe se le pide después.", "va": "pacto" },
+        { "b": "Se espera: Lucas habría nombrado a los niños, como nombra a las mujeres", "s": "Si es así, cambias lo que dijiste de los hijos: «santos» habla de una familia apartada para Dios, no de una señal. El marido que no cree también queda «santificado» y nadie lo bautiza por eso.", "va": "fe" },
+        { "b": "El texto no lo manda ni lo prohíbe: cada familia decide", "s": "Si es así, ni bautizar al niño ni esperar es desobedecer. Lo que no puede faltar es la fe, antes o después del agua.", "va": "libre" }
+      ]
+    },
+    "eunuco": {
+      "x": "Dices que la fe va antes. Aquí Felipe la pide con todas las letras. Pero el versículo 37 falta en los manuscritos griegos más antiguos, y la Biblia Libre pasa del 36 al 38. Ireneo ya lo cita hacia el año 180.",
+      "p": [{ "r": "ACT.8.36-37", "v": ["rv1909"] }, { "r": "ACT.8.36", "v": ["blm"] }, { "r": "ACT.8.38", "v": ["blm"] }],
+      "q": "Si esa frase no fuera de Lucas, ¿qué queda en pie?",
+      "op": [
+        { "b": "Lo mismo: en Hechos se cuenta una y otra vez que creyeron y se bautizaron", "s": "Si es así, la regla no sale de un versículo sino de todos los relatos juntos, como 2:41, 8:12 y 18:8. Un niño se bautizará cuando pueda decir lo que dijo el eunuco.", "va": "fe" },
+        { "b": "Una costumbre con los que llegan de fuera. De los hijos no dice nada", "s": "Si es así, los relatos enseñan a recibir al que se convierte y callan sobre el que nace en casa creyente. De ese silencio no sale una orden ni una prohibición.", "va": "libre" }
+      ]
+    }
+  },
+  "llegadas": {
+    "vida": {
+      "t": "Sí: en el bautismo Dios les da la vida nueva",
+      "a": "La Iglesia católica, las ortodoxas, la luterana y muchos anglicanos. Los ortodoxos le dan también la comunión al bebé.",
+      "x": "El bautismo es obra de Dios, no del que se bautiza. Perdona, hace hijo de Dios y une a Cristo. Un niño recibe la vida sin entenderla, y puede recibir esta del mismo modo. Los padres y la iglesia creen con él y se obligan a enseñarle. Los luteranos dicen que Dios puede darle fe también a él. Negárselo sería hacerle esperar lo que Dios regala.",
+      "f": "Hechos 2:38-39, Juan 3:5, Tito 3:5, Romanos 6:3-4 y 5:12. También la costumbre antigua: hacia el año 200 Tertuliano aconseja esperar, señal de que ya se hacía, y Orígenes, en el siglo III, dice que viene de los apóstoles.",
+      "c": "Les objetan que el Nuevo Testamento no cuenta el bautismo de ningún bebé, y que en sus cartas la salvación va unida a la fe. Muchos bautizados de niños nunca llegan a creer, y hay que decir qué les dio el agua.",
+      "pend": [
+        { "r": "1PE.3.21", "v": ["rv1909", "blm"], "x": "Es la frase que más directo dice que el bautismo «salva». Y explica que no por el agua, sino por algo que pasa en la conciencia. Un bebé no responde así.", "c": "Dicen que quien salva es la resurrección de Jesús, como termina la frase. La respuesta la dan por el niño sus padres y padrinos, y él la hace suya al crecer." },
+        { "r": "1CO.7.14", "v": ["rv1909", "blm"], "x": "Pablo dice que los hijos de un creyente ya «son santos». No dice que lo sean por haberse bautizado.", "c": "Dicen que ahí «santo» es estar apartado y cerca de Dios, como el cónyuge que no cree. Eso abre la puerta al bautismo, no lo reemplaza." },
+        { "r": "ACT.10.47", "v": ["rv1909", "blm"], "x": "Estos recibieron el Espíritu sin estar bautizados. Entonces Dios da la vida sin esperar el agua.", "c": "Dicen que Dios no está atado a los sacramentos, pero nosotros sí: por eso Pedro no los deja sin agua, sino que los manda bautizar ese día." }
+      ]
+    },
+    "pacto": {
+      "t": "Sí: al hijo del creyente le toca la señal del pacto",
+      "a": "Las iglesias reformadas y presbiterianas. Entre los metodistas hay una lectura parecida.",
+      "x": "Dios hizo un pacto con Abraham y con su descendencia, y ese pacto sigue en Cristo. Antes la señal era la circuncisión y hoy es el bautismo. El agua no hace creyente al niño ni le asegura la salvación: dice que la promesa es también para él. Cuando crezca tiene que creerla. Se bautiza a los hijos de creyentes, no a cualquier niño.",
+      "f": "Génesis 17:10-12, Romanos 4:11, que llama a la circuncisión «señal» y «sello» de la fe, Colosenses 2:11-12, Hechos 2:39, 1 Corintios 7:14 y las casas de Hechos 16 y 1 Corintios 1:16.",
+      "c": "Les objetan que ningún texto dice que el bautismo reemplace a la circuncisión, que solo se ponía a los varones. Y que, cuando se discutió la circuncisión en Hechos 15, nadie respondió que ya estaba el bautismo.",
+      "pend": [
+        { "r": "HEB.8.11", "v": ["rv1909", "blm"], "x": "En el nuevo pacto «todos» conocen al Señor, desde el menor hasta el mayor. No queda sitio para uno que está dentro y aún no cree.", "c": "Dicen que eso se cumple del todo al final. Mientras tanto la misma carta avisa a gente del pacto que puede apartarse (10:29)." },
+        { "r": "JHN.1.12-13", "v": ["rv1909", "blm"], "x": "Se es hijo de Dios por creer, y no «de sangre» ni «de voluntad de varón». La familia no cuenta.", "c": "Están de acuerdo: el bautismo no hace hijo de Dios al niño. Marca a quien crece bajo la promesa. También Isaac llevó la señal y tuvo que creer." },
+        { "r": "ACT.2.41", "v": ["rv1909", "blm"], "x": "Pedro acaba de nombrar a los hijos, y enseguida se bautizan «los que recibieron su palabra». Un bebé no la recibe.", "c": "Dicen que ahí se cuentan los adultos que respondieron ese día. Un judío que oía «para vosotros y para vuestros hijos» no pensaba dejarlos fuera." }
+      ]
+    },
+    "fe": {
+      "t": "No: se bautiza a quien ya cree, como señal de su fe",
+      "a": "Los bautistas, los menonitas, la mayoría de los pentecostales y muchas iglesias evangélicas. Los anabaptistas lo defendieron desde 1525, y algunos murieron por eso.",
+      "x": "Dios perdona a quien cree. El bautismo viene después, por obediencia, y cuenta ante todos lo que ya pasó: murió una vida y empezó otra. Nadie puede creer por otro. Un bebé bautizado no ha dicho nada, así que de grande se bautiza, y para ellos esa es la primera vez. A los niños se les presenta, se ora por ellos y se les enseña.",
+      "f": "Hechos 2:41, 8:12 y 18:8, donde oyen, creen y se bautizan. Mateo 28:19-20, hacer discípulos y bautizarlos. Gálatas 3:26-27. Romanos 6:4, sepultados con él para andar en vida nueva.",
+      "c": "Les objetan que el Nuevo Testamento liga el bautismo con el perdón y no solo con mostrar algo. Que en Hechos no aparece un hijo de creyentes que se bautice ya grande. Y que la iglesia bautizó niños durante siglos.",
+      "pend": [
+        { "r": "COL.2.11-12", "v": ["rv1909", "blm"], "x": "Pablo pone la circuncisión y el bautismo juntos. Y la circuncisión se hacía a los ocho días, sin preguntar.", "c": "Dicen que la circuncisión de que habla es «no hecha con manos»: el corazón cambiado. Y que Pablo añade «por la fe», que un bebé no tiene." },
+        { "r": "ACT.2.38-39", "v": ["rv1909", "blm"], "x": "La promesa es «para vuestros hijos», y el bautismo es «para perdón de los pecados». No dice «para mostrar que ya fueron perdonados».", "c": "Dicen que la frase sigue: «para cuantos el Señor nuestro Dios llamare». La promesa es para el hijo que responda. Y que el perdón va con «arrepentíos»." },
+        { "r": "1CO.7.14", "v": ["rv1909", "blm"], "x": "Los hijos de un creyente no son iguales a los demás: son «santos». Tienen un lugar antes de creer.", "c": "Dicen que el mismo versículo llama santificado al cónyuge que no cree, y a ese nadie lo bautiza. Habla de un matrimonio válido y de una casa apartada para Dios." }
+      ]
+    },
+    "perdon": {
+      "t": "No: se bautiza a quien cree, y ahí recibe el perdón",
+      "a": "Las Iglesias de Cristo y otras nacidas del movimiento de restauración del siglo XIX. Muchos pentecostales unicitarios dicen algo parecido.",
+      "x": "El bautismo no es solo una señal: es el momento en que Dios perdona. Pero pide fe y arrepentimiento, y eso lo pone cada uno. Por eso ni el agua sola sirve, ni basta creer y dejar el agua para otro día. Un niño pequeño no tiene pecados propios que perdonar: está a salvo sin bautismo hasta que pueda responder por lo que hace.",
+      "f": "Hechos 2:38, «para perdón de los pecados». Marcos 16:16. Hechos 22:16, «bautízate, y lava tus pecados». 1 Pedro 3:21. Ezequiel 18:20, el hijo no lleva el pecado del padre.",
+      "c": "Los evangélicos les objetan que así la salvación depende de un acto humano. Los que bautizan niños, que si el agua perdona por obra de Dios, no hay por qué negársela a los pequeños, que también mueren.",
+      "pend": [
+        { "r": "LUK.23.42-43", "v": ["rv1909", "blm"], "x": "El ladrón cree, no alcanza a bautizarse, y Jesús le promete el paraíso ese mismo día.", "c": "Dicen que Jesús aún no había muerto ni había mandado bautizar en su nombre. En la tierra podía perdonar a quien quisiera, como al paralítico." },
+        { "r": "1CO.1.17", "v": ["rv1909", "blm"], "x": "Pablo dice que no lo enviaron a bautizar. Si en el agua está el perdón, es raro que lo deje a un lado.", "c": "Dicen que habla de quién bautiza, porque se peleaban por eso. Antes pregunta en nombre de quién fueron bautizados: da por hecho que todos lo fueron." },
+        { "r": "EPH.2.8-9", "v": ["rv1909", "blm"], "x": "Pablo dice que se es salvo por la fe y que no es por obras. No nombra el agua.", "c": "Dicen que el bautismo no es una obra con la que se gana algo: es recibir. En Colosenses 2:12 la obra es de Dios, y la fe y el agua van juntas." }
+      ]
+    },
+    "libre": {
+      "t": "Las dos: la familia puede bautizarlo o esperar",
+      "a": "Algunas denominaciones evangélicas admiten las dos prácticas, entre ellas la Iglesia del Nazareno. También la sostienen cristianos de iglesias que escogieron una sola.",
+      "x": "El Nuevo Testamento cuenta cómo se bautizó a los primeros que creyeron. No dice qué hacer con los hijos que nacieron después. Donde no hay orden no se puede exigir. Quien bautiza al niño muestra que Dios llama primero. Quien espera muestra que hay que responder. El que se bautizó de bebé confiesa su fe al crecer, y el otro se bautiza entonces.",
+      "f": "El silencio de Hechos sobre los hijos de los creyentes. Romanos 14:5, «cada uno esté asegurado en su ánimo». 1 Corintios 1:17. Tertuliano, hacia el año 200, aconsejaba esperar sin llamar inválido el otro bautismo.",
+      "c": "Los demás les objetan, desde los dos lados, que no son dos gustos: o el bautismo da algo al niño, y es grave negárselo, o pide fe, y sin ella no hubo bautismo. Dejarlo abierto es no decir qué es.",
+      "pend": [
+        { "r": "EPH.4.5", "v": ["rv1909", "blm"], "x": "Pablo cuenta «un bautismo», junto a un Señor y una fe. Aquí parece haber dos, con sentidos distintos.", "c": "Dicen que es uno por el nombre en que se hace, no por la edad. Cambia el orden entre el agua y la fe, no el Señor al que se entrega la persona." },
+        { "r": "MAT.28.19-20", "v": ["rv1909", "blm"], "x": "Jesús da una orden: hacer discípulos, bautizarlos y enseñarles. Una orden se cumple de un modo, no según la familia.", "c": "Dicen que la orden es bautizar y enseñar, y que las dos prácticas hacen ambas cosas. El versículo no dice cuál va primero con un hijo." },
+        { "r": "ACT.2.38-39", "v": ["rv1909", "blm"], "x": "Pedro liga el bautismo con el perdón y con el Espíritu. Si da eso, no puede quedar a gusto de los padres.", "c": "Dicen que Pedro habla a adultos que acaban de oírlo, y que la promesa incluye a los hijos sin explicar cuándo les toca el agua." }
+      ]
+    }
+  }
+}

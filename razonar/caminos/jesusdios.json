@@ -1,0 +1,596 @@
+{
+  "id": "jesusdios",
+  "t": "¿Jesús es Dios?",
+  "d": "Unos textos le dan el nombre de Dios. En otros él mismo se pone por debajo del Padre. Cada respuesta deja unos u otros por explicar.",
+  "inicio": "tomas",
+  "nodos": {
+    "tomas": {
+      "x": "Tomás había dicho que no creería sin ver las heridas. Ocho días después las ve. Juan escribe que «le dijo» estas palabras a Jesús.",
+      "p": [
+        {
+          "r": "JHN.20.28",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G2316"
+          ]
+        }
+      ],
+      "q": "¿Qué haces con ese «Dios mío»?",
+      "op": [
+        {
+          "b": "Lo tomo en sentido pleno: Tomás le habla a Dios",
+          "s": "Si es así, Jesús es Dios sin rebaja. Entonces te toca explicar los textos donde a Jesús le falta algo que Dios tiene.",
+          "va": "nosabe"
+        },
+        {
+          "b": "Es un título menor: Jesús representa al único Dios, pero no es ese Dios",
+          "s": "Si es así, «Dios» se le puede decir a alguien que no es el Dios único. Te toca decir qué es ese alguien y desde cuándo existe.",
+          "va": "antes"
+        },
+        {
+          "b": "No me obliga: Jesús fue un hombre, y esa frase no lo cambia",
+          "s": "Si es así, la frase muestra lo que creyó Tomás, o lo que creyó quien la escribió, y no lo que Jesús era. Te toca decir quién dijo ser Jesús y por qué lo condenaron.",
+          "va": "juicio"
+        }
+      ]
+    },
+    "nosabe": {
+      "x": "Para ti Jesús es Dios en sentido pleno. En Marcos, él habla del día final y dice que hay algo que el Padre sabe y el Hijo no.",
+      "p": [
+        {
+          "r": "MRK.13.32",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G5207"
+          ]
+        }
+      ],
+      "q": "Si es Dios, ¿cómo puede no saberlo?",
+      "op": [
+        {
+          "b": "El Hijo no lo sabe como hombre; como Dios, sí. Y el Hijo no es el Padre",
+          "s": "Si es así, una sola persona tiene un saber de hombre y un saber de Dios. Y además Padre e Hijo son dos, y los dos son Dios. Te toca decir cómo sigue habiendo un solo Dios.",
+          "va": "uno"
+        },
+        {
+          "b": "No lo sabe el hombre Jesús; lo sabe el Padre, que es el Dios que vive en él",
+          "s": "Si es así, lo divino de Jesús no es otro junto al Padre: es el Padre mismo. Te toca explicar los textos donde Jesús le habla al Padre como a otro.",
+          "va": "gloria"
+        },
+        {
+          "b": "Es que de verdad no lo sabe: es menor que el Padre",
+          "s": "Si es así, corriges tu primera respuesta. A quien le falta un saber que el Padre tiene no es Dios en el mismo sentido que el Padre. Te toca decir qué es.",
+          "va": "antes"
+        }
+      ]
+    },
+    "uno": {
+      "x": "Pones a Jesús del lado de Dios y lo distingues del Padre. Israel repite que Dios es uno. Pablo lo repite también, y en la misma frase nombra al Padre y a Jesús.",
+      "p": [
+        {
+          "r": "DEU.6.4",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "H0259"
+          ]
+        },
+        {
+          "r": "1CO.8.6",
+          "v": [
+            "rv1909",
+            "blm"
+          ]
+        }
+      ],
+      "q": "¿Cómo entra Jesús en ese «uno»?",
+      "op": [
+        {
+          "b": "Está dentro: un solo Dios, y Padre, Hijo y Espíritu son tres personas",
+          "s": "Si es así, «uno» dice qué es Dios y no cuántas personas hay en él. Te toca explicar por qué Pablo le dice «un Dios» al Padre, y por qué Jesús lo llama mayor.",
+          "va": "mayor"
+        },
+        {
+          "b": "Dios es uno solo, el Padre, y ese mismo se hizo ver en Jesús",
+          "s": "Si es así, Padre e Hijo no son dos dentro de Dios: es el mismo, mostrado de dos maneras. Te toca explicar los textos donde uno le habla al otro.",
+          "va": "gloria"
+        },
+        {
+          "b": "No entra: el único Dios es el Padre, y Jesús es el Señor por quien lo hizo todo",
+          "s": "Si es así, Jesús no es el Dios único, pero ya obraba cuando todo fue hecho. Te toca decir si él también fue hecho.",
+          "va": "hecho"
+        }
+      ]
+    },
+    "gloria": {
+      "x": "Dices que lo divino de Jesús es el Padre mismo. La noche antes de morir, Jesús ora y habla de algo que tuvo «cerca de» el Padre antes del mundo.",
+      "p": [
+        {
+          "r": "JHN.17.5",
+          "v": [
+            "rv1909",
+            "blm"
+          ]
+        }
+      ],
+      "q": "¿Quién estaba con el Padre antes del mundo?",
+      "op": [
+        {
+          "b": "Nadie aparte: el hombre Jesús pide la gloria que Dios ya le tenía destinada",
+          "s": "Si es así, «tuve» habla de lo que estaba decidido, no de otro que ya vivía. Dios es uno sin reparto de personas, y la oración es del hombre Jesús al Dios que está en él.",
+          "va": "unicitaria"
+        },
+        {
+          "b": "El Hijo: ya entonces eran dos",
+          "s": "Si es así, el Hijo no es el Padre con otro nombre. Estaba con él antes de todo. Te toca decir si el que estaba con el Padre es igual al Padre.",
+          "va": "mayor"
+        }
+      ]
+    },
+    "mayor": {
+      "x": "Dices que el Hijo es otro que el Padre y que viene de su lado, no del lado de lo creado. Jesús se despide y dice esto.",
+      "p": [
+        {
+          "r": "JHN.14.28",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "f": "el Padre mayor es que yo",
+          "w": [
+            "G3173"
+          ]
+        }
+      ],
+      "q": "¿Mayor en qué?",
+      "op": [
+        {
+          "b": "En su lugar: el Padre envía y el Hijo se hizo siervo. No en lo que son",
+          "s": "Si es así, los dos son lo mismo en lo que son y distintos en quiénes son. Puede haber orden entre ellos sin que uno sea menos Dios que el otro.",
+          "va": "trinitaria"
+        },
+        {
+          "b": "En lo que es: solo el Padre es el Dios único, y el Hijo tuvo comienzo",
+          "s": "Si es así, los dos no son un mismo Dios. Hay uno sin comienzo, el Padre, y un Hijo anterior al mundo que existe gracias a él. Si antes lo pusiste del todo del lado del Creador, aquí lo corriges.",
+          "va": "arriana"
+        }
+      ]
+    },
+    "antes": {
+      "x": "Para ti Jesús no es el Dios único. Pablo lo llama «primogénito de toda criatura» y dice que todo fue creado por él y que él es antes de todo.",
+      "p": [
+        {
+          "r": "COL.1.15-17",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G4416"
+          ]
+        }
+      ],
+      "q": "¿Vivía ya antes de nacer de María?",
+      "op": [
+        {
+          "b": "Sí: es lo primero que Dios creó, y por él hizo lo demás",
+          "s": "Si es así, «primogénito de toda criatura» lo cuenta entre las criaturas. Te toca explicar cómo alguien hecho pudo hacer todas las cosas.",
+          "va": "hecho"
+        },
+        {
+          "b": "No: estaba en el plan de Dios, y empezó a existir al nacer",
+          "s": "Si es así, «antes de todas las cosas» habla de su rango o de su lugar en el plan. Te toca explicar los textos que parecen contar que bajó de junto a Dios.",
+          "va": "siervo"
+        },
+        {
+          "b": "Sí, y nunca fue creado: «primogénito» quiere decir heredero de todo",
+          "s": "Si es así, está del lado del que crea y no de lo creado. Eso pasa de un título menor. Te toca explicar por qué él mismo dice que el Padre es mayor.",
+          "va": "mayor"
+        }
+      ]
+    },
+    "hecho": {
+      "x": "Dices que Jesús vivía antes del mundo y que no es el Dios único. En Isaías, Jehová dice que lo hizo todo él solo. Juan dice que nada se hizo sin el Verbo.",
+      "p": [
+        {
+          "r": "ISA.44.24",
+          "v": [
+            "rv1909",
+            "blm"
+          ]
+        },
+        {
+          "r": "JHN.1.1-3",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G3056"
+          ]
+        }
+      ],
+      "q": "¿El Hijo fue hecho?",
+      "op": [
+        {
+          "b": "Sí, el primero: Dios es el único origen, y el Hijo fue el medio para lo demás",
+          "s": "Si es así, «todas las cosas» son todas las demás, y el «solo» de Isaías deja fuera a otros dioses, no a un ayudante. El Hijo vive desde antes del mundo, pero tuvo comienzo.",
+          "va": "arriana"
+        },
+        {
+          "b": "No: si nada de lo hecho se hizo sin él, él no es una de las cosas hechas",
+          "s": "Si es así, el Hijo está del lado del Creador. Y como Dios creó solo, el Verbo que estaba con Dios no puede ser un segundo dios: los dos tienen que ser un mismo Dios.",
+          "va": "trinitaria"
+        }
+      ]
+    },
+    "siervo": {
+      "x": "Dices que Jesús es un hombre, escogido por Dios, y que no vivía antes de nacer. Pablo habla de uno que era «en forma de Dios» y tomó forma de siervo.",
+      "p": [
+        {
+          "r": "PHP.2.5-8",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G3444",
+            "G0725"
+          ]
+        }
+      ],
+      "q": "¿Cuándo tomó forma de siervo?",
+      "op": [
+        {
+          "b": "En su vida: Adán quiso ser como Dios; él, imagen de Dios, escogió servir",
+          "s": "Si es así, «forma de Dios» es la imagen que Dios puso en el hombre, y Pablo compara a dos hombres. Dios lo puso en alto después, por haber obedecido.",
+          "va": "unitaria"
+        },
+        {
+          "b": "Antes de nacer: dejó su sitio junto a Dios para hacerse hombre",
+          "s": "Si es así, el que se humilló ya existía y escogió venir. No era solo un plan. Te toca decir si ese que ya vivía había sido hecho por Dios.",
+          "va": "hecho"
+        }
+      ]
+    },
+    "juicio": {
+      "x": "Para ti Jesús fue un hombre y no Dios. Marcos cuenta que el sumo sacerdote le hace una pregunta, él contesta, y por la respuesta lo condenan por blasfemia.",
+      "p": [
+        {
+          "r": "MRK.14.61-64",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G0988"
+          ]
+        }
+      ],
+      "q": "¿Qué dijo Jesús de sí mismo?",
+      "op": [
+        {
+          "b": "Que era el Mesías, un hombre escogido. Eso no es decir que era Dios",
+          "s": "Si es así, el sacerdote llamó blasfemia a algo que no era hacerse Dios. Te toca decir si ese hombre tenía razón: si Dios lo había enviado o no.",
+          "va": "enviado"
+        },
+        {
+          "b": "No se sabe: eso lo escribieron sus seguidores años después",
+          "s": "Si es así, los evangelios muestran la fe de quienes los escribieron y no siempre lo que él dijo. Aun así te queda decir quién fue: si Dios lo envió o no.",
+          "va": "enviado"
+        },
+        {
+          "b": "Que su sitio estaba al lado de Dios, y decía la verdad",
+          "s": "Si es así, cambias tu primera respuesta: ahí no habla solo un hombre. Te toca decir cómo puede haber alguien al lado de Dios si Dios es uno.",
+          "va": "uno"
+        }
+      ]
+    },
+    "enviado": {
+      "x": "En una parábola de Marcos, el dueño de una viña manda siervos uno tras otro, y al final a su hijo. Muchos ven en los siervos a los profetas y en el hijo a Jesús.",
+      "p": [
+        {
+          "r": "MRK.12.4-6",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G1401",
+            "G5207"
+          ]
+        }
+      ],
+      "q": "¿A Jesús lo envió Dios?",
+      "op": [
+        {
+          "b": "Sí, como profeta, igual que los de antes. «Hijo» no se dice de Dios",
+          "s": "Si es así, hay que creerle a Jesús y no adorarlo. Te toca sostener que los evangelios, donde lo llaman Hijo de Dios, no guardan su mensaje tal como él lo dio.",
+          "va": "islam"
+        },
+        {
+          "b": "No: lo que anunciaron los profetas no se cumplió, e Israel ya tiene su pacto",
+          "s": "Si es así, el Mesías está por venir y la parábola cuenta lo que creían sus seguidores. Te toca leer sin Jesús los textos de la Biblia hebrea que los cristianos leen de él.",
+          "va": "judia"
+        },
+        {
+          "b": "Sí, como Mesías: un hombre, el mayor de los enviados",
+          "s": "Si es así, «hijo» es título del rey que Dios escoge, como en 2 Samuel 7:14. Te toca explicar los textos que parecen ponerlo junto a Dios antes de nacer.",
+          "va": "siervo"
+        },
+        {
+          "b": "Sí, y no es un siervo más: es de la casa del dueño",
+          "s": "Si es así, Jesús no va en la fila de los profetas: viene del lado del que envía. Te toca decir si el enviado es igual al que lo envió.",
+          "va": "mayor"
+        },
+        {
+          "b": "No: fue un hombre de su tiempo. Que Dios envíe a alguien no me consta",
+          "s": "Si es así, esos títulos se los dio la gente. Te toca explicar por qué tan pronto, y entre judíos, empezaron a hablar así de un crucificado.",
+          "va": "historia"
+        }
+      ]
+    }
+  },
+  "llegadas": {
+    "trinitaria": {
+      "t": "Sí: un solo Dios en tres personas",
+      "a": "La Iglesia católica, las ortodoxas y casi todas las protestantes y evangélicas. Los concilios de Nicea (325) y Constantinopla (381) le dieron forma de credo.",
+      "x": "El Hijo no es el Padre y no es una criatura. Como Dios es uno, los dos son el mismo Dios, y lo mismo se dice del Espíritu. El Hijo se hizo hombre sin dejar de ser Dios: tiene lo propio de Dios y lo propio del hombre. Lo que dice desde abajo, que ignora, que obedece, que el Padre es mayor, lo dice como hombre o como Hijo enviado.",
+      "f": "Juan 1:1, donde el Verbo está con Dios y es Dios. Juan 20:28. Colosenses 1:16 y 2:9. Filipenses 2:10, que aplica a Jesús lo que Isaías 45:23 dice de Jehová. Mateo 28:19, un solo nombre para los tres.",
+      "c": "La palabra «Trinidad» y la fórmula «tres personas» no están en la Biblia. Les objetan que tres que se hablan entre sí no son uno, y que repartir los dichos de Jesús entre el Dios y el hombre es una regla puesta desde fuera.",
+      "pend": [
+        {
+          "r": "JHN.17.3",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Jesús le dice al Padre «el solo Dios verdadero», y a sí mismo se nombra aparte, como el enviado.",
+          "c": "Dicen que el contraste es con los dioses falsos, no con el Hijo. Y que conocer a los dos es la vida eterna, cosa que no se diría de una criatura."
+        },
+        {
+          "r": "1CO.15.28",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Al final, el Hijo mismo queda sujeto a Dios. Ya no habla de su vida en la tierra, sino de después de vencerlo todo.",
+          "c": "Dicen que el Hijo entrega el reino como Mesías y como cabeza de los hombres. Estar sujeto es orden entre personas, no ser menos Dios."
+        },
+        {
+          "r": "JHN.20.17",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Jesús resucitado llama al Padre «mi Dios». Once versículos después Tomás le dice a él «Dios mío».",
+          "c": "Dicen que habla como hombre, y que como hombre tiene a Dios por Dios. Notan que separa «mi Padre» y «vuestro Padre»: no lo es del mismo modo."
+        }
+      ]
+    },
+    "unicitaria": {
+      "t": "Sí: Jesús es el único Dios, el Padre hecho hombre",
+      "a": "Hoy, los pentecostales unicitarios, llamados también «del nombre de Jesús». En el siglo III enseñó algo parecido Sabelio, en Roma.",
+      "x": "Dios es uno y no hay personas dentro de él. Padre, Hijo y Espíritu son maneras en que ese único Dios obra y se muestra. «Hijo» es el hombre que nació de María, en quien Dios mismo vive. Por eso Jesús puede orar, no saber y obedecer como hombre, y a la vez se le puede decir «Dios mío».",
+      "f": "Deuteronomio 6:4. Juan 14:9, «el que me ha visto, ha visto al Padre». Colosenses 2:9. Isaías 9:6, que llama al niño «Padre eterno». En Hechos 2:38 se bautiza en el nombre de Jesucristo.",
+      "c": "Les objetan que en los evangelios Padre e Hijo se hablan, se aman y se envían, y que eso pide dos. Si el que ora y el que oye son el mismo Dios, hay que explicar a quién le hablaba Jesús.",
+      "pend": [
+        {
+          "r": "MAT.3.16-17",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "El Hijo está en el agua, el Espíritu baja y la voz viene del cielo. Los tres a la vez, en la misma escena.",
+          "c": "Dicen que Dios está en todas partes y puede mostrarse de varios modos a la vez. Una voz y una forma de paloma no son otras dos personas."
+        },
+        {
+          "r": "JHN.14.16",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Jesús ruega al Padre para que mande «otro» Consolador. Son tres en una frase, y uno es «otro».",
+          "c": "Leen el versículo 18, «vendré á vosotros»: el que viene es Jesús mismo, ya no en cuerpo sino en Espíritu. «Otro» es otro modo de estar con ellos."
+        },
+        {
+          "r": "JHN.1.1",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Antes de que hubiera un hombre llamado Jesús, el Verbo ya estaba «con Dios». Con alguien se está cuando se es otro.",
+          "c": "Dicen que el Verbo es la palabra o el pensamiento de Dios. Está con él como la palabra de uno está con uno, sin ser otra persona."
+        }
+      ]
+    },
+    "arriana": {
+      "t": "No es el Dios único: es un Hijo anterior al mundo, menor que el Padre",
+      "a": "Arrio, sacerdote de Alejandría, hacia el año 318, y sus seguidores. Hoy los testigos de Jehová, con diferencias: lo identifican con el arcángel Miguel.",
+      "x": "Solo el Padre no tiene comienzo. El Hijo recibió de él la vida antes de que hubiera mundo, y por él Dios hizo lo demás. Es más que los ángeles y que los hombres, y se le puede llamar «dios» por su dignidad. Pero no es el Dios único. Vino, se hizo hombre, obedeció, y Dios lo puso por encima de todo.",
+      "f": "Juan 14:28 y 17:3. Colosenses 1:15, «primogénito de toda criatura». Apocalipsis 3:14, «el principio de la creación de Dios». Proverbios 8:22, que en la traducción griega antigua dice «el Señor me creó».",
+      "c": "Les objetan que así hay un Dios grande y un dios pequeño, cuando la Biblia insiste en que hay uno. Y que «primogénito» también es un título de rango, como en el Salmo 89:27, dicho del rey.",
+      "pend": [
+        {
+          "r": "ISA.43.10",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Dios dice que ni antes ni después de él fue formado otro dios. Un Hijo divino y hecho parece ser justo eso.",
+          "c": "Dicen que habla de los dioses de las naciones. La Biblia misma llama «dioses» a otros sin hacerlos rivales, como en el Salmo 82:6, que Jesús cita."
+        },
+        {
+          "r": "HEB.1.8-10",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Al Hijo se le dice «oh Dios», y se le aplica el Salmo 102, que está dirigido a Jehová: «Tú fundaste la tierra».",
+          "c": "Dicen que «oh Dios» se le cantó antes a un rey, en el Salmo 45, y que enseguida dice «te ungió Dios, el Dios tuyo». El Hijo fundó la tierra como medio de Dios."
+        },
+        {
+          "r": "JHN.20.28",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Tomás no dice «un dios». Le dice a Jesús «Dios mío», y Jesús no lo corrige.",
+          "c": "Unos dicen que le habla a Jesús como al que representa a Dios. Otros, que la exclamación mira también al Padre. Y recuerdan 20:31: se escribió para creer que es «el Hijo de Dios»."
+        }
+      ]
+    },
+    "unitaria": {
+      "t": "No: es el Mesías, un hombre sin vida anterior a su nacimiento",
+      "a": "Los socinianos de los siglos XVI y XVII, los cristadelfianos y otros cristianos unitarios. Muchos sí creen que nació de una virgen y resucitó.",
+      "x": "El único Dios es el Padre. Jesús empezó a existir cuando nació. Antes de eso estaba en el plan de Dios, como una promesa. Obedeció donde Adán falló, y por eso Dios lo resucitó, lo hizo Señor y lo puso a su derecha. Se le honra por el lugar que Dios le dio, no porque sea Dios.",
+      "f": "Hechos 2:22, «varón aprobado de Dios», y 2:36, «Dios ha hecho Señor y Cristo». 1 Timoteo 2:5, «Jesucristo hombre». Juan 17:3. Marcos 10:18, «ninguno hay bueno, sino sólo uno, Dios».",
+      "c": "Les objetan que varios textos hablan de Jesús antes de nacer como de alguien que obra y que tiene gloria, y que leerlos todos como «plan» les quita su sentido más sencillo.",
+      "pend": [
+        {
+          "r": "JHN.8.58",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Jesús se pone antes de Abraham, y en el versículo siguiente toman piedras contra él. No parecen haber oído «yo estaba en un plan».",
+          "c": "Dicen que en Juan los oyentes entienden mal muchas veces. Jesús era el Mesías prometido antes de Abraham, y Abraham «vió» su día (8:56)."
+        },
+        {
+          "r": "JHN.17.5",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Jesús dice que tuvo gloria cerca del Padre antes de que hubiera mundo. Un plan no tiene gloria.",
+          "c": "Dicen que lo que Dios ha decidido ya se puede dar por hecho. Citan Mateo 6:1: el griego habla, con la misma palabra, pará, del premio que se tiene junto al Padre."
+        },
+        {
+          "r": "COL.1.15-17",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Pablo dice que por él fueron creadas las cosas del cielo y de la tierra, también las invisibles. Eso pasó antes de que naciera.",
+          "c": "Dicen que habla de la creación nueva, porque nombra tronos y potestades y no el mar ni los animales. O que todo se hizo con él en mente."
+        }
+      ]
+    },
+    "judia": {
+      "t": "No: ni Dios ni el Mesías que Israel espera",
+      "a": "El judaísmo, en sus distintas ramas. No hay una sola opinión sobre la persona de Jesús; muchos estudiosos judíos lo ven como un maestro judío de su tiempo.",
+      "x": "Dios es uno, no tiene cuerpo y no se hace hombre. El Mesías que anuncian los profetas es un rey humano, y con él vienen la paz entre los pueblos y el regreso de Israel. Eso no ha pasado y aún se espera; muchos judíos reformistas esperan esa era, no a un rey. El pacto con Israel sigue en pie, y en él no hace falta que otro esté entre Dios y su pueblo.",
+      "f": "Deuteronomio 6:4, que se recita cada día. Números 23:19, «Dios no es hombre». Isaías 2:4, las espadas hechas rejas de arado. Isaías 43:10 y 44:24. Jeremías 31:35-36, Israel no dejará de ser nación.",
+      "c": "Los cristianos les objetan que hay textos de los profetas que hablan de un hijo con nombres divinos y de un siervo que sufre por otros, y que las promesas pueden cumplirse en dos venidas.",
+      "pend": [
+        {
+          "r": "ISA.9.6",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Un niño que nace recibe los nombres «Dios fuerte» y «Padre eterno».",
+          "c": "Muchos comentaristas judíos lo leen de Ezequías, rey de Judá. El nombre habla de Dios y no del niño, como tantos nombres hebreos. Otros leen que Dios fuerte es quien lo llama Príncipe de paz."
+        },
+        {
+          "r": "DAN.7.13-14",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Uno «como un hijo de hombre» viene en las nubes, llega ante Dios y recibe un reino eterno. Jesús usó esas palabras en su juicio.",
+          "c": "El mismo capítulo dice quién recibe el reino: «los santos del Altísimo» (7:18). Unos leen a Israel; otros, al Mesías, pero un Mesías humano."
+        },
+        {
+          "r": "PSA.110.1",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "David llama «mi Señor» a uno que se sienta a la diestra de Jehová. Jesús preguntó cómo podía ser solo su hijo (Marcos 12:37).",
+          "c": "Leen un salmo cantado al rey por otro, o sobre Abraham. La palabra hebrea, adoní, se usa para señores humanos."
+        }
+      ]
+    },
+    "islam": {
+      "t": "No: es un gran profeta enviado por Dios",
+      "a": "El islam. El Corán lo llama Mesías, hijo de María y palabra de Dios, y cuenta que nació de una virgen. Niega que sea Dios o hijo de Dios.",
+      "x": "Dios es uno, no tiene hijos y nadie se le parece. Jesús es de los mayores profetas: nació sin padre, hizo milagros con permiso de Dios y llamó a adorar solo a Dios. Dios lo tomó consigo, y la mayoría espera que vuelva. Lo que hoy dicen los evangelios no siempre es lo que él enseñó, y el Corán lo corrige.",
+      "f": "En el Corán, 4:171, 5:72-75 y 112:1-4. De la Biblia citan Marcos 12:29, donde Jesús repite que Dios es uno, Marcos 10:18, Juan 17:3 y Hechos 2:22.",
+      "c": "Les objetan que los evangelios son unos quinientos años anteriores al Corán, y que no queda un evangelio distinto donde Jesús enseñe eso. También, que citan como fiables unos versículos y otros no.",
+      "pend": [
+        {
+          "r": "1CO.15.3-4",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Pablo, hacia el año 55, repite algo que ya había recibido: Cristo murió, fue sepultado y resucitó. La mayoría de los musulmanes sostiene que no murió en la cruz.",
+          "c": "Dicen que a la gente le pareció que había muerto (Corán 4:157), y que los primeros cristianos contaron de buena fe lo que les pareció."
+        },
+        {
+          "r": "MRK.2.5-7",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Jesús perdona pecados por su cuenta, y los escribas dicen que eso solo lo hace Dios. Es más de lo que se espera de un profeta.",
+          "c": "Dicen que anuncia el perdón que Dios da, como hace milagros con permiso de Dios. Notan que dice «te son perdonados», sin decir que él sea la fuente."
+        },
+        {
+          "r": "JHN.20.28",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Un discípulo lo llama Dios en su cara y Jesús no lo reprende.",
+          "c": "Dicen que Juan es el evangelio más tardío y muestra lo que ya se creía entonces. En el Corán, 5:116, Jesús niega haber pedido que lo tomaran por Dios."
+        }
+      ]
+    },
+    "historia": {
+      "t": "No: fue un hombre de su tiempo, y los títulos vinieron después",
+      "a": "Ateos, agnósticos y parte de los historiadores. Otros historiadores sí creen, y separan lo que la historia alcanza a mostrar de lo que ellos creen.",
+      "x": "Jesús fue un judío de Galilea que enseñó, reunió seguidores y murió crucificado bajo Pilato. Casi ningún historiador niega que existió. Después de su muerte, los suyos dijeron haberlo visto vivo, y fueron hablando de él cada vez más alto. Esos títulos cuentan la fe de ellos, y la historia no puede comprobar si Dios está detrás.",
+      "f": "Marcos 6:3-4, donde es el carpintero y un profeta sin honra en su tierra; Marcos 10:18 y 13:32; Hechos 2:22. Fuera de la Biblia, el romano Tácito cuenta hacia el año 116 que murió ejecutado bajo Pilato.",
+      "c": "Les objetan que las cartas de Pablo, de unos veinte años después de la cruz, ya lo llaman Señor: es poco tiempo para que crezca una leyenda. Y que dar por hecho que Dios no actúa es el punto de partida, no algo que la historia pruebe.",
+      "pend": [
+        {
+          "r": "1CO.15.3-8",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Pablo repite algo que ya había recibido y nombra a los que vieron vivo a Jesús. De los quinientos, dice que muchos aún viven. Falta explicar qué vieron.",
+          "c": "Dicen que vivieron algo que para ellos fue real, como quien ve a un ser querido que acaba de morir, y que eso pudo dar origen a la fe. Otros dicen que no hay cómo saberlo."
+        },
+        {
+          "r": "PHP.2.9-11",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Se escribió unos treinta años después de la cruz. Ya dice que toda rodilla se doblará ante Jesús, lo que Isaías 45:23 dice de Dios.",
+          "c": "Dicen que una fe puede crecer en pocos años, y que en ese mundo también se daban honores de dios a emperadores. Que una creencia sea temprana no prueba que sea cierta."
+        },
+        {
+          "r": "MRK.2.5-7",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "En el evangelio que la mayoría cree más antiguo, Jesús ya perdona pecados, y los escribas dicen que eso es solo de Dios.",
+          "c": "Dicen que Marcos se escribió unos cuarenta años después, y que la escena puede mostrar lo que sus lectores ya creían y discutían con otros judíos."
+        }
+      ]
+    }
+  }
+}

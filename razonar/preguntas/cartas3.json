@@ -1,0 +1,295 @@
+[
+  {
+    "id": "bautismo-en-el-nombre",
+    "t": "¿Por qué Pedro bautiza en el nombre de Jesucristo y no en el del Padre, del Hijo y del Espíritu Santo?",
+    "e": "Hechos y cartas",
+    "r": "ACT.2.38",
+    "d": "Jesús manda bautizar «en el nombre del Padre, y del Hijo, y del Espíritu Santo». Después, Pedro manda bautizarse «en el nombre de Jesucristo». Cada vez que Hechos dice en el nombre de quién se bautiza, nombra a Jesús.",
+    "p": [
+      { "r": "ACT.2.38", "v": ["rv1909", "blm"], "w": ["G3686", "G2424"] },
+      { "r": "MAT.28.19", "v": ["rv1909"], "w": ["G3686"] }
+    ],
+    "pistas": [
+      { "x": "Hechos dice «en el nombre de Jesucristo», «de Jesús», «del Señor Jesús» y, según las copias, solo «del Señor» (la King James en Hechos 10:48). En griego cambia hasta la preposición: epí en 2:38, eis en 8:16, en en 10:48.",
+        "p": [{ "r": "ACT.8.16", "v": ["rv1909"], "w": ["G3686"] }, { "r": "ACT.10.48", "v": ["rv1909", "kjv"], "w": ["G1722"] }] },
+      { "x": "En Mateo, «nombre» va en singular, ónoma, y después vienen tres. Todas las copias de Mateo que se conservan traen la frase entera. Eusebio de Cesarea, en el siglo IV, la cita varias veces más corta: «en mi nombre».",
+        "p": [{ "r": "MAT.28.19", "v": ["rv1909", "blm"], "w": ["G3686"] }] },
+      { "x": "Pablo habla de los «bautizados en Cristo Jesús». La Didajé, manual cristiano que se suele fechar entre fines del siglo I y comienzos del II, trae las dos maneras: manda bautizar «en el nombre del Padre, y del Hijo, y del Espíritu Santo» (7:1) y habla de los bautizados «en el nombre del Señor» (9:5).",
+        "p": [{ "r": "ROM.6.3", "v": ["rv1909"], "w": ["G0907"] }] },
+      { "x": "Justino, hacia el año 150, cuenta cómo bautizaban los cristianos: en el nombre de Dios Padre, de Jesucristo y del Espíritu Santo (Primera Apología 61). En Hechos 19, unos que solo conocían el bautismo de Juan son bautizados «en el nombre del Señor Jesús».",
+        "p": [{ "r": "ACT.19.5", "v": ["rv1909"], "w": ["G3686"] }] }
+    ],
+    "no": "Hechos no dice qué palabras se decían en el agua. «En el nombre de» puede ser la frase que se pronuncia o la autoridad con que se hace; el texto no aclara cuál de las dos.",
+    "salidas": [
+      { "q": "Es el mismo bautismo dicho de dos maneras",
+        "a": "La Iglesia católica, las iglesias ortodoxas y la mayoría de las protestantes",
+        "x": "Mateo da la fórmula que se dice en el agua. Hechos dice con qué autoridad se bautiza y a quién queda unido el bautizado: a Jesús, y no al bautismo de Juan. La Didajé usa las dos expresiones sin ver choque, y Justino describe el bautismo con los tres nombres.",
+        "c": "Hechos nunca muestra a nadie diciendo los tres nombres, y nombra el bautismo varias veces. Que «en el nombre de Jesús» sea la autoridad y no las palabras es una deducción: el texto no lo dice." },
+      { "q": "Hay que bautizar diciendo el nombre de Jesús",
+        "a": "Los pentecostales unicitarios, llamados también «del nombre de Jesús»",
+        "x": "Mateo dice «el nombre», en singular, no «los nombres». Ese único nombre es Jesús, en quien habita toda la plenitud de Dios (Colosenses 2:9). Los apóstoles oyeron la orden y la cumplieron así: cada vez que Hechos dice en qué nombre bautizan, es el de Jesús. Lo que hicieron muestra lo que entendieron.",
+        "c": "Lucas no repite una misma fórmula: cambia las palabras y las preposiciones. Y la Didajé, muy antigua, manda decir los tres nombres y a la vez llama a los bautizados «bautizados en el nombre del Señor»." },
+      { "q": "La frase de Mateo refleja una práctica posterior",
+        "a": "Parte de los estudiosos críticos. En 1901, F. C. Conybeare sostuvo que Mateo decía al principio «en mi nombre»",
+        "x": "El bautismo más antiguo habría sido en el nombre de Jesús, como lo cuenta Hechos. La frase de los tres nombres sería la que usaban las iglesias cuando se escribió Mateo, puesta en boca de Jesús. Conybeare se apoyó en las citas de Eusebio con «en mi nombre».",
+        "c": "Ninguna copia de Mateo trae la forma corta, y Eusebio también cita la larga. Que un libro use la práctica de su tiempo no prueba que la haya inventado." }
+    ],
+    "pregunta": "Cuando un libro da una orden y otro cuenta cómo se cumplió, ¿cuál de los dos dice las palabras exactas?"
+  },
+  {
+    "id": "pablo-voto-templo",
+    "t": "¿Por qué Pablo paga sacrificios en el templo, si escribió que la ley no justifica a nadie?",
+    "e": "Hechos y cartas",
+    "r": "ACT.21.26",
+    "d": "En Jerusalén le piden a Pablo que se purifique con cuatro hombres que tienen un voto y pague sus gastos, para que todos vean que él también guarda la ley. Pablo lo hace y entra al templo.",
+    "p": [
+      { "r": "ACT.21.24", "v": ["rv1909"], "w": ["G0048"] },
+      { "r": "ACT.21.26", "v": ["rv1909"], "w": ["G4376"] }
+    ],
+    "pistas": [
+      { "x": "Raparse la cabeza al acabar un voto es lo que la ley manda al nazareo. Ese día ofrece tres animales: un cordero en holocausto, una cordera «en expiación», por el pecado, y un carnero de paz. El pelo se quema en el fuego de ese sacrificio.",
+        "p": [{ "r": "NUM.6.14", "v": ["rv1909"], "w": ["H2403"] }, { "r": "NUM.6.18", "v": ["rv1909"], "w": ["H1548"] }] },
+      { "x": "Hechos ya había contado un voto: alguien se rapó la cabeza en Cencreas «porque tenía voto». Se suele leer de Pablo; algunos lo leen de Aquila, nombrado justo antes. Y ante el gobernador Félix dice que vino a Jerusalén a traer limosnas «y ofrendas», prosforás, la misma palabra de Hechos 21:26.",
+        "p": [{ "r": "ACT.18.18", "v": ["rv1909"] }, { "r": "ACT.24.17", "v": ["rv1909"], "w": ["G4376"] }] },
+      { "x": "En Gálatas, Pablo escribe que por las obras de la ley nadie será justificado. En 1 Corintios dice que con los judíos se hizo como judío, «aunque yo no sea sujeto á la ley».",
+        "p": [{ "r": "GAL.2.16", "v": ["rv1909"], "w": ["G3551"] }, { "r": "1CO.9.20", "v": ["rv1909"] }] },
+      { "x": "Josefo cuenta que el rey Agripa, al volver a Jerusalén como rey hacia el año 41, dispuso que muchos nazareos se raparan la cabeza (Antigüedades 19.294). Se suele entender que pagó sus ofrendas, como le piden a Pablo.",
+        "p": [{ "r": "ACT.21.23", "v": ["rv1909"], "w": ["G2171"] }] }
+    ],
+    "no": "Hechos no dice que Pablo hiciera esto para justificarse, ni que ofreciera un sacrificio por su propio pecado: la ofrenda es «por cada uno de ellos». Tampoco usa la palabra «nazareo».",
+    "salidas": [
+      { "q": "Lo hizo de verdad, como judío que seguía siéndolo",
+        "a": "Agustín, en su carta 82 a Jerónimo (año 405). Hoy, los estudiosos de la corriente llamada «Pablo dentro del judaísmo»",
+        "x": "Gálatas niega que la ley justifique, no que un judío deba dejar de guardarla. Pablo ya había hecho un voto en Cencreas sin que nadie se lo pidiera. Agustín dice que lo hizo sin engaño, para mostrar que esos ritos no hacían daño a los judíos creyentes en ese primer tiempo.",
+        "c": "Pablo mismo dice que no está sujeto a la ley y que se hace como judío para ganar a los judíos. Y el voto lleva una ofrenda por el pecado, difícil de explicar si, como dice Hebreos 10:18, ya no hay más ofrenda por pecado." },
+      { "q": "Se hizo judío con los judíos, sin que lo obligara",
+        "a": "Jerónimo, que en su carta a Agustín (hacia el año 404) lo llamó simulación, y muchos comentaristas que lo leen con 1 Corintios 9:20",
+        "x": "Pablo era libre de la ley, y por eso podía cumplir un rito sin darle valor para salvarse. Lo hizo para no escandalizar a los miles de judíos creyentes. Es lo que él mismo escribe: con los que están sujetos a la ley, como sujeto a la ley, para ganarlos.",
+        "c": "Los ancianos le piden el gesto para que todos sepan que él también «andas guardando la ley». Si no la guardaba, el gesto daba una idea falsa; por eso Jerónimo tuvo que llamarlo simulación." },
+      { "q": "Hechos lo cuenta para mostrar a Pablo en paz con Jerusalén",
+        "a": "F. C. Baur y la escuela de Tubinga, en el siglo XIX, y parte de los estudiosos críticos de hoy",
+        "x": "Hechos quiere mostrar que Pablo y los creyentes de Jerusalén estaban en paz, y que Pedro y Pablo se parecían. Por eso lo pone en el templo pagando ofrendas. El Pablo de Gálatas, que discute con quienes imponen la ley, es más difícil de imaginar haciendo eso.",
+        "c": "Pablo mismo escribe que con los judíos se hace como judío (1 Corintios 9:20). El retrato de Hechos no choca por fuerza con el de las cartas, y Hechos cuenta otro voto que nadie le pidió." }
+    ],
+    "pregunta": "Para saber qué pensaba alguien, ¿pesa más lo que escribió o lo que otro cuenta que hizo?"
+  },
+  {
+    "id": "altar-del-incienso",
+    "t": "¿Por qué Hebreos pone el altar del incienso detrás del segundo velo, si Éxodo lo pone delante?",
+    "e": "Hechos y cartas",
+    "r": "HEB.9.4",
+    "d": "Hebreos describe la sala que está tras el segundo velo y pone allí, junto al arca, algo de oro para el incienso. La Reina-Valera dice «incensario»; la Berean, una versión inglesa, «altar del incienso».",
+    "p": [
+      { "r": "HEB.9.3-4", "v": ["rv1909", "bsb"], "w": ["G2369", "G2192"] }
+    ],
+    "pistas": [
+      { "x": "Éxodo manda poner el altar del incienso «delante del velo que está junto al arca», y Moisés pone el altar de oro «delante del velo».",
+        "p": [{ "r": "EXO.30.6", "v": ["rv1909"] }, { "r": "EXO.40.26", "v": ["rv1909"], "w": ["H4196"] }] },
+      { "x": "Una vez al año se hace expiación sobre los cuernos de ese altar con la sangre del día de la expiación. En el templo de Salomón, el hebreo lo llama «el altar que era del debir», la sala interior; la Reina-Valera traduce «delante del oráculo».",
+        "p": [{ "r": "EXO.30.10", "v": ["rv1909"], "w": ["H3725"] }, { "r": "1KI.6.22", "v": ["rv1909", "bsb"], "w": ["H1687"] }] },
+      { "x": "La palabra de Hebreos es thimiatérion. En la traducción griega antigua es el incensario que tienen en la mano el rey Uzías y los ancianos que vio Ezequiel. Filón y Josefo, judíos del siglo I, la usan para el altar del incienso.",
+        "p": [{ "r": "2CH.26.19", "v": ["rv1909", "lxx"] }, { "r": "EZK.8.11", "v": ["rv1909", "lxx"] }] },
+      { "x": "En el día de la expiación, el sumo sacerdote metía un incensario con brasas detrás del velo. La Misná, escrita hacia el año 200, dice que ese día lo hacía con un recogedor de oro, y no de plata como los demás días (Yomá 4:4).",
+        "p": [{ "r": "LEV.16.12", "v": ["rv1909"], "w": ["H4289"] }] }
+    ],
+    "no": "Para la primera sala y para el arca, Hebreos dice «en la cual» estaban las cosas. Para el incienso cambia: dice que la sala lo «tenía» (éjusa). Si ese «tenía» quiere decir «dentro» es lo que se discute. Y al contar la primera sala (9:2), no nombra el altar.",
+    "salidas": [
+      { "q": "Es el incensario de oro del día de la expiación",
+        "a": "La Vulgata, la Reina-Valera y la King James, que traducen «incensario», y los comentaristas que las siguen",
+        "x": "En la traducción griega antigua, thimiatérion es un incensario. El sumo sacerdote entraba con él detrás del velo una vez al año, y según la Misná ese día era de oro. Hebreos nombra lo que tenía que ver con el santísimo; por eso el altar de afuera no aparece.",
+        "c": "La ley no dice que un incensario de oro se guardara en el santísimo: entraba y salía con el sacerdote. Y así Hebreos dejaría por fuera el altar del incienso, uno de los muebles principales del santuario." },
+      { "q": "Es el altar, que pertenecía al santísimo",
+        "a": "Muchos comentaristas modernos, católicos y protestantes, y las versiones que traducen «altar del incienso»",
+        "x": "Filón y Josefo llaman así al altar. Estaba afuera, pero su servicio miraba al arca: Éxodo lo pone «delante de la cubierta», su sangre es la del día de la expiación y 1 Reyes lo llama el altar del debir. Por eso Hebreos dice que la sala lo «tenía», no que estuviera adentro.",
+        "c": "Hebreos 9:2 dice qué había en la primera sala y no lo nombra, así que el lector entiende que no estaba allí. Y Josefo, que lo llama thimiatérion, lo pone en la primera sala del templo de su tiempo (Guerra de los judíos 5.216)." },
+      { "q": "El autor describe el santuario desde los libros",
+        "a": "Parte de los estudiosos críticos del Nuevo Testamento",
+        "x": "Hebreos habla del tabernáculo del desierto tal como lo leía, y lo leía en griego: llama «de oro» a la urna del maná, como la traducción griega de Éxodo 16:33, que en hebreo es solo un vaso. Ordenó los muebles según su argumento, no según un plano.",
+        "c": "Si el autor sigue tan de cerca los textos, cuesta pensar que no viera Éxodo 30:6. Y es una suposición sobre cómo trabajaba el autor, no algo que el texto diga." }
+    ],
+    "pregunta": "Cuando una palabra tiene dos sentidos, ¿qué decide cuál es: el diccionario, el contexto o lo que dicen otros libros?"
+  },
+  {
+    "id": "jacob-bordon-cama",
+    "t": "¿Jacob adoró apoyado en su bordón o inclinado sobre la cabecera de la cama?",
+    "e": "Hechos y cartas",
+    "r": "HEB.11.21",
+    "d": "Hebreos dice que Jacob, al morir, adoró «sobre la punta de su bordón». El versículo de Génesis que eso recuerda dice que Israel se inclinó «sobre la cabecera de la cama».",
+    "p": [
+      { "r": "HEB.11.21", "v": ["rv1909", "vul"], "w": ["G4464", "G0206"] },
+      { "r": "GEN.47.31", "v": ["rv1909", "lxx"], "w": ["H4296"] }
+    ],
+    "pistas": [
+      { "x": "En hebreo, cama (mitá) y vara (maté) se escriben con las mismas tres letras; solo cambian las vocales. Los puntos de las vocales los pusieron los masoretas, entre los siglos VI y X. La traducción griega antigua, hecha mucho antes, leyó «vara».",
+        "p": [{ "r": "GEN.47.31", "v": ["rv1909", "lxx"], "w": ["H4296"] }] },
+      { "x": "Poco después, la misma traducción griega pone «cama» (klíne) para la misma palabra mitá: Jacob se sienta en la cama para recibir a José y a sus hijos, y al morir recoge los pies en la cama.",
+        "p": [{ "r": "GEN.48.2", "v": ["rv1909", "lxx"], "w": ["H4296"] }, { "r": "GEN.49.33", "v": ["rv1909", "lxx"], "w": ["H4296"] }] },
+      { "x": "Jacob sí tenía un bordón: «con mi bordón pasé este Jordán». En hebreo es otra palabra, maquél, pero la traducción griega pone rábdos, la misma de Hebreos 11:21.",
+        "p": [{ "r": "GEN.32.10", "v": ["rv1909", "lxx"], "w": ["H4731"] }] },
+      { "x": "Hebreos sigue la traducción griega en otros detalles. Dice que el maná estaba en una «urna de oro»; el hebreo de Éxodo 16:33 dice solo «un vaso» (tsintsénet), y la griega, «una jarra de oro».",
+        "p": [{ "r": "EXO.16.33", "v": ["rv1909", "lxx"], "w": ["H6803"] }, { "r": "HEB.9.4", "v": ["rv1909"], "w": ["G4713"] }] }
+    ],
+    "no": "El griego de Hebreos no dice «apoyado» ni «estribando»: dice que adoró «sobre la punta de su vara». Lo de apoyarse lo ponen las traducciones. La Vulgata latina dice «adoró la punta de su vara».",
+    "salidas": [
+      { "q": "Pasaron las dos cosas",
+        "a": "Comentaristas que armonizan los dos textos, sobre todo protestantes conservadores",
+        "x": "Jacob estaba enfermo y en cama, pero se sentó para bendecir a los hijos de José (Génesis 48:2). Un anciano sentado en la cama bien pudo apoyarse en su bastón para adorar. Hebreos cuenta un detalle que Génesis no cuenta, y los dos dicen verdad.",
+        "c": "Génesis no nombra ningún bastón en esas escenas. Y las palabras de Hebreos son las de la traducción griega de Génesis 47:31, que en hebreo dice «cama»: parece una cita, no un dato nuevo." },
+      { "q": "Hebreos cita la Biblia que leían sus lectores",
+        "a": "Muchos comentaristas católicos y protestantes",
+        "x": "El autor cita la traducción griega, como en la urna de oro de Hebreos 9:4. Lo que quiere mostrar es la fe de Jacob al morir, y eso no cambia por la cama o la vara. Citar una traducción conocida no es afirmar cada detalle de ella.",
+        "c": "Si el texto inspirado repite una lectura que quizá no es la del hebreo, hay que explicar qué queda afirmado y qué no. Y el texto no da una regla para saber cuándo un detalle cuenta." },
+      { "q": "Son dos lecturas de las mismas letras",
+        "a": "Parte de los estudiosos del texto hebreo y de la traducción griega",
+        "x": "El hebreo se copió sin vocales durante siglos. Los traductores griegos leyeron maté, vara; los masoretas, mucho después, leyeron mitá, cama. Las letras solas permiten las dos, y Hebreos sigue la lectura que tenía a mano.",
+        "c": "La misma traducción griega pone «cama» dos veces poco después (Génesis 48:2 y 49:33) para la misma palabra. Y «la cabecera de la cama» se entiende sin esfuerzo. El contexto inclina hacia una de las dos." }
+    ],
+    "pregunta": "Cuando un texto cita a otro con palabras distintas, ¿cuál se toma como el original, y con qué razón?"
+  },
+  {
+    "id": "elias-tres-anos-y-medio",
+    "t": "¿Cuánto duró la sequía de Elías: tres años y medio, o llovió al tercer año?",
+    "e": "Hechos y cartas",
+    "r": "JAS.5.17",
+    "d": "Santiago dice que Elías oró y no llovió «en tres años y seis meses». Pero 1 Reyes cuenta que la palabra de Dios le llegó «en el tercer año» para anunciar que iba a llover.",
+    "p": [
+      { "r": "JAS.5.17", "v": ["rv1909"], "w": ["G1763", "G3376"] },
+      { "r": "1KI.18.1", "v": ["rv1909"], "w": ["H7992"] }
+    ],
+    "pistas": [
+      { "x": "Lucas pone la misma cifra en boca de Jesús: el cielo cerrado «por tres años y seis meses». Son dos autores distintos con el mismo número.",
+        "p": [{ "r": "LUK.4.25", "v": ["rv1909"], "w": ["G3376"] }] },
+      { "x": "1 Reyes no dice tercer año de qué. Antes cuenta que el arroyo se secó «al cabo de días» (mikéts yamím), sin decir cuántos. La Berean, una versión inglesa, añade «de la sequía»; el hebreo no lo dice.",
+        "p": [{ "r": "1KI.17.7", "v": ["rv1909"], "w": ["H7093"] }, { "r": "1KI.18.1", "v": ["rv1909", "bsb"] }] },
+      { "x": "En Israel la lluvia tiene su tiempo: «la temprana y la tardía». Samuel pide lluvia como señal y pregunta: «¿No es ahora la siega de los trigos?».",
+        "p": [{ "r": "DEU.11.14", "v": ["rv1909"], "w": ["H4456"] }, { "r": "1SA.12.17", "v": ["rv1909"], "w": ["H7105"] }] },
+      { "x": "Tres años y medio es también el tiempo de prueba en Daniel: «tiempo, y tiempos, y el medio de un tiempo». En Apocalipsis, dos testigos pueden «cerrar el cielo, que no llueva» durante 1.260 días.",
+        "p": [{ "r": "DAN.7.25", "v": ["rv1909"] }, { "r": "REV.11.6", "v": ["rv1909"], "w": ["G2808"] }] }
+    ],
+    "no": "1 Reyes no dice cuánto duró la sequía en total, ni que Elías orara para que no lloviera: dice que lo anunció ante Acab. Que oró lo dice Santiago.",
+    "salidas": [
+      { "q": "El tercer año se cuenta desde otro momento",
+        "a": "Muchos comentaristas cristianos que armonizan los textos",
+        "x": "1 Reyes no dice desde cuándo cuenta. Si cuenta desde que Elías llegó a casa de la viuda, o si se suma la estación seca que ya corría cuando Elías habló, el total puede llegar a tres años y medio. Lucas y Santiago dan el total; 1 Reyes, un momento dentro de él.",
+        "c": "El texto no dice ninguna de esas cosas: la cuenta funciona si se añade un punto de partida que no está escrito. Y la estación seca no es sequía: es lo normal de cada año." },
+      { "q": "Tres y medio es la cifra del tiempo de prueba",
+        "a": "Parte de los estudiosos del Nuevo Testamento",
+        "x": "La mitad de siete es el número de un tiempo de angustia en Daniel y en Apocalipsis, y Apocalipsis lo une a cerrar el cielo como Elías. Lucas y Santiago usan esa cifra conocida para hablar de la sequía, sin hacer cuenta de meses.",
+        "c": "Lucas y Santiago dan la cifra como duración, sin marca de símbolo, y Santiago la usa para mostrar que la oración tiene efecto real. Decir que es símbolo es leer en ellos algo que no dicen." },
+      { "q": "Son dos tradiciones que no coinciden",
+        "a": "Lectores escépticos y algunos estudiosos críticos",
+        "x": "Lucas y Santiago siguen un relato de su tiempo que había crecido sobre la historia de Elías. 1 Reyes, mucho más antiguo, habla del tercer año. No hace falta que coincidan: cada texto conserva la versión que le llegó.",
+        "c": "1 Reyes no da la duración total, así que no hay un número que choque de frente con otro. Y esta lectura supone un relato intermedio que no se conserva." }
+    ],
+    "pregunta": "Si un texto da un total y otro da un momento, ¿cuándo se puede decir que se contradicen?"
+  },
+  {
+    "id": "agar-monte-sinai",
+    "t": "¿Cómo puede decir Pablo que Agar, la sierva de Sara, es el monte Sinaí?",
+    "e": "Hechos y cartas",
+    "r": "GAL.4.25",
+    "d": "Pablo dice que la historia de Sara y Agar se dice por alegoría. Pone a Agar con el monte Sinaí y con la Jerusalén de su tiempo, aunque en Génesis el pueblo de Israel viene de Sara, por Isaac.",
+    "p": [
+      { "r": "GAL.4.24-25", "v": ["rv1909", "blm"], "w": ["G0238", "G0028"] }
+    ],
+    "pistas": [
+      { "x": "El verbo de Pablo es alegoréo, «hablar alegóricamente». En todo el Nuevo Testamento sale solo aquí. Para lo que le pasó a Israel en el desierto, en 1 Corintios usa otra palabra: tipikós, «en figura».",
+        "p": [{ "r": "GAL.4.24", "v": ["rv1909"], "w": ["G0238"] }, { "r": "1CO.10.11", "v": ["rv1909"], "w": ["G5179"] }] },
+      { "x": "En Génesis es la historia de una familia: Agar es una sierva egipcia que Sara le da a Abraham. Más tarde Sara pide: «Echa á esta sierva y á su hijo». Pablo cita esa frase como lo que dice «la Escritura».",
+        "p": [{ "r": "GEN.21.10", "v": ["rv1909"] }, { "r": "GAL.4.30", "v": ["rv1909"], "w": ["G1124"] }] },
+      { "x": "El versículo no se copió igual. La Reina-Valera y la King James traen «Agar» y «Sinaí» juntos; la Vulgata dice solo que el Sinaí es un monte de Arabia. Juan Crisóstomo, a fines del siglo IV, explica que en la lengua de esa tierra al Sinaí lo llamaban Agar.",
+        "p": [{ "r": "GAL.4.25", "v": ["rv1909", "kjv", "vul"], "w": ["G0028"] }] },
+      { "x": "Filón de Alejandría, judío de los días de Pablo, también leyó a Sara y a Agar como figuras: Sara es la virtud, y Agar, los estudios previos que preparan para ella (en su obra sobre los estudios preliminares).",
+        "p": [{ "r": "GEN.16.2", "v": ["rv1909"] }] }
+    ],
+    "no": "Pablo no dice que lo de Génesis no pasara, ni nombra a «los judíos»: habla de «la que ahora es Jerusalem, la cual sirve con sus hijos».",
+    "salidas": [
+      { "q": "Es una figura que Dios puso en la historia",
+        "a": "Juan Crisóstomo y muchos comentaristas católicos, ortodoxos y protestantes",
+        "x": "Lo que pasó fue real y además apunta a otra cosa, como dice 1 Corintios 10:11. Crisóstomo nota que Pablo llama alegoría a lo que es un tipo: la sierva y la libre, el hijo de la carne y el de la promesa, muestran dos pactos. El relato no se borra; se lee más hondo.",
+        "c": "Pablo usa la palabra alegoría, no la de figura que usa en 1 Corintios. Y nada en Génesis une a Agar con el Sinaí: esa unión la pone Pablo." },
+      { "q": "Pablo enseña a leer la Escritura en sentido espiritual",
+        "a": "Orígenes, en el siglo III, y la escuela de Alejandría",
+        "x": "Si un apóstol dice que estas cosas se dicen por alegoría, la Escritura tiene, además de la letra, un sentido que se descubre con el Espíritu. Orígenes cita este pasaje en Sobre los principios (libro IV) para mostrarlo. Filón ya leía así a Sara y a Agar.",
+        "c": "Pablo lo hace aquí una vez, con un caso. Tomarlo como regla para toda la Biblia deja sin freno lo que cada lector quiera ver en el texto." },
+      { "q": "Pablo le da la vuelta a la historia que usaban sus rivales",
+        "a": "C. K. Barrett, en un estudio de 1976, y otros estudiosos del Nuevo Testamento",
+        "x": "Los que querían circuncidar a los gálatas decían que los verdaderos hijos de Abraham son los de Isaac, el pueblo de la ley. Pablo no habría escogido por gusto una historia que a primera vista les daba la razón: la toma y la vuelve contra ellos.",
+        "c": "La carta nunca cita a los rivales usando esta historia: se deduce de cómo escribe Pablo. Y explica por qué la usó, no si su lectura sale de Génesis." }
+    ],
+    "pregunta": "¿Qué le permite a un lector decir que un relato significa otra cosa además de lo que cuenta?"
+  },
+  {
+    "id": "tribu-de-dan",
+    "t": "¿Por qué falta la tribu de Dan en la lista de los sellados del Apocalipsis?",
+    "e": "Hechos y cartas",
+    "r": "REV.7.4",
+    "d": "Juan oye que se sellan doce mil «de todas las tribus de los hijos de Israel». En la lista están Leví, José y Manasés. No están Dan ni Efraín.",
+    "p": [
+      { "r": "REV.7.4-6", "v": ["rv1909"], "w": ["G5443"] },
+      { "r": "REV.7.7-8", "v": ["rv1909"], "w": ["G3017", "G2501"] }
+    ],
+    "pistas": [
+      { "x": "Jacob dice de Dan: «será Dan serpiente junto al camino». Y Jeremías: «desde Dan se oyó el bufido de sus caballos».",
+        "p": [{ "r": "GEN.49.17", "v": ["rv1909"], "w": ["H5175"] }, { "r": "JER.8.16", "v": ["rv1909", "lxx"], "w": ["H1835"] }] },
+      { "x": "Los de Dan levantaron una imagen de talla con sus propios sacerdotes, hasta el destierro. Después, Jeroboam puso uno de sus dos becerros de oro en Dan; el otro, en Betel.",
+        "p": [{ "r": "JDG.18.30", "v": ["rv1909"], "w": ["H6459"] }, { "r": "1KI.12.29", "v": ["rv1909"] }] },
+      { "x": "En la visión final de Ezequiel, Dan recibe la primera parte de la tierra y tiene una puerta en la ciudad.",
+        "p": [{ "r": "EZK.48.1", "v": ["rv1909"], "w": ["H1835"] }, { "r": "EZK.48.32", "v": ["rv1909"] }] },
+      { "x": "Las listas de tribus no siempre son iguales. En la bendición de Moisés, Simeón no aparece: después de Rubén viene Judá. Y Leví, que no recibió tierra, sí entra en la lista de Juan.",
+        "p": [{ "r": "DEU.33.6-7", "v": ["rv1909"] }] }
+    ],
+    "no": "Apocalipsis no explica por qué falta Dan, ni dice que esa tribu quede fuera de la salvación. Tampoco nombra a Efraín.",
+    "salidas": [
+      { "q": "Quedó fuera por su idolatría",
+        "a": "Muchos comentaristas cristianos, antiguos y modernos",
+        "x": "Dan fue la tribu de la imagen de talla y del becerro de oro, y Jacob ya la llamó serpiente. En la lista de los sellados de Dios, la tribu que se volvió a los ídolos no aparece. Así Juan advierte a iglesias donde se comía de lo sacrificado a los ídolos (Apocalipsis 2:14 y 2:20).",
+        "c": "De Efraín, Oseas también dice que es «dado á ídolos» (Oseas 4:17), y tampoco se nombra, pero sí José, su padre. Y Ezequiel le da a Dan su parte en la tierra del final." },
+      { "q": "De Dan saldrá el anticristo",
+        "a": "Ireneo de Lyon, hacia el año 180 (Contra las herejías 5.30.2)",
+        "x": "Jeremías, en la traducción griega, dice: «desde Dan oiremos la voz de sus caballos veloces». Ireneo lo lee del que ha de venir, y dice que por eso Dan no se cuenta en el Apocalipsis con los que se salvan. Jacob ya había llamado a Dan serpiente junto al camino.",
+        "c": "Ningún texto del Nuevo Testamento une al anticristo con Dan. Jeremías habla de un ejército que entra por el norte, y Dan estaba en el extremo norte: «desde Dan hasta Beer-seba» (Jueces 20:1)." },
+      { "q": "La lista tenía que dar doce",
+        "a": "Parte de los estudiosos del Apocalipsis",
+        "x": "Las listas de tribus cambian según para qué se hacen: Deuteronomio 33 deja fuera a Simeón. Juan incluye a Leví y a José, así que alguna tribu tenía que salir para que fueran doce. Lo que cuenta es el número completo del pueblo de Dios, no quién falta.",
+        "c": "Eso explica que falte una, pero no por qué es Dan. Y Juan pone a José y también a Manasés, su hijo, cuando podía haber puesto a Dan." }
+    ],
+    "pregunta": "Cuando un texto calla algo, ¿cuánto se puede concluir de ese silencio?"
+  },
+  {
+    "id": "toda-escritura",
+    "t": "Cuando Pablo escribe «toda Escritura es inspirada», ¿qué Escritura tenía Timoteo?",
+    "e": "Hechos y cartas",
+    "r": "2TI.3.16",
+    "d": "Pablo le recuerda a Timoteo las Sagradas Escrituras que sabe «desde la niñez», y sigue: «Toda Escritura es inspirada divinamente». No dice qué libros son, ni si cuenta también escritos cristianos.",
+    "p": [
+      { "r": "2TI.3.15-16", "v": ["rv1909", "blm"], "w": ["G1121", "G2315"] }
+    ],
+    "pistas": [
+      { "x": "Timoteo era hijo de una judía creyente y de padre griego, y su fe venía de su abuela Loida y de su madre Eunice. Pablo llama a lo que leyó de niño hierá grámmata, «letras sagradas».",
+        "p": [{ "r": "ACT.16.1", "v": ["rv1909"] }, { "r": "2TI.1.5", "v": ["rv1909"] }] },
+      { "x": "Theópneustos, «inspirada por Dios», sale solo aquí en el Nuevo Testamento. Y en griego la frase no tiene verbo: se puede leer «toda Escritura es inspirada y útil», o «toda Escritura inspirada es también útil», como la Vulgata.",
+        "p": [{ "r": "2TI.3.16", "v": ["rv1909", "vul"], "w": ["G2315"] }] },
+      { "x": "En 1 Timoteo, Pablo escribe «la Escritura dice» y cita dos frases. La primera es de Deuteronomio. La segunda, «digno es el obrero de su jornal», es en griego la misma frase de Lucas 10:7; Mateo 10:10 dice «de su alimento».",
+        "p": [{ "r": "1TI.5.18", "v": ["rv1909"], "w": ["G3408"] }, { "r": "LUK.10.7", "v": ["rv1909"], "w": ["G3408"] }] },
+      { "x": "2 Pedro pone las cartas de Pablo junto a «las otras Escrituras». Josefo, a fines del siglo I, dice que los judíos tienen veintidós libros que se creen divinos (Contra Apión 1.38).",
+        "p": [{ "r": "2PE.3.16", "v": ["rv1909"], "w": ["G1124"] }] }
+    ],
+    "no": "El versículo no da una lista de libros ni dice que la lista esté cerrada. Tampoco explica cómo obra la inspiración: dice que la Escritura viene de Dios y que es útil.",
+    "salidas": [
+      { "q": "Habla de las Escrituras de Israel, y vale también para las nuevas",
+        "a": "Lectura común entre protestantes",
+        "x": "«Desde la niñez» apunta a los libros de los judíos, que Josefo cuenta en veintidós. Pablo dice de ellos que vienen de Dios. Los escritos de los apóstoles entran después, porque la iglesia les reconoció la misma autoridad, como ya se ve en 2 Pedro 3:16.",
+        "c": "El versículo no dice cuáles eran esos libros, y la Misná, hacia el año 200, todavía recoge discusiones sobre Eclesiastés y el Cantar (Yadáyim 3:5). Y que valga para el Nuevo Testamento se apoya en otros textos, no en este." },
+      { "q": "Ya incluía escritos cristianos",
+        "a": "Algunos comentaristas evangélicos conservadores",
+        "x": "1 Timoteo llama «Escritura» a una frase que está tal cual en Lucas, y 2 Pedro pone las cartas de Pablo con «las otras Escrituras». Cuando se escribe esta carta ya circulaban textos cristianos tenidos por palabra de Dios, y «toda Escritura» los alcanza.",
+        "c": "Lo que Timoteo sabía «desde la niñez» no podían ser escritos cristianos. La frase del obrero pudo llegar como dicho de Jesús, de palabra, y no de un evangelio escrito. Y la fecha de Lucas se discute." },
+      { "q": "Su Biblia era la griega, que trae más libros",
+        "a": "Lectura católica y ortodoxa",
+        "x": "Timoteo era de la región de Listra, donde los judíos leían la traducción griega, la que más cita el Nuevo Testamento. Las Biblias griegas antiguas traen también Tobías, Sabiduría, Sirácida y Macabeos, y los concilios de Hipona (393) y Cartago (397) los cuentan en la lista. Esos libros entran en «toda Escritura».",
+        "c": "Las Biblias griegas completas más antiguas son copias cristianas del siglo IV. No hay una lista del siglo I que muestre qué libros tenía Timoteo, y Josefo cuenta solo veintidós." }
+    ],
+    "pregunta": "Para saber qué quería decir una palabra, ¿basta con lo que significa hoy, o hay que saber qué tenía en la mano quien la escribió?"
+  }
+]

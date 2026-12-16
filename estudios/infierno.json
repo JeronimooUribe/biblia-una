@@ -1,0 +1,40 @@
+{
+  "id": "infierno",
+  "t": "¿Qué dice la Biblia donde leemos «infierno»?",
+  "d": "En la Reina-Valera de 1909 es una sola palabra en español para cuatro distintas: sheól, hádes, guéena y tártaro.",
+  "pasos": [
+    {
+      "t": "Sheól: el lugar de los muertos",
+      "x": ["«Infierno» viene del latín y quería decir «lo de abajo». La Reina-Valera de 1909 lo usa para cuatro palabras. La primera es hebrea: sheól.", "Jacob, de luto, dice que bajará al sheól. Job pide que Dios lo esconda allí. Eclesiastés dice que allá vas tú. El Salmo 9 manda allá a los malos. Con Jacob la de 1909 pone «sepultura», con Job «sepulcro» y con los malos «infierno».", "Sale 66 veces en 64 versículos. La King James pone «hell» (infierno) en 31 y «grave» (tumba) en casi todos los demás. La de 1909 pone «infierno» en 12. La Berean deja siempre Sheol."],
+      "p": [{ "r": "GEN.37.35", "v": ["rv1909", "kjv", "bsb", "vul"], "w": ["H7585"] }, { "r": "JOB.14.13", "v": ["rv1909", "blm", "kjv"], "w": ["H7585"] }, { "r": "PSA.9.17", "v": ["rv1909", "blm", "kjv", "bsb"], "w": ["H7585"] }, { "r": "ECC.9.10", "v": ["rv1909", "blm", "kjv"], "w": ["H7585"] }]
+    },
+    {
+      "t": "El mismo versículo, dos palabras",
+      "x": ["Pedro cita el Salmo 16:10 en Hechos 2:27. El hebreo dice sheól y el griego dice hádes. La Reina-Valera de 1909 pone «sepulcro» en el salmo e «infierno» en Hechos. La King James pone «hell» en los dos.", "Pedro lo aplica a Jesús muerto. El Catecismo católico (633) explica así el Credo, «descendió a los infiernos»: es la morada de los muertos, no el infierno de los condenados.", "El hádes también sale con tormento. En Lucas 16 el rico sufre allí, y ve de lejos a Abraham y a Lázaro."],
+      "p": [{ "r": "PSA.16.10", "v": ["rv1909", "blm", "kjv", "ylt"], "w": ["H7585"] }, { "r": "ACT.2.27", "v": ["rv1909", "blm", "kjv", "ylt"], "w": ["G0086"] }, { "r": "LUK.16.23", "v": ["rv1909", "blm", "kjv", "bsb"], "w": ["G0086"] }]
+    },
+    {
+      "t": "Guéena: un valle con nombre",
+      "x": ["Guéena viene del hebreo «valle de Hinom», al lado de Jerusalén. Jeremías cuenta que allí quemaban a sus hijos. Sale 12 veces: 11 en boca de Jesús y una en Santiago.", "La de 1909 pone «infierno» en Mateo 5:22 y 5:29, y deja «Gehenna» en Marcos 9:47, en un dicho casi igual al de 5:29. Scío y Young dejan «gehenna» en 5:22.", "Se oye mucho que era el basurero de la ciudad, siempre ardiendo. La Biblia no lo dice. La mención más antigua que se conoce es del rabino David Kimhi, hacia el año 1200."],
+      "p": [{ "r": "JER.7.31", "v": ["rv1909", "blm", "kjv"], "w": ["H2011"] }, { "r": "MAT.5.22", "v": ["rv1909", "bes", "scio1797", "ylt"], "w": ["G1067"] }, { "r": "MAT.5.29", "v": ["rv1909", "blm", "kjv", "ylt"], "w": ["G1067"] }, { "r": "MRK.9.47", "v": ["rv1909", "blm", "kjv", "ylt"], "w": ["G1067"] }]
+    },
+    {
+      "t": "El tártaro, y el hádes echado al fuego",
+      "x": ["2 Pedro usa un verbo que sale una sola vez: tartaróo, «echar al tártaro». Para los griegos, el tártaro era lo más hondo bajo la tierra. La Reina-Valera de 1865 dice «tártaro» y la de 1909 «infierno». Allí están unos ángeles, guardados hasta el juicio.", "En Apocalipsis 20:14, la de 1909 dice que el infierno fue lanzado al lago de fuego. La palabra es hádes: primero entrega a sus muertos y después él mismo va al fuego. Ese lago se llama «la muerte segunda»."],
+      "p": [{ "r": "2PE.2.4", "v": ["rv1909", "rv1865", "kjv", "ylt"], "w": ["G5020"] }, { "r": "REV.20.13", "v": ["rv1909", "blm", "kjv"], "w": ["G0086"] }, { "r": "REV.20.14", "v": ["rv1909", "blm", "kjv", "bsb"], "w": ["G0086"] }]
+    },
+    {
+      "t": "¿Cuánto dura?",
+      "x": ["En Mateo 25:46, el castigo y la vida llevan el mismo adjetivo: aiónios. Casi todas dicen «eterno». Young dice «age-during», que dura una era, y lo pone en los dos.", "Mateo 10:28 habla de destruir alma y cuerpo en la guéena. Torres Amat pone ahí «arrojar».", "Apocalipsis 20:10 habla de tormento día y noche, para siempre. Nombra al diablo, la bestia y el falso profeta. Cinco versículos después, al mismo lago va quien no está en el libro de la vida."],
+      "p": [{ "r": "MAT.25.46", "v": ["rv1909", "blm", "kjv", "ylt"], "w": ["G2851", "G0166"] }, { "r": "MAT.10.28", "v": ["rv1909", "blm", "ta1884", "ylt"], "w": ["G0622", "G1067"] }, { "r": "REV.20.10", "v": ["rv1909", "blm", "kjv", "ylt"], "w": ["G0928", "G0165"] }, { "r": "REV.20.15", "v": ["rv1909", "blm", "kjv"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "Castigo eterno y consciente", "a": "Lectura católica, ortodoxa y de la mayoría de las iglesias protestantes", "x": "Quien rechaza a Dios hasta el final sufre para siempre haberlo perdido, y lo sabe. Si la vida que se promete no termina, el castigo tampoco.", "f": "Se apoya en Mateo 25:46, Marcos 9:48, Apocalipsis 14:11 y 20:10, y en Daniel 12:2.", "c": "El sheól del Antiguo Testamento no se describe así. Y otros textos hablan de «destruir» o de «muerte segunda»." },
+    { "q": "Destrucción final", "a": "Lectura adventista, de los Testigos de Jehová y de algunos evangélicos", "x": "El castigo es dejar de existir. El fuego consume, y el resultado es lo que dura para siempre.", "f": "Se apoya en Mateo 10:28, 2 Tesalonicenses 1:9, Malaquías 4:3 y Apocalipsis 20:14.", "c": "Apocalipsis 14:11 y 20:10 hablan de un tormento que no para ni de día ni de noche." },
+    { "q": "Al final Dios restaura a todos", "a": "Lectura de Gregorio de Nisa, obispo del siglo IV, y de una minoría cristiana de hoy", "x": "El castigo es real, pero corrige y limpia. Termina cuando todo vuelve a Dios.", "f": "Se apoya en Hechos 3:21, 1 Corintios 15:22 y Colosenses 1:20. Sobre Mateo 25:46, responde que aiónios puede ser «de la era que viene» y no «sin fin».", "c": "En Mateo 25:46 la misma palabra va con el castigo y con la vida. Y hacia el 543, en Constantinopla, se condenó la idea de que el castigo se acaba." },
+    { "q": "Un lugar de los muertos y un juicio con plazo", "a": "Lectura judía, desde los rabinos antiguos", "x": "El sheól es adonde van los muertos. Los rabinos hablan además del Guehinom, donde se juzga a los malvados durante doce meses.", "f": "Se apoya en Eclesiastés 9:10, 1 Samuel 2:6 y la Mishná (Eduyot 2:10).", "c": "El Talmud también habla de algunos castigados por generaciones (Rosh Hashaná 17a). Y el judaísmo no tiene una sola doctrina obligatoria sobre esto." }
+  ],
+  "chocan": "Que son palabras distintas casi nadie lo discute. Chocan en qué pasa después del juicio: si el castigo se sufre sin fin, si acaba con la persona o si termina y la limpia.",
+  "pregunta": "¿Qué entiendes en Hechos 2:27 si lees «infierno», y qué entiendes si lees «Hades» o «sepulcro»?"
+}

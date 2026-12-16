@@ -1,0 +1,46 @@
+{
+  "id": "hijohombre",
+  "t": "¿Qué quiere decir «Hijo del hombre»?",
+  "d": "Es el nombre que Jesús más usa para hablar de sí mismo. En hebreo y en arameo quiere decir un ser humano. En Daniel es alguien que viene en las nubes.",
+  "pasos": [
+    {
+      "t": "Un ser humano",
+      "x": ["En hebreo, ben adam es «hijo de hombre»: un ser humano. El Salmo 8 lo pone en paralelo: ¿qué es el hombre, enósh, y el hijo del hombre, ben adam?", "En Ezequiel, ben adam sale más de 90 veces. Casi siempre es Dios que le habla al profeta: «Hijo del hombre, está sobre tus pies».", "Hebreos 2:6 cita el Salmo 8 en griego: huiós anthrópu, hijo de hombre. Son las palabras de los evangelios, pero sin artículo."],
+      "p": [{ "r": "PSA.8.4", "v": ["rv1909", "bes"], "w": ["H0582", "H1121", "H0120"] }, { "r": "EZK.2.1", "v": ["rv1909", "blm"], "w": ["H1121", "H0120"] }, { "r": "HEB.2.6", "v": ["rv1909"], "w": ["G5207", "G0444"] }]
+    },
+    {
+      "t": "Uno como hijo de hombre, en arameo",
+      "x": ["Daniel 7 está en arameo. Daniel ve cuatro bestias y luego, en las nubes del cielo, a uno kevár enásh: «como hijo de hombre». Llega ante el Anciano de días y le dan señorío, gloria y reino eterno.", "Cuando el ángel explica la visión, quien recibe el reino es «el pueblo de los santos del Altísimo».", "En Daniel no es un nombre propio: es «uno como». La Libre y la de 1909 ponen «un hijo de hombre»; la King James, «the Son of man»."],
+      "p": [{ "r": "DAN.7.13", "v": ["rv1909", "kjv"], "w": ["H1247", "H0606"] }, { "r": "DAN.7.14", "v": ["rv1909"] }, { "r": "DAN.7.27", "v": ["rv1909"], "w": ["H6922"] }]
+    },
+    {
+      "t": "En boca de Jesús",
+      "x": ["En el griego de esta app, «el Hijo del hombre» sale 80 veces en los evangelios, y una más sin artículo en Juan 5:27. Casi siempre lo dice Jesús de sí mismo. Las otras veces repiten sus palabras, como la gente en Juan 12:34.", "Unas veces habla de su vida en la tierra: no tiene dónde recostar la cabeza, perdona pecados, es Señor del sábado. Justo antes dice que el sábado se hizo por causa del hombre.", "Otras veces habla de padecer y morir. Otras, de venir en las nubes, como en Daniel. Lo que eso le dice a Caifás tiene su ficha en Razonar."],
+      "p": [{ "r": "MAT.8.20", "v": ["rv1909"], "w": ["G5207", "G0444"] }, { "r": "MRK.2.10", "v": ["rv1909"], "w": ["G5207", "G0444", "G0863"] }, { "r": "MRK.2.27", "v": ["rv1909"], "w": ["G0444"] }, { "r": "MRK.2.28", "v": ["rv1909"], "w": ["G5207", "G0444"] }, { "r": "MRK.8.31", "v": ["rv1909"], "w": ["G5207", "G0444"] }, { "r": "MRK.14.62", "v": ["rv1909", "blm"], "w": ["G5207", "G0444"] }]
+    },
+    {
+      "t": "¿«Yo» o «el Hijo del hombre»?",
+      "x": ["En Marcos 8:27 Jesús pregunta: «¿Quién dicen los hombres que soy yo?». En Mateo 16:13 la misma escena dice: «¿Quién dicen los hombres que es el Hijo del hombre?».", "En Mateo 5:11 los perseguidos son dichosos «por mi causa». En Lucas 6:22, «por el Hijo del hombre».", "En Juan 12:34 la gente pregunta: «¿Quién es este Hijo del hombre?». No lo toman como un nombre que todos conocieran."],
+      "p": [{ "r": "MRK.8.27", "v": ["rv1909"], "w": ["G1473"] }, { "r": "MAT.16.13", "v": ["rv1909", "kjv"], "w": ["G5207", "G0444"] }, { "r": "MAT.5.11", "v": ["rv1909"], "w": ["G1473"] }, { "r": "LUK.6.22", "v": ["rv1909"], "w": ["G5207", "G0444"] }, { "r": "JHN.12.34", "v": ["rv1909"], "w": ["G5207", "G0444"] }]
+    },
+    {
+      "t": "Fuera de los evangelios",
+      "x": ["Fuera de los evangelios, como nombre de Jesús y con artículo, solo lo dice Esteban: ve al Hijo del hombre a la diestra de Dios. Pablo no lo usa en sus cartas.", "En Apocalipsis 1:13 Juan ve a uno «semejante a hijo de hombre», sin artículo en griego, como en Daniel.", "Ignacio de Antioquía, a comienzos del siglo II, escribe que Jesús es «Hijo del Hombre e Hijo de Dios», y lo une a que es del linaje de David según la carne. La carta llamada de Bernabé dice al revés: «no es hijo de hombre, sino Hijo de Dios»."],
+      "p": [{ "r": "ACT.7.56", "v": ["rv1909"], "w": ["G5207", "G0444"] }, { "r": "REV.1.13", "v": ["rv1909", "blm"], "w": ["G3664", "G5207", "G0444"] }, { "r": "IGE.20.2", "v": ["una"] }, { "r": "BRN.12.10", "v": ["una"] }]
+    },
+    {
+      "t": "El Hijo del Hombre de Enoc",
+      "x": ["El libro de Enoc, en la parte llamada de las Parábolas, ve al de «cabeza de días», blanca como lana, y con él a otro con apariencia de hombre. El ángel le dice: es el Hijo del Hombre que tiene justicia.", "En el capítulo 48 su nombre fue nombrado antes de que se hicieran el sol y las estrellas, y más abajo se le llama el Ungido.", "Esa parte de Enoc solo se conserva en etíope y no apareció en Qumrán. Su fecha se discute: muchos la ponen antes del año 70; otros, después."],
+      "p": [{ "r": "ENO.46.1", "v": ["una"] }, { "r": "ENO.46.3", "v": ["una"] }, { "r": "ENO.48.3", "v": ["una"] }, { "r": "ENO.48.10", "v": ["una"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "Su lado humano", "a": "Lectura de muchos Padres de la Iglesia y de muchos comentarios cristianos", "x": "Hijo del hombre dice que Jesús es de verdad humano, igual que Hijo de Dios dice que viene de Dios. Es un nombre humilde: el que no tiene dónde dormir y va a morir.", "f": "Se apoya en el Salmo 8, en Ezequiel, en Mateo 8:20 y Marcos 8:31. Ignacio de Antioquía ya pone los dos nombres juntos.", "c": "En Marcos 14:62 y Mateo 25:31 el Hijo del hombre viene en las nubes y se sienta en el trono a juzgar. Eso no es humilde: es Daniel 7." },
+    { "q": "La figura del cielo de Daniel", "a": "Lectura de muchos estudiosos y de buena parte de la teología cristiana", "x": "Jesús se presenta como el de Daniel 7: el que viene en las nubes y recibe un reino que no se acaba. Lo dice velado, para que no lo tomen por un rey de este mundo.", "f": "Se apoya en Marcos 14:62, Hechos 7:56 y Apocalipsis 1:13. Las Parábolas de Enoc muestran que algunos judíos ya esperaban un Hijo del Hombre del cielo.", "c": "En Juan 12:34 la gente no sabe quién es ese Hijo del hombre. Y la fecha de las Parábolas de Enoc está en duda, así que no se sabe si eran antes de Jesús." },
+    { "q": "Un modo arameo de decir «un hombre» o «yo»", "a": "Lectura de Géza Vermes, en un estudio de 1967, y en otra forma de Maurice Casey", "x": "En arameo bar enash es «un hombre», «alguien». Jesús lo usaba para hablar de sí mismo con modestia, como quien dice «uno». Después los cristianos lo leyeron como título.", "f": "Se apoya en que Marcos 8:27 dice «yo» donde Mateo 16:13 dice «el Hijo del hombre», y lo mismo Mateo 5:11 con Lucas 6:22. También en Marcos 2:27-28: el sábado es para el hombre.", "c": "Joseph Fitzmyer, en 1979, objetó que los ejemplos arameos que da Vermes son de siglos después de Jesús. Y en los evangelios casi siempre va con artículo: «el» Hijo del hombre." },
+    { "q": "En Daniel es el pueblo de los santos", "a": "Lectura de muchos estudiosos modernos de Daniel; John Collins, en 1974, lo une al ángel Miguel, protector de Israel", "x": "En Daniel 7 las cuatro bestias son cuatro reyes o reinos, y el que es como hijo de hombre es el pueblo fiel de Dios, o su ángel. El reino que recibe es el de los santos.", "f": "Se apoya en Daniel 7:18 y 7:27, donde el reino se da a los santos del Altísimo, y en Daniel 12:1, donde Miguel defiende a Israel.", "c": "En 7:14 todos los pueblos le sirven a él, en singular. En 7:17 las bestias son «cuatro reyes», personas, así que el que viene en las nubes también puede serlo. Y en los evangelios es una persona." },
+    { "q": "El Mesías que viene en las nubes", "a": "Lectura judía rabínica", "x": "El de Daniel 7:13 es el Mesías que va a venir. Ezequiel y el Salmo 8 hablan de un hombre común. Ninguno de esos textos habla de Jesús.", "f": "El Talmud de Babilonia, en Sanedrín 98a, trae a rabí Alexandri citando a Josué ben Leví: si Israel lo merece, el Mesías viene con las nubes del cielo; si no, humilde y montado en un asno, como en Zacarías 9:9.", "c": "Daniel 7 no usa la palabra mesías, y el ángel explica la visión hablando de los santos." }
+  ],
+  "chocan": "Casi todas aceptan que en hebreo y en arameo es un ser humano, y que Jesús une esa frase con Daniel 7. Chocan en si era un título conocido, en si Jesús hablaba de sí mismo o de otro, y en si en Daniel es una persona o un pueblo.",
+  "pregunta": "Lee Marcos 8:27 y Mateo 16:13 juntos. Si un evangelio dice «yo» y el otro «el Hijo del hombre», ¿qué te dice eso de cómo se oía la frase?"
+}

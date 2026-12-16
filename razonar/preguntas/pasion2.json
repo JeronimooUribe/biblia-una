@@ -1,0 +1,965 @@
+[
+  {
+    "id": "yo-soy-caen",
+    "t": "¿Por qué caen al suelo los que vienen a arrestar a Jesús cuando él dice «Yo soy»?",
+    "e": "Juicio y cruz",
+    "r": "JHN.18.6",
+    "d": "Llega una compañía de soldados y guardias con antorchas y armas. Jesús sale y pregunta a quién buscan. Dicen «a Jesús Nazareno». Él responde «Yo soy», y ellos retroceden y caen en tierra. Nadie los ha tocado.",
+    "p": [
+      {
+        "r": "JHN.18.4-6",
+        "v": [
+          "rv1909",
+          "sev"
+        ],
+        "w": [
+          "G1510",
+          "G4098"
+        ]
+      }
+    ],
+    "pistas": [
+      {
+        "x": "En griego Jesús dice egó eimí, «yo soy», sin más. En la traducción griega antigua del Éxodo, Dios se presenta a Moisés con egó eimí ho ón, «yo soy el que es». En Juan 8, Jesús dice «antes que Abraham fuese, yo soy», y toman piedras para tirarle.",
+        "p": [
+          {
+            "r": "EXO.3.14",
+            "v": [
+              "rv1909",
+              "lxx"
+            ],
+            "w": [
+              "H1961"
+            ]
+          },
+          {
+            "r": "JHN.8.58-59",
+            "v": [
+              "rv1909"
+            ],
+            "w": [
+              "G1510"
+            ]
+          }
+        ]
+      },
+      {
+        "x": "Las mismas dos palabras son también la forma corriente de decir «soy yo». El ciego que Jesús sanó las dice cuando la gente discute si es él o uno que se le parece.",
+        "p": [
+          {
+            "r": "JHN.9.9",
+            "v": [
+              "rv1909"
+            ],
+            "w": [
+              "G1473",
+              "G1510"
+            ]
+          }
+        ]
+      },
+      {
+        "x": "Los salmos piden que los enemigos del justo «vuelvan atrás». En la traducción griega antigua del Salmo 35 dice eis ta opíso, «hacia atrás», lo mismo que Juan. El Salmo 27 dice de los que vienen contra él: «tropezaron y cayeron».",
+        "p": [
+          {
+            "r": "PSA.35.4",
+            "v": [
+              "rv1909",
+              "lxx"
+            ]
+          },
+          {
+            "r": "PSA.27.2",
+            "v": [
+              "rv1909"
+            ]
+          }
+        ]
+      },
+      {
+        "x": "Solo Juan cuenta la caída. Después de ella, Jesús dice «si a mí buscáis, dejad ir a éstos», y Juan lo une a una palabra suya: no perdió a ninguno. En Mateo, Jesús dice que podría pedir más de doce legiones de ángeles.",
+        "p": [
+          {
+            "r": "JHN.18.8-9",
+            "v": [
+              "rv1909"
+            ]
+          },
+          {
+            "r": "MAT.26.53",
+            "v": [
+              "rv1909"
+            ]
+          }
+        ]
+      }
+    ],
+    "no": "El texto no dice que fuera un milagro ni que Jesús los empujara con algún poder. Tampoco dice si Judas, que estaba con ellos, cayó. Solo da el orden: «Yo soy», retroceden, caen.",
+    "salidas": [
+      {
+        "q": "Fue la fuerza del nombre de Dios",
+        "a": "Agustín (Tratados sobre Juan, 112) y muchos comentaristas cristianos",
+        "x": "Jesús dice las palabras con que Dios se dio a conocer a Moisés, y los que vienen a arrestarlo no pueden quedarse en pie. Agustín pregunta qué hará cuando venga a juzgar, si esto hizo cuando iba a ser juzgado. Así Juan muestra que nadie le quita la vida: él la pone (Juan 10:18).",
+        "c": "Egó eimí es también la respuesta normal para decir «soy yo», como la del ciego en Juan 9:9, y aquí contesta a «buscamos a Jesús Nazareno». Que esas palabras lleven el nombre de Dios es una lectura; Juan no lo explica."
+      },
+      {
+        "q": "Se asustaron y se echaron atrás",
+        "a": "Comentaristas que buscan una explicación sin milagro",
+        "x": "Venían de noche, con antorchas, a buscar a alguien que pensaban que se escondería. Jesús sale adelante y dice «soy yo». Los de adelante retroceden de golpe y, apretados en la oscuridad, caen unos sobre otros. La sorpresa basta para que pase algo así.",
+        "c": "Juan pone la caída justo después de «Yo soy» y repite la frase tres veces en cuatro versículos (18:5, 6 y 8): le da peso. Que cayeran por apretarse en la oscuridad no está en el texto; es una suposición."
+      },
+      {
+        "q": "Juan lo cuenta con palabras de los salmos",
+        "a": "Parte de los estudiosos del Evangelio de Juan",
+        "x": "Los salmos piden que los enemigos del justo vuelvan atrás y caigan. Juan cuenta el arresto con esas palabras para que se vea quién manda en la escena: los que vienen armados caen, y el que está desarmado pone las condiciones para que suelten a los suyos.",
+        "c": "Juan no cita ningún salmo aquí, aunque en otras partes avisa cuando se cumple una Escritura. Y que use palabras de los salmos no dice si la caída pasó o no."
+      },
+      {
+        "q": "Es una escena que solo trae Juan",
+        "a": "Estudiosos críticos y lectores que no creen",
+        "x": "Mateo, Marcos y Lucas cuentan el arresto con el beso de Judas, y ninguno dice que cayeran. Juan escribió después, según la mayoría de estudiosos, y muestra a Jesús dueño de todo lo que pasa. Para estos lectores, la caída dice lo que Juan creía de Jesús más que lo que se vio esa noche.",
+        "c": "Que los otros no lo cuenten no prueba que no pasó: cada evangelio deja fuera cosas. Y la fecha de Juan es discutida; que sea el último no dice nada de este detalle en particular."
+      }
+    ],
+    "pregunta": "Cuando una frase tiene un sentido corriente y otro solemne, ¿qué en el texto te deja saber cuál usa el autor?"
+  },
+  {
+    "id": "padre-perdonalos",
+    "t": "¿Por quiénes pide Jesús en la cruz «Padre, perdónalos»?",
+    "e": "Juicio y cruz",
+    "r": "LUK.23.34",
+    "d": "Lucas cuenta que, al crucificarlo, Jesús decía: «Padre, perdónalos, porque no saben lo que hacen». No dice a quiénes. Poco antes, Pilato entregó a Jesús «a la voluntad de ellos»; los soldados se nombran después.",
+    "p": [
+      {
+        "r": "LUK.23.33-34",
+        "v": [
+          "rv1909",
+          "blm"
+        ],
+        "w": [
+          "G0863"
+        ]
+      },
+      {
+        "r": "LUK.23.25",
+        "v": [
+          "rv1909"
+        ]
+      }
+    ],
+    "pistas": [
+      {
+        "x": "Isaías 53 dice del siervo que «fué contado con los perversos» y oró por los transgresores; el verbo hebreo es yafguía, «intercedió». La traducción griega antigua termina distinto: «por las iniquidades de ellos fue entregado». Hebreos dice que Jesús vive siempre para interceder.",
+        "p": [
+          {
+            "r": "ISA.53.12",
+            "v": [
+              "rv1909",
+              "lxx"
+            ],
+            "w": [
+              "H6293"
+            ]
+          },
+          {
+            "r": "HEB.7.25",
+            "v": [
+              "rv1909"
+            ],
+            "w": [
+              "G1793"
+            ]
+          }
+        ]
+      },
+      {
+        "x": "Lucas escribió también Hechos. Allí Pedro les dice a los de Jerusalén: «por ignorancia lo habéis hecho, como también vuestros príncipes». Pablo dice algo parecido: los de Jerusalén y sus príncipes no lo conocieron.",
+        "p": [
+          {
+            "r": "ACT.3.17",
+            "v": [
+              "rv1909"
+            ],
+            "w": [
+              "G0052"
+            ]
+          },
+          {
+            "r": "ACT.13.27",
+            "v": [
+              "rv1909"
+            ]
+          }
+        ]
+      },
+      {
+        "x": "Esteban, al morir apedreado, ora: «Señor, no les imputes este pecado». Eusebio, hacia el año 325, copia de Hegesipo, escritor del siglo II, que Santiago, el hermano del Señor, oró al morir con casi las mismas palabras de Lucas.",
+        "p": [
+          {
+            "r": "ACT.7.60",
+            "v": [
+              "rv1909"
+            ]
+          }
+        ]
+      },
+      {
+        "x": "La frase falta en el papiro 75, de hacia el año 200, en el códice Vaticano, del siglo IV, y en la primera mano del códice de Beza. El códice Sinaítico la tiene: un corrector la quitó y otro la volvió a poner. Está en la mayoría de los manuscritos y en la Vulgata.",
+        "p": [
+          {
+            "r": "LUK.23.34",
+            "v": [
+              "vul",
+              "rv1909"
+            ]
+          }
+        ]
+      }
+    ],
+    "no": "Lucas no dice a quiénes perdona, ni si el perdón se dio. Tampoco dice que los soldados sean los únicos que «no saben»: en Hechos, Pedro dice lo mismo de los jefes.",
+    "salidas": [
+      {
+        "q": "Por los soldados que lo clavaban",
+        "a": "Muchos lectores y comentaristas",
+        "x": "Los que clavan a un condenado son soldados de Roma; obedecen y no saben a quién crucifican. «No saben lo que hacen» les cabe a ellos más que a nadie. Justo después de la frase, Lucas cuenta que se reparten su ropa echando suertes.",
+        "c": "En Lucas los soldados se nombran recién en el versículo 36. El «ellos» de antes viene de 23:25: Pilato entregó a Jesús a la voluntad de los sacerdotes, los magistrados y el pueblo que había convocado (23:13)."
+      },
+      {
+        "q": "Por los jefes y el pueblo que lo entregaron",
+        "a": "Lectura que sigue los sermones de Hechos, del mismo autor",
+        "x": "En Hechos, Pedro dice a los de Jerusalén que lo hicieron «por ignorancia», ellos y sus príncipes, y Pablo dice que no lo conocieron. Es lo mismo que «no saben lo que hacen». La oración alcanza a los que pidieron la cruz, no solo a los que la levantaron.",
+        "c": "Los mismos sermones llaman a esos oyentes a arrepentirse para que sean borrados sus pecados (Hechos 3:19): la ignorancia no los deja sin culpa. Y Lucas no dice si la oración fue contestada."
+      },
+      {
+        "q": "Por todos: es el sacerdote que intercede",
+        "a": "Muchos predicadores y teólogos cristianos, que la unen a Isaías 53 y a Hebreos",
+        "x": "Isaías dice que el siervo fue contado con los perversos y oró por los transgresores; Lucas pone a Jesús entre dos malhechores, orando. Hebreos dice que vive siempre para interceder. En la cruz hace lo que hace el sumo sacerdote: pide por el pueblo mientras se ofrece el sacrificio.",
+        "c": "Lucas no cita aquí Isaías 53:12 ni habla de sacerdote. Y la traducción griega antigua de Isaías, la que suelen citar los evangelios, no trae «oró», sino «por las iniquidades de ellos fue entregado»."
+      },
+      {
+        "q": "Quizás Lucas no la escribió",
+        "a": "El comité de Bruce Metzger, que la pone entre corchetes dobles en el texto griego",
+        "x": "La frase falta en el papiro 75 y en el códice Vaticano, dos de los testigos más antiguos de Lucas. Para estos editores, probablemente no es de Lucas, aunque la ven como un dicho que viene del Señor. Entonces la pregunta de a quiénes no se puede responder desde Lucas.",
+        "c": "Otros especialistas, como Dirk Jongkind, de Tyndale House, y Bart Ehrman, piensan que Lucas sí la escribió y alguien la quitó. Hegesipo ya pone casi la misma frase en el siglo II, y Esteban repite el gesto en Hechos."
+      }
+    ],
+    "pregunta": "Cuando una frase no dice a quién se refiere, ¿dónde buscas la respuesta: en lo que va antes, en lo que va después o en otro libro?"
+  },
+  {
+    "id": "hisopo-vinagre",
+    "t": "¿Por qué Juan dice que le acercaron el vinagre en un hisopo, si Mateo y Marcos dicen que en una caña?",
+    "e": "Juicio y cruz",
+    "r": "JHN.19.29",
+    "d": "Juan cuenta que empaparon una esponja en vinagre, la pusieron en un hisopo y se la acercaron a la boca. Mateo y Marcos cuentan lo mismo, pero dicen «caña». En el Nuevo Testamento, el hisopo sale solo aquí y en Hebreos.",
+    "p": [
+      {
+        "r": "JHN.19.29",
+        "v": [
+          "rv1909",
+          "blm"
+        ],
+        "w": [
+          "G5301"
+        ]
+      },
+      {
+        "r": "MAT.27.48",
+        "v": [
+          "rv1909"
+        ],
+        "w": [
+          "G2563"
+        ]
+      }
+    ],
+    "pistas": [
+      {
+        "x": "En la primera Pascua, Moisés manda tomar un manojo de hisopo, mojarlo en la sangre del cordero y untar con ella el dintel y los postes de la puerta.",
+        "p": [
+          {
+            "r": "EXO.12.22",
+            "v": [
+              "rv1909"
+            ],
+            "w": [
+              "H0231"
+            ]
+          }
+        ]
+      },
+      {
+        "x": "El hisopo se usaba para limpiar. El Salmo 51 dice «purifícame con hisopo». Hebreos cuenta que Moisés, al dar la ley, roció el libro y a todo el pueblo con sangre, agua, lana de grana e hisopo.",
+        "p": [
+          {
+            "r": "PSA.51.7",
+            "v": [
+              "rv1909"
+            ],
+            "w": [
+              "H0231"
+            ]
+          },
+          {
+            "r": "HEB.9.19",
+            "v": [
+              "rv1909"
+            ],
+            "w": [
+              "G5301"
+            ]
+          }
+        ]
+      },
+      {
+        "x": "Salomón habló de las plantas «desde el cedro del Líbano hasta el hisopo que nace en la pared»: lo pone en el otro extremo del cedro. Muchos comentaristas notan que una rama de hisopo es poco firme para alzar una esponja mojada.",
+        "p": [
+          {
+            "r": "1KI.4.33",
+            "v": [
+              "rv1909"
+            ],
+            "w": [
+              "H0231"
+            ]
+          }
+        ]
+      },
+      {
+        "x": "En griego, hisopo es híssopos, y jabalina es hissós. En 1572 el humanista Joaquín Camerario propuso que Juan escribió «en una jabalina». Esa lectura aparece en muy pocos manuscritos griegos tardíos, como el llamado 476. En el versículo 34, un soldado abre el costado de Jesús con una lanza.",
+        "p": [
+          {
+            "r": "JHN.19.34",
+            "v": [
+              "rv1909"
+            ],
+            "w": [
+              "G3057"
+            ]
+          }
+        ]
+      }
+    ],
+    "no": "Juan no dice que el hisopo sea señal de la Pascua ni explica por qué lo nombra. Tampoco dice quiénes acercaron la esponja: solo «ellos».",
+    "salidas": [
+      {
+        "q": "Es una señal de la Pascua",
+        "a": "Muchos comentaristas de Juan, de distintas iglesias",
+        "x": "Juan presenta a Jesús como el Cordero de Dios (1:29) y cuenta su muerte en la víspera de la Pascua, sin quebrarle hueso. El hisopo es la planta con que se ponía la sangre del cordero en la puerta. Al nombrarlo, Juan hace que el lector vea la primera Pascua en la cruz.",
+        "c": "En Éxodo el hisopo sirve para la sangre y aquí para el vinagre, y quienes lo usan son los que lo crucifican, no un padre de familia ni un sacerdote. Juan no hace la relación: la hace el lector."
+      },
+      {
+        "q": "Era una planta que servía, puesta en una caña",
+        "a": "Comentaristas que juntan los cuatro relatos",
+        "x": "Mateo y Marcos dicen caña y Juan dice hisopo: pueden ser dos partes de lo mismo. Una rama de hisopo atada a una caña, o una planta de tallo largo que se llamaba igual, alcanza para acercar la esponja a la boca. Juan nombra la planta; los otros, el palo.",
+        "c": "Ningún evangelio dice que hubiera las dos cosas. Y no se sabe con seguridad qué planta llamaban hisopo; la explicación depende de suponer una que sirva."
+      },
+      {
+        "q": "Juan escribió «jabalina» y un copista lo cambió",
+        "a": "Joaquín Camerario en 1572; después la aceptaron otros estudiosos, y la New English Bible, una traducción inglesa, la puso en su texto",
+        "x": "Las dos palabras se escriben casi igual en griego: hissó, en una jabalina, e hissópo, en un hisopo. Un copista pudo repetir letras sin querer. Una lanza corta de soldado sirve para alzar una esponja, y había soldados al pie de la cruz.",
+        "c": "Casi todos los manuscritos dicen hisopo; «jabalina» solo aparece en unos pocos tardíos, que pudieron cometer el error al revés. Corregir un texto contra casi todos sus manuscritos es lo más difícil de sostener."
+      }
+    ],
+    "pregunta": "Cuando un evangelio usa otra palabra que los demás para la misma escena, ¿cómo sabes si es un detalle, un símbolo o un error de copia?"
+  },
+  {
+    "id": "consumado-es",
+    "t": "¿Qué es lo que quedó «consumado» cuando Jesús dice «Consumado es»?",
+    "e": "Juicio y cruz",
+    "r": "JHN.19.30",
+    "d": "Jesús toma el vinagre y dice una sola palabra en griego: tetélestai, «está terminado» o «está cumplido». Luego inclina la cabeza y entrega el espíritu. Juan no dice qué es lo que se terminó.",
+    "p": [
+      {
+        "r": "JHN.19.30",
+        "v": [
+          "rv1909",
+          "bes"
+        ],
+        "w": [
+          "G5055",
+          "G3860"
+        ]
+      }
+    ],
+    "pistas": [
+      {
+        "x": "Dos versículos antes, Juan usa la misma palabra: Jesús sabe que todo está ya tetélestai, y dice «sed tengo» para que se cumpla la Escritura. Son las dos únicas veces que el verbo teléo sale en Juan. Para «se cumpla la Escritura» usa otro verbo: teleiothé.",
+        "p": [
+          {
+            "r": "JHN.19.28",
+            "v": [
+              "rv1909"
+            ],
+            "w": [
+              "G5055",
+              "G5048"
+            ]
+          }
+        ]
+      },
+      {
+        "x": "En la última cena Jesús dice al Padre: «he acabado la obra que me diste que hiciese». Antes había dicho que su comida era acabar esa obra. Ahí Juan usa teleióo, de la misma familia: el verbo de la Escritura que se cumple en 19:28, no el de 19:30.",
+        "p": [
+          {
+            "r": "JHN.17.4",
+            "v": [
+              "rv1909"
+            ],
+            "w": [
+              "G5048"
+            ]
+          },
+          {
+            "r": "JHN.4.34",
+            "v": [
+              "rv1909"
+            ],
+            "w": [
+              "G5048"
+            ]
+          }
+        ]
+      },
+      {
+        "x": "El verbo teléo se usa también para pagar impuestos: «¿vuestro Maestro no paga las dos dracmas?». Y en Lucas, Jesús dice que tiene que cumplirse (telesthénai) en él lo escrito: «con los malos fué contado».",
+        "p": [
+          {
+            "r": "MAT.17.24",
+            "v": [
+              "rv1909"
+            ],
+            "w": [
+              "G5055"
+            ]
+          },
+          {
+            "r": "LUK.22.37",
+            "v": [
+              "rv1909"
+            ],
+            "w": [
+              "G5055"
+            ]
+          }
+        ]
+      },
+      {
+        "x": "Hebreos dice que todo sacerdote está cada día ofreciendo muchas veces los mismos sacrificios, y que Jesús, con un solo sacrificio por los pecados, está sentado a la diestra de Dios.",
+        "p": [
+          {
+            "r": "HEB.10.11-12",
+            "v": [
+              "rv1909"
+            ]
+          }
+        ]
+      }
+    ],
+    "no": "Juan no dice qué se terminó: ni «la deuda», ni «la obra», ni «mi vida». Solo pone la palabra, y que después inclinó la cabeza y entregó el espíritu.",
+    "salidas": [
+      {
+        "q": "Terminó de pagar por los pecados",
+        "a": "Muchos predicadores evangélicos y buena parte de la teología protestante",
+        "x": "El mismo verbo sirve para pagar impuestos. Jesús, cordero y sacerdote a la vez, ofreció un solo sacrificio y la cuenta quedó saldada; nada falta por pagar. Por eso Hebreos dice que se sentó, cuando los otros sacerdotes seguían ofreciendo cada día.",
+        "c": "Se suele decir que tetélestai se escribía en los recibos como «pagado»; quienes revisaron recibos antiguos lo discuten. Y en 19:28 la misma forma se dice de «todas las cosas», no de un pago."
+      },
+      {
+        "q": "Se cumplió todo lo escrito",
+        "a": "Comentaristas que leen la frase junto con Juan 19:28",
+        "x": "Dos versículos antes, Juan usa la misma palabra: Jesús sabe que todo está tetélestai y pide de beber para que se cumpla la Escritura. «Consumado es» cierra eso: lo anunciado de él llegó a su fin. Lucas lo pone en boca de Jesús: lo escrito de mí «cumplimiento tiene».",
+        "c": "Juan no dice qué Escritura se cumple con la sed ni cuál termina en la cruz. Y después Juan cuenta más cosas anunciadas, como la resurrección, así que no queda claro qué es «todo»."
+      },
+      {
+        "q": "Terminó la obra que el Padre le dio",
+        "a": "Muchos comentaristas de Juan, de distintas iglesias",
+        "x": "En Juan, Jesús dice que su comida es acabar la obra del que lo envió, y en la última cena: «he acabado la obra». A los suyos los amó «hasta el fin», eis télos. En la cruz esa entrega llega a su término. No es solo un pago: es una vida entera dada que se completa.",
+        "c": "Juan 4:34 y 17:4 usan teleióo, no teléo, el verbo de «Consumado es». Y en 17:4 Jesús ya dice «he acabado» antes de morir, así que no queda claro qué faltaba."
+      },
+      {
+        "q": "Se le acababa la vida",
+        "a": "Lectores que no creen y estudiosos que leen la escena solo como historia",
+        "x": "Un crucificado moría despacio. Después de horas en la cruz, Jesús dice «se acabó» y muere. La palabra sirve para decir que algo llegó a su término, y eso es lo que se ve en la escena: el sufrimiento termina. Juan le da después un sentido mayor.",
+        "c": "Juan dice que Jesús «entregó» el espíritu, paradídomi, el verbo de dar algo a otro, y lo muestra sabiendo lo que pasaba. Leer la frase solo como cansancio deja de lado cómo la enmarca Juan."
+      }
+    ],
+    "pregunta": "Cuando un texto dice que algo terminó pero no dice qué, ¿qué hace falta para llenar ese hueco sin poner lo que uno ya cree?"
+  },
+  {
+    "id": "sol-en-luna-llena",
+    "t": "¿Cómo se oscurece el sol en la Pascua, si para un eclipse hace falta luna nueva?",
+    "e": "Juicio y cruz",
+    "r": "LUK.23.45",
+    "d": "Lucas dice que hubo tinieblas sobre toda la tierra desde la hora sexta hasta la nona, y que el sol se oscureció. Era Pascua. La Pascua cae el día 14 del mes, con luna llena.",
+    "p": [
+      {
+        "r": "LUK.23.44-45",
+        "v": [
+          "rv1909",
+          "tr"
+        ],
+        "w": [
+          "G1587",
+          "G4655"
+        ]
+      }
+    ],
+    "pistas": [
+      {
+        "x": "La Pascua es el día 14 del mes primero. Los meses judíos se contaban por la luna y empezaban con la luna nueva, así que el 14 cae en luna llena. Un eclipse de sol solo pasa en luna nueva, y dura minutos, no tres horas.",
+        "p": [
+          {
+            "r": "LEV.23.5",
+            "v": [
+              "rv1909"
+            ]
+          },
+          {
+            "r": "PSA.81.3",
+            "v": [
+              "rv1909",
+              "bes"
+            ]
+          }
+        ]
+      },
+      {
+        "x": "El texto griego de las ediciones modernas dice tu helíu eklipóntos, «al faltar el sol». De ese verbo, ekléipo, viene la palabra eclipse. El texto que siguió la Reina-Valera dice «se oscureció el sol». Mateo y Marcos solo hablan de tinieblas.",
+        "p": [
+          {
+            "r": "LUK.23.45",
+            "v": [
+              "rv1909",
+              "tr"
+            ],
+            "w": [
+              "G1587"
+            ]
+          },
+          {
+            "r": "MAT.27.45",
+            "v": [
+              "rv1909"
+            ],
+            "w": [
+              "G4655"
+            ]
+          }
+        ]
+      },
+      {
+        "x": "Amós anuncia un día en que Dios hará que el sol se ponga al mediodía y volverá las fiestas en llanto, «como llanto de unigénito». En Egipto, antes de la primera Pascua, hubo densas tinieblas tres días.",
+        "p": [
+          {
+            "r": "AMO.8.9-10",
+            "v": [
+              "rv1909"
+            ]
+          },
+          {
+            "r": "EXO.10.22",
+            "v": [
+              "rv1909"
+            ]
+          }
+        ]
+      },
+      {
+        "x": "Julio Africano, escritor cristiano de comienzos del siglo III, cuenta que un historiador llamado Talo explicó estas tinieblas como un eclipse de sol. Africano le responde que no puede ser, porque era Pascua y había luna llena. El libro de Talo se perdió y no se sabe cuándo lo escribió.",
+        "p": [
+          {
+            "r": "MRK.15.33",
+            "v": [
+              "rv1909"
+            ]
+          }
+        ]
+      }
+    ],
+    "no": "Ningún evangelio dice la causa. «Toda la tierra» también puede querer decir «todo el país»: la palabra griega es la misma. Y los evangelios no dicen que la luna tapara el sol.",
+    "salidas": [
+      {
+        "q": "Fue una señal de Dios, no un eclipse",
+        "a": "Julio Africano en el siglo III y muchos cristianos de distintas iglesias",
+        "x": "Con luna llena no pudo ser un eclipse, y tres horas de oscuridad al mediodía no tienen causa natural. Dios oscureció el sol mientras moría su Hijo, como lo hizo en Egipto antes de la primera Pascua. El cielo se pone de luto, como anunció Amós.",
+        "c": "Fuera de los evangelios no hay un registro seguro: lo de Talo llega solo por Africano, y no se sabe qué decía exactamente. Un suceso así, sobre toda la tierra, dejaría más huellas en los escritores de la época."
+      },
+      {
+        "q": "Hubo una causa natural que se vio como señal",
+        "a": "Comentaristas que buscan una causa natural",
+        "x": "La palabra de Lucas puede decir solo que la luz del sol faltó. Una tormenta muy oscura, o un viento del desierto cargado de polvo, puede tapar el sol por horas. La gente de entonces leía esas cosas como avisos del cielo, y así quedó contado.",
+        "c": "Los evangelios no hablan de tormenta ni de polvo, y ponen la oscuridad justo de la sexta a la nona. Si fue algo común, falta explicar por qué tres evangelios la cuentan como algo fuera de lo normal."
+      },
+      {
+        "q": "Es lenguaje de los profetas",
+        "a": "Muchos estudiosos del Nuevo Testamento, creyentes y no creyentes",
+        "x": "Amós anuncia el sol que se pone al mediodía y el llanto por el hijo único; Joel, el sol vuelto tinieblas en el día del Señor. Los evangelios cuentan la muerte de Jesús con esas imágenes para decir qué día es ese. Lo que importa es el sentido, no medir la luz.",
+        "c": "Los evangelios dan horas precisas y lo ponen junto a otros hechos, como el velo y el centurión. Decir que esto es solo imagen es decidir antes qué parte del relato es historia y cuál no."
+      }
+    ],
+    "pregunta": "Cuando un texto antiguo usa una palabra que hoy es técnica, como eclipse, ¿cómo sabes si la usa en ese sentido?"
+  },
+  {
+    "id": "santos-salen",
+    "t": "¿Quiénes eran los santos que salieron de los sepulcros y entraron en Jerusalén?",
+    "e": "Juicio y cruz",
+    "r": "MAT.27.53",
+    "d": "Al morir Jesús, se abren los sepulcros y muchos cuerpos de santos se levantan. Salen «después de su resurrección», entran en la santa ciudad y se aparecen a muchos. Mateo no dice nada más de ellos.",
+    "p": [
+      {
+        "r": "MAT.27.52-53",
+        "v": [
+          "rv1909",
+          "blm"
+        ],
+        "w": [
+          "G1453",
+          "G1454"
+        ]
+      }
+    ],
+    "pistas": [
+      {
+        "x": "Ezequiel dice: «yo abro vuestros sepulcros, pueblo mío, y os haré subir de vuestras sepulturas, y os traeré a la tierra de Israel». Daniel: muchos de los que duermen en el polvo serán despertados.",
+        "p": [
+          {
+            "r": "EZK.37.12",
+            "v": [
+              "rv1909"
+            ]
+          },
+          {
+            "r": "DAN.12.2",
+            "v": [
+              "rv1909"
+            ]
+          }
+        ]
+      },
+      {
+        "x": "Pablo llama a Cristo «primicias de los que durmieron», y en Hechos dice que él sería el primero de la resurrección de los muertos. Mateo pone la salida de los santos «después de su resurrección».",
+        "p": [
+          {
+            "r": "1CO.15.20",
+            "v": [
+              "rv1909"
+            ],
+            "w": [
+              "G0536"
+            ]
+          },
+          {
+            "r": "ACT.26.23",
+            "v": [
+              "rv1909"
+            ],
+            "w": [
+              "G4413"
+            ]
+          }
+        ]
+      },
+      {
+        "x": "Ignacio de Antioquía, a comienzos del siglo II, escribe que los profetas esperaban a Jesús y que él, cuando vino, «los resucitó de entre los muertos». El Evangelio de Nicodemo, que muchos ponen en el siglo IV o después, ya dice quiénes eran algunos: los dos hijos de Simeón, el que recibió a Jesús.",
+        "p": [
+          {
+            "r": "IGM.9.2",
+            "v": [
+              "una"
+            ]
+          },
+          {
+            "r": "NIC.17.1",
+            "v": [
+              "una"
+            ],
+            "f": "ha levantado a muchos otros de los muertos, que se han aparecido a muchos en Jerusalén"
+          }
+        ]
+      },
+      {
+        "x": "Solo Mateo lo cuenta. No lo traen Marcos, Lucas ni Juan, ni el historiador Josefo. Mateo sí dice que el centurión y los suyos vieron el terremoto y «las cosas que habían sido hechas».",
+        "p": [
+          {
+            "r": "MAT.27.54",
+            "v": [
+              "rv1909"
+            ]
+          }
+        ]
+      }
+    ],
+    "no": "El texto no dice quiénes eran, cuántos, qué hicieron entre el viernes y el domingo, ni si después murieron otra vez o subieron al cielo.",
+    "salidas": [
+      {
+        "q": "Pasó tal como se cuenta",
+        "a": "Muchos comentaristas cristianos conservadores; Norman Geisler lo defendió así en 2011",
+        "x": "Mateo lo cuenta entre hechos que nadie toma por imagen: el velo, el terremoto, el centurión. Da un lugar, la santa ciudad, y dice que muchos los vieron. La muerte de Jesús abre los sepulcros y su resurrección los saca: lo que anunció Ezequiel empieza ese día.",
+        "c": "Nadie más lo cuenta, ni los otros evangelios ni Josefo, y algo así en Jerusalén dejaría rastro. Tampoco se sabe qué pasó con ellos después, ni por qué los sepulcros se abren el viernes y ellos salen el domingo."
+      },
+      {
+        "q": "Es una imagen tomada de los profetas",
+        "a": "Michael Licona lo sugirió en 2010 como recurso poético, y luego dijo seguir abierto; otros estudiosos lo leen así",
+        "x": "Ezequiel y Daniel hablan de sepulcros abiertos y de los que duermen que despiertan. Mateo pinta la muerte de Jesús con esas imágenes, como los profetas pintaban el día de Dios con el sol oscuro y la tierra que tiembla. Dice qué significa esa muerte: abre la resurrección.",
+        "c": "Mateo lo cuenta con el mismo tono que el resto, sin avisar que cambia de modo. Si esto es imagen, alguien puede preguntar por qué la tumba vacía no lo es; esa fue la objeción que se le hizo a Licona."
+      },
+      {
+        "q": "Salieron después de él, para que él fuera el primero",
+        "a": "Varios comentaristas de Mateo; Ignacio de Antioquía ya habla de profetas resucitados por Jesús",
+        "x": "Mateo junta dos tiempos: al morir Jesús se abren los sepulcros, y los santos salen después de que él resucita. Así Jesús sigue siendo el primero, como dice Pablo. Ignacio, a comienzos del siglo II, ya cuenta que Jesús resucitó a los profetas que lo esperaban.",
+        "c": "El estudioso Eduard Schweizer pensó que «después de su resurrección» puede ser una corrección antigua, puesta para que Jesús quedara primero. La traducción árabe dice «la resurrección de ellos». E Ignacio no cita a Mateo ni dice nada de la ciudad."
+      },
+      {
+        "q": "Es un relato que creció con el tiempo",
+        "a": "Estudiosos críticos; Rudolf Bultmann lo llamó motivo de novela",
+        "x": "Marcos, el evangelio más antiguo según la mayoría de estudiosos, no tiene esto. Mateo lo agrega, y el Evangelio de Nicodemo, siglos después, ya dice quiénes eran y qué contaron. Para estos lectores es la misma historia creciendo en tres pasos.",
+        "c": "Que Marcos no lo traiga no prueba que Mateo lo inventara: cada evangelio cuenta cosas que otros no. Y Mateo lo pone con lugar y tiempo, junto a hechos que este mismo lector sí toma por históricos."
+      }
+    ],
+    "pregunta": "Cuando un solo testigo cuenta algo muy grande, ¿qué pesa más: que nadie más lo cuente, o cómo lo cuenta él?"
+  },
+  {
+    "id": "viniendo-en-nubes",
+    "t": "¿Cuándo iba a ver Caifás al Hijo del hombre viniendo en las nubes, si Jesús le dice «desde ahora»?",
+    "e": "Juicio y cruz",
+    "r": "MAT.26.64",
+    "d": "Ante el sumo sacerdote, Jesús dice: «desde ahora habéis de ver al Hijo del hombre sentado a la diestra de la potencia de Dios, y que viene en las nubes del cielo». Se lo dice a Caifás y a los que lo juzgan.",
+    "p": [
+      {
+        "r": "MAT.26.64",
+        "v": [
+          "rv1909",
+          "blm"
+        ],
+        "w": [
+          "G0737",
+          "G3507"
+        ]
+      }
+    ],
+    "pistas": [
+      {
+        "x": "Jesús junta dos textos. El Salmo 110: «siéntate a mi diestra». Y Daniel 7: uno como hijo de hombre viene con las nubes del cielo y llega hasta el Anciano de grande edad, que le da el reino.",
+        "p": [
+          {
+            "r": "PSA.110.1",
+            "v": [
+              "rv1909"
+            ]
+          },
+          {
+            "r": "DAN.7.13",
+            "v": [
+              "rv1909"
+            ],
+            "w": [
+              "H0858"
+            ]
+          }
+        ]
+      },
+      {
+        "x": "El mismo Salmo 110 le dice al que se sienta a la diestra: «Tú eres sacerdote para siempre según el orden de Melquisedec». Hebreos dice que Jesús es el sumo sacerdote que se sentó a la diestra del trono de la Majestad.",
+        "p": [
+          {
+            "r": "PSA.110.4",
+            "v": [
+              "rv1909"
+            ],
+            "w": [
+              "H3548"
+            ]
+          },
+          {
+            "r": "HEB.8.1",
+            "v": [
+              "rv1909"
+            ]
+          }
+        ]
+      },
+      {
+        "x": "Marcos pone «Yo soy» y no trae «desde ahora». Lucas trae «desde ahora», pero solo dice que el Hijo del hombre se sentará a la diestra: sin «veréis» y sin nubes.",
+        "p": [
+          {
+            "r": "MRK.14.62",
+            "v": [
+              "rv1909"
+            ],
+            "w": [
+              "G1510"
+            ]
+          },
+          {
+            "r": "LUK.22.69",
+            "v": [
+              "rv1909"
+            ]
+          }
+        ]
+      },
+      {
+        "x": "Esteban, ante el concilio, dice ver al Hijo del hombre de pie a la diestra de Dios. El Apocalipsis dice que viene con las nubes y que lo verá todo ojo, «y los que le traspasaron».",
+        "p": [
+          {
+            "r": "ACT.7.56",
+            "v": [
+              "rv1909"
+            ]
+          },
+          {
+            "r": "REV.1.7",
+            "v": [
+              "rv1909"
+            ],
+            "w": [
+              "G3507"
+            ]
+          }
+        ]
+      }
+    ],
+    "no": "El texto no dice que Caifás lo viera, ni explica qué es «desde ahora». Tampoco dice que «viene en las nubes» sea bajar del cielo a la tierra.",
+    "salidas": [
+      {
+        "q": "Lo verá cuando vuelva al final",
+        "a": "Lectura tradicional de muchas iglesias; entre los estudiosos, Edward Adams",
+        "x": "Jesús habla de su venida en gloria, como en Mateo 24:30, donde todas las tribus lo ven venir sobre las nubes. Caifás y los suyos lo verán entonces, en el juicio, como dice el Apocalipsis: «y los que le traspasaron». El juez de esa noche será juzgado.",
+        "c": "No explica bien «desde ahora», que Mateo pone y que suena a algo que empieza ya. Y la frase va dirigida a los que estaban ahí, no a una generación lejana."
+      },
+      {
+        "q": "Desde ahora: lo verán vindicado y reinando",
+        "a": "Estudiosos como R. T. France y N. T. Wright",
+        "x": "En Daniel, el que viene en las nubes llega ante el Anciano a recibir el reino. Jesús anuncia que, desde ese momento, quienes lo condenan lo verán vindicado: resucitado, sentado a la diestra y con su reino creciendo. Por eso Lucas dice solo «desde ahora se sentará».",
+        "c": "Mateo 24:30 usa la misma imagen para algo que todas las tribus de la tierra ven, y eso suena a un hecho visible. Y «veréis» encaja mal con una subida que nadie de ese concilio vio."
+      },
+      {
+        "q": "Se cumplió con la caída de Jerusalén",
+        "a": "Lectura llamada preterista, de algunos protestantes y estudiosos",
+        "x": "En los profetas, Dios «monta sobre una ligera nube» cuando viene a juzgar a un pueblo (Isaías 19:1). Jesús ya había dicho que esa generación no pasaría sin ver todo eso. En el año 70, Roma destruyó el templo que Caifás presidía: ahí se vio el juicio anunciado.",
+        "c": "Mateo no nombra el año 70 ni dice que el juicio sea esa destrucción. Y da por hecho que «venir en las nubes» no es una venida visible, que es justo lo que se discute."
+      },
+      {
+        "q": "No se cumplió: por eso lo condenaron",
+        "a": "Lectura judía y de estudiosos que no creen",
+        "x": "Sentarse a la diestra de Dios y venir en las nubes era ponerse donde nadie se pone. Por eso el sumo sacerdote lo llama blasfemia. Para quien no lo acepta como Mesías, lo anunciado no ocurrió: los que oyeron la frase murieron sin verlo, y la espera tuvo que alargarse.",
+        "c": "Supone que «ver» y «venir» hablan de una aparición en el cielo visible para todos, que es lo que otras lecturas discuten. Y no explica por qué los cristianos guardaron una frase que, leída así, quedaba mal."
+      }
+    ],
+    "pregunta": "Cuando una promesa dice «desde ahora», ¿cómo se decide si habla de algo que empieza ya o de algo que pasará al final?"
+  },
+  {
+    "id": "primera-testigo",
+    "t": "¿Por qué la primera que ve a Jesús resucitado es una mujer, si Pablo no la nombra entre los testigos?",
+    "e": "Juicio y cruz",
+    "r": "JHN.20.18",
+    "d": "En Juan, María Magdalena ve a Jesús junto al sepulcro y va a decir a los discípulos: «he visto al Señor». En la lista de los que vieron a Jesús resucitado que da Pablo, ella no aparece, ni ninguna mujer.",
+    "p": [
+      {
+        "r": "JHN.20.18",
+        "v": [
+          "rv1909",
+          "blm"
+        ],
+        "w": [
+          "G0518",
+          "G3708"
+        ]
+      },
+      {
+        "r": "JHN.20.14-16",
+        "v": [
+          "rv1909"
+        ]
+      }
+    ],
+    "pistas": [
+      {
+        "x": "Pablo da la lista de los que vieron a Jesús resucitado: Cefas, los doce, más de quinientos hermanos, Jacobo, todos los apóstoles y él mismo. No nombra a ninguna mujer. En Lucas, los de Emaús oyen que se apareció «a Simón».",
+        "p": [
+          {
+            "r": "1CO.15.5-8",
+            "v": [
+              "rv1909"
+            ],
+            "w": [
+              "G3708"
+            ]
+          },
+          {
+            "r": "LUK.24.34",
+            "v": [
+              "rv1909"
+            ]
+          }
+        ]
+      },
+      {
+        "x": "En Lucas, las mujeres cuentan lo que vieron, y a los apóstoles «les parecían como locura las palabras de ellas». El historiador judío Josefo, hacia el año 93, escribe que no se admita el testimonio de mujeres (Antigüedades 4.219).",
+        "p": [
+          {
+            "r": "LUK.24.10-11",
+            "v": [
+              "rv1909"
+            ]
+          }
+        ]
+      },
+      {
+        "x": "Mateo también pone a las mujeres primero: Jesús les sale al encuentro y las manda a avisar a sus hermanos. Marcos 16:9 dice que se apareció «primeramente a María Magdalena», pero ese versículo y los que siguen faltan en los códices Sinaítico y Vaticano.",
+        "p": [
+          {
+            "r": "MAT.28.9-10",
+            "v": [
+              "rv1909"
+            ]
+          },
+          {
+            "r": "MRK.16.9",
+            "v": [
+              "rv1909"
+            ]
+          }
+        ]
+      },
+      {
+        "x": "Celso, un filósofo que escribió contra los cristianos en el siglo II, se burla de que el testigo sea una mujer fuera de sí. Se sabe porque Orígenes lo cita para responderle (Contra Celso 2.55). Lucas cuenta que de María Magdalena habían salido siete demonios.",
+        "p": [
+          {
+            "r": "LUK.8.2",
+            "v": [
+              "rv1909"
+            ]
+          }
+        ]
+      }
+    ],
+    "no": "Juan no dice que María fuera la única ni la llama apóstol. Tampoco dice por qué Jesús se le aparece a ella primero. Y Pablo no dice que su lista esté completa.",
+    "salidas": [
+      {
+        "q": "Nadie lo habría inventado así",
+        "a": "Apologistas y estudiosos cristianos, como N. T. Wright y William Lane Craig",
+        "x": "Si los primeros cristianos hubieran inventado el relato, habrían puesto a Pedro o a otro hombre como primer testigo, porque la palabra de una mujer valía poco, como dice Josefo. Que los cuatro evangelios pongan mujeres en la tumba muestra que así se recordaba, aunque incomodara.",
+        "c": "La Misná sí acepta la palabra de una mujer en algunos casos, como para decir que un marido murió (Yevamot 16:7). Y un detalle incómodo muestra que se recordaba así, no qué fue lo que ella vio."
+      },
+      {
+        "q": "Pablo da la lista para defender la fe en público",
+        "a": "Muchos comentaristas de 1 Corintios",
+        "x": "Pablo repite algo que «recibió» (15:3), una fórmula para enseñar y defender la fe. En esa lista van testigos que se podían presentar en público según las costumbres de la época, y por eso son hombres. No niega lo que cuentan los evangelios: escoge a quiénes nombrar.",
+        "c": "Pablo no dice por qué deja fuera a las mujeres ni que su lista sea para jueces. Y nombra a más de quinientos hermanos sin dar nombres, así que no busca solo testigos conocidos."
+      },
+      {
+        "q": "Ella es la apóstol de los apóstoles",
+        "a": "Iglesia católica, que en 2016 hizo fiesta su día con ese título, tomado de Tomás de Aquino; las iglesias ortodoxas la llaman igual a los apóstoles",
+        "x": "Jesús la llama por su nombre y la envía: «ve a mis hermanos». Ella lleva la noticia a los que luego la llevarán al mundo. Que la primera enviada sea una mujer de la que habían salido siete demonios muestra a quién escoge Dios para empezar.",
+        "c": "Juan no la llama apóstol, y el título vino siglos después. Tampoco explica por qué Pablo, que según la mayoría escribió antes que los evangelios, la deja fuera de su lista."
+      },
+      {
+        "q": "Fue la visión de alguien en duelo",
+        "a": "Celso en el siglo II y críticos modernos que no creen en la resurrección",
+        "x": "María llega llorando, de madrugada, a la tumba de alguien que amaba. Primero no lo reconoce y lo toma por el hortelano. Para estos lectores, el dolor explica lo que vivió, y su relato encendió la fe de otros. Que Pablo no la nombre muestra que su palabra no fue lo central.",
+        "c": "Los relatos cuentan una tumba vacía que otros también vieron, como Pedro y el otro discípulo (Juan 20:6-8), y apariciones a grupos. La visión de una persona no explica todo eso."
+      }
+    ],
+    "pregunta": "Cuando una fuente calla algo que otra cuenta, ¿qué hace falta para saber si no lo sabía o si escogió no decirlo?"
+  }
+]

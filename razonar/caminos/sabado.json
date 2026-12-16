@@ -1,0 +1,147 @@
+{
+  "id": "sabado",
+  "t": "¿Qué día se guarda: sábado, domingo o ninguno?",
+  "d": "El mandamiento dice «el séptimo día». La mayoría de los cristianos se reúne el primero. Aquí ves qué hay que aceptar para sostener cada cosa.",
+  "inicio": "a",
+  "nodos": {
+    "a": {
+      "x": "Dios termina, reposa el séptimo día, lo bendice y lo santifica. El hebreo usa el verbo shavát, cesar. El nombre «sábado», shabát, aparece por primera vez en Éxodo 16:23, ya con Moisés.",
+      "p": [{ "r": "GEN.2.2-3", "v": ["rv1909", "blm"], "w": ["H7673"] }],
+      "q": "¿Ese día quedó puesto para toda la gente desde la creación?",
+      "op": [
+        { "b": "Sí: Dios lo bendijo antes de que existiera Israel", "s": "Si es así, el séptimo día no nace con la ley de Moisés. Hay que explicar por qué después Dios lo llama señal entre él e Israel.", "va": "b" },
+        { "b": "No: cuenta lo que hizo Dios; el mandato llega con Moisés", "s": "Si es así, antes de Moisés nadie estaba obligado a guardarlo. Hay que explicar por qué el mandamiento da como motivo la creación, que es de todos.", "va": "c" }
+      ]
+    },
+    "b": {
+      "x": "Dios dice que el sábado es señal para siempre entre él y los hijos de Israel. En la misma frase lo une con los seis días de la creación.",
+      "p": [{ "r": "EXO.31.16-17", "v": ["rv1909", "blm"], "w": ["H7676"] }],
+      "q": "Si es de todos, ¿por qué es señal con Israel?",
+      "op": [
+        { "b": "Israel lo recibió primero, pero obliga a todos, igual que no matar", "s": "Entonces el mandamiento vale hoy para cualquiera. Falta decir qué día es, porque los discípulos aparecen reunidos el primer día de la semana.", "va": "d" },
+        { "b": "Porque la orden de guardarlo se le dio solo a Israel", "s": "Entonces la bendición del principio no era todavía una ley para la gente. Hay que explicar los textos donde otros pueblos también llegan al sábado.", "va": "e" }
+      ]
+    },
+    "c": {
+      "x": "Éxodo da como motivo la creación. Deuteronomio 5:15 da otro: la salida de Egipto. Y Jesús dice que el sábado fue hecho por causa del hombre; no dice «de Israel».",
+      "p": [{ "r": "EXO.20.11", "v": ["rv1909"] }, { "r": "MRK.2.27-28", "v": ["rv1909", "blm"], "w": ["G0444"] }],
+      "q": "Si el mandato llega con Moisés, ¿a quién obliga?",
+      "op": [
+        { "b": "A todos: su motivo es la creación y está entre los diez mandamientos", "s": "Entonces Moisés puso por escrito algo que vale para cualquiera. Falta decir qué día es, porque los discípulos aparecen reunidos el primero de la semana.", "va": "d" },
+        { "b": "A Israel: Dios les habla a los que sacó de Egipto", "s": "Entonces los demás pueblos no tienen ese mandato. Hay que explicar por qué los profetas ponen a toda la gente adorando «de sábado en sábado».", "va": "e" }
+      ]
+    },
+    "d": {
+      "x": "El mandamiento dice «el séptimo día». En Troas los discípulos se juntan el primer día, y a los corintios Pablo les pide apartar dinero ese día. El griego sábbaton sirve para sábado y para semana.",
+      "p": [{ "r": "EXO.20.10", "v": ["rv1909"], "f": "Mas el séptimo día será reposo para Jehová tu Dios" }, { "r": "ACT.20.7", "v": ["rv1909", "sev"], "w": ["G4521"] }, { "r": "1CO.16.2", "v": ["rv1909", "bes"] }],
+      "q": "Si el mandamiento obliga a todos, ¿qué día es hoy?",
+      "op": [
+        { "b": "El sábado: esos textos cuentan reuniones, no cambian el mandato", "s": "Entonces todo cristiano debe guardar el séptimo día. Falta explicar por qué Pablo les dice a los colosenses que nadie los juzgue por los sábados.", "va": "f" },
+        { "b": "El domingo: la resurrección movió el día", "s": "Entonces el mandamiento sigue y cambió la fecha. Un cambio en uno de los diez necesita respaldo, y hay que mostrar de dónde sale.", "va": "g" },
+        { "b": "Uno de cada siete: manda el descanso, no la fecha", "s": "Entonces lo fijo es parar un día de cada siete. Falta decir quién escoge cuál, porque el mandamiento no dice «un séptimo» sino «el séptimo día».", "va": "g" }
+      ]
+    },
+    "e": {
+      "x": "Isaías habla de los cielos nuevos y la tierra nueva. Dice que vendrá «toda carne», de sábado en sábado. Nombra también el «mes»: el hebreo jódesh es mes o luna nueva, otra fiesta de Israel.",
+      "p": [{ "r": "ISA.66.23", "v": ["rv1909", "sev"], "w": ["H2320", "H7676"] }, { "r": "ISA.56.6", "v": ["rv1909"] }],
+      "q": "Si el sábado es de Israel, ¿qué espera Isaías de los demás pueblos?",
+      "op": [
+        { "b": "Que también lo guarden: lo de Israel era el comienzo", "s": "Entonces el sábado termina siendo de todos. Hay que explicar por qué Pablo, con gente de otros pueblos ya dentro, pone los sábados entre las sombras.", "va": "f" },
+        { "b": "Que adoren a Dios; lo cuenta con el calendario que conocía", "s": "Entonces la promesa es la adoración, no el día. El sábado fue de un pueblo y de un tiempo, y hay que ver qué les queda a los cristianos.", "va": "h" },
+        { "b": "Que se unan a adorar; guardar el día le toca a Israel", "s": "Entonces el sábado sigue vivo, pero como señal de un pueblo. Los demás pueden honrar a Dios sin tener ese mandato.", "va": "L5" }
+      ]
+    },
+    "f": {
+      "x": "Pablo nombra fiesta, luna nueva y sábados, y dice que son sombra de lo que venía. Oseas usa la misma lista, y allí «sábados» va junto a fiestas y lunas nuevas. Pero Levítico 23:32 también llama sábado a un día de fiesta del año.",
+      "p": [{ "r": "COL.2.16-17", "v": ["rv1909", "blm"], "w": ["G4521"] }, { "r": "HOS.2.11", "v": ["rv1909"] }],
+      "q": "¿Qué sábados son los que Pablo llama sombra?",
+      "op": [
+        { "b": "Los de las fiestas del año, no el de cada semana", "s": "Entonces el sábado semanal sigue en pie para todos. Hay que sostener que aquí «sábados» no dice lo mismo que en la lista de Oseas.", "va": "L1" },
+        { "b": "Los que sean: prohíbe que los juzguen, no que los guarden", "s": "Entonces los colosenses los guardaban y Pablo los defiende. Hay que explicar por qué llama sombra a algo que, según esto, no ha pasado.", "va": "L1" },
+        { "b": "Todos, también el de cada semana", "s": "Entonces el sábado apuntaba a Cristo y ya cumplió su papel. Hay que decir si a los cristianos les queda otro día o ninguno.", "va": "h" }
+      ]
+    },
+    "g": {
+      "x": "Jesús dice que ni una jota perecerá de la ley hasta que todo sea hecho. Las mujeres que lo siguieron reposaron el sábado «conforme al mandamiento». En el Nuevo Testamento ninguna frase dice que el día se pasó al domingo.",
+      "p": [{ "r": "MAT.5.17-18", "v": ["rv1909"] }, { "r": "LUK.23.56", "v": ["rv1909", "blm"] }],
+      "q": "¿De dónde sale que sea el domingo?",
+      "op": [
+        { "b": "Del ejemplo de los apóstoles, que vale como mandato", "s": "Entonces lo que hicieron los apóstoles puede obligar sin una orden escrita. Hay que decir por qué obliga esto y no otras cosas, como juntarse cada día en Hechos 2:46.", "va": "L2" },
+        { "b": "De la iglesia, que celebra el día en que Cristo resucitó", "s": "Entonces la iglesia puede fijar el día y la tradición cuenta junto a la Escritura. El domingo tiene razón propia: no es el sábado con otra fecha.", "va": "L3" },
+        { "b": "De la costumbre: ningún texto lo manda", "s": "Entonces el domingo es un buen acuerdo, no una ley. Y quien dijo que el mandamiento obliga tiene que escoger: o guarda el séptimo día, o acepta que la fecha ya no obliga.", "va": "L4" }
+      ]
+    },
+    "h": {
+      "x": "Juan habla de un «día del Señor» y no dice cuál es. La Reina-Valera de 1865 pone «domingo». Pablo cuenta que unos distinguen días y otros no, y no corrige a ninguno de los dos.",
+      "p": [{ "r": "REV.1.10", "v": ["rv1909", "rv1865"], "w": ["G2960"] }, { "r": "ROM.14.5", "v": ["rv1909", "blm"] }],
+      "q": "Si el sábado no obliga a los cristianos, ¿hay otro día que sí?",
+      "op": [
+        { "b": "Sí, el domingo: es un día nuevo, no un sábado movido", "s": "Entonces el domingo no sale del mandamiento del sábado, sino de la resurrección. Hay que explicar por qué Pablo deja que cada uno esté seguro en su ánimo.", "va": "L3" },
+        { "b": "No: ninguno obliga, cada uno según su conciencia", "s": "Entonces reunirse un día u otro es costumbre, no ley. Hay que explicar por qué tan temprano hubo un día con nombre propio, el del Señor.", "va": "L4" },
+        { "b": "Depende: Israel sigue con su sábado y los demás quedan libres", "s": "Entonces el sábado no se acabó: hay un mandato para Israel y ninguno igual para los demás. Hay que explicar cómo puede haber una sola iglesia si unos lo guardan y otros no.", "va": "L5" }
+      ]
+    }
+  },
+  "llegadas": {
+    "L1": {
+      "t": "El sábado, para todos",
+      "a": "Los adventistas del séptimo día, los bautistas del séptimo día y otros grupos. La Iglesia ortodoxa etíope honra el sábado junto con el domingo.",
+      "x": "El séptimo día viene de la creación, está en los diez mandamientos y nadie en la Biblia lo cambió. Jesús lo guardó y lo explicó. Lo que pasó fue la sombra de las fiestas, no el sábado de cada semana.",
+      "f": "Génesis 2:2-3, Éxodo 20:8-11, Isaías 66:23, Marcos 2:27-28, Lucas 4:16 y 23:56, y Hechos 18:4, donde Pablo va cada sábado a la sinagoga.",
+      "c": "Ninguna carta del Nuevo Testamento les manda a los cristianos de otros pueblos guardar el sábado. Y Pablo va a la sinagoga a predicar, porque ese día la gente estaba reunida allí.",
+      "pend": [
+        { "r": "ACT.15.28-29", "v": ["rv1909"], "x": "Los apóstoles escriben qué les piden a los que no son judíos. Hablan de «cosas necesarias» y el sábado no está en la lista.", "c": "La lista tampoco nombra no matar ni no robar. Trata lo que estaba en discusión, y el sábado no lo estaba." },
+        { "r": "ROM.14.5-6", "v": ["rv1909"], "x": "Unos distinguen días y otros los juzgan todos iguales. Pablo no le dice a nadie que peca por eso.", "c": "El capítulo trata de comidas y días de ayuno, cosas de opinión. Pablo no nombra el sábado ahí." },
+        { "r": "GAL.4.10-11", "v": ["rv1909", "blm"], "x": "Pablo se alarma porque los gálatas guardan días, meses, tiempos y años.", "c": "Lo que le preocupa es que busquen salvarse con eso, o que vuelvan a fiestas viejas. No es quitar un mandamiento." }
+      ]
+    },
+    "L2": {
+      "t": "El domingo es el sábado cristiano",
+      "a": "Presbiterianos, puritanos y otros de línea reformada. Así lo dice la Confesión de Westminster, de 1646.",
+      "x": "Descansar un día de cada siete es un mandato para siempre. El día fue el séptimo hasta Cristo y es el primero desde su resurrección. Se guarda como descanso, para adorar, y no es opcional.",
+      "f": "Éxodo 20:8-11, Juan 20:19 y 20:26, con Jesús entre los suyos el primer día y ocho días después; Hechos 20:7, 1 Corintios 16:2 y Apocalipsis 1:10.",
+      "c": "Ningún texto dice que el descanso se pasó al domingo. La primera ley civil que manda descansar ese día es del año 321, de Constantino.",
+      "pend": [
+        { "r": "EXO.20.10", "v": ["rv1909", "blm"], "x": "Manda el séptimo día, no uno cualquiera de cada siete. El motivo que da también es un día exacto.", "c": "La obra nueva, la resurrección, es más grande que la creación. Por eso el día se mueve y el mandato queda." },
+        { "r": "COL.2.16-17", "v": ["rv1909"], "x": "Dice que los sábados son sombra y que nadie juzgue por ellos. Si el domingo es un sábado, también le tocaría.", "c": "Pablo habla del séptimo día y de las fiestas de Israel. El día del Señor es otro, y no lo nombra ahí." },
+        { "r": "ACT.13.44", "v": ["rv1909"], "x": "La gente de Antioquía vuelve a oír a Pablo el sábado siguiente. Él no los cita para el primer día.", "c": "Pablo predica donde hay gente reunida, y eso era el sábado en la sinagoga. No dice qué día guardaban los que ya creían." }
+      ]
+    },
+    "L3": {
+      "t": "El domingo, día de la resurrección",
+      "a": "La Iglesia católica, las iglesias ortodoxas y muchos anglicanos.",
+      "x": "El sábado preparaba algo que Cristo cumplió. El domingo no es el sábado con otra fecha: es el día en que él resucitó, y la iglesia lo celebra desde el comienzo. Reunirse ese día es un deber, no un gusto.",
+      "f": "Marcos 16:2, Juan 20:19 y 20:26, Hechos 20:7 y Apocalipsis 1:10. Ignacio, hacia el año 110, opone guardar el sábado a vivir según el día del Señor.",
+      "c": "El deber viene sobre todo de la tradición. El Nuevo Testamento cuenta reuniones el primer día, pero no dice que faltar a ellas sea pecado.",
+      "pend": [
+        { "r": "ROM.14.5", "v": ["rv1909", "blm"], "x": "Deja que cada uno esté seguro en su ánimo, aunque juzgue iguales todos los días. Cuesta sacar de ahí un día obligatorio.", "c": "Pablo habla de días de la ley judía y de ayunos. La reunión de todos para partir el pan es otra cosa." },
+        { "r": "1CO.16.2", "v": ["rv1909", "bes"], "x": "Es uno de los pocos textos sobre el primer día, y pide apartar dinero «en su casa». No menciona reunión.", "c": "Que escoja ese día, y en cada semana, muestra que ya era un día distinto para ellos." },
+        { "r": "EXO.31.16-17", "v": ["rv1909"], "x": "Llama al sábado pacto perpetuo y señal para siempre. No suena a algo que se iba a acabar al cumplirse.", "c": "También la circuncisión se llama pacto perpetuo en Génesis 17:13, y los apóstoles no la mandaron a todos." }
+      ]
+    },
+    "L4": {
+      "t": "Ningún día obliga",
+      "a": "Muchas iglesias evangélicas. La Confesión de Augsburgo, luterana, de 1530, dice que el domingo se guarda por orden y no porque sea necesario.",
+      "x": "El sábado era una señal y su realidad es Cristo. En él se descansa todos los días. Es bueno reunirse, y hace falta ponerse de acuerdo en un día, pero ninguno es más santo que otro ni sirve para juzgar a nadie.",
+      "f": "Colosenses 2:16-17, Romanos 14:5-6, Gálatas 4:9-11, Hebreos 4:3, «entramos en el reposo los que hemos creído», y Hechos 2:46, que cuenta reuniones cada día.",
+      "c": "Es uno de los diez mandamientos, y los otros nueve nadie los deja a la conciencia. Además, si ningún día cuenta, se puede acabar sin descanso y sin reunión.",
+      "pend": [
+        { "r": "REV.1.10", "v": ["rv1909", "rv1865"], "w": ["G2960"], "x": "Juan llama a un día «del Señor». Si todos son iguales, no se ve por qué uno lleva ese nombre.", "c": "Un día puede tener nombre y cariño sin ser ley. El texto no manda guardarlo." },
+        { "r": "MRK.2.27", "v": ["rv1909", "blm"], "x": "El sábado se hizo para bien del hombre. No suena a una carga que convenga quitar.", "c": "El bien que traía, el descanso, se recibe ahora en Cristo. Jesús dice ahí mismo que es Señor del sábado." },
+        { "r": "HEB.4.9", "v": ["rv1909", "blm"], "w": ["G4520"], "x": "Queda un «reposo sabático» para el pueblo de Dios. La palabra, sabbatismós, sale solo aquí en el Nuevo Testamento.", "c": "La carta habla de entrar en el reposo de Dios creyendo, no de un día de la semana." }
+      ]
+    },
+    "L5": {
+      "t": "El sábado es de Israel",
+      "a": "El judaísmo, que lo guarda como señal del pacto. También parte de los judíos mesiánicos y de los cristianos que distinguen entre Israel y la iglesia.",
+      "x": "El sábado se le dio a un pueblo como señal, y sigue siendo suyo. Quien es de Israel lo guarda. Los demás no pecan por no guardarlo, porque Dios no se lo pidió. No cambió de día ni se acabó.",
+      "f": "Éxodo 31:13-17, Ezequiel 20:12 y Nehemías 9:14. Para los cristianos que piensan así, también Hechos 15:19-20 y 21:20-25: unos siguen la ley y a otros no se la piden.",
+      "c": "El día fue bendecido en Génesis antes de que hubiera Israel. Y para muchos cristianos una iglesia con dos reglas contradice que en Cristo no haya judío ni griego.",
+      "pend": [
+        { "r": "ISA.56.6-7", "v": ["rv1909"], "x": "Los extranjeros que se unen a Dios guardan el sábado, y por eso los recibe en su monte. No es solo de los hijos de Israel.", "c": "Son extranjeros que abrazan el pacto, es decir, que entran al pueblo. A los que no entran no se les pide." },
+        { "r": "EXO.20.11", "v": ["rv1909"], "x": "El motivo es la creación del mundo, que es de todos y no de un pueblo.", "c": "Israel guarda el día como testigo, para recordarle al mundo quién lo hizo. El motivo es de todos; el encargo, suyo." },
+        { "r": "EPH.2.14-15", "v": ["rv1909"], "x": "Pablo dice que Cristo hizo de los dos uno y tumbó la pared de en medio. Dos reglas parecen levantarla otra vez.", "c": "El judaísmo no toma a Pablo como autoridad. Los cristianos que piensan así dicen que ser uno no es ser iguales." }
+      ]
+    }
+  }
+}

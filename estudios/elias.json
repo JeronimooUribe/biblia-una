@@ -1,0 +1,40 @@
+{
+  "id": "elias",
+  "t": "¿Juan el Bautista era Elías?",
+  "d": "Jesús dice que Juan es el Elías que había de venir. Juan, preguntado, dice «no soy». Las dos frases están en los evangelios.",
+  "pasos": [
+    {
+      "t": "La promesa de Malaquías",
+      "x": ["Malaquías termina así: «yo os envío á Elías el profeta, antes que venga el día de Jehová grande y terrible». Elías convertirá el corazón de los padres a los hijos. En las Biblias hebreas esto es Malaquías 3:23-24; esta app lo pone como 4:5-6, igual que la Reina-Valera.", "Según 2 Reyes, Elías no murió: subió al cielo en un torbellino. Por eso se podía esperar que volviera él mismo."],
+      "p": [{ "r": "MAL.4.5", "v": ["rv1909", "vul"], "w": ["H0452"] }, { "r": "MAL.4.6", "v": ["rv1909", "blm"] }, { "r": "2KI.2.11", "v": ["rv1909"], "w": ["H5927", "H5591"] }]
+    },
+    {
+      "t": "Jesús dice que sí",
+      "x": ["Jesús dice de Juan: «si queréis recibir, él es aquel Elías que había de venir». Pone una condición: si lo queréis recibir.", "Bajando del monte, los discípulos preguntan por qué los escribas dicen que Elías viene primero. Jesús dice dos cosas: que Elías viene y restituirá todas las cosas, en futuro, y que ya vino y no lo conocieron. Entonces entienden que hablaba de Juan el Bautista."],
+      "p": [{ "r": "MAT.11.14", "v": ["rv1909", "blm"], "w": ["G1209", "G2243"] }, { "r": "MAT.17.10", "v": ["rv1909"], "w": ["G2243"] }, { "r": "MAT.17.11", "v": ["rv1909", "blm"], "w": ["G2243", "G0600"] }, { "r": "MAT.17.12", "v": ["rv1909"], "w": ["G2243"] }, { "r": "MAT.17.13", "v": ["rv1909"] }]
+    },
+    {
+      "t": "Juan dice que no",
+      "x": ["En Juan 1:21 le preguntan: «¿Eres tú Elías?». Él responde: «No soy». Tampoco es el profeta.", "Antes de que naciera, el ángel le dice a Zacarías que Juan irá delante del Señor «con el espíritu y virtud de Elías», para convertir los corazones de los padres a los hijos: las palabras de Malaquías. Lucas no dice que sea Elías; dice que tendrá su espíritu y su poder."],
+      "p": [{ "r": "JHN.1.21", "v": ["rv1909", "blm"], "w": ["G2243", "G3756"] }, { "r": "LUK.1.17", "v": ["rv1909", "blm"], "w": ["G4151", "G1411", "G2243"] }]
+    },
+    {
+      "t": "La ropa",
+      "x": ["A Elías lo reconocen por la ropa. El rey pregunta cómo era el hombre, le dicen que era velloso y llevaba un cinto de cuero, y el rey dice: es Elías. El hebreo dice «dueño de pelo»: la Reina-Valera de 1909 entiende «varón velloso» y la Biblia en Español Sencillo «prenda de pelo».", "Mateo describe a Juan con ropa de pelo de camello y un cinto de cuero. Zacarías 13:4 da por sabido que el manto de pelo era ropa de profeta: dice que los falsos ya no lo usarán para engañar."],
+      "p": [{ "r": "2KI.1.8", "v": ["rv1909", "bes"], "w": ["H8181", "H0452"] }, { "r": "MAT.3.4", "v": ["rv1909"], "w": ["G2359", "G2223"] }, { "r": "ZEC.13.4", "v": ["rv1909"], "w": ["H0155", "H8181"] }]
+    },
+    {
+      "t": "Elías en el monte y en el Apocalipsis",
+      "x": ["En la transfiguración, Moisés y Elías hablan con Jesús. Para entonces Juan el Bautista ya había muerto, y el que aparece se llama Elías.", "Apocalipsis 11 habla de dos testigos vestidos de sacos que pueden cerrar el cielo para que no llueva, como hizo Elías en 1 Reyes 17, y convertir las aguas en sangre, como Moisés. El texto no dice quiénes son."],
+      "p": [{ "r": "LUK.9.30", "v": ["rv1909"], "w": ["G1417", "G2243"] }, { "r": "REV.11.3", "v": ["rv1909"], "w": ["G1417", "G3144"] }, { "r": "REV.11.6", "v": ["rv1909"] }, { "r": "1KI.17.1", "v": ["rv1909"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "Cumplimiento en espíritu", "a": "Lectura de muchos cristianos, católicos, ortodoxos y protestantes", "x": "Juan no es Elías en persona, y por eso dice «no soy». Pero hace la tarea de Elías con su espíritu y su poder, y por eso Jesús dice «él es aquel Elías». Las dos frases miran la misma cosa desde lados distintos.", "f": "Se apoya en Lucas 1:17, en el «si queréis recibir» de Mateo 11:14 y en Mateo 17:12-13. Orígenes, en su Comentario a Mateo, de mediados del siglo III, lo explica así: Lucas dice «espíritu y virtud de Elías», no su alma.", "c": "Mateo 17:11 dice en futuro que Elías «restituirá todas las cosas». Si ya se cumplió en Juan, hay que decir qué restituyó, cuando a él lo mataron." },
+    { "q": "Elías todavía vendrá", "a": "Lectura de varios Padres de la Iglesia y de muchos cristianos de hoy", "x": "Juan vino con el espíritu de Elías antes de la primera venida de Jesús. Pero Elías mismo vendrá antes de la segunda, antes del «día de Jehová grande y terrible». Muchos lo ven en uno de los dos testigos de Apocalipsis 11.", "f": "Se apoya en el futuro de Mateo 17:11, en Malaquías 4:5, en 2 Reyes 2:11 y en Apocalipsis 11:6. Agustín, hacia el año 425, en La ciudad de Dios, cuenta que los fieles esperan a Elías antes del juicio, y que es razonable porque fue llevado vivo.", "c": "Jesús dice «ya vino Elías» y los discípulos entienden que es Juan. Y Apocalipsis 11 no nombra a Elías." },
+    { "q": "Elías vendrá él mismo; su silla espera", "a": "Lectura judía", "x": "Elías no murió y vendrá él mismo antes del día de Jehová. Juan no es Elías. Mientras tanto, la tradición lo hace presente: en cada circuncisión se le aparta una silla de honor, y se le espera para resolver lo que hoy no se puede resolver.", "f": "Se apoya en Malaquías 4:5-6 y 2 Reyes 2:11. La Misná, hacia el año 200, discute a qué vendrá Elías; los sabios dicen que a poner paz en el mundo, y citan a Malaquías (Eduyot 8:7). Pirké de Rabí Eliezer, de hacia el siglo VIII o IX, une la silla de la circuncisión con su celo por el pacto en 1 Reyes 19:10, y lo llama «el ángel del pacto» de Malaquías 3:1.", "c": "Malaquías no dice cómo se reconocerá a Elías. Y la Misná muestra que los mismos maestros no coincidían en qué vendría a hacer." },
+    { "q": "Juan era Elías vuelto a nacer", "a": "Lectura de grupos que creen en la reencarnación, como el espiritismo de Allan Kardec", "x": "Juan nació de padres conocidos, así que no es Elías resucitado ni bajado del cielo. Si Jesús dice que es Elías, tiene que ser Elías nacido otra vez en otro cuerpo.", "f": "Se apoya en Mateo 11:14 y 17:12-13. Kardec, en El Evangelio según el espiritismo, de 1864, cita estos textos como prueba de que hay varias vidas.", "c": "Le responden con Juan 1:21, «no soy», y con Lucas 1:17, que dice «espíritu y virtud», no alma; así respondía ya Orígenes. Además, Elías no murió, y en la transfiguración aparece como Elías cuando Juan ya había muerto." }
+  ],
+  "chocan": "Todas aceptan que Malaquías anuncia a Elías antes del día de Jehová y que Jesús unió a Juan con esa promesa. Chocan en cómo se cumple: en espíritu, en persona más adelante, o en otra vida.",
+  "pregunta": "Lee Mateo 11:14 y Juan 1:21 uno detrás del otro. ¿Pueden ser verdad «él es aquel Elías» y «no soy» al mismo tiempo? ¿Qué tendría que querer decir «ser Elías» en cada frase?"
+}

@@ -1,0 +1,316 @@
+{
+  "id": "diezmo",
+  "t": "¿Hay que dar el diezmo hoy?",
+  "d": "Abram dio el diezmo antes de la ley, la ley lo mandó a Israel y en las cartas de los apóstoles no sale como orden. Cada respuesta deja textos por explicar.",
+  "inicio": "malaquias",
+  "nodos": {
+    "malaquias": {
+      "x": "Es el último libro de los profetas en las Biblias cristianas. Dios acusa al pueblo de robarle en los diezmos y las primicias, y promete bendición a quien traiga todos los diezmos al alfolí.",
+      "p": [
+        {
+          "r": "MAL.3.8-10",
+          "v": ["rv1909", "blm"],
+          "w": ["H4643"]
+        }
+      ],
+      "q": "¿A quién le habla Malaquías?",
+      "op": [
+        {
+          "b": "A todo el pueblo de Dios, también hoy: no dar el diezmo es robarle",
+          "s": "Si es así, el diezmo es una deuda con Dios y no un regalo. Te toca explicar por qué Pablo, cuando pide dinero a las iglesias, no lo nombra y pide dar sin obligación.",
+          "va": "corazon"
+        },
+        {
+          "b": "A Israel bajo la ley de Moisés; el que cree en Jesús no está bajo esa ley",
+          "s": "Si es así, el robo era contra la ley de ellos, con su templo y sus levitas. Te toca explicar el diezmo que se dio antes de que hubiera ley.",
+          "va": "abram"
+        },
+        {
+          "b": "A Israel: el diezmo es ley de ese pueblo y del fruto de su tierra",
+          "s": "Si es así, el diezmo es ley de un pueblo y no de todos. Te toca decir si esa ley cambió en algún momento o si sigue en pie.",
+          "va": "ley"
+        }
+      ]
+    },
+    "ley": {
+      "x": "Dices que el diezmo es ley de Israel. Levítico lo pone sobre la semilla de la tierra y el fruto de los árboles, y sobre las vacas y las ovejas. Hebreos, un escrito cristiano, dice que al cambiar el sacerdocio tiene que cambiar también la ley.",
+      "p": [
+        {
+          "r": "LEV.27.30-32",
+          "v": ["rv1909", "blm"],
+          "w": ["H4643"]
+        },
+        {
+          "r": "HEB.7.12",
+          "v": ["rv1909", "blm"]
+        }
+      ],
+      "q": "¿Cambió la ley del diezmo?",
+      "op": [
+        {
+          "b": "No: Dios no la ha quitado, y sigue en pie para Israel como está escrita",
+          "s": "Si es así, el diezmo es de cosechas y ganado de la tierra de Israel, no un tanto del sueldo de cualquiera. Al que no es judío no lo obliga.",
+          "va": "judia"
+        },
+        {
+          "b": "Sí: con Cristo vino otro sacerdocio, y el diezmo de Leví cayó con el suyo",
+          "s": "Si es así, el diezmo de la ley ya no obliga a nadie. Te toca explicar por qué Jesús, hablando del diezmo, dijo que no había que dejarlo.",
+          "va": "fariseos"
+        }
+      ]
+    },
+    "abram": {
+      "x": "Dices que el diezmo era de la ley. Pero Abram dio el diezmo de todo a Melquisedec, y Jacob lo prometió, siglos antes de Moisés. Hebreos dice que aquel diezmo lo tomó uno «del cual está dado testimonio que vive».",
+      "p": [
+        {
+          "r": "GEN.14.20",
+          "v": ["rv1909", "blm"],
+          "w": ["H4643"]
+        },
+        {
+          "r": "GEN.28.22",
+          "v": ["rv1909", "blm"]
+        },
+        {
+          "r": "HEB.7.6-8",
+          "v": ["rv1909", "blm"],
+          "w": ["G1183"]
+        }
+      ],
+      "q": "¿Ese diezmo de antes de la ley te toca a ti?",
+      "op": [
+        {
+          "b": "Sí: es anterior a Moisés, y hoy lo recibe Cristo, sacerdote como Melquisedec",
+          "s": "Si es así, el diezmo no cayó con la ley: pasó al sacerdocio de Cristo. Te toca explicar por qué Pablo, cuando pide dinero, pide dar sin obligación.",
+          "va": "corazon"
+        },
+        {
+          "b": "No: Abram lo dio una vez, de lo ganado en una guerra, y nadie se lo mandó",
+          "s": "Si es así, un hecho contado no es una orden, y la regla para ti la pone lo que enseñó Jesús. Te toca leer lo que él dijo del diezmo.",
+          "va": "fariseos"
+        },
+        {
+          "b": "Como ejemplo sí: el diez es una buena medida, aunque no sea ley",
+          "s": "Si es así, el diezmo te sirve de medida y no de deuda. Te toca decir por qué esa medida es el diez, si la primera iglesia daba mucho más.",
+          "va": "comunes"
+        }
+      ]
+    },
+    "fariseos": {
+      "x": "Jesús reprende a escribas y fariseos que dan el diezmo hasta de la menta y el comino, y dejan la justicia, la misericordia y la fe. Y añade que eso había que hacerlo «y no dejar lo otro».",
+      "p": [
+        {
+          "r": "MAT.23.23",
+          "v": ["rv1909", "blm"],
+          "w": ["G0586"]
+        }
+      ],
+      "q": "¿Ese «no dejar lo otro» te alcanza a ti?",
+      "op": [
+        {
+          "b": "Sí: Jesús aprobó el diezmo, y lo que él aprueba vale para sus discípulos",
+          "s": "Si es así, el diezmo sigue, no por Moisés sino por boca de Jesús. Te toca explicar por qué Pablo pide dar lo que cada uno decida, sin obligación.",
+          "va": "corazon"
+        },
+        {
+          "b": "No: hablaba a fariseos que vivían bajo la ley, antes de la cruz",
+          "s": "Si es así, el diezmo era deber de ellos y no fija una cifra para la iglesia. Te toca decir qué medida queda, si queda alguna, y la primera iglesia dio más que un diez.",
+          "va": "comunes"
+        },
+        {
+          "b": "Muestra que el diezmo es lo mínimo: Jesús pide una justicia mayor",
+          "s": "Si es así, el diez es piso y no techo. Te toca decir hasta dónde llega lo que pide Jesús, porque la primera iglesia vendió sus bienes.",
+          "va": "comunes"
+        }
+      ]
+    },
+    "corazon": {
+      "x": "Pablo junta una ofrenda para los pobres de Jerusalén. Pide que cada uno dé «como propuso en su corazón», no con tristeza ni por necesidad: la palabra griega, anánkes, es también obligación. En otra carta recuerda que el Señor ordenó que los que anuncian el evangelio vivan de él, y no nombra el diezmo.",
+      "p": [
+        {
+          "r": "2CO.9.7",
+          "v": ["rv1909", "blm"],
+          "w": ["G0318"]
+        },
+        {
+          "r": "1CO.9.13-14",
+          "v": ["rv1909", "blm"]
+        }
+      ],
+      "q": "¿Cabe un diezmo que se debe junto a ese «no por necesidad»?",
+      "op": [
+        {
+          "b": "Sí: el diezmo se debe; lo que se da con alegría es la ofrenda, aparte",
+          "s": "Si es así, Pablo habla de la ofrenda y no del diezmo, que se da primero porque ya es de Dios. Lo libre empieza después del diez.",
+          "va": "obligatorio"
+        },
+        {
+          "b": "Como deuda no; como medida para empezar a dar, sí",
+          "s": "Si es así, nadie cobra el diezmo ni peca por dar menos, pero el diez queda como meta. Lo que cada uno propone en su corazón se mide con él.",
+          "va": "guia"
+        },
+        {
+          "b": "No: si Pablo no pone cifra, no la hay; cada uno decide",
+          "s": "Si es así, cada uno pone la cantidad. Te toca decir si cada uno se queda con lo suyo, porque la primera iglesia vendía y repartía.",
+          "va": "comunes"
+        }
+      ]
+    },
+    "comunes": {
+      "x": "En Jerusalén los que creían tenían todo en común y vendían sus bienes para repartir según la necesidad de cada uno. Cuando Ananías miente sobre el precio de su finca, Pedro le dice que la finca era suya y el dinero también.",
+      "p": [
+        {
+          "r": "ACT.2.44-45",
+          "v": ["rv1909", "blm"]
+        },
+        {
+          "r": "ACT.5.4",
+          "v": ["rv1909", "blm"]
+        }
+      ],
+      "q": "¿Ese modo de dar es la medida para hoy?",
+      "op": [
+        {
+          "b": "Sí: seguir a Jesús es no llamar nada propio y tener los bienes en común",
+          "s": "Si es así, el diezmo se queda corto: el discípulo lo pone todo. Lo que Pedro le dijo a Ananías reprende su mentira, no que vendiera.",
+          "va": "comun"
+        },
+        {
+          "b": "No: allí también fue libre; cada uno da lo que decide, sin cifra",
+          "s": "Si es así, ni el diez ni el todo son regla. Cada uno da lo que propone, y el deber que queda es dar con alegría y sostener a quien enseña.",
+          "va": "libre"
+        },
+        {
+          "b": "No como regla; el diez queda de punto de partida, y se da más si se puede",
+          "s": "Si es así, el diez no es ley ni techo. Sirve para empezar, y lo de Hechos muestra hasta dónde se puede llegar.",
+          "va": "guia"
+        }
+      ]
+    }
+  },
+  "llegadas": {
+    "obligatorio": {
+      "t": "Sí: el diezmo es de Dios y se le debe hoy",
+      "a": "Los adventistas del séptimo día, que lo ponen en sus creencias. Muchas iglesias pentecostales y evangélicas. Los Santos de los Últimos Días tienen su propia ley del diezmo, de 1838.",
+      "x": "Abram dio el diezmo antes de la ley, la ley lo ordenó y Malaquías llama robo no darlo. Jesús dijo «no dejar lo otro». El diezmo no es un regalo: es la parte que ya es de Dios. Lo que se da con alegría y sin obligación es la ofrenda, que va aparte. Hoy el diezmo va a la iglesia, que sostiene a los que predican.",
+      "f": "Génesis 14:20 y 28:22. Levítico 27:30, «de Jehová son». Malaquías 3:8-10. Mateo 23:23. Hebreos 7:8, donde recibe los diezmos uno que vive. 1 Corintios 9:13-14.",
+      "c": "Les objetan que en las cartas no hay una sola orden de diezmar, que el diezmo de la ley era de cosechas y ganado y no de dinero, y que la misma ley mandaba comerse un diezmo en fiesta con la familia.",
+      "pend": [
+        {
+          "r": "ACT.15.28-29",
+          "v": ["rv1909", "blm"],
+          "x": "Los apóstoles deciden qué cargas de la ley se les ponen a los creyentes que no son judíos. Nombran cuatro cosas, y el diezmo no está.",
+          "c": "Dicen que ese concilio trató de la circuncisión y de la mesa entre judíos y gentiles, no de sostener a la iglesia. Y que el diezmo, como no comer sangre (Génesis 9:4), es de antes de Moisés."
+        },
+        {
+          "r": "DEU.14.25-26",
+          "v": ["rv1909", "blm"],
+          "x": "La ley manda vender un diezmo, comprar con el dinero vacas, ovejas, vino o sidra, y comérselo con la familia delante de Dios. No todo diezmo de la ley iba al levita.",
+          "c": "Dicen que la ley tenía varios diezmos, y que el que pasa a hoy es el de los que sirven a Dios (Números 18:21). El de la fiesta era de Israel y su templo."
+        },
+        {
+          "r": "NUM.18.23-24",
+          "v": ["rv1909", "blm"],
+          "x": "Los levitas recibían el diezmo porque no podían tener heredad de tierra en Israel. Los que hoy reciben el diezmo sí pueden tener casa y bienes.",
+          "c": "Dicen que lo que pasa a hoy es el principio: el que sirve vive de su servicio, como dice Pablo en 1 Corintios 9:13-14. La heredad de tierra era cosa de Israel."
+        }
+      ]
+    },
+    "guia": {
+      "t": "No como ley: el diez queda como medida para empezar",
+      "a": "Muchos evangélicos que enseñan el diezmo sin exigirlo. La Iglesia de Inglaterra, en 2009, pidió como meta inicial dar el 5 % de lo ganado a la iglesia y otro tanto a otras obras.",
+      "x": "La ley del diezmo fue de Israel, y en el pacto nuevo nadie lo cobra. Pero Abram dio el diez antes de la ley y Jesús no lo quitó. Por eso el diez sirve de medida para empezar, y quien puede da más. Nadie roba a Dios por dar menos, pero se le anima a llegar ahí y a pasarlo.",
+      "f": "Génesis 14:20. Mateo 23:23, y 5:20, la justicia mayor que la de los fariseos. 2 Corintios 8:3, dieron «aun sobre sus fuerzas». 1 Corintios 16:2, apartar cada semana.",
+      "c": "Unos le objetan que el diez no sale de ninguna carta y que es la ley con otro nombre. Otros, que si Malaquías vale hoy, no es una invitación sino una deuda.",
+      "pend": [
+        {
+          "r": "MAL.3.8",
+          "v": ["rv1909", "blm"],
+          "x": "Malaquías no habla de una buena medida: no traer los diezmos es robar a Dios. Si el texto vale para hoy, el diez no es opcional.",
+          "c": "Dicen que habla a Israel bajo la ley, y que lo que pasa a hoy es el principio, Dios es dueño de todo, y no la cuenta exacta."
+        },
+        {
+          "r": "LUK.21.1-4",
+          "v": ["rv1909", "blm"],
+          "x": "La viuda echa dos blancas y Jesús dice que dio más que todos. No mide por el tanto por ciento: para el pobre el diez puede ser carga, y para el rico, poco.",
+          "c": "Dicen que por eso el diez es piso y no techo, y que el pobre da según puede, como dice 2 Corintios 8:12."
+        }
+      ]
+    },
+    "libre": {
+      "t": "No: cada uno da lo que decidió, sin cifra fija",
+      "a": "Muchas iglesias evangélicas enseñan la ofrenda libre. La Iglesia católica manda ayudar a las necesidades de la Iglesia sin fijar cifra (Código de Derecho Canónico, canon 222).",
+      "x": "El diezmo era de la ley, con su templo y sus levitas, y en el pacto nuevo nadie lo cobra. Pablo pide dar lo que cada uno decidió, con alegría y no por obligación. Hay deber de sostener a los que enseñan y de ayudar al pobre, pero la cantidad la pone cada uno delante de Dios.",
+      "f": "2 Corintios 9:7 y 8:12. 1 Corintios 16:2, «lo que por la bondad de Dios pudiere». Hechos 5:4, la finca de Ananías era suya. Hebreos 7:12. Gálatas 6:6.",
+      "c": "Les objetan que «lo que cada uno decida» suele acabar en dar poco, que Jesús pidió una justicia mayor que la de los fariseos que diezmaban, y que Abram dio el diezmo sin ley.",
+      "pend": [
+        {
+          "r": "MAT.23.23",
+          "v": ["rv1909", "blm"],
+          "x": "Jesús dice que el diezmo había que hacerlo. Si él no lo quitó, falta decir quién lo quitó.",
+          "c": "Dicen que habla a fariseos bajo la ley, antes de la cruz, y que nombra el diezmo de hierbas de huerta, no de un sueldo."
+        },
+        {
+          "r": "GEN.14.20",
+          "v": ["rv1909", "blm"],
+          "x": "Abram dio el diezmo antes de que hubiera ley. Si el diezmo cae con la ley, este no cae.",
+          "c": "Dicen que lo dio una vez, de lo ganado en una guerra (Hebreos 7:4), y que no consta que diera el diezmo de lo suyo. Un hecho contado no es una orden."
+        },
+        {
+          "r": "MAL.3.10",
+          "v": ["rv1909", "blm"],
+          "x": "Dios promete abrir las ventanas de los cielos a quien traiga todos los diezmos. Muchos dicen haber visto esa promesa cumplida.",
+          "c": "Dicen que es promesa a Israel en su tierra, unida al fruto de la tierra y a la vid (3:11), y que Pablo promete cosecha al que siembra, sin cifra (2 Corintios 9:6)."
+        }
+      ]
+    },
+    "comun": {
+      "t": "Más que el diezmo: los bienes se ponen en común",
+      "a": "Los huteritas, anabaptistas que viven así desde 1528, cuando empezaron en Moravia, y otras comunidades parecidas. En la Iglesia católica y las ortodoxas, monjes y religiosos hacen voto de pobreza.",
+      "x": "La primera iglesia no daba una décima: vendía y repartía según la necesidad de cada uno. Jesús pidió a un rico venderlo todo. El diezmo era la medida de la ley; la del discípulo es no llamar suyo nada. Quien vive en comunidad sigue el modelo de Hechos.",
+      "f": "Hechos 2:44-45 y 4:32-35. Lucas 14:33, «no renuncia á todas las cosas que posee». Mateo 19:21. Lucas 21:4, la viuda dio todo lo que tenía.",
+      "c": "Les objetan que Pedro le dice a Ananías que la finca era suya, que no se cuenta que otras iglesias hicieran lo mismo, y que Pablo pide a los ricos dar, no dejar de tener.",
+      "pend": [
+        {
+          "r": "ACT.5.4",
+          "v": ["rv1909", "blm"],
+          "x": "Pedro le dice a Ananías que la finca era suya antes y después de venderla. Vender no era obligatorio.",
+          "c": "Dicen que nadie fue obligado, ni entonces ni ahora: la vida en común se escoge libremente, y Ananías murió por mentir, no por guardar."
+        },
+        {
+          "r": "1TI.6.17-18",
+          "v": ["rv1909", "blm"],
+          "x": "Pablo manda a los ricos no poner la esperanza en las riquezas y ser dadivosos. No les manda dejar de ser ricos.",
+          "c": "Dicen que la comunidad de bienes es un llamado para quien lo recibe, y que la carta habla de ricos que aún no han dado ese paso."
+        },
+        {
+          "r": "1CO.16.2",
+          "v": ["rv1909", "blm"],
+          "x": "En Corinto cada uno aparta en su casa lo que puede. Cada uno tiene lo suyo.",
+          "c": "Dicen que eso era una colecta para Jerusalén, no un modo de vivir, y que en cada lugar se vivía la comunión como se podía."
+        }
+      ]
+    },
+    "judia": {
+      "t": "El diezmo es ley de Israel, del fruto de su tierra",
+      "a": "El judaísmo rabínico. En el Estado de Israel se apartan los diezmos de lo que allí se cosecha; fuera de esa tierra la ley no lo manda. Dar al pobre la décima de lo ganado es costumbre extendida.",
+      "x": "La ley del diezmo se dio a Israel y nadie la ha quitado. Es de la cosecha y el ganado de la tierra de Israel, no del sueldo, y al que no es judío no lo obliga. Sin templo no se cumple como se mandaba, pero se sigue apartando. Dar al pobre es deber aparte, y muchos dan la décima de lo que ganan.",
+      "f": "Levítico 27:30-32. Números 18:21-24. Deuteronomio 14:22-29 y 26:12. Malaquías 3:10. Nehemías 10:37-38, el pueblo vuelve a prometer el diezmo.",
+      "c": "Los cristianos les objetan que Abram dio el diezmo antes de la ley y a un sacerdote que no era de Leví, y Hebreos 7 lee en eso un sacerdocio mayor que el de Leví.",
+      "pend": [
+        {
+          "r": "GEN.14.20",
+          "v": ["rv1909", "blm"],
+          "x": "Abram, antes de que existiera Israel, da el diezmo a Melquisedec, sacerdote que no es de Leví. El diezmo no nace con la ley ni es solo de la tierra.",
+          "c": "Dicen que lo que obliga es el mandato del Sinaí, no un hecho de Abram, y que el Génesis no dice que Dios se lo mandara."
+        },
+        {
+          "r": "JER.31.31-32",
+          "v": ["rv1909", "blm"],
+          "x": "Dios promete un pacto nuevo, «no como el pacto» que hizo al sacar a Israel de Egipto.",
+          "c": "Leen el versículo 33: la ley se escribirá en el corazón. Es la misma ley, ahora de adentro, no otra que la quite."
+        }
+      ]
+    }
+  }
+}

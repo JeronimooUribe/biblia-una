@@ -1,0 +1,39 @@
+{
+  "id": "hermanos",
+  "t": "¿Jesús tuvo hermanos?",
+  "d": "Los evangelios hablan de sus hermanos y hermanas, con nombres. Lo que se discute es de quién eran hijos.",
+  "pasos": [
+    {
+      "t": "Cuatro nombres y unas hermanas",
+      "x": ["En su pueblo preguntan por Jesús y nombran a cuatro hermanos: Jacobo, José, Simón y Judas. También hablan de sus hermanas, sin nombres. Jacobo y Santiago son el mismo nombre.", "Juan dice que sus hermanos no creían en él. Pablo, años después, conoce a «Jacobo el hermano del Señor».", "La palabra griega es adelfós, hermano. Torres Amat, una traducción católica, pone «primos hermanos» en Mateo y «primo hermano» en Marcos y Gálatas. La Vulgata, también católica, pone «fratres», hermanos."],
+      "p": [{ "r": "MAT.13.55", "v": ["rv1909", "ta1884", "vul"], "w": ["G0080"] }, { "r": "MAT.13.56", "v": ["rv1909", "ta1884"], "w": ["G0079"] }, { "r": "MRK.6.3", "v": ["rv1909", "blm", "ta1884"], "w": ["G0080", "G0079"] }, { "r": "JHN.7.5", "v": ["rv1909", "blm"], "w": ["G0080"] }, { "r": "GAL.1.19", "v": ["rv1909", "ta1884", "kjv"], "w": ["G0080"] }]
+    },
+    {
+      "t": "Hasta dónde llega «hermano»",
+      "x": ["Adelfós sale 343 veces en el Nuevo Testamento. Puede ser el hijo de los mismos padres o un compañero de fe.", "En la Septuaginta, la Biblia en griego, también alcanza a parientes. Abram le dice a Lot que son hermanos, y Lot era su sobrino. Labán se lo dice a Jacob, también sobrino.", "El griego tiene palabra para primo: anepsiós. En el Nuevo Testamento sale una vez, para Marcos y Bernabé. La Septuaginta la usa en Números 36:11 y en Tobías 7:2. Para pariente está singuenís, como en Lucas 1:36."],
+      "p": [{ "r": "GEN.11.27", "v": ["rv1909", "bes"] }, { "r": "GEN.13.8", "v": ["rv1909", "bes", "lxx"], "w": ["H0251"] }, { "r": "GEN.14.14", "v": ["rv1909", "blm", "lxx"], "w": ["H0251"] }, { "r": "GEN.29.15", "v": ["rv1909", "blm", "lxx"], "w": ["H0251"] }, { "r": "COL.4.10", "v": ["rv1909", "blm", "vul"], "w": ["G0431"] }, { "r": "NUM.36.11", "v": ["rv1909", "lxx"] }, { "r": "LUK.1.36", "v": ["rv1909", "blm"], "w": ["G4773"] }]
+    },
+    {
+      "t": "«Hasta que» y «primogénito»",
+      "x": ["Mateo dice que José no la conoció «hasta que» parió. Unos oyen que después sí. Otros responden que «hasta» no siempre anuncia un cambio: Mical no tuvo hijos «hasta el día de su muerte».", "Lucas llama a Jesús primogénito. Puede sonar a que hubo más. En la ley, primogénito es el que abre la matriz, haya otros o no.", "En Mateo 1:25 la Reina-Valera también dice «primogénito». La BES no, porque sigue copias más antiguas, donde esa palabra no está."],
+      "p": [{ "r": "MAT.1.25", "v": ["rv1909", "bes", "kjv"], "w": ["G2193"] }, { "r": "2SA.6.23", "v": ["rv1909", "lxx"] }, { "r": "MAT.28.20", "v": ["rv1909", "blm"], "w": ["G2193"] }, { "r": "LUK.2.7", "v": ["rv1909", "bes", "kjv"], "w": ["G4416"] }, { "r": "EXO.13.2", "v": ["rv1909", "bes"] }]
+    },
+    {
+      "t": "Otra María, al pie de la cruz",
+      "x": ["Entre las mujeres que miran la cruz hay una María que es madre de Jacobo y de José. Son dos de los nombres de Mateo 13. Marcos le dice a ese Jacobo «el menor».", "Juan habla de la hermana de la madre de Jesús y de María la de Cleofas. No queda seguro si son una mujer o dos.", "En Juan, Jesús encarga su madre al discípulo que él amaba, y no a un hermano. El texto no explica por qué."],
+      "p": [{ "r": "MAT.27.56", "v": ["rv1909", "blm"], "w": ["G2385", "G2501"] }, { "r": "MRK.15.40", "v": ["rv1909", "blm"], "w": ["G2385"] }, { "r": "JHN.19.25", "v": ["rv1909", "blm", "ta1884"], "w": ["G0079"] }, { "r": "JHN.19.26", "v": ["rv1909", "bes"] }, { "r": "JHN.19.27", "v": ["rv1909", "bes"] }]
+    },
+    {
+      "t": "Lo que se contó después",
+      "x": ["El Protoevangelio de Santiago, que muchos ponen en el siglo II, dice que José era viudo, viejo y con hijos cuando recibió a María. No está en ninguna Biblia usual.", "La Historia de José el Carpintero cuenta lo mismo y da cuatro nombres: Judas, Justo, Jacobo y Simón.", "Medio hermano también se decía adelfós. Marcos llama a Felipe hermano de Herodes. Por el historiador Josefo se sabe que eran hijos del mismo padre y de distinta madre."],
+      "p": [{ "r": "SAN.9.1", "v": ["una"], "f": "Tengo hijos, y soy un hombre viejo, y ella es una muchacha." }, { "r": "SAN.17.1", "v": ["una"], "f": "Empadronaré a mis hijos, pero ¿qué haré con esta doncella?" }, { "r": "JOC.2.1", "v": ["una"], "f": "Y estos son sus nombres: Judas, Justo, Jacobo y Simón." }, { "r": "MRK.6.17", "v": ["rv1909", "blm"], "w": ["G0080"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "Hijos de María y José", "a": "Lectura de la mayoría de protestantes y evangélicos de hoy, y de muchos estudiosos", "x": "Jesús nació de María virgen, y después ella y José tuvieron más hijos. Es el sentido más común de la palabra, y la gente del pueblo los nombra junto a la madre. Ya lo defendía Helvidio hacia el año 380.", "f": "Se apoya en Mateo 1:25, Marcos 6:3, Juan 2:12 y Gálatas 1:19. Pablo escribe en griego, y en Colosenses 4:10 sale la palabra para primo.", "c": "En Marcos 6:3 el «hijo de María» es solo Jesús; a los demás se les dice hermanos de él. Y hay que explicar por qué encarga su madre a un discípulo si ella tenía más hijos." },
+    { "q": "Hijos de José, de un matrimonio anterior", "a": "Lectura ortodoxa y de varios autores cristianos antiguos", "x": "José era viudo y ya tenía hijos. Ante la gente eran hermanos de Jesús, y mayores que él. María no tuvo otros hijos. La defendió Epifanio en el siglo IV.", "f": "Se apoya en el Protoevangelio de Santiago 9, en Juan 19:26-27, en Juan 7:3-4, donde le dan consejos, como haría un hermano mayor, y en que adelfós también sirve para medio hermano, como en Marcos 6:17.", "c": "Ningún evangelio del Nuevo Testamento dice que José fuera viudo ni que tuviera hijos antes. El dato viene de libros posteriores que ninguna Biblia usual incluye." },
+    { "q": "Primos o parientes cercanos", "a": "Lectura católica más común en Occidente", "x": "En una familia hebrea, hermano alcanza a los parientes. La defendió Jerónimo en el año 383. Para él, Jacobo y José son hijos de la otra María, la de Mateo 27:56. María fue siempre virgen.", "f": "Se apoya en Génesis 13:8 y 14:14, en Mateo 27:56 y en Marcos 15:40. El hebreo no tiene una palabra corta para primo, y la costumbre habría pasado al griego.", "c": "El griego sí tenía anepsiós, y en el Nuevo Testamento nadie la usa para ellos. Jacobo y José eran nombres muy comunes, así que repetirlos no prueba que sean los mismos." }
+  ],
+  "chocan": "Las tres aceptan que los textos los llaman hermanos y que Jacobo fue conocido como hermano del Señor. Chocan en qué quiere decir ahí la palabra y en si María tuvo más hijos.",
+  "pregunta": "Lee Marcos 6:3 y después Marcos 15:40. ¿Qué te dice el texto de esa familia, y qué parte estás poniendo tú?"
+}

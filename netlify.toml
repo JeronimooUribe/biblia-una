@@ -1,0 +1,4 @@
+# Solo para el servidor de la IA (sitio una-biblia-ia en Netlify). La app se publica en GitHub Pages.
+[build]
+  publish = "api/public"
+  edge_functions = "api/edge-functions"

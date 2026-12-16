@@ -1,0 +1,45 @@
+{
+  "id": "verbo",
+  "t": "Juan 1:1: ¿qué quiere decir que el Verbo era Dios?",
+  "d": "La frase tiene tres partes cortas. Se discute qué es el Verbo y qué dice la última: «era Dios».",
+  "pasos": [
+    {
+      "t": "Verbo o Palabra",
+      "x": ["El griego dice lógos. Sale 331 veces en el Nuevo Testamento y casi siempre es algo que se dice: palabra, mensaje, dicho. También puede ser cuenta o razón.", "«Verbo» viene del latín: la Vulgata pone «Verbum», que también es palabra. La de 1909 dice Verbo. La Sencilla y la de 1996 dicen Palabra.", "Pocas veces nombra a alguien: en Juan 1:1 y 1:14, y en Apocalipsis 19:13. En 1 Juan 1:1 se discute si es alguien o el mensaje. La Biblia Libre pone Verbo en Juan y Palabra en las otras dos."],
+      "p": [{ "r": "JHN.1.1", "v": ["rv1909", "bes", "kjv", "vul"], "w": ["G3056"] }, { "r": "JHN.1.14", "v": ["rv1909", "bes", "blm"], "w": ["G3056"] }, { "r": "1JN.1.1", "v": ["rv1909", "blm"], "w": ["G3056"] }, { "r": "REV.19.13", "v": ["rv1909", "blm"], "w": ["G3056"] }]
+    },
+    {
+      "t": "Tres partes y un artículo",
+      "x": ["El Verbo era en el principio. Era con Dios. Era Dios.", "En la segunda parte, «Dios» lleva artículo: ton theón. La de 1996 lo calca: «con el Dios». En la tercera va sin artículo y antes del verbo: theós en ho lógos. La de 1865 copia ese orden: «y Dios era el Verbo».", "El griego tiene «el», pero no tiene «un». El artículo está en lógos y marca quién es el sujeto. Pasa igual en 1 Juan 4:8: «Dios» lleva artículo, «amor» no, y se lee «Dios es amor»."],
+      "p": [{ "r": "JHN.1.1", "v": ["rv1909", "rv1865", "sev", "tr"], "w": ["G2316", "G3588", "G3056"] }, { "r": "JHN.1.2", "v": ["rv1909", "sev", "ta1884"], "w": ["G2316"] }, { "r": "1JN.4.8", "v": ["rv1909", "kjv"], "w": ["G2316", "G0026"] }]
+    },
+    {
+      "t": "Sin artículo, en otros lugares",
+      "x": ["En Juan 1:6, 1:12 y 1:13 «Dios» va sin artículo y se traduce «Dios». En Hechos 28:6 también va sin artículo. Hablan unos isleños de Pablo, y se traduce «un dios».", "Con otras palabras puestas antes del verbo pasa lo mismo. En 1:49 varias copias muy antiguas no llevan artículo, y se lee «el Rey de Israel». En 4:19 tampoco, y se lee «profeta» o «un profeta».", "La falta de artículo, sola, admite varias lecturas. Orígenes, hacia el año 230, ya comentó esta diferencia en Juan 1:1."],
+      "p": [{ "r": "JHN.1.6", "v": ["rv1909", "blm", "kjv"], "w": ["G2316"] }, { "r": "JHN.1.12", "v": ["rv1909", "blm"], "w": ["G2316"] }, { "r": "JHN.1.13", "v": ["rv1909", "blm"], "w": ["G2316"] }, { "r": "ACT.28.6", "v": ["rv1909", "blm", "kjv"], "w": ["G2316"] }, { "r": "JHN.1.49", "v": ["rv1909", "blm"], "w": ["G0935"] }, { "r": "JHN.4.19", "v": ["rv1909", "blm", "kjv"], "w": ["G4396"] }]
+    },
+    {
+      "t": "La palabra que crea",
+      "x": ["Juan empieza igual que el Génesis en la Septuaginta: en arjé, «en el principio».", "En Génesis 1 Dios crea hablando: dice «Sea la luz» y hay luz. El Salmo 33:6 lo resume: los cielos fueron hechos por la palabra de Jehová. La Septuaginta usa ahí lógos. En Isaías 55:11 la palabra sale de Dios y cumple lo que él quiere.", "Juan 1:3 dice que todo fue hecho «por él». La Sencilla pone «por medio de ella», porque «Palabra» es femenino en español. El griego autú va con lógos, que es masculino."],
+      "p": [{ "r": "GEN.1.1", "v": ["rv1909", "lxx"], "w": ["H7225"] }, { "r": "GEN.1.3", "v": ["rv1909", "blm"], "w": ["H0559"] }, { "r": "PSA.33.6", "v": ["rv1909", "blm", "lxx"], "w": ["H1697", "H7307"] }, { "r": "ISA.55.11", "v": ["rv1909", "blm"], "w": ["H1697"] }, { "r": "JHN.1.3", "v": ["rv1909", "bes", "kjv"], "w": ["G1223", "G0846"] }]
+    },
+    {
+      "t": "La Sabiduría, al lado de Dios",
+      "x": ["En Proverbios 8 habla la Sabiduría. Estaba con Dios antes de la tierra.", "En 8:22 el verbo es kaná, que suele ser comprar o adquirir. La de 1909 dice «me poseía», la Sencilla «me hizo» y la Septuaginta «me creó». Ese versículo se peleó mucho en el siglo IV, cuando se discutía si el Hijo fue creado.", "Sabiduría 9:1-2 está en las Biblias católicas y ortodoxas. Pone juntas las dos cosas: Dios hizo todo por su palabra, lógos, y formó al hombre con su sabiduría."],
+      "p": [{ "r": "PRO.8.22", "v": ["rv1909", "blm", "bes", "lxx"], "w": ["H7069"] }, { "r": "PRO.8.27", "v": ["rv1909", "blm"] }, { "r": "PRO.8.30", "v": ["rv1909", "blm", "bes", "kjv"], "w": ["H0525"] }, { "r": "WIS.9.1", "v": ["blm", "ta1884", "lxx"] }, { "r": "WIS.9.2", "v": ["blm", "ta1884"] }]
+    },
+    {
+      "t": "Lo que Juan dice después",
+      "x": ["En 1:14 el Verbo se hace carne. En 1:18 los manuscritos se dividen: unos dicen «el único Dios» y otros «el único Hijo». La de 1909 sigue los segundos. El griego palabra por palabra de esta app sigue los primeros.", "En 20:28 Tomás le dice a Jesús «Señor mío, y Dios mío», con artículo. En 17:3 Jesús llama al Padre «el solo Dios verdadero». En 14:28 dice que el Padre es mayor que él.", "Cada lectura tiene que explicar todos estos versículos, no solo el primero."],
+      "p": [{ "r": "JHN.1.14", "v": ["rv1909", "blm"], "w": ["G3056", "G4561"] }, { "r": "JHN.1.18", "v": ["rv1909", "bsb", "tr"], "w": ["G3439", "G2316"] }, { "r": "JHN.20.28", "v": ["rv1909", "blm"], "w": ["G2316"] }, { "r": "JHN.17.3", "v": ["rv1909", "blm"], "w": ["G3441", "G2316"] }, { "r": "JHN.14.28", "v": ["rv1909", "blm"], "w": ["G3173"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "El Verbo es Dios, distinto del Padre", "a": "Lectura trinitaria: católica, ortodoxa y de la mayoría de las iglesias protestantes", "x": "«Con Dios» dice que el Verbo no es el Padre. «Era Dios» dice que es lo mismo que el Padre es. Theós va sin artículo porque habla de su naturaleza, no porque sea un dios menor.", "f": "Se apoya en Juan 1:3, 5:18 y 20:28, y en el theós de 1:18. El concilio de Nicea, en el 325, lo dijo con otra fórmula: de la misma naturaleza que el Padre.", "c": "En Juan 17:3 el Padre es «el solo Dios verdadero», y en 14:28 es mayor. La fórmula de una naturaleza y varias personas no está en el versículo: se armó después." },
+    { "q": "El Verbo era «un dios»", "a": "Testigos de Jehová; su Biblia traduce «la Palabra era un dios»", "x": "El que está con Dios no es ese mismo Dios. El primer «Dios» lleva artículo y el segundo no. La Palabra es un ser poderoso, parecido a Dios, el primero que él creó, y por medio de él hizo lo demás.", "f": "Se apoya en Juan 17:3 y 14:28, en Proverbios 8:22 y en Hechos 28:6, donde la misma palabra sin artículo se traduce «un dios».", "c": "En el mismo capítulo hay otros «Dios» sin artículo que se traducen «Dios». En 20:28 Tomás lo dice con artículo. Y se le objeta que quedan dos dioses en un libro que habla de uno solo." },
+    { "q": "Es la Palabra y la Sabiduría de Dios en acción", "a": "Lectura de una parte de los estudiosos, judíos y cristianos, que ponen a Juan junto a los textos judíos de su época", "x": "La Biblia hebrea habla de la palabra y de la sabiduría de Dios como si fueran alguien. Es una manera de decir que Dios mismo crea, habla y guía. Juan toma ese lenguaje conocido.", "f": "Se apoya en Salmo 33:6, Proverbios 8 y Sabiduría 9. Filón de Alejandría, judío del tiempo de Jesús, llegó a llamar al lógos «segundo dios».", "c": "Ninguno de esos textos dice que la Palabra o la Sabiduría «se hizo carne», como Juan 1:14. Eso explica de dónde viene el lenguaje, no todo lo que Juan hace con él." },
+    { "q": "Es el plan de Dios, no una persona todavía", "a": "Lectura de una parte de los unitarios; la defendieron también los cristadelfianos desde el siglo XIX", "x": "Lógos es lo que suele ser: palabra, pensamiento, propósito. Estaba con Dios como está con uno lo que piensa. Se vuelve alguien en 1:14, en Jesús.", "f": "Se apoya en Génesis 1:3, Isaías 55:11 y Juan 17:3, en Romanos 4:17, donde Dios llama a lo que no es como si ya fuera, y en que lógos casi siempre es algo dicho y no alguien.", "c": "Juan 1:10 dice que estaba en el mundo y que el mundo fue hecho por él. En 17:5 Jesús habla de la gloria que tuvo con el Padre «antes que el mundo fuese»." }
+  ],
+  "chocan": "Todas aceptan que el Verbo estaba con Dios en el principio y que Juan lo une a Jesús. Chocan en si era alguien antes de 1:14 y en qué dice theós sin artículo: quién es, cómo es o qué clase de ser es.",
+  "pregunta": "Lee Juan 1:1-3 con «Palabra» en lugar de «Verbo». ¿Te suena a alguien o a algo? ¿Y cuando llegas a 1:14?"
+}

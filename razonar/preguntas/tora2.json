@@ -1,0 +1,500 @@
+[
+  {
+    "id": "adan-930-anos",
+    "t": "Si Dios dijo «el día que de él comieres, morirás», ¿por qué Adán vivió 930 años?",
+    "e": "Génesis a Deuteronomio",
+    "r": "GEN.2.17",
+    "d": "Dios avisa que el día que coma del árbol, morirá. Adán come, sale del huerto, tiene hijos y muere a los 930 años. La serpiente había dicho: «No moriréis».",
+    "p": [
+      { "r": "GEN.2.17", "v": ["rv1909"], "w": ["H4191"] },
+      { "r": "GEN.3.4", "v": ["rv1909"] },
+      { "r": "GEN.5.5", "v": ["rv1909"] }
+    ],
+    "pistas": [
+      {
+        "x": "Después de comer, Dios dice «polvo eres, y al polvo serás tornado». Y saca al hombre del huerto para que no tome «del árbol de la vida, y coma, y viva para siempre».",
+        "p": [
+          { "r": "GEN.3.19", "v": ["rv1909"] },
+          { "r": "GEN.3.22", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "En hebreo dice mot tamút: el verbo morir dos veces. Salomón le dice lo mismo a Simei: «el día que salieres… sin duda morirás». Simei sale a Gat, vuelve, y después Salomón lo manda matar.",
+        "p": [
+          { "r": "1KI.2.37", "v": ["rv1909"], "w": ["H4191"] },
+          { "r": "1KI.2.40-41", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Pablo escribe «en Adán todos mueren». Y a gente que estaba viva la llama muertos «en vuestras transgresiones y pecados».",
+        "p": [
+          { "r": "1CO.15.22", "v": ["rv1909"] },
+          { "r": "EPH.2.1", "v": ["blm"] }
+        ]
+      },
+      {
+        "x": "Un salmo dice que mil años delante de Dios son como el día de ayer. El libro de Jubileos, escrito hacia el siglo II antes de Cristo, dice que a Adán le faltaron setenta años para mil y que por eso murió dentro de «ese día».",
+        "p": [
+          { "r": "PSA.90.4", "v": ["rv1909"] },
+          { "r": "JUB.4.30", "v": ["una"] }
+        ]
+      }
+    ],
+    "no": "El texto no dice qué clase de muerte era, ni que Adán no pudiera morir antes de comer. Tampoco dice que Dios cambiara lo que había dicho.",
+    "salidas": [
+      {
+        "q": "Ese día quedó condenado a morir",
+        "a": "Najmánides (Ramban), comentarista judío del siglo XIII, y muchos lectores judíos y cristianos",
+        "x": "Mot tamút es una sentencia, no una ejecución en el acto: desde ese día el hombre queda sujeto a la muerte. Ramban lo compara con lo que Salomón le dijo a Simei. Por eso Dios le cierra el árbol de la vida y le dice que volverá al polvo. Murió por lo que hizo ese día, aunque fuera años después.",
+        "c": "El texto dice «el día», no «desde el día». Y en lo inmediato la serpiente parece tener razón: comen y no mueren."
+      },
+      {
+        "q": "Ese día murió por dentro",
+        "a": "Agustín (La ciudad de Dios, libro 13) y muchos lectores católicos y protestantes",
+        "x": "La primera muerte llega cuando Dios deja al alma que lo dejó a él. Ese mismo día Adán se esconde y sale del huerto: queda lejos de Dios. La muerte del cuerpo viene después, como consecuencia. Pablo habla así de vivos que están muertos en pecados.",
+        "c": "Génesis no habla de la muerte del alma: habla de polvo y de vivir para siempre. Esa lectura usa palabras de Pablo para explicar a Moisés."
+      },
+      {
+        "q": "Un día de Dios son mil años",
+        "a": "El libro de Jubileos (siglo II antes de Cristo) y Justino Mártir (Diálogo con Trifón 81, hacia el año 160)",
+        "x": "Mil años son para Dios como un día. Adán murió a los 930, antes de cumplir mil: murió dentro de ese «día». Así la palabra de Dios se cumplió a la letra: Adán no pasó de ese día.",
+        "c": "El salmo es una comparación poética, no una regla para leer «día». Y en Génesis 2 Dios le habla al hombre con palabras que el hombre entiende."
+      }
+    ],
+    "pregunta": "Cuando «día» o «morir» pueden tener más de un sentido, ¿qué decide cuál es: el mismo relato o lo que se escribió después?"
+  },
+  {
+    "id": "maldicion-de-canaan",
+    "t": "Si el que vio a Noé fue Cam, ¿por qué la maldición cae sobre Canaán?",
+    "e": "Génesis a Deuteronomio",
+    "r": "GEN.9.25",
+    "d": "Cam ve la desnudez de su padre y lo cuenta. Noé despierta, sabe lo que le hizo «su hijo el más joven» y no maldice a Cam: maldice a Canaán, hijo de Cam.",
+    "p": [
+      { "r": "GEN.9.22", "v": ["rv1909"], "w": ["H6172"] },
+      { "r": "GEN.9.24-25", "v": ["rv1909"], "w": ["H6996", "H3667"] }
+    ],
+    "pistas": [
+      {
+        "x": "Al salir del arca, Dios bendice a Noé y a sus hijos, Cam incluido. Y el texto llama a Cam «padre de Canaán» dos veces: al presentarlo y al contar lo que vio.",
+        "p": [
+          { "r": "GEN.9.1", "v": ["rv1909"] },
+          { "r": "GEN.9.18", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "El texto dice que lo hizo «su hijo el más joven», hakatán. En la lista el orden es Sem, Cam y Jafet. Y Canaán es el cuarto en la lista de los hijos de Cam.",
+        "p": [
+          { "r": "GEN.10.6", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "«Ver la desnudez», ervát, es como Levítico nombra una relación prohibida: «y viere su desnudez». Levítico 18 empieza diciendo que no hagan «como hacen en la tierra de Canaán».",
+        "p": [
+          { "r": "LEV.20.17", "v": ["rv1909"], "w": ["H6172", "H7200"] },
+          { "r": "LEV.18.3", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "La ley dice que los hijos no mueren por los padres: cada uno por su pecado. Y el mandamiento dice que Dios visita «la maldad de los padres sobre los hijos».",
+        "p": [
+          { "r": "DEU.24.16", "v": ["rv1909"] },
+          { "r": "EXO.20.5", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "El texto no maldice a Cam, ni habla de color de piel ni de África. Esa lectura, la llamada maldición de Cam, se usó siglos después para defender la esclavitud.",
+    "salidas": [
+      {
+        "q": "Canaán tuvo parte en lo que pasó",
+        "a": "Rabí Nehemías, en el midrash Bereshit Rabá 36:7",
+        "x": "Si el castigo cae sobre Canaán, es porque él hizo algo. Según esta lectura, Canaán vio primero a Noé y se lo contó a Cam. Por eso el texto lo nombra dos veces al contar la historia, y la maldición cae sobre el que estuvo metido.",
+        "c": "Génesis no dice que Canaán estuviera allí. Quien ve y cuenta, según el versículo 22, es Cam."
+      },
+      {
+        "q": "Noé no podía maldecir al que Dios ya bendijo",
+        "a": "Rabí Judá, en el midrash Bereshit Rabá 36:7",
+        "x": "Dios había bendecido a Noé y a sus hijos. Una maldición no cae donde Dios puso bendición. Noé no puede tocar a Cam y lo castiga en su hijo: el que deshonró a su padre recibe la deshonra en el suyo.",
+        "c": "Deja a Canaán pagando lo que no hizo, contra Deuteronomio 24:16. Y Génesis no dice que la bendición impidiera la maldición."
+      },
+      {
+        "q": "El cuarto hijo por el cuarto hijo",
+        "a": "Rashi, comentarista judío del siglo XI, siguiendo el mismo midrash",
+        "x": "Según el midrash, Cam le hizo un daño a su padre que le impidió tener otro hijo. Noé responde en lo mismo: maldice al cuarto hijo de Cam, que será siervo de los hijos de sus hermanos. El castigo copia la falta.",
+        "c": "Lo del daño a Noé no está en Génesis: viene del midrash. El texto solo dice que Cam vio y contó."
+      },
+      {
+        "q": "El relato explica la historia de Israel",
+        "a": "Muchos estudiosos académicos de la Biblia, como Gerhard von Rad",
+        "x": "El que lee es Israel, que va a entrar en Canaán. Por eso el texto nombra a Canaán desde el principio y lo hace siervo de Sem, de quien vienen los hebreos. El relato da razón de por qué los cananeos terminan sometidos, como los gabaonitas en Josué 9:23.",
+        "c": "Es una idea de cómo se formó el texto; no hay manuscrito que la muestre. Y deja sin explicar lo que el relato sí cuenta: lo que hizo Cam."
+      }
+    ],
+    "pregunta": "Cuando un castigo cae sobre alguien que el texto no muestra pecando, ¿la culpa se busca en el texto, fuera de él o en quien lo escribió?"
+  },
+  {
+    "id": "isaac-volveremos",
+    "t": "Si Abraham iba a sacrificar a Isaac, ¿por qué les dice a los criados «volveremos»?",
+    "e": "Génesis a Deuteronomio",
+    "r": "GEN.22.5",
+    "d": "Dios le pide a Abraham ofrecer a Isaac en holocausto. Al pie del monte, Abraham les dice a los criados que él y el muchacho irán, adorarán y volverán. En hebreo es un verbo en plural: venashúva.",
+    "p": [
+      { "r": "GEN.22.1-2", "v": ["rv1909"] },
+      { "r": "GEN.22.5", "v": ["rv1909"], "w": ["H7725"] }
+    ],
+    "pistas": [
+      {
+        "x": "Isaac pregunta dónde está el cordero. Abraham responde: «Dios se proveerá de cordero para el holocausto, hijo mío».",
+        "p": [
+          { "r": "GEN.22.7-8", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Al bajar, el texto dice «tornóse Abraham á sus mozos», sin nombrar a Isaac. Abraham ibn Ezra, en el siglo XII, cuenta que algunos leían de ahí que Isaac sí fue sacrificado y revivió; él lo rechaza: dice que eso es lo contrario de lo que dice el texto.",
+        "p": [
+          { "r": "GEN.22.12", "v": ["rv1909"] },
+          { "r": "GEN.22.19", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Hebreos dice que la promesa era «en Isaac te será llamada simiente», y que Abraham pensaba que Dios puede levantar aun de los muertos.",
+        "p": [
+          { "r": "HEB.11.17-19", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Por Jeremías, Dios dice de los que quemaban a sus hijos en el fuego: «cosa que yo no les mandé, ni subió en mi corazón».",
+        "p": [
+          { "r": "JER.7.31", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "El texto no dice qué pensaba Abraham, ni que Isaac fuera un niño pequeño: carga la leña. Tampoco dice que Abraham le contara a Isaac lo que Dios le pidió.",
+    "salidas": [
+      {
+        "q": "Creía que Dios le devolvería a Isaac",
+        "a": "La carta a los Hebreos (11:19) y lectores cristianos",
+        "x": "Dios había prometido descendencia por Isaac. Si Isaac moría, Dios tendría que levantarlo para cumplir. Abraham obedece y a la vez dice «volveremos»: confía en que Dios cumple su promesa, aun desde la muerte.",
+        "c": "Génesis no dice que Abraham pensara en resurrección; eso lo dice Hebreos siglos después. Y en Génesis nadie espera que un muerto vuelva."
+      },
+      {
+        "q": "Dijo más de lo que sabía",
+        "a": "Rashi, comentarista judío del siglo XI, siguiendo el Midrash Tanjuma",
+        "x": "Abraham no sabía cómo iba a terminar, pero sus palabras anunciaron lo que pasó: los dos volvieron. Para Rashi, en ese «volveremos» Abraham profetizó. Su boca dijo más de lo que él veía en ese momento.",
+        "c": "El texto no llama profecía a esas palabras. Y si las dijo sin saber, no muestran nada de lo que Abraham creía."
+      },
+      {
+        "q": "Confiaba en que Dios daría otra salida",
+        "a": "Muchos comentaristas judíos y cristianos",
+        "x": "Abraham no sabe cómo, pero sabe que Dios no se contradice: el hijo de la promesa no puede faltar. Por eso dice «volveremos» y «Dios se proveerá». Sube dispuesto a obedecer, esperando que Dios abra un camino que él no ve.",
+        "c": "Si Abraham contaba con que Dios lo detendría, la prueba pierde peso. Y el ángel dice «ya conozco que temes á Dios», no que confiaba en una salida."
+      }
+    ],
+    "pregunta": "Para saber qué pensaba un personaje, ¿bastan sus palabras, o hace falta que el narrador lo diga?"
+  },
+  {
+    "id": "bendicion-robada",
+    "t": "Si Isaac fue engañado, ¿por qué no puede retirar la bendición que le dio a Jacob?",
+    "e": "Génesis a Deuteronomio",
+    "r": "GEN.27.33",
+    "d": "Isaac descubre que bendijo a Jacob creyendo que era Esaú. Tiembla, pero no la retira: «Yo le bendije, y será bendito». Ante el llanto de Esaú dice que ya no tiene qué darle.",
+    "p": [
+      { "r": "GEN.27.33-35", "v": ["rv1909"], "w": ["H2729", "H1288"] },
+      { "r": "GEN.27.37-38", "v": ["rv1909"] }
+    ],
+    "pistas": [
+      {
+        "x": "Antes de nacer los gemelos, Dios le dice a Rebeca: «el mayor servirá al menor».",
+        "p": [
+          { "r": "GEN.25.23", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Después, ya sabiendo quién es, Isaac llama a Jacob y lo bendice otra vez: «te dé la bendición de Abraham».",
+        "p": [
+          { "r": "GEN.28.1", "v": ["rv1909"] },
+          { "r": "GEN.28.3-4", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Los gabaonitas engañan a Josué para lograr un pacto. Al descubrirlo, los príncipes dicen: «les hemos jurado por Jehová… no les podemos tocar». Y Balaam dice de Dios: «él bendijo, y no podré revocarla».",
+        "p": [
+          { "r": "JOS.9.19", "v": ["rv1909"] },
+          { "r": "NUM.23.20", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Hebreos dice que Esaú buscó la bendición con lágrimas y «no halló lugar de arrepentimiento».",
+        "p": [
+          { "r": "HEB.12.17", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "El texto no dice que Dios aprobara el engaño de Rebeca y Jacob. Tampoco que Isaac no pudiera bendecir a Esaú: le da otras palabras en 27:39-40.",
+    "salidas": [
+      {
+        "q": "La palabra dicha no se recoge",
+        "a": "Muchos comentaristas modernos de la Biblia",
+        "x": "Una bendición solemne no era un deseo: era un acto que obraba. Dicha, quedaba hecha, como un juramento. Por eso Josué cumple con los gabaonitas aunque lo engañaron, y Balaam no puede deshacer lo que Dios bendijo.",
+        "c": "La ley sí deja deshacer palabras: un padre puede anular el voto de su hija (Números 30:5). Y Isaac igual da otras palabras a Esaú."
+      },
+      {
+        "q": "Isaac la confirmó a sabiendas",
+        "a": "Rashi, siguiendo el midrash Bereshit Rabá 67:2",
+        "x": "Isaac tiembla y luego dice «y será bendito»: ahora la da sabiendo a quién. Para que nadie diga que Jacob la tuvo solo por engaño, la confirma, y en 28:3-4 lo bendice otra vez por su propia voluntad.",
+        "c": "Génesis no dice por qué tembló ni que cambiara de parecer. Y deja el engaño sin juicio en este relato."
+      },
+      {
+        "q": "La bendición iba a donde Dios dijo",
+        "a": "Pablo en Romanos 9:10-13 y la lectura reformada",
+        "x": "Pablo cita «el mayor servirá al menor» para mostrar que la elección no depende de obras. Isaac quería bendecir a Esaú, pero la bendición va a donde Dios dijo antes del nacimiento. Isaac no puede retirarla porque nunca dependió de él.",
+        "c": "Pablo habla de elección, no explica por qué Isaac no pudo cambiar sus palabras. Y el engaño queda sin explicar: Jacob después es engañado por Labán."
+      }
+    ],
+    "pregunta": "Si un texto cuenta un engaño sin juzgarlo, ¿eso quiere decir que lo aprueba?"
+  },
+  {
+    "id": "balaam-furor",
+    "t": "Si Dios le dijo a Balaam «ve con ellos», ¿por qué se enoja porque iba?",
+    "e": "Génesis a Deuteronomio",
+    "r": "NUM.22.22",
+    "d": "La primera noche Dios le dice a Balaam que no vaya. La segunda le dice: «levántate y ve con ellos». Balaam va, y enseguida «el furor de Dios se encendió porque él iba».",
+    "p": [
+      { "r": "NUM.22.20-22", "v": ["rv1909"], "w": ["H1980", "H7854"] }
+    ],
+    "pistas": [
+      {
+        "x": "La primera vez Dios fue claro: «No vayas con ellos, ni maldigas al pueblo; porque es bendito». Aun así, Balaam pidió a los enviados que esperaran otra noche, para ver qué más le decía.",
+        "p": [
+          { "r": "NUM.22.12", "v": ["rv1909"] },
+          { "r": "NUM.22.19", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "El ángel le dice «tu camino es perverso delante de mí». Y luego le repite el mismo permiso: «Ve con esos hombres: empero la palabra que yo te dijere, esa hablarás».",
+        "p": [
+          { "r": "NUM.22.32", "v": ["rv1909"], "w": ["H3399"] },
+          { "r": "NUM.22.35", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "El ángel se pone en el camino lesatán, «por adversario suyo», y lo repite en el versículo 32. Es la misma palabra que en Job se usa para el satán.",
+        "p": [
+          { "r": "NUM.22.22", "v": ["rv1909"], "w": ["H7854"] }
+        ]
+      },
+      {
+        "x": "Otros textos lo juzgan: Moisés dice que lo de Peor fue «por consejo de Balaam», y Pedro, que «amó el premio de la maldad».",
+        "p": [
+          { "r": "NUM.31.16", "v": ["rv1909"] },
+          { "r": "2PE.2.15", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "Números 22 no dice qué pensaba Balaam al salir. Antes, él mismo dice que no puede ir contra la palabra de Dios ni por una casa llena de plata y oro (22:18).",
+    "salidas": [
+      {
+        "q": "Dios vio lo que Balaam quería",
+        "a": "Rashi y muchos lectores cristianos, con 2 Pedro 2:15",
+        "x": "Dios lo deja ir, pero Balaam iba con ganas, sabiendo que el viaje no agradaba a Dios, y esperando la paga. El permiso no cambiaba lo que había en él. Por eso el enojo cae sobre el que va, no sobre el ir.",
+        "c": "Números 22 no habla de su deseo; muestra a Balaam pidiendo permiso y obedeciendo. Lo de la paga viene de otros textos y de hechos posteriores."
+      },
+      {
+        "q": "Dios lo dejó ir por donde quería",
+        "a": "El Talmud (Makot 10b), que saca de aquí una regla",
+        "x": "Dios ya había dicho que no, y Balaam preguntó otra vez. La regla del Talmud: «por el camino que la persona quiere ir, por ahí la llevan». El «ve» no aprueba el viaje: deja que Balaam siga lo que busca. El ángel en el camino muestra lo que costaba.",
+        "c": "El texto no dice que el permiso fuera a disgusto: tiene una condición seria, y el ángel lo repite tal cual en el versículo 35."
+      },
+      {
+        "q": "El episodio de la burra vino de otra mano",
+        "a": "Estudiosos académicos: Julius Wellhausen en el siglo XIX; hoy otros, como Alexander Rofé",
+        "x": "En el episodio de la burra (22:22-35) Dios se opone al viaje. Para Wellhausen viene de otra fuente; para Rofé, es un añadido tardío que se burla de Balaam. Al unirlo quedó la costura: el versículo 35 repite el permiso del 20.",
+        "c": "Es una reconstrucción: no hay manuscrito sin el episodio, y los estudiosos no coinciden en dónde cortar. Tal como está, se lee como un solo relato."
+      }
+    ],
+    "pregunta": "Cuando dos frases seguidas parecen chocar, ¿se busca primero lo que las une o la costura que las separa?"
+  },
+  {
+    "id": "serpiente-de-bronce",
+    "t": "Si Dios prohibió hacer imágenes, ¿por qué manda hacer una serpiente para mirarla?",
+    "e": "Génesis a Deuteronomio",
+    "r": "NUM.21.8",
+    "d": "Serpientes muerden al pueblo en el desierto. Dios manda a Moisés hacer una serpiente y ponerla en un asta: el mordido que la mire, vivirá. Moisés la hace de nejóshet, bronce.",
+    "p": [
+      { "r": "NUM.21.8-9", "v": ["rv1909"], "w": ["H8314", "H5175", "H5178"] }
+    ],
+    "pistas": [
+      {
+        "x": "El mandamiento dice «No te harás imagen» y sigue: «No te inclinarás á ellas, ni las honrarás». Y Dios mismo manda hacer dos querubines de oro sobre el arca.",
+        "p": [
+          { "r": "EXO.20.4-5", "v": ["rv1909"] },
+          { "r": "EXO.25.18", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Siglos después, el rey Ezequías hace pedazos la serpiente que hizo Moisés, «porque hasta entonces le quemaban perfumes», y la llama Nejushtán.",
+        "p": [
+          { "r": "2KI.18.4", "v": ["rv1909"], "w": ["H5180"] }
+        ]
+      },
+      {
+        "x": "Sabiduría, libro que está en la Biblia católica y ortodoxa, dice que el que se volvía hacia ella «no era salvo por lo que veía, sino por ti». La Misná, hacia el año 200, dice que sanaban al volver el corazón a Dios (Rosh Hashaná 3:8).",
+        "p": [
+          { "r": "WIS.16.7", "v": ["blm"] }
+        ]
+      },
+      {
+        "x": "Jesús dice: «como Moisés levantó la serpiente en el desierto, así es necesario que el Hijo del hombre sea levantado».",
+        "p": [
+          { "r": "JHN.3.14", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "Números no dice que la serpiente tuviera poder, ni que se le diera culto en el desierto. Tampoco dice qué significaba.",
+    "salidas": [
+      {
+        "q": "Lo prohibido es la imagen para adorar",
+        "a": "Lectura judía tradicional, católica y ortodoxa, y muchos protestantes",
+        "x": "El mandamiento une hacer y adorar: «no te inclinarás á ellas». Dios mismo manda querubines para el santuario. La serpiente no se adoraba: era una señal para mirar. Cuando empezaron a quemarle perfumes, Ezequías la rompió.",
+        "c": "Ezequías muestra que la señal terminó adorada, el riesgo que la ley quería evitar. Y Deuteronomio 4:16-18 prohíbe hacer figura de cualquier animal que se arrastra."
+      },
+      {
+        "q": "No sanaba la serpiente, sanaba Dios",
+        "a": "La Misná (Rosh Hashaná 3:8) y el libro de la Sabiduría",
+        "x": "La serpiente no tenía poder. Era una manera de hacer que el pueblo alzara los ojos y volviera el corazón a Dios. El que miraba confiaba en la palabra de Dios, no en el metal. No hay imagen de culto: hay un llamado.",
+        "c": "No explica por qué Dios eligió una figura de serpiente, el animal que los mordía. Y Números dice «mirare á ella, vivirá», sin hablar del corazón."
+      },
+      {
+        "q": "Era figura de Cristo levantado",
+        "a": "Jesús en Juan 3:14 y la lectura cristiana desde los primeros siglos",
+        "x": "Jesús toma la serpiente como anuncio de su cruz. El mordido mira lo que se levantó y vive; el que cree en el Hijo levantado tiene vida. La imagen no era para adorarla sino para señalar lo que vendría.",
+        "c": "Números no habla de nada futuro. Y la serpiente es también en la Biblia figura del mal (Génesis 3): ver figuras deja abierto qué detalle cuenta."
+      },
+      {
+        "q": "Rastro de un culto antiguo",
+        "a": "Algunos estudiosos y arqueólogos",
+        "x": "En Timna, al sur de Israel, el arqueólogo Beno Rothenberg halló una pequeña serpiente de cobre en un santuario madianita. Moisés estaba casado con una madianita. Para estos estudiosos, era un objeto de culto antiguo que el relato explica con Moisés, hasta que Ezequías lo quitó.",
+        "c": "Es una suposición: el hallazgo no prueba relación con Números, y la fecha y el uso del santuario se discuten."
+      }
+    ],
+    "pregunta": "Para saber si un texto contradice una ley, ¿basta con leer la ley sola, o hay que ver cómo la aplica el resto del libro?"
+  },
+  {
+    "id": "muerte-de-moises",
+    "t": "Si Moisés escribió la ley, ¿quién escribió su muerte y que nadie sabe dónde está su sepulcro?",
+    "e": "Génesis a Deuteronomio",
+    "r": "DEU.34.6",
+    "d": "Deuteronomio dice que Moisés escribió «esta ley» en un libro. Al final cuenta su muerte, que fue enterrado en Moab y que «ninguno sabe su sepulcro hasta hoy».",
+    "p": [
+      { "r": "DEU.34.5-6", "v": ["rv1909"], "w": ["H6912"] },
+      { "r": "DEU.31.24", "v": ["rv1909"] }
+    ],
+    "pistas": [
+      {
+        "x": "«Hasta hoy» mira hacia atrás desde otro tiempo. Y el versículo 10 dice: «nunca más se levantó profeta en Israel como Moisés».",
+        "p": [
+          { "r": "DEU.34.10", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "«Y enterrólo»: en hebreo el verbo va en singular y no dice quién lo enterró. La traducción griega antigua dice «lo enterraron», en plural.",
+        "p": [
+          { "r": "DEU.34.6", "v": ["rv1909", "lxx"], "w": ["H6912"] }
+        ]
+      },
+      {
+        "x": "El Talmud discute quién escribió los últimos ocho versículos: una opinión dice que Josué; Rabí Simeón dice que Moisés, al dictado de Dios y con lágrimas (Bava Batra 15a). Josué escribió palabras «en el libro de la ley de Dios».",
+        "p": [
+          { "r": "JOS.24.26", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Judas dice que el arcángel Miguel disputó con el diablo por el cuerpo de Moisés. Josefo, hacia el año 93, dice que Moisés escribió su muerte para que nadie dijera que se fue con Dios (Antigüedades 4.326).",
+        "p": [
+          { "r": "JUD.1.9", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "Ningún texto dice que Moisés escribiera los cinco libros enteros. Dice que escribió partes: palabras de Dios, «esta ley», un cántico, las jornadas (Éxodo 24:4, Deuteronomio 31:9 y 31:22, Números 33:2). Jesús habla del «libro de Moisés» (Marcos 12:26).",
+    "salidas": [
+      {
+        "q": "Lo añadió Josué",
+        "a": "Una opinión en el Talmud (Bava Batra 15a) y muchos lectores judíos y cristianos",
+        "x": "Moisés escribió la ley hasta su muerte. El relato de la muerte lo completó su sucesor, que también escribía en el libro de la ley. Así la obra sigue siendo de Moisés, con un cierre que él no podía escribir.",
+        "c": "«Hasta hoy» y «nunca más se levantó profeta como Moisés» suenan a mucho tiempo después, no a días. Y el texto no nombra a Josué."
+      },
+      {
+        "q": "Lo escribió Moisés por anticipado",
+        "a": "Rabí Simeón en el Talmud y el historiador Josefo",
+        "x": "Dios le dictó todo, también su muerte, y Moisés lo escribió llorando. Para Josefo lo hizo para que nadie lo tomara por alguien que no murió. Así la Torá entera sale de la mano de Moisés, sin que le falte una letra.",
+        "c": "Choca con «hasta hoy», que mira desde lejos, y con «nunca más se levantó profeta», que compara con los que vinieron después de él."
+      },
+      {
+        "q": "La Torá se terminó mucho después",
+        "a": "La mayoría de los estudiosos académicos",
+        "x": "Los cinco libros se formaron en siglos, con materiales de distintas épocas. Estos versículos los escribió alguien que miraba a Moisés de lejos: por eso «hasta hoy». «Ley de Moisés» habla de su origen, no de quién puso cada línea.",
+        "c": "No se conoce manuscrito sin estos versículos: las etapas que propone no se ven en ningún texto. Y Jesús dice de Moisés «de mí escribió él» (Juan 5:46)."
+      }
+    ],
+    "pregunta": "Para decidir quién escribió un texto, ¿pesa más lo que dice la tradición o las pistas que deja el mismo texto?"
+  },
+  {
+    "id": "fuego-extrano",
+    "t": "¿Qué tenía de malo el fuego de Nadab y Abiú, si solo ofrecieron incienso?",
+    "e": "Génesis a Deuteronomio",
+    "r": "LEV.10.1",
+    "d": "Dos hijos de Aarón ponen fuego e incienso en sus incensarios y los ofrecen. El texto dice que fue «fuego extraño, que él nunca les mandó». Sale fuego de delante de Dios y mueren.",
+    "p": [
+      { "r": "LEV.10.1-3", "v": ["rv1909"], "w": ["H2114", "H6680"] }
+    ],
+    "pistas": [
+      {
+        "x": "Un versículo antes, el fuego que sale «de delante de Jehová» consume la ofrenda y el pueblo alaba. El mismo giro se repite con Nadab y Abiú.",
+        "p": [
+          { "r": "LEV.9.24", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Justo después, Dios le habla a Aarón y le prohíbe a él y a sus hijos beber vino o sidra al entrar al tabernáculo, «porque no muráis».",
+        "p": [
+          { "r": "LEV.10.8-9", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Levítico 16 empieza recordando la muerte de los dos hijos, y manda que el incensario se llene con brasas tomadas «del altar».",
+        "p": [
+          { "r": "LEV.16.1", "v": ["rv1909"] },
+          { "r": "LEV.16.12", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Zará, «extraño», es la misma palabra de Éxodo 30:9: sobre el altar del incienso no se ofrecerá «sahumerio extraño». Nadab y Abiú habían subido al monte con Moisés y habían visto a Dios.",
+        "p": [
+          { "r": "EXO.30.9", "v": ["rv1909"], "w": ["H2114"] },
+          { "r": "EXO.24.9-11", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "El texto no dice que estuvieran borrachos, ni de dónde tomaron el fuego. Dice solo que Dios no lo mandó. Y de Aarón dice que «calló».",
+    "salidas": [
+      {
+        "q": "Entraron bebidos",
+        "a": "El midrash Levítico Rabá (12:1 y 20:9)",
+        "x": "La única ley que Dios da justo después es no beber vino al entrar al tabernáculo, y la da con las palabras «porque no muráis». Si esa ley llega ahí, es porque eso fue lo que pasó con los dos hijos.",
+        "c": "El texto no dice que bebieran. Y Levítico Rabá misma da otras razones junto a esta: entrar sin lavarse, sin las ropas, sin hijos. La tradición no tiene una sola respuesta."
+      },
+      {
+        "q": "El fuego no venía de donde debía",
+        "a": "Rashbam, comentarista judío del siglo XII",
+        "x": "Ese día de la inauguración el fuego tenía que venir del cielo, y vino. Moisés no quería fuego hecho por hombres en la tienda, y ellos lo metieron: eso le quitaba fuerza al milagro. Lo «extraño» no es el incienso: es el origen del fuego.",
+        "c": "Levítico 10 no dice de dónde tomaron el fuego; Levítico 16 es una regla que viene después. Y no explica por qué ese error se paga con la muerte."
+      },
+      {
+        "q": "Hicieron lo que Dios no mandó",
+        "a": "Iglesias reformadas que siguen el llamado principio regulador del culto",
+        "x": "El texto da una sola razón: «que él nunca les mandó». No dice que estuviera prohibido. En el culto no basta con que algo no esté prohibido: tiene que estar mandado. Moisés lo resume: «En mis allegados me santificaré».",
+        "c": "La frase puede referirse solo a ese día y a esa ofrenda, no a toda regla del culto. Y deja abierto quién decide qué cuenta como mandado."
+      }
+    ],
+    "pregunta": "Cuando el texto da un dato («que él nunca les mandó») y calla el resto, ¿hasta dónde se puede llenar el hueco?"
+  }
+]

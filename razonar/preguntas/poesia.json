@@ -1,0 +1,315 @@
+[
+  {
+    "id": "elifaz-escrito",
+    "t": "¿Por qué Pablo cita como Escritura a Elifaz, si Dios dijo que no habló lo recto?",
+    "e": "Poesía y profetas",
+    "r": "JOB.42.7",
+    "d": "Al final de Job, Dios dice que Elifaz y sus dos amigos no hablaron lo recto, como Job. Pero en 1 Corintios 3:19 Pablo cita una frase de Elifaz con «escrito está».",
+    "p": [
+      { "r": "JOB.42.7", "v": ["rv1909", "blm"], "w": ["H0413"] },
+      { "r": "1CO.3.19", "v": ["rv1909"], "w": ["G1125"] }
+    ],
+    "pistas": [
+      { "x": "La frase la dice Elifaz en Job 5:13. Pablo no copia la traducción griega antigua: usa otro verbo, drássomai, que no sale en ningún otro lugar del Nuevo Testamento, y dice «la astucia de ellos», como el hebreo beormám.",
+        "p": [{ "r": "JOB.5.13", "v": ["rv1909", "lxx"], "w": ["H6191"] }, { "r": "1CO.3.19", "v": ["rv1909"], "w": ["G1405", "G3834"] }] },
+      { "x": "Elifaz sostiene que ningún inocente se pierde. Job dice lo contrario: que Dios consume al perfecto y al impío. Al final, Dios dice que Job habló lo recto y los amigos no.",
+        "p": [{ "r": "JOB.4.7", "v": ["rv1909"] }, { "r": "JOB.9.22", "v": ["rv1909"] }] },
+      { "x": "En 42:7 el hebreo dice elái: «a mí» o «hacia mí». Muchas traducciones ponen «de mí»; la traducción griega antigua y la Vulgata ponen «delante de mí». El versículo 8 repite la misma frase.",
+        "p": [{ "r": "JOB.42.7", "v": ["rv1909", "lxx", "vul"], "w": ["H0413"] }, { "r": "JOB.42.8", "v": ["rv1909"] }] },
+      { "x": "Dios también reprende a Job: «¿Quién es ése que oscurece el consejo con palabras sin sabiduría?». Y Job reconoce que habló de lo que no entendía.",
+        "p": [{ "r": "JOB.38.2", "v": ["rv1909"] }, { "r": "JOB.42.3", "v": ["rv1909"] }] }
+    ],
+    "no": "Pablo no nombra a Elifaz ni dice que tuviera razón en todo. Y Dios, en 42:7, no dice cuáles frases de los amigos fueron las que no eran rectas.",
+    "salidas": [
+      { "q": "Elifaz dijo verdades, pero las usó mal",
+        "a": "Muchos comentaristas cristianos, católicos y protestantes",
+        "x": "Que Dios atrapa a los sabios en su propia astucia es verdad, y otros textos lo dicen. El error de los amigos fue usar verdades generales para concluir que Job sufría por sus pecados. Dios reprocha esa conclusión, no cada frase. Pablo toma la frase sola, sin la conclusión.",
+        "c": "El libro no dice qué frases de los amigos valen y cuáles no; esa lista la pone el lector. Con ese método se puede citar casi cualquier cosa que dijeron, también lo que dijeron mal." },
+      { "q": "«Escrito está» dice dónde está la frase, no quién tiene razón",
+        "a": "Parte de los estudiosos del Nuevo Testamento",
+        "x": "Para Pablo, todo el libro de Job es Escritura, discursos incluidos. Citar con «escrito está» señala que la frase está en ese libro. Pablo la usa porque le sirve para su punto: la sabiduría del mundo es necedad ante Dios. Que Elifaz la dijera no cambia lo que la frase dice.",
+        "c": "Pablo usa «escrito está» para dar peso a lo que enseña; si solo ubicara la frase, la cita no probaría nada. Y si una frase de alguien a quien Dios reprendió sirve de prueba, hace falta decir por qué." },
+      { "q": "Dios reprocha cómo hablaron, no cada frase",
+        "a": "Algunos comentaristas que leen el hebreo elái como «a mí»",
+        "x": "Job, aun quejándose, le habló a Dios de frente. Los amigos hablaron sobre Dios para defenderlo y le hablaron a Job. Lo recto de Job fue hablarle a Dios con verdad, no acertar en todo. Por eso una frase de Elifaz puede ser cierta y Pablo puede citarla.",
+        "c": "elái también sirve para «acerca de mí», y así lo lee la mayoría de las traducciones. Si es así, el reproche sí es por lo que dijeron de Dios, y la frase de Elifaz queda dentro." }
+    ],
+    "pregunta": "Cuando un libro cuenta lo que dijo alguien, ¿cómo sabes si el libro lo aprueba o solo lo cuenta?"
+  },
+  {
+    "id": "salmo22-leon",
+    "t": "¿El Salmo 22 dice «horadaron mis manos y mis pies» o «como león mis manos y mis pies»?",
+    "e": "Poesía y profetas",
+    "r": "PSA.22.16",
+    "d": "rv1909 y kjv dicen «horadaron mis manos y mis pies». El hebreo que se lee hoy dice kaarí, «como el león», y la frase queda sin verbo: «como el león mis manos y mis pies».",
+    "p": [
+      { "r": "PSA.22.16", "v": ["rv1909", "lxx", "vul"], "w": ["H0738"] }
+    ],
+    "pistas": [
+      { "x": "La misma palabra, kaarí, sale en Isaías 38:13: «Como un león molió todos mis huesos». Y el mismo salmo habla de leones en 22:13 y en 22:21.",
+        "p": [{ "r": "ISA.38.13", "v": ["rv1909"], "w": ["H0738"] }, { "r": "PSA.22.13", "v": ["rv1909"], "w": ["H0738"] }] },
+      { "x": "La traducción griega antigua, hecha antes de Cristo, pone órixan: «cavaron». Es el verbo que esa traducción usa en Génesis 26:25 para cavar un pozo. La Vulgata la sigue: «foderunt», cavaron.",
+        "p": [{ "r": "PSA.22.16", "v": ["lxx", "vul"] }, { "r": "GEN.26.25", "v": ["rv1909", "lxx"] }] },
+      { "x": "Un fragmento de los Salmos hallado en Nahal Hever, cerca del mar Muerto, escribe la palabra terminada en u y no en i. Así puede leerse como verbo. Se discute: en la misma frase ese copista pone «manos de ella» donde el hebreo dice «mis manos», y unos lo toman por descuido.",
+        "p": [{ "r": "PSA.22.16", "v": ["rv1909", "wlc"], "w": ["H0738"] }] },
+      { "x": "El Nuevo Testamento no cita este versículo. Juan cita el 22:18, el reparto de la ropa. Para decir que lo traspasaron cita a Zacarías 12:10, que usa otro verbo: dakáru.",
+        "p": [{ "r": "JHN.19.37", "v": ["rv1909"], "w": ["G1574"] }, { "r": "ZEC.12.10", "v": ["rv1909"], "w": ["H1856"] }] }
+    ],
+    "no": "El salmo no habla de clavos ni de cruz. Y los evangelios cuentan la crucifixión sin decir dónde iban los clavos; solo Juan 20:25, después, habla de la señal de los clavos en las manos.",
+    "salidas": [
+      { "q": "Horadaron: el salmo anuncia la cruz",
+        "a": "Lectura cristiana tradicional, católica, ortodoxa y protestante",
+        "x": "La traducción griega, hecha antes de Cristo, leyó un verbo, y la Vulgata la siguió. El fragmento de Nahal Hever trae una forma que puede ser verbo. Jesús grita en la cruz el comienzo de este salmo, y Juan cita el reparto de la ropa, dos versículos después. Manos y pies abiertos es lo que pasa en una cruz.",
+        "c": "Cavar es abrir pozos o fosas, no clavar. La lectura de Nahal Hever es dudosa. Y ningún escrito del Nuevo Testamento usa este versículo, ni siquiera al contar la cruz." },
+      { "q": "Como león: así dice el texto hebreo",
+        "a": "Lectura judía tradicional; Rashi, en el siglo XI, lo explica con Isaías 38:13",
+        "x": "Casi todos los manuscritos hebreos dicen kaarí, y la misma forma sale en Isaías con el sentido de «como león». El salmo pinta a los enemigos como fieras: toros, perros, león. La frase es corta, como en poesía: me cercan malvados, como el león sobre mis manos y mis pies.",
+        "c": "La frase queda sin verbo, cosa rara. Y la traducción griega, hecha por judíos mucho antes de la discusión con los cristianos, leyó un verbo." },
+      { "q": "No se sabe con seguridad qué decía",
+        "a": "Muchos estudiosos del texto hebreo",
+        "x": "Las versiones antiguas no coinciden: la griega, «cavaron»; Aquila, traductor griego del siglo II, «afearon» en una edición y «ataron» en otra; Jerónimo, al traducir del hebreo, «ataron»; el hebreo de hoy, «como león». La palabra ya se leía de varias maneras. Se elige la más probable y se dice la duda.",
+        "c": "Las traducciones tienen que escoger una. Y las lecturas antiguas pueden ser intentos de entender el mismo hebreo difícil, no pruebas de que hubo otro texto." }
+    ],
+    "pregunta": "Cuando los manuscritos no coinciden en una letra, ¿qué pesa más: el más antiguo, el que traen casi todos o el que da sentido a la frase?"
+  },
+  {
+    "id": "salmo82-dioses",
+    "t": "¿A quiénes llama «dioses» el Salmo 82, y por qué Jesús lo usa para defenderse?",
+    "e": "Poesía y profetas",
+    "r": "PSA.82.6",
+    "d": "Dios habla en «la reunión de los dioses» y les dice: «Vosotros sois dioses, é hijos todos vosotros del Altísimo». Y enseguida: «como hombres moriréis». Jesús cita la frase cuando lo van a apedrear por hacerse Dios.",
+    "p": [
+      { "r": "PSA.82.6-7", "v": ["rv1909"], "w": ["H0430"] },
+      { "r": "JHN.10.33-36", "v": ["rv1909"], "w": ["G2316"] }
+    ],
+    "pistas": [
+      { "x": "La palabra es elohím, la misma que se usa para Dios. Sale también en dos leyes de Éxodo 22 sobre pleitos y autoridades: ahí rv1909 traduce «jueces» y blm traduce «Dios».",
+        "p": [{ "r": "EXO.22.8", "v": ["rv1909", "blm"], "w": ["H0430"] }, { "r": "EXO.22.28", "v": ["rv1909", "blm"], "w": ["H0430"] }] },
+      { "x": "Lo que el salmo les reprocha es juzgar mal: «¿Hasta cuándo juzgaréis injustamente?», y les manda defender al pobre y al huérfano. A Moisés, Dios le dice: «yo te he constituído dios para Faraón».",
+        "p": [{ "r": "PSA.82.2-3", "v": ["rv1909"], "w": ["H8199"] }, { "r": "EXO.7.1", "v": ["rv1909"] }] },
+      { "x": "Un rollo de Qumrán, 11QMelquisedec, del siglo I antes de Cristo, aplica el elohím del versículo 1 a Melquisedec, y los dioses juzgados son Belial y sus espíritus. En Job, «los hijos de Dios» se presentan delante de Jehová.",
+        "p": [{ "r": "PSA.82.1", "v": ["rv1909"], "w": ["H0430"] }, { "r": "JOB.1.6", "v": ["rv1909"] }] },
+      { "x": "Jesús llama al salmo «vuestra ley» y dice que la Escritura no puede ser quebrantada. Dice que los llamó dioses porque a ellos «fué hecha palabra de Dios».",
+        "p": [{ "r": "JHN.10.34-35", "v": ["rv1909"], "w": ["G3551", "G3089"] }] }
+    ],
+    "no": "Ni el salmo ni Jesús dicen que los hombres sean dioses por naturaleza. Y en Juan 10 Jesús no dice «soy uno de esos dioses»: dice que el Padre lo santificó y lo envió.",
+    "salidas": [
+      { "q": "Son los jueces de Israel",
+        "a": "Lectura tradicional de muchos comentaristas judíos y cristianos",
+        "x": "elohím se usa para los que juzgan en nombre de Dios, como en Éxodo 22. El salmo les reprocha la injusticia y les recuerda que morirán como cualquiera. Jesús argumenta de menor a mayor: si la Escritura llama dioses a simples jueces, no es blasfemia que el enviado del Padre se llame Hijo de Dios.",
+        "c": "El versículo 1 los pone en «la reunión de los dioses», y «como hombres moriréis» suena raro dicho a hombres. En Éxodo 22, además, elohím puede ser Dios mismo, como traduce blm." },
+      { "q": "Son seres del cielo que Dios juzga",
+        "a": "Muchos estudiosos del Antiguo Testamento hoy; el rollo 11QMelquisedec ya leía seres del cielo en el versículo 1",
+        "x": "La escena es un consejo en el cielo, como en Job 1. Dios juzga a los poderes que gobiernan las naciones porque las gobiernan mal, y los condena a morir como hombres. Jesús toma la palabra «dioses» para mostrar que la Escritura la aplica a otros además del Dios único.",
+        "c": "Jesús dice que son aquellos a quienes «fué hecha palabra de Dios», que suena a personas que recibieron la palabra. Y defender al pobre y al huérfano es tarea de jueces en la tierra." },
+      { "q": "Es Israel cuando recibió la ley en el Sinaí",
+        "a": "El Talmud de Babilonia (Avodá Zará 5a), cerrado hacia el año 500, y los lectores judíos que lo siguen",
+        "x": "Al recibir la ley, Israel quedó libre del ángel de la muerte: «vosotros sois dioses». Cuando dañó sus obras con el pecado, lo perdió: «como hombres moriréis». Encaja con lo que dice Jesús en Juan 10:35: dioses son aquellos a quienes llegó la palabra de Dios.",
+        "c": "El salmo no nombra el Sinaí ni la ley, y lo que reprocha es juzgar mal al pobre y al huérfano, no un pecado del pueblo en el desierto. Y el Talmud se escribió siglos después del salmo y de Juan." },
+      { "q": "Es lo que Dios quiere hacer del hombre",
+        "a": "Ireneo de Lyon (Contra las herejías 4.38.4, hacia el año 180) y la tradición ortodoxa de la deificación",
+        "x": "Dios llamó al hombre a ser hijo del Altísimo, a tener parte en su vida. El hombre no lo soportó y quedó mortal: «como hombres moriréis». Jesús, el Hijo, abre de nuevo ese camino: lo que él es por naturaleza, los demás lo reciben como regalo.",
+        "c": "El salmo es un juicio contra injustos, no una promesa. Y Jesús lo usa para responder a una acusación de blasfemia, no para hablar de lo que serán sus discípulos." }
+    ],
+    "pregunta": "Cuando una palabra como «dioses» sirve para cosas distintas, ¿qué decide su sentido: el salmo solo o quien lo cita después?"
+  },
+  {
+    "id": "cantares-sin-dios",
+    "t": "¿Nombra a Dios el Cantar de los Cantares, y si no, por qué está en la Biblia?",
+    "e": "Poesía y profetas",
+    "r": "SNG.8.6",
+    "d": "Cantares es un poema de amor entre un hombre y una mujer. En rv1909 no sale Dios ni una vez, y 8:6 termina con «fuerte llama». blm, en el mismo lugar, pone «llama de Yahvé».",
+    "p": [
+      { "r": "SNG.8.6", "v": ["rv1909", "blm"], "w": ["H7957"] }
+    ],
+    "pistas": [
+      { "x": "La última palabra de 8:6 es shalhévetya. shalhévet, «llama», sale sin ese final en Job 15:30 y en Ezequiel 20:47. Ese final suena igual que Jah, la forma corta del nombre de Dios, como en el Salmo 68:4: «JAH su nombre».",
+        "p": [{ "r": "SNG.8.6", "v": ["rv1909"], "w": ["H7957"] }, { "r": "PSA.68.4", "v": ["rv1909"], "w": ["H3050"] }] },
+      { "x": "El mismo final sale en Jeremías 2:31: mapeleyá, que rv1909 y blm traducen «tinieblas», sin nombrar a Dios. Hay quien lee ese final como una forma de decir «muy grande», y hay quien lee en él el nombre de Dios.",
+        "p": [{ "r": "JER.2.31", "v": ["rv1909", "blm"], "w": ["H3991"] }] },
+      { "x": "La traducción griega antigua termina 8:6 con «sus llamas», y la Vulgata con «de fuego y de llamas»: ninguna nombra a Dios ahí. Los masoretas, que fijaron cómo se escribe el hebreo, no coincidían en el siglo X: la escuela de Ben Asher escribía una sola palabra; la de Ben Neftalí, dos: shalhévet Yah.",
+        "p": [{ "r": "SNG.8.6", "v": ["lxx", "vul", "wlc"] }] },
+      { "x": "Ester tampoco nombra a Dios. Mardoqueo le dice a la reina que, si calla, la ayuda para los judíos vendrá «de otra parte».",
+        "p": [{ "r": "EST.4.14", "v": ["rv1909"] }] }
+    ],
+    "no": "El libro no dice en ninguna parte que el amado sea Dios ni Cristo, ni que la amada sea Israel o la Iglesia. Esas lecturas vienen de fuera del texto.",
+    "salidas": [
+      { "q": "Habla del amor entre Dios e Israel",
+        "a": "Lectura judía tradicional, como la de Rashi en el siglo XI; la Misná (Yadaim 3:5, hacia el año 200) recoge cómo lo defendió el rabí Akiva",
+        "x": "Según la Misná, el rabí Yosé decía que sobre Cantares hubo discusión, y Akiva respondió que nadie en Israel lo dudó: todos los Escritos son santos, pero Cantares es santo de santos. Los profetas llaman a Israel esposa de Dios (Jeremías 2:2, Oseas 2:16). Dios no se nombra porque el poema entero habla de él.",
+        "c": "El texto nunca lo dice. Y si hubo quien discutiera si era santo, al leerlo tal cual no todos veían a Dios en él." },
+      { "q": "Habla de Cristo y la Iglesia, o del alma",
+        "a": "Orígenes, en el siglo III, y la lectura católica y ortodoxa tradicional",
+        "x": "Pablo dice que la unión del hombre y la mujer es un misterio grande, dicho de Cristo y la Iglesia (Efesios 5:32). El amado es Cristo, y la amada la Iglesia o cada alma. Orígenes escribió un comentario entero así, y esa lectura marcó a los cristianos hasta la Edad Media.",
+        "c": "Efesios no cita Cantares. Y la alegoría tiene que convertir cada detalle del cuerpo en otra cosa sin que el texto diga en cuál; dos lectores pueden sacar sentidos distintos." },
+      { "q": "Es un poema de amor humano, y por eso está",
+        "a": "Teodoro de Mopsuestia, que murió en 428, y muchos estudiosos de hoy, católicos y protestantes",
+        "x": "Génesis cuenta que Dios hizo al hombre y a la mujer, y celebra la unión de los dos: «hueso de mis huesos». Un libro que canta ese amor, fiel y fuerte como la muerte, enseña sin necesidad de nombrar a Dios, como Ester cuenta una salvación sin nombrarlo.",
+        "c": "El concilio de Constantinopla del año 553 condenó los escritos de Teodoro, y varios estudiosos cuentan entre las razones su lectura de Cantares. Y no explica por qué judíos y cristianos antiguos lo leyeron casi siempre como alegoría." },
+      { "q": "Sí lo nombra, una vez: el amor es llama de Jah",
+        "a": "Algunos traductores y estudiosos de hoy; así traduce blm",
+        "x": "El poema llega a su punto más alto en 8:6: el amor es fuerte como la muerte y su fuego es llama de Jah. Dios aparece justo donde el libro dice qué es el amor: un fuego que viene de él. Por eso el nombre está al final y una sola vez.",
+        "c": "La escuela de Ben Asher, que siguen las Biblias hebreas de hoy, escribe una sola palabra, sin marcar el nombre de Dios. El mismo final sirve para «muy grande» en Jeremías 2:31, y las traducciones griega y latina no ponen a Dios." }
+    ],
+    "pregunta": "Si un libro no nombra a Dios, ¿qué hace falta para decir que habla de él: el texto, la tradición que lo guardó o su lugar en la Biblia?"
+  },
+  {
+    "id": "jeremias-holocaustos",
+    "t": "¿Por qué dice Jeremías que Dios no mandó holocaustos al sacar a Israel de Egipto, si Levítico los manda?",
+    "e": "Poesía y profetas",
+    "r": "JER.7.22",
+    "d": "Dios dice por Jeremías que el día que sacó a los padres de Egipto no les habló ni les mandó acerca de holocaustos y víctimas. Levítico está lleno de esas órdenes, dadas a Moisés.",
+    "p": [
+      { "r": "JER.7.21-23", "v": ["rv1909"], "w": ["H5930", "H2077"] }
+    ],
+    "pistas": [
+      { "x": "Lo que sí mandó, según Jeremías, es «Escuchad mi voz». Es lo que Dios dice en el Sinaí antes de dar las leyes. Las órdenes de los sacrificios de Levítico las da después, desde el tabernáculo.",
+        "p": [{ "r": "EXO.19.5", "v": ["rv1909"] }, { "r": "LEV.1.1-2", "v": ["rv1909"] }] },
+      { "x": "Pero en el Sinaí, justo después de los diez mandamientos, Dios ya pide un altar para holocaustos. Y al hacer el pacto, Moisés manda ofrecer holocaustos.",
+        "p": [{ "r": "EXO.20.24", "v": ["rv1909"] }, { "r": "EXO.24.5", "v": ["rv1909"] }] },
+      { "x": "Amós pregunta: «¿Habéisme ofrecido sacrificios y presentes en el desierto en cuarenta años?». Esteban repite esa pregunta en Hechos 7:42.",
+        "p": [{ "r": "AMO.5.25", "v": ["rv1909"] }, { "r": "ACT.7.42", "v": ["rv1909"] }] },
+      { "x": "Jeremías era de familia de sacerdotes (1:1), y él mismo anuncia que vendrán a la casa de Jehová trayendo holocaustos. La traducción griega antigua no trae Jeremías 33:14-26, donde se promete que nunca faltará quien ofrezca holocausto.",
+        "p": [{ "r": "JER.17.26", "v": ["rv1909"] }, { "r": "JER.33.18", "v": ["rv1909", "vul"] }] }
+    ],
+    "no": "Jeremías no dice que los sacrificios sean malos en sí. En el versículo 21 habla con ironía a los que sacrifican y no obedecen: «añadid vuestros holocaustos... y comed carne». Y el hebreo no dice «solamente».",
+    "salidas": [
+      { "q": "No fue lo primero ni lo principal",
+        "a": "Maimónides, sabio judío del siglo XII, en su Guía de los perplejos (III, 32)",
+        "x": "El pueblo venía acostumbrado a adorar con sacrificios, como otros pueblos. Dios dejó esa forma pero la dirigió a él, para apartarlos de los ídolos; lo primero que quería era que lo escucharan. Y lo primero que mandó al salir de Egipto fue en Mara, donde «les dió estatutos y ordenanzas» (Éxodo 15:25), sin sacrificios.",
+        "c": "En el Sinaí, antes del tabernáculo, ya hay orden de altar y holocaustos (Éxodo 20:24). Y Jeremías dice «no hablé ni mandé», no «no fue lo primero»." },
+      { "q": "Es una forma de hablar: más esto que aquello",
+        "a": "Muchos comentaristas judíos y cristianos; algunas traducciones inglesas lo ponen en el texto",
+        "x": "En hebreo, «no esto, sino aquello» puede querer decir «más aquello que esto». Así dice Oseas: «misericordia quise, y no sacrificio». Dios no niega haber dado leyes de sacrificios; dice que lo que pidió ante todo fue que escucharan su voz.",
+        "c": "Jeremías no compara: cuenta lo que se mandó un día concreto. Para leerlo como comparación hay que añadir una palabra que el hebreo no tiene." },
+      { "q": "Los sacrificios vinieron después, por el pecado",
+        "a": "Justino Mártir, Diálogo con Trifón (capítulos 19 a 22), hacia el año 160",
+        "x": "Dios no necesitaba sacrificios. Cuando el pueblo hizo el becerro y le ofreció holocaustos (Éxodo 32:6), Dios mandó los sacrificios para que no se fueran tras los ídolos. Por eso Jeremías y Amós pueden decir que al principio no los mandó.",
+        "c": "Éxodo 20:24 y 24:5, con holocaustos ordenados y ofrecidos, están antes del becerro de oro, que viene en el capítulo 32." },
+      { "q": "Jeremías no conocía esas leyes como dadas en el Sinaí",
+        "a": "Parte de los estudiosos de cómo se formó la Torá",
+        "x": "Las leyes de sacrificios de Levítico se habrían puesto por escrito tarde. Jeremías sigue otra tradición, la de Deuteronomio, donde lo central del Sinaí es escuchar la voz de Dios. Amós, antes que él, también pregunta si hubo sacrificios en el desierto.",
+        "c": "Es una hipótesis sobre fechas, sin manuscrito que la pruebe. Y Éxodo 20:24, en el código de leyes que muchos de esos mismos estudiosos tienen por el más antiguo de la Torá, ya manda altar y holocaustos." }
+    ],
+    "pregunta": "Cuando un profeta dice «no mandé», ¿cómo sabes si habla de lo que pasó o de lo que importa más?"
+  },
+  {
+    "id": "oseas-egipto-hijo",
+    "t": "¿Cómo puede Mateo decir que «de Egipto llamé a mi hijo» se cumplió en Jesús, si Oseas habla de Israel?",
+    "e": "Poesía y profetas",
+    "r": "HOS.11.1",
+    "d": "Oseas 11:1 mira hacia atrás: Israel era muchacho y Dios lo llamó de Egipto. Mateo 2:15 dice que eso se cumplió cuando José llevó al niño Jesús a Egipto.",
+    "p": [
+      { "r": "HOS.11.1-2", "v": ["rv1909"], "w": ["H1121"] },
+      { "r": "MAT.2.14-15", "v": ["rv1909"], "w": ["G5207"] }
+    ],
+    "pistas": [
+      { "x": "Desde Éxodo, Israel es el hijo: «Israel es mi hijo, mi primogénito». Y el versículo siguiente de Oseas dice que, cuanto más los llamaban, más se iban a los Baales.",
+        "p": [{ "r": "EXO.4.22", "v": ["rv1909"] }, { "r": "HOS.11.2", "v": ["rv1909"] }] },
+      { "x": "La traducción griega antigua de Oseas dice «llamé a sus hijos», en plural. Mateo pone «a mi Hijo», como el hebreo livní.",
+        "p": [{ "r": "HOS.11.1", "v": ["rv1909", "lxx"], "w": ["H1121"] }, { "r": "MAT.2.15", "v": ["rv1909"], "w": ["G5207"] }] },
+      { "x": "En la traducción griega de Números 24:7-8, Balaam dice: «Saldrá un hombre de su descendencia» y «Dios lo guió desde Egipto». El hebreo de 24:7 habla de aguas y de un rey.",
+        "p": [{ "r": "NUM.24.7-8", "v": ["rv1909", "lxx"] }] },
+      { "x": "Mateo sigue contando: en el bautismo una voz dice «Este es mi Hijo amado», y Jesús ayuna cuarenta días en el desierto. Israel pasó cuarenta años en el desierto (Deuteronomio 8:2).",
+        "p": [{ "r": "MAT.3.17", "v": ["rv1909"] }, { "r": "MAT.4.2", "v": ["rv1909"] }] }
+    ],
+    "no": "Mateo no dice que Oseas pensara en el Mesías. Y pone la cita cuando la familia llega a Egipto, no cuando sale: la vuelta la cuenta después (2:21).",
+    "salidas": [
+      { "q": "Jesús repite la historia de Israel",
+        "a": "Muchos comentaristas cristianos, católicos, ortodoxos y protestantes",
+        "x": "Mateo no dice que Oseas predijera a Jesús; dice que se cumple. Israel fue el hijo que Dios sacó de Egipto y que después se fue tras los Baales. Jesús es el Hijo que recorre el mismo camino, Egipto, agua y desierto, y obedece. En él la historia llega a lo que tenía que ser.",
+        "c": "«Para que se cumpliese» suena a anuncio cumplido, y Oseas no anuncia nada: recuerda. Esta lectura parte de la fe en Jesús; el texto de Oseas solo no la da." },
+      { "q": "Oseas habla de Israel y de nadie más",
+        "a": "Lectura judía tradicional y muchos lectores que no creen",
+        "x": "El versículo dice quién es el hijo: Israel, cuando era muchacho. Habla en pasado, y el siguiente dice que ese hijo se fue tras los Baales, cosa que no se puede decir de Jesús. Usarlo como anuncio es poner en el texto lo que no tiene.",
+        "c": "Mateo tenía el versículo entero delante y sabía que hablaba de Israel. Si lo aplica a Jesús, no es por mal leer: usa otra forma de leer, y esta respuesta la rechaza sin discutirla." },
+      { "q": "Mateo lee como se leía en su tiempo",
+        "a": "Parte de los estudiosos del Nuevo Testamento",
+        "x": "Los judíos de entonces aplicaban textos antiguos a su propio tiempo. El comentario a Habacuc hallado en Qumrán dice que Dios dio a su maestro el sentido de las palabras de los profetas, y lee a Habacuc como si hablara de su comunidad. Mateo hace lo mismo con Jesús.",
+        "c": "Explica el método, pero no dice si la lectura vale. Y Mateo no la presenta como una lectura posible, sino como algo que pasó." }
+    ],
+    "pregunta": "Cuando un texto antiguo habla del pasado, ¿qué hace falta para decir que también habla de algo que vino después?"
+  },
+  {
+    "id": "treinta-piezas-jeremias",
+    "t": "¿Por qué Mateo dice que lo de las treinta piezas de plata lo dijo Jeremías, si está en Zacarías?",
+    "e": "Poesía y profetas",
+    "r": "ZEC.11.13",
+    "d": "Zacarías arroja treinta piezas de plata en la casa de Jehová. Mateo 27:9 cita algo muy parecido sobre el precio de Jesús y dice que lo dijo «el profeta Jeremías».",
+    "p": [
+      { "r": "ZEC.11.12-13", "v": ["rv1909", "blm"], "w": ["H3335"] },
+      { "r": "MAT.27.9-10", "v": ["rv1909"] }
+    ],
+    "pistas": [
+      { "x": "El hebreo de Zacarías dice yotsér, «alfarero». rv1909 pone «tesorero»; blm pone «alfarero». Y Mateo cuenta que con esa plata compraron «el campo del alfarero».",
+        "p": [{ "r": "ZEC.11.13", "v": ["rv1909", "blm"], "w": ["H3335"] }, { "r": "MAT.27.7", "v": ["rv1909"] }] },
+      { "x": "Jeremías va a casa del alfarero (18:2), compra una vasija de barro y sale con ella al valle del hijo de Hinnom (19:1-2). En otra ocasión compra un campo y paga pesando la plata (32:9).",
+        "p": [{ "r": "JER.19.1-2", "v": ["rv1909"] }, { "r": "JER.32.9", "v": ["rv1909"] }] },
+      { "x": "Marcos empieza con una cita que junta a Malaquías y a Isaías. Los manuscritos griegos más antiguos, y rv1909, dicen «en Isaías el profeta»; otros más tardíos, y el Texto Recibido, dicen «en los profetas».",
+        "p": [{ "r": "MRK.1.2", "v": ["rv1909", "tr"] }, { "r": "MAL.3.1", "v": ["rv1909"] }] },
+      { "x": "Unos pocos manuscritos griegos de Mateo ponen «Zacarías» o no ponen nombre; casi todos, y los más antiguos, dicen Jeremías. Y en otra cita, Mateo nombra a Jeremías por un texto que sí es suyo (2:17).",
+        "p": [{ "r": "MAT.27.9", "v": ["rv1909", "tr"] }, { "r": "MAT.2.17", "v": ["rv1909"] }] }
+    ],
+    "no": "Mateo no dice «como está escrito en el libro de Jeremías»: dice «lo que fué dicho por el profeta». Y su cita no copia a Zacarías: Zacarías no habla de comprar un campo.",
+    "salidas": [
+      { "q": "Mateo puso un nombre equivocado",
+        "a": "Muchos estudiosos de hoy y lectores que no creen en la inspiración",
+        "x": "La frase de las treinta piezas es de Zacarías, y Mateo puso otro nombre, como pasa al citar de memoria. Varios copistas lo notaron y trataron de corregirlo. Eso muestra que ya en la antigüedad se vio como un problema.",
+        "c": "La parte del campo comprado no está en Zacarías y sí recuerda a Jeremías, así que el nombre puede no ser descuido. Y Mateo cita bien a Jeremías en 2:17." },
+      { "q": "Mateo junta a Zacarías con Jeremías",
+        "a": "Muchos comentaristas, como Raymond Brown y W. D. Davies con Dale Allison",
+        "x": "El alfarero, el campo comprado con plata y el valle donde se entierra vienen de Jeremías 18, 19 y 32. Las treinta piezas vienen de Zacarías. Mateo arma una sola cita y la pone bajo el nombre del profeta mayor, como Marcos pone bajo Isaías una cita que empieza con Malaquías.",
+        "c": "Mateo cita casi palabra por palabra a Zacarías y muy poco a Jeremías. Si nombra solo a uno, lo esperable sería el que más cita." },
+      { "q": "Jeremías iba primero entre los libros de los profetas",
+        "a": "Explicación que se apoya en el Talmud de Babilonia (Bava Batra 14b); la usan algunos comentaristas cristianos",
+        "x": "Según el Talmud, después de Josué, Jueces, Samuel y Reyes venían Jeremías, Ezequiel, Isaías y los Doce, con Zacarías entre los Doce. Si esa parte empezaba por Jeremías, decir «por Jeremías» sería como decir «en el libro de los profetas», sin señalar a uno solo.",
+        "c": "El Talmud es varios siglos posterior a Mateo. Y cuando Mateo da un nombre en otras citas, es el del profeta citado: Isaías en 3:3, Jeremías en 2:17. Cuando cita a Zacarías en 21:4-5, no da nombre." },
+      { "q": "Hubo un dicho de Jeremías que no se conserva",
+        "a": "Algunos comentaristas; se apoyan en Jerónimo, que en su comentario a Mateo (año 398) cuenta que vio el pasaje en un libro hebreo atribuido a Jeremías",
+        "x": "Mateo cita lo «dicho» por Jeremías, no lo escrito en su libro. Pudo circular un dicho o un escrito de Jeremías que hoy no tenemos, como Judas cita a Enoc. Jerónimo dice que le mostró ese libro un hebreo de la secta de los nazarenos, y que traía el texto palabra por palabra.",
+        "c": "Ese libro no se conserva, y el mismo Jerónimo pensó que lo más probable era que Mateo tomara el sentido de Zacarías. Los escritos de Jeremías que hoy traen el pasaje son mucho más tardíos y muestran influencia cristiana." }
+    ],
+    "pregunta": "Cuando una cita no está donde dice, ¿qué miras primero: los manuscritos, la forma de citar de la época o el texto de los dos profetas?"
+  },
+  {
+    "id": "jacob-esau-aborreci",
+    "t": "¿Cómo puede Dios decir «amé a Jacob y aborrecí a Esaú»?",
+    "e": "Poesía y profetas",
+    "r": "MAL.1.3",
+    "d": "Dios le recuerda a Israel que lo amó: amó a Jacob y aborreció a Esaú, y dejó sus montes desolados. Pablo cita la frase en Romanos 9:13 para hablar de una elección hecha antes de nacer.",
+    "p": [
+      { "r": "MAL.1.2-3", "v": ["rv1909"], "w": ["H8130"] },
+      { "r": "ROM.9.11-13", "v": ["rv1909"], "w": ["G3404"] }
+    ],
+    "pistas": [
+      { "x": "Jacob «amóla también más que á Lea», y el versículo siguiente dice que Lea era aborrecida: senuá, del mismo verbo que el «aborrecí» de Malaquías. La ley usa el par «amada» y «aborrecida» para las dos mujeres de un hombre.",
+        "p": [{ "r": "GEN.29.30-31", "v": ["rv1909"], "w": ["H8130"] }, { "r": "DEU.21.15", "v": ["rv1909"], "w": ["H8130"] }] },
+      { "x": "Jesús dice que quien no aborrece a su padre y a su madre no puede ser su discípulo. En Mateo lo dice así: «El que ama padre ó madre más que á mí, no es digno de mí».",
+        "p": [{ "r": "LUK.14.26", "v": ["rv1909"], "w": ["G3404"] }, { "r": "MAT.10.37", "v": ["rv1909"] }] },
+      { "x": "Malaquías habla de Edom como pueblo: sus montes, su heredad y lo que dirá Edom (1:4). Y antes de que nacieran, Génesis dijo: «Dos gentes hay en tu seno».",
+        "p": [{ "r": "MAL.1.4", "v": ["rv1909"] }, { "r": "GEN.25.23", "v": ["rv1909"] }] },
+      { "x": "Edom estuvo del lado de los que tomaron Jerusalén: Abdías dice que fue «como uno de ellos», y el Salmo 137:7 recuerda que gritaban «arrasadla». Pero la ley manda: «No abominarás al Idumeo, que tu hermano es».",
+        "p": [{ "r": "OBA.1.11", "v": ["rv1909"] }, { "r": "DEU.23.7", "v": ["rv1909"] }] }
+    ],
+    "no": "Malaquías no habla de salvación ni de vida eterna: habla de tierras y de pueblos. Y lo que Génesis dice antes del nacimiento es «el mayor servirá al menor»; el «aborrecí» es de Malaquías, siglos después.",
+    "salidas": [
+      { "q": "Dios elige a unos y no a otros, sin mirar lo que hacen",
+        "a": "Calvino, en su comentario a Romanos, y la tradición reformada",
+        "x": "Pablo lo dice: antes de que nacieran y de que hicieran bien o mal, para que la elección no dependiera de obras. Por eso cita a Malaquías. Que Dios ame a uno y no al otro depende solo de su voluntad, y Pablo lo dice de personas, no solo de pueblos.",
+        "c": "Malaquías habla de Edom y de sus montes, siglos después de los dos hermanos. Y en Génesis Esaú prospera y abraza a su hermano (33:4); el texto no dice que se perdiera." },
+      { "q": "Habla de pueblos y de su papel en la historia",
+        "a": "Muchos comentaristas católicos, ortodoxos y protestantes arminianos",
+        "x": "Génesis anuncia dos pueblos, y Malaquías habla de la tierra de Edom. Dios escogió a Israel, no a Edom, para llevar la promesa. Pablo usa el caso para mostrar que Dios elige por su cuenta, no para decir quién se salva; en el mismo capítulo habla de Israel como pueblo.",
+        "c": "Pablo nombra a dos personas y dice «no habiendo hecho aún ni bien ni mal», que suena a individuos. Y pocos versículos después habla de «vasos de ira» (9:22)." },
+      { "q": "«Aborrecer» quiere decir amar menos",
+        "a": "Muchos traductores y comentaristas, judíos y cristianos",
+        "x": "En hebreo el par amar y aborrecer sirve para decir a quién se prefiere: Lea era «aborrecida» porque Jacob amaba más a Raquel. Jesús dice «aborrecer» al padre donde Mateo dice amarlo menos que a él. Dios prefirió a Jacob para la promesa; no odió a Esaú como se odia a un enemigo.",
+        "c": "Malaquías sigue: Dios destruirá lo que Edom edifique, y a Edom lo llamarán «pueblo contra quien Jehová se airó para siempre» (1:4). Eso es más que amar menos." },
+      { "q": "Es Edom, el pueblo enemigo",
+        "a": "Lectura judía tradicional; el midrash Génesis Rabá (63:7), reunido a comienzos del siglo V, lo lee de Israel y Roma",
+        "x": "Edom estuvo con los que tomaron Jerusalén, como dicen Abdías y el Salmo 137. Malaquías explica por qué Edom no vuelve a levantarse. Después los rabinos llamaron Edom a Roma, que destruyó el segundo templo, y leyeron la frase como la historia de dos pueblos enfrentados.",
+        "c": "Pablo cita la frase para hablar de lo que Dios decide antes de las obras, y esta lectura la explica por lo que hizo Edom. Además la ley manda no abominar al edomita." }
+    ],
+    "pregunta": "Cuando el Nuevo Testamento cita un texto antiguo, ¿lo lees con el sentido que tenía allá, con el que le da quien lo cita, o con los dos?"
+  }
+]

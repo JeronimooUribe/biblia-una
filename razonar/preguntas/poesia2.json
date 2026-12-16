@@ -1,0 +1,511 @@
+[
+  {
+    "id": "siervo-israel",
+    "t": "Si Isaías dice «mi siervo eres, oh Israel», ¿quién es el siervo que sufre en el capítulo 53?",
+    "e": "Poesía y profetas",
+    "r": "ISA.49.3",
+    "d": "En Isaías 49 Dios llama a su siervo por su nombre: Israel. Poco después un siervo es despreciado, herido y carga los pecados de otros. Ahí el texto ya no dice su nombre.",
+    "p": [
+      { "r": "ISA.49.3", "v": ["rv1909", "wlc"], "w": ["H5650", "H3478"] },
+      { "r": "ISA.52.13", "v": ["rv1909"], "w": ["H5650"] },
+      { "r": "ISA.53.4-5", "v": ["rv1909"] }
+    ],
+    "pistas": [
+      {
+        "x": "Isaías llama siervo a Israel más de una vez, con nombre: «tú, Israel, siervo mío eres; tú, Jacob, a quien yo escogí». Y otra vez: «siervo mío eres tú: Israel, no me olvides».",
+        "p": [
+          { "r": "ISA.41.8", "v": ["rv1909"], "w": ["H5650", "H3478"] },
+          { "r": "ISA.44.21", "v": ["rv1909"], "w": ["H5650"] }
+        ]
+      },
+      {
+        "x": "En el mismo capítulo 49 el siervo tiene una tarea con Israel: hacer que Jacob se vuelva a Dios y levantar las tribus de Jacob. Además, ser luz de las naciones.",
+        "p": [
+          { "r": "ISA.49.5-6", "v": ["rv1909"], "w": ["H5650", "H3290"] }
+        ]
+      },
+      {
+        "x": "En 53:8 el que habla separa al siervo de su pueblo: «por la rebelión de mi pueblo fue herido». Hacia el año 248, Orígenes cuenta que discutió con judíos que leían el texto de todo el pueblo, como si fuera uno solo, y les respondió con este versículo (Contra Celso 1.55).",
+        "p": [
+          { "r": "ISA.53.8", "v": ["rv1909"], "w": ["H5971"] }
+        ]
+      },
+      {
+        "x": "La pregunta ya se hacía en el siglo I: el etíope le pregunta a Felipe «¿de quién el profeta dice esto? ¿de sí, o de otro alguno?». La antigua traducción aramea (Targum) pone en 52:13 «mi siervo, el Mesías», pero en esa paráfrasis el que sufre no es el Mesías.",
+        "p": [
+          { "r": "ACT.8.34-35", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "En los capítulos 52 y 53 el texto no dice el nombre del siervo ni usa la palabra Mesías. En todo Isaías, la palabra mashíaj, ungido, sale una sola vez, y es para Ciro, rey de Persia (45:1).",
+    "salidas": [
+      {
+        "q": "Es Israel, el pueblo que sufre entre las naciones",
+        "a": "Lectura judía: Rashi e Ibn Ezra (siglos XI y XII), y ya los judíos con quienes discutió Orígenes hacia el año 248",
+        "x": "Isaías llama siervo a Israel varias veces, y en 49:3 lo dice con todas las letras. El «nosotros» que habla en el 53 serían los reyes de las naciones, que en 52:15 cierran la boca al verlo. Descubren que el pueblo despreciado era el que Dios iba a levantar.",
+        "c": "En 49:5-6 el siervo tiene que hacer volver a Jacob: no parece ser todo Israel. Y en 53:9 el siervo «nunca hizo maldad», cuando el mismo Isaías llama al pueblo «cargado de maldad» (1:4)."
+      },
+      {
+        "q": "Es Jesús, el Mesías",
+        "a": "Lectura cristiana desde el Nuevo Testamento: Felipe en Hechos 8, Pedro en su primera carta (2:22-24), y los Padres de la Iglesia",
+        "x": "El siervo es uno solo, que sufre por «mi pueblo» y no por pecado propio; muere y después «verá linaje». Felipe empieza por este texto para anunciar a Jesús. Que en 49:3 se llame Israel lo explican así: Jesús hace en una persona lo que Israel tenía que hacer.",
+        "c": "El texto no nombra al Mesías ni a nadie, y habla de lo que ya pasó. Y la lectura judía antigua que sí ve aquí al Mesías, el Targum, no le deja a él los sufrimientos."
+      },
+      {
+        "q": "Es alguien del tiempo del destierro",
+        "a": "Estudiosos modernos del libro, desde que el alemán Bernhard Duhm señaló en 1892 los «cantos del siervo»",
+        "x": "Leen estos capítulos en su tiempo: el pueblo en Babilonia y la vuelta con Ciro. El siervo sería alguien de entonces o un grupo fiel dentro de Israel. Se ha propuesto al mismo profeta, a un resto del pueblo, a Ciro o al rey Joaquín. A veces el siervo es todo Israel y a veces una parte.",
+        "c": "Ninguna de esas propuestas ha logrado acuerdo entre ellos. Y el texto no marca dónde empiezan ni dónde acaban los «cantos»: esa división la hacen los lectores."
+      }
+    ],
+    "pregunta": "Cuando un texto no dice el nombre, ¿cuánto pesa lo que el mismo libro dijo unas páginas antes?"
+  },
+  {
+    "id": "belen-pequena",
+    "t": "¿Por qué Miqueas llama pequeña a Belén y Mateo, citándolo, dice que no es la más pequeña?",
+    "e": "Poesía y profetas",
+    "r": "MIC.5.2",
+    "d": "Miqueas dice: «pequeña para ser en los millares de Judá». Mateo cita ese texto con «así está escrito», pero dice: «no eres muy pequeña entre los príncipes de Judá». Uno afirma lo que el otro niega.",
+    "p": [
+      { "r": "MIC.5.2", "v": ["rv1909", "lxx"], "w": ["H6810", "H0505"] },
+      { "r": "MAT.2.5-6", "v": ["rv1909"], "w": ["G3760", "G1646", "G2232"] }
+    ],
+    "pistas": [
+      {
+        "x": "En hebreo, Miqueas dice tsaír, pequeño. La traducción griega antigua dice lo mismo: oligostós, el menor. Mateo pone udamós elajíste: «de ningún modo la más pequeña». Y quita «Efrata».",
+        "p": [
+          { "r": "MIC.5.2", "v": ["wlc", "lxx"], "w": ["H6810"] },
+          { "r": "MAT.2.6", "v": ["rv1909"], "w": ["G3760", "G1646"] }
+        ]
+      },
+      {
+        "x": "Miqueas dice «millares», élef, palabra que también se usa para clanes: Gedeón dice «mi familia es pobre en Manasés» con esa misma palabra. Sin vocales se escribe con las mismas letras que alúf, jefe: Zacarías 12:5 dice aluféi yehudá, «los capitanes de Judá». Mateo dice «príncipes de Judá».",
+        "p": [
+          { "r": "JDG.6.15", "v": ["rv1909"], "w": ["H0505"] },
+          { "r": "ZEC.12.5", "v": ["rv1909", "wlc"], "w": ["H0441"] }
+        ]
+      },
+      {
+        "x": "La última línea de Mateo, «que apacentará a mi pueblo Israel», no está en Miqueas 5:2. Miqueas 5:4 dice solo «apacentará». Las palabras «apacentarás a mi pueblo Israel» son las que Dios le dijo a David en 2 Samuel 5:2. Y David era de Belén.",
+        "p": [
+          { "r": "2SA.5.2", "v": ["rv1909"] },
+          { "r": "1SA.17.12", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Mateo pone la cita en boca de los príncipes de los sacerdotes y los escribas que reunió Herodes. Hacia el año 391, Jerónimo cuenta en su comentario a Miqueas que algunos decían que los evangelistas citaban de memoria.",
+        "p": [
+          { "r": "MAT.2.4", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "Mateo no dice que corrija a Miqueas ni que cite palabra por palabra. Y Miqueas no dice que Belén no importe: dice que es pequeña y que de ella saldrá el que será Señor en Israel.",
+    "salidas": [
+      {
+        "q": "Mateo da el sentido, no las palabras",
+        "a": "Jerónimo, en su carta 57 (hacia el año 395), donde dice que los apóstoles buscaron dar el sentido y no las palabras; y muchos comentaristas de hoy",
+        "x": "Miqueas habla del tamaño: un pueblo chico entre los clanes de Judá. Mateo habla de lo que ya pasó: nació el que tenía que salir de allí, así que Belén ya no es la menor en honra. No contradice al profeta: saca la consecuencia. Que junte a Miqueas con 2 Samuel muestra que cita con intención.",
+        "c": "La cita va con «así está escrito por el profeta», y lo escrito dice «pequeña». Si se puede cambiar una afirmación por su contraria, ¿cómo se distingue cuándo cita y cuándo comenta?"
+      },
+      {
+        "q": "Mateo repite lo que dijeron los escribas",
+        "a": "Comentaristas cristianos de la Edad Media, como la Glosa ordinaria, según los recoge Tomás de Aquino en su Cadena de oro",
+        "x": "La cita no la dice Mateo: la dicen los príncipes de los sacerdotes y los escribas ante Herodes. Mateo cuenta lo que respondieron. Ellos habrían cortado la profecía y cambiado «pequeña» por «no la más pequeña» y «millares» por «príncipes». El evangelista no corrige: deja constancia.",
+        "c": "Mateo no marca ningún error en lo que dicen. Y su respuesta es la que manda a los magos a Belén: el relato la da por buena."
+      },
+      {
+        "q": "Mateo leyó jefes donde hoy se lee miles",
+        "a": "Estudiosos que piensan que Mateo tradujo él mismo del hebreo",
+        "x": "En hebreo, «millares» y «jefes» se escriben con las mismas letras; cambian solo las vocales, que se pusieron por escrito siglos después. Mateo pudo leer «entre los jefes de Judá», y de ahí «príncipes». Su cita no sigue ni al hebreo que tenemos ni al griego antiguo: parece traducción propia.",
+        "c": "Explica «príncipes», pero no el «de ningún modo»: ninguna manera de leer esas letras hace que Belén deje de ser pequeña."
+      },
+      {
+        "q": "Mateo ajusta la cita a lo que quiere probar",
+        "a": "Críticos antiguos como Celso, Porfirio y Juliano, a quienes Jerónimo, al comparar estas citas, acusa de tachar de falsos a los evangelistas; y escépticos de hoy",
+        "x": "Mateo usa a Miqueas como prueba, pero cambia «pequeña» por «de ningún modo la más pequeña», quita Efrata y le pega una frase de otro libro. Para ellos eso muestra que el evangelista arregla los textos para que digan lo que él necesita, y que sus citas no se pueden tomar al pie de la letra.",
+        "c": "Los lectores judíos de Mateo podían abrir a Miqueas y comparar. Un cambio que queda a la vista de todos parece más una lectura abierta que un engaño."
+      }
+    ],
+    "pregunta": "Cuando un autor cita y cambia palabras, ¿qué hace falta para saber si interpreta, traduce otro texto o se equivoca?"
+  },
+  {
+    "id": "raquel-rama",
+    "t": "¿Por qué Mateo usa el llanto de Raquel en Ramá para los niños muertos en Belén?",
+    "e": "Poesía y profetas",
+    "r": "JER.31.15",
+    "d": "Jeremías oye a Raquel llorar en Ramá por sus hijos. Mateo dice que eso «fue cumplido» cuando Herodes mató a los niños de Belén. Raquel había muerto siglos antes, y Ramá no es Belén.",
+    "p": [
+      { "r": "JER.31.15", "v": ["rv1909"] },
+      { "r": "MAT.2.17-18", "v": ["rv1909"], "w": ["G4137"] }
+    ],
+    "pistas": [
+      {
+        "x": "Raquel fue sepultada «en el camino de Efrata, la cual es Belén». Pero 1 Samuel pone su sepulcro «en el término de Benjamín», y Ramá es una ciudad de Benjamín (Josué 18:25).",
+        "p": [
+          { "r": "GEN.35.19", "v": ["rv1909"] },
+          { "r": "1SA.10.2", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "En Jeremías, los versículos siguientes le dicen a Raquel que deje de llorar: «volverán de la tierra del enemigo». Y Ramá es el lugar de donde salían atados los cautivos de Jerusalén hacia Babilonia.",
+        "p": [
+          { "r": "JER.31.16-17", "v": ["rv1909"] },
+          { "r": "JER.40.1", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Raquel es la madre de José y de Benjamín. El capítulo de Jeremías sigue con Efraín, hijo de José: «¿No es Efraín hijo precioso para mí?».",
+        "p": [
+          { "r": "GEN.35.24", "v": ["rv1909"] },
+          { "r": "JER.31.20", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Mateo cambia la forma de decirlo. Para la huida a Egipto escribe «para que se cumpliese» (hína plerothé). Para la matanza escribe «entonces fue cumplido» (tóte epleróthe). Esa forma con «entonces» sale solo dos veces en Mateo, y las dos con Jeremías: aquí y con las treinta piezas de plata (27:9).",
+        "p": [
+          { "r": "MAT.2.15", "v": ["rv1909"], "w": ["G2443", "G4137"] },
+          { "r": "MAT.2.17", "v": ["rv1909"], "w": ["G5119", "G4137"] }
+        ]
+      }
+    ],
+    "no": "Mateo no dice que Jeremías hablara de Herodes ni de Belén. Tampoco da un número de niños muertos.",
+    "salidas": [
+      {
+        "q": "La matanza es un nuevo destierro",
+        "a": "Muchos comentaristas cristianos, antiguos y modernos",
+        "x": "En Jeremías, Raquel llora a los hijos que se llevan cautivos, y Dios promete que volverán. Mateo cuenta algo parecido: los niños mueren, Jesús sale a Egipto y después vuelve. El llanto de Ramá se repite en Belén, y detrás viene la vuelta. Cumplirse es que la historia se llena otra vez.",
+        "c": "En Jeremías los hijos vuelven; los niños de Belén no vuelven. La comparación deja fuera justo la parte que consuela."
+      },
+      {
+        "q": "Raquel llora por los cautivos que pasan junto a su tumba",
+        "a": "Lectura judía: el midrás y Rashi (siglo XI), que leen Jeremías del destierro a Babilonia",
+        "x": "Jacob la enterró en el camino y no la llevó ni hasta Belén. Rashi explica que fue por mandato de Dios: cuando Nabuzaradán llevara cautivos a sus hijos por ese camino, ella lloraría y pediría misericordia, y Dios le respondería «volverán». El texto habla del destierro, no de niños muertos.",
+        "c": "Génesis no dice por qué la enterraron allí: esa razón la pone el midrás mucho después. Y 1 Samuel ubica la tumba en Benjamín, no en el camino de Belén."
+      },
+      {
+        "q": "Mateo usa el texto como eco, no como anuncio",
+        "a": "Parte de los estudiosos del Nuevo Testamento",
+        "x": "Aquí Mateo no escribe «para que se cumpliese», como en otras citas, sino «entonces fue cumplido». Toma palabras de duelo que el pueblo conocía para ponerle voz a un dolor nuevo, como quien reza un salmo viejo. No dice que Jeremías viera a Herodes: dice que esas palabras vuelven a valer.",
+        "c": "Mateo usa el mismo verbo, cumplir, que en sus profecías. Si fuera solo un eco, no haría falta decir que se cumplió."
+      }
+    ],
+    "pregunta": "Cuando un autor dice que un texto «se cumplió», ¿cómo se sabe si quiere decir que se anunció o que volvió a pasar?"
+  },
+  {
+    "id": "amos-edom",
+    "t": "¿Por qué Santiago cita a Amós con «el resto de los hombres», si Amós dice «el resto de Idumea»?",
+    "e": "Poesía y profetas",
+    "r": "AMO.9.12",
+    "d": "En el concilio de Jerusalén, Santiago cita a Amós para mostrar que los gentiles entran. En Amós, el pueblo de David posee lo que queda de Idumea, que en hebreo es Edom. En Hechos, el resto de los hombres busca al Señor.",
+    "p": [
+      { "r": "AMO.9.11-12", "v": ["rv1909"], "w": ["H0123", "H3423"] },
+      { "r": "ACT.15.16-17", "v": ["rv1909"], "w": ["G0444"] }
+    ],
+    "pistas": [
+      {
+        "x": "La traducción griega antigua de Amós ya dice lo que cita Santiago: «para que busquen los que quedan de los hombres». Donde el hebreo dice edóm y yireshú, «Edom» y «posean», el griego dice «hombres» y «busquen».",
+        "p": [
+          { "r": "AMO.9.12", "v": ["wlc", "lxx"], "w": ["H0123", "H3423"] }
+        ]
+      },
+      {
+        "x": "En hebreo, Edom y adám, hombre, se escriben casi igual: los separa una letra. Poseer es yarásh y buscar es darásh: también una letra. Abdías usa el mismo verbo poseer con Edom: «poseerán el monte de Esaú».",
+        "p": [
+          { "r": "OBA.1.19", "v": ["rv1909"], "w": ["H3423"] }
+        ]
+      },
+      {
+        "x": "Hechos tampoco copia el griego al pie de la letra. Amós empieza «en aquel día» y Hechos «después de esto volveré». Y donde el texto griego de Amós que trae esta app dice solo «busquen», Hechos dice «busque al Señor».",
+        "p": [
+          { "r": "AMO.9.11", "v": ["rv1909", "lxx"] },
+          { "r": "ACT.15.16", "v": ["rv1909"], "w": ["G3326", "G0390"] }
+        ]
+      },
+      {
+        "x": "Antes de Jesús ya se leía este texto mirando al futuro. Un escrito hallado en Qumrán, el Florilegio (4Q174), cita «levantaré el tabernáculo de David caído» y lo lee del Renuevo de David que se levantará para salvar a Israel.",
+        "p": [
+          { "r": "AMO.9.11", "v": ["rv1909", "wlc"], "w": ["H5521"] }
+        ]
+      }
+    ],
+    "no": "El texto no dice en qué lengua habló Santiago ni que leyera de un rollo. Y el hebreo de Amós también nombra a «todas las naciones» sobre las que se llama el nombre de Dios.",
+    "salidas": [
+      {
+        "q": "El sentido es el mismo en hebreo y en griego",
+        "a": "Muchos comentaristas cristianos; W. Edward Glenny (2012) sostiene que el concilio se apoyó tanto en el griego como en el hebreo",
+        "x": "Aun en hebreo, Amós termina con naciones sobre las que se llama el nombre de Dios: gentiles que llevan su nombre. El griego lo dice más claro, y Santiago usa la versión que conocían muchos oyentes. Lo que importa para la discusión, naciones con el nombre de Dios, está en los dos textos.",
+        "c": "En hebreo esas naciones quedan bajo Israel; no buscan a Dios. Y lo que Santiago concluye, que no hay que inquietar a los gentiles que se convierten (15:19), descansa en la parte que solo dice el griego."
+      },
+      {
+        "q": "El griego guarda otra lectura del hebreo",
+        "a": "Estudiosos que piensan que los traductores griegos leyeron otras letras en su rollo",
+        "x": "Con una letra distinta en cada palabra, «posean a Edom» pasa a ser «busquen los hombres». Los traductores pudieron tener un rollo así o leer así el suyo. Si en tiempos de Santiago corrían las dos lecturas, él pudo usar una que sus oyentes ya conocían, sin inventar nada.",
+        "c": "El texto hebreo que se ha conservado dice Edom y poseer. La otra lectura se supone a partir del griego; no se tiene delante."
+      },
+      {
+        "q": "El discurso lo redactó Lucas",
+        "a": "Ernst Haenchen, en su comentario a Hechos, y otros estudiosos críticos",
+        "x": "Santiago era de Jerusalén y hablaba a judíos; lo esperable sería que citara el hebreo. Pero el argumento solo funciona con el texto griego. Para Haenchen eso muestra que quien habla aquí es Lucas, que escribe en griego y pone en boca de Santiago el texto de su propia Biblia.",
+        "c": "Otros responden que Santiago bien podía hablar griego y conocer esa versión, que leían muchos judíos. Que un argumento use el griego no prueba quién lo dijo."
+      }
+    ],
+    "pregunta": "Si una cita sigue una traducción y no el original, ¿qué hace falta para saber si el argumento depende de esa diferencia?"
+  },
+  {
+    "id": "oseas-tercer-dia",
+    "t": "«Al tercer día nos resucitará»: ¿de quién habla Oseas?",
+    "e": "Poesía y profetas",
+    "r": "HOS.6.2",
+    "d": "Oseas dice: «Darános vida después de dos días: al tercer día nos resucitará». Pablo escribe que Cristo resucitó al tercer día «conforme a las Escrituras», y no dice cuáles.",
+    "p": [
+      { "r": "HOS.6.1-2", "v": ["rv1909"], "w": ["H7992", "H6965"] },
+      { "r": "1CO.15.3-4", "v": ["rv1909"] }
+    ],
+    "pistas": [
+      {
+        "x": "Quien habla en Oseas es el pueblo: «Venid y volvámonos a Jehová: que él arrebató, y nos curará». Justo antes Dios dijo que sería como león para Efraín y para Judá: «yo arrebataré».",
+        "p": [
+          { "r": "HOS.5.14", "v": ["rv1909"] },
+          { "r": "HOS.6.1", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Dios responde enseguida con una queja: «¿Qué haré a ti, Efraín? ¿Qué haré a ti, oh Judá? La piedad vuestra es como la nube de la mañana».",
+        "p": [
+          { "r": "HOS.6.4", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Lucas también dice que el tercer día «está escrito», sin decir dónde. La antigua traducción aramea (Targum) pone en Oseas 6:2 «el día de la resurrección de los muertos», y el midrás Génesis Rabá (56:1) cuenta este entre los «terceros días» de la Escritura.",
+        "p": [
+          { "r": "LUK.24.46", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "El tercer día se repite en la Biblia: Abraham ve el lugar al tercer día; Dios baja al Sinaí al tercer día (Éxodo 19:11); a Ezequías, enfermo, le promete que al tercer día subirá a la casa de Jehová.",
+        "p": [
+          { "r": "GEN.22.4", "v": ["rv1909"] },
+          { "r": "2KI.20.5", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "Oseas no nombra al Mesías ni habla de una persona: habla en plural, «nos» y «viviremos». Y Pablo no dice qué Escritura tiene en mente.",
+    "salidas": [
+      {
+        "q": "Anuncia la resurrección de Cristo",
+        "a": "Lectura cristiana antigua: Tertuliano hacia el año 200 (Contra los judíos 13), y muchos comentaristas después",
+        "x": "El tercer día y el verbo levantar llevan a la resurrección. Pablo y Lucas dicen que el tercer día estaba escrito, y es difícil hallar otro texto que lo diga tan claro. Lo que el pueblo esperaba para sí se cumple primero en el Mesías, y en él para los demás.",
+        "c": "Oseas habla en plural y pone esas palabras en boca de un pueblo al que Dios le reprocha su piedad en el versículo 4. Para leerlo de Cristo hay que pasar de «nos» a «él»."
+      },
+      {
+        "q": "Habla de la resurrección de los muertos al final",
+        "a": "Lectura judía antigua: el Targum de los profetas y el midrás Génesis Rabá",
+        "x": "Leen «nos resucitará» al pie de la letra: Dios levantará a los muertos de Israel en un día que vendrá. Así lo traduce el Targum, y el midrás pone este tercer día junto a los grandes terceros días de la Escritura, como el de Abraham y el del Sinaí.",
+        "c": "En Oseas el contexto es un pueblo herido que pide sanar, no muertos en sus tumbas: «nos curará; hirió, y nos vendará». Esa lectura se escribió muchos siglos después de Oseas."
+      },
+      {
+        "q": "Habla de que el pueblo se reponga pronto",
+        "a": "Muchos comentaristas modernos de Oseas",
+        "x": "«Dos días» y «tercer día» es una forma hebrea de contar un número y el siguiente, como «tres cosas hay... aun la cuarta» (Proverbios 30:15): aquí quiere decir muy pronto. El pueblo, herido por Dios, espera sanar rápido. Dios responde que su piedad dura lo que el rocío.",
+        "c": "El texto dice «darános vida» y «nos resucitará»: el lenguaje de volver a vivir está ahí. Y no explica por qué lectores judíos y cristianos antiguos lo leyeron de resurrección."
+      }
+    ],
+    "pregunta": "Si un autor dice «conforme a las Escrituras» sin citar ninguna, ¿cómo se decide qué texto tenía en mente?"
+  },
+  {
+    "id": "joel-postreros-dias",
+    "t": "Joel dice «después de esto»; Pedro, al citarlo, dice «en los postreros días»: ¿de dónde sale el cambio?",
+    "e": "Poesía y profetas",
+    "r": "JOL.2.28",
+    "d": "En Pentecostés Pedro dice: «esto es lo que fue dicho por el profeta Joel». Joel empieza «Y será que después de esto». Pedro empieza «Y será en los postreros días, dice Dios».",
+    "p": [
+      { "r": "JOL.2.28", "v": ["rv1909"], "w": ["H0310"] },
+      { "r": "ACT.2.16-17", "v": ["rv1909"], "w": ["G2078"] }
+    ],
+    "pistas": [
+      {
+        "x": "En hebreo dice ajaréi jen: «después de esto». La traducción griega antigua dice lo mismo, metá táuta, y la Vulgata, post haec. Ninguna dice «últimos días».",
+        "p": [
+          { "r": "JOL.2.28", "v": ["wlc", "lxx", "vul"], "w": ["H0310", "H3651"] }
+        ]
+      },
+      {
+        "x": "Las palabras de Pedro, en tais esjátais hemérais, son las mismas de la traducción griega de Isaías 2:2: «en lo postrero de los tiempos», cuando todas las naciones correrán al monte de la casa de Jehová.",
+        "p": [
+          { "r": "ISA.2.2", "v": ["rv1909", "lxx"], "w": ["H0319"] }
+        ]
+      },
+      {
+        "x": "Lo que sigue en Joel ya mira al final: señales en el sol y la luna «antes que venga el día grande y espantoso de Jehová», y «en aquellos días» hará volver a los cautivos de Judá.",
+        "p": [
+          { "r": "JOL.2.31", "v": ["rv1909"] },
+          { "r": "JOL.3.1", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Pedro también agrega «dice Dios» y, al final del versículo 18, «y profetizarán». Algunos manuscritos antiguos de Hechos, entre ellos el códice Vaticano, del siglo IV, dicen en 2:17 «después de esto», como Joel.",
+        "p": [
+          { "r": "ACT.2.18", "v": ["rv1909"] },
+          { "r": "JOL.2.29", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "Pedro no dice que cite palabra por palabra. Y Hechos 2 no cuenta que ese día el sol se oscureciera ni que la luna se volviera sangre, aunque Pedro cita esa parte de Joel.",
+    "salidas": [
+      {
+        "q": "Pedro dice claro lo que Joel ya decía",
+        "a": "Muchos comentaristas cristianos",
+        "x": "El «después de esto» de Joel no es cualquier después: lo que sigue son señales antes del día de Jehová y la vuelta de los cautivos. Es el tiempo final. Pedro le pone el nombre que los profetas daban a ese tiempo. No cambia el sentido de Joel: lo explica.",
+        "c": "Si Joel quería decir últimos días, no lo dijo, y Pedro presenta la frase como palabra de Joel. Además, las señales en el sol y la luna no se cuentan en Hechos 2."
+      },
+      {
+        "q": "El cambio es de Lucas y es a propósito",
+        "a": "Muchos estudiosos de Hechos, como C. M. Blumhofer en un artículo de 2016 sobre esta cita",
+        "x": "Lucas escribe Hechos y redacta los discursos. Cambia el comienzo para decir que con Jesús y el Espíritu ya empezaron los últimos días, y agrega «dice Dios» y «profetizarán». Usa las palabras de Isaías 2:2, que habla de las naciones: justo lo que Hechos va a contar.",
+        "c": "Supone que el discurso no repite lo que dijo Pedro, y eso el texto no lo deja probar ni negar. Y algunos manuscritos antiguos ni siquiera traen «postreros días»."
+      },
+      {
+        "q": "Hechos decía «después de esto», como Joel",
+        "a": "Ernst Haenchen, que prefirió la lectura del códice Vaticano",
+        "x": "El códice Vaticano y unos pocos testigos más dicen «después de esto» en Hechos 2:17. Haenchen pensó que esa era la lectura original. Su razón: para Lucas, los últimos días no empiezan cuando se derrama el Espíritu, así que no habría escrito eso. «En los postreros días» lo habría puesto después un copista.",
+        "c": "La mayoría de los manuscritos dicen «en los postreros días», y los otros son pocos. Su razón es de teología, no de manuscritos. Y también pudo pasar al revés: que un copista igualara Hechos con Joel."
+      }
+    ],
+    "pregunta": "Cuando una cita no coincide con el texto citado, ¿qué hay que revisar antes de decir quién la cambió?"
+  },
+  {
+    "id": "besad-al-hijo",
+    "t": "«Besad al Hijo»: ¿por qué la traducción griega antigua y la Vulgata no traen la palabra hijo en el Salmo 2:12?",
+    "e": "Poesía y profetas",
+    "r": "PSA.2.12",
+    "d": "La Reina-Valera dice «Besad al Hijo». La Vulgata dice «tomad la disciplina» y la traducción griega antigua algo parecido. Y en el mismo salmo, «mi hijo eres tú» usa otra palabra.",
+    "p": [
+      { "r": "PSA.2.12", "v": ["rv1909", "wlc", "vul"], "w": ["H5401", "H1248"] },
+      { "r": "PSA.2.7", "v": ["rv1909"], "w": ["H1121"] }
+    ],
+    "pistas": [
+      {
+        "x": "En el versículo 7, «mi hijo» es bení, la palabra hebrea de siempre. En el 12 la palabra es bar, que es como se dice hijo en arameo. En el hebreo de la Biblia, bar como hijo sale solo aquí y en Proverbios 31:2.",
+        "p": [
+          { "r": "PSA.2.7", "v": ["wlc"], "w": ["H1121"] },
+          { "r": "PRO.31.2", "v": ["rv1909", "wlc"], "w": ["H1248"] }
+        ]
+      },
+      {
+        "x": "Bar es también otra palabra hebrea: puro, limpio. El Salmo 24:4 dice «puro de corazón» y el 73:1, «los limpios de corazón». En Cantares 6:9 la misma palabra se dice de la amada: «escogida».",
+        "p": [
+          { "r": "PSA.24.4", "v": ["rv1909", "wlc"], "w": ["H1249"] },
+          { "r": "SNG.6.9", "v": ["rv1909"], "w": ["H1249"] }
+        ]
+      },
+      {
+        "x": "La traducción griega antigua dice dráxasthe paidéias, «agarrad la instrucción», y la Vulgata la sigue. Torres Amat traduce «abrazad la buena doctrina». La traducción aramea de los judíos (Targum) dice «recibid instrucción». En cambio, la antigua traducción siríaca (Peshitta) dice «besad al hijo».",
+        "p": [
+          { "r": "PSA.2.12", "v": ["lxx", "vul", "ta1884"] }
+        ]
+      },
+      {
+        "x": "Besar podía ser un gesto de homenaje: Samuel unge a Saúl y lo besa. Y en 1 Reyes los que adoran a Baal lo besan. El verbo hebreo es el mismo, nashák.",
+        "p": [
+          { "r": "1SA.10.1", "v": ["rv1909"], "w": ["H5401"] },
+          { "r": "1KI.19.18", "v": ["rv1909"], "w": ["H5401"] }
+        ]
+      }
+    ],
+    "no": "El hebreo no tiene mayúsculas ni artículo aquí: dice nashekú bar. Que sea el mismo Hijo del versículo 7 lo decide quien lee.",
+    "salidas": [
+      {
+        "q": "Es el Hijo del versículo 7, el rey ungido",
+        "a": "Lectura cristiana tradicional, la de la Reina-Valera y la King James; entre los judíos, Ibn Ezra (siglo XII) también leyó hijo",
+        "x": "El salmo habla de un rey a quien Dios llama «mi hijo» y a quien da las naciones. Al final manda a los reyes de la tierra rendirle homenaje con un beso, como se hacía con un rey. Bar como hijo sale también en Proverbios 31:2, y la traducción siríaca antigua leyó hijo. Hechos y Hebreos aplican el salmo a Jesús.",
+        "c": "No explica por qué usar una palabra aramea si en el versículo 7 se usó la hebrea. Y la traducción más antigua, la griega, no leyó hijo; tampoco el Targum."
+      },
+      {
+        "q": "Bar es pureza, no hijo",
+        "a": "Rashi (siglo XI): «armaos de pureza de corazón»; Símaco, traductor griego del siglo II, y Jerónimo en su salterio del hebreo: «adorad con pureza»",
+        "x": "Bar significa puro en otros salmos, y así no hace falta una palabra extranjera. Besar puede ser rendir culto, como en Oseas 13:2. El final queda así: servid a Jehová con temor y rendidle homenaje con pureza, no sea que se enoje.",
+        "c": "En los otros lugares bar es un adjetivo, «puro» o «escogido»; aquí tendría que valer «con pureza», un uso que no sale en otra parte. Y el mismo Jerónimo cuenta (Contra Rufino 1.19) que en su comentario lo había explicado como «adorad al hijo»."
+      },
+      {
+        "q": "Es «agarrad la instrucción»",
+        "a": "Los traductores de la Biblia griega antigua y el Targum arameo; la Vulgata los sigue",
+        "x": "Leyeron el final en línea con el versículo 10: «Y ahora, reyes, entended: admitid corrección». La salida para los reyes es aceptar la enseñanza de Dios antes de que se encienda su ira. La griega es la traducción más antigua que existe de este salmo.",
+        "c": "Es difícil sacar instrucción de esas letras: nashák es besar, no agarrar, y bar no es enseñanza. Parece que tradujeron el sentido que creyeron ver."
+      },
+      {
+        "q": "El texto se dañó al copiarse",
+        "a": "Estudiosos modernos que proponen corregirlo, como Alfred Bertholet en 1908",
+        "x": "Juntan el final del versículo 11 con el comienzo del 12 y leen «con temblor besad sus pies». Así el salmo pide a los reyes postrarse ante Dios y la palabra rara desaparece. Algunas biblias en inglés traducen así.",
+        "c": "No sale así en el hebreo que se conserva ni en las traducciones antiguas: es una conjetura. Corregir un texto difícil para que se entienda puede borrar lo que el autor sí escribió."
+      }
+    ],
+    "pregunta": "Cuando una palabra se puede leer de dos maneras, ¿qué pesa más: el resto del salmo, las traducciones antiguas o el uso posterior?"
+  },
+  {
+    "id": "instruye-al-nino",
+    "t": "«Instruye al niño en su carrera»: ¿es una promesa o un proverbio?",
+    "e": "Poesía y profetas",
+    "r": "PRO.22.6",
+    "d": "El versículo dice que el niño instruido, «aun cuando fuere viejo no se apartará». Hay padres que ven a sus hijos apartarse. Y el libro que lo dice se llama Proverbios.",
+    "p": [
+      { "r": "PRO.22.6", "v": ["rv1909", "blm"], "w": ["H2596", "H1870"] }
+    ],
+    "pistas": [
+      {
+        "x": "La Vulgata empieza el versículo con «Proverbium est», es un proverbio, y Torres Amat traduce «Dice el proverbio». La traducción griega antigua no trae este versículo.",
+        "p": [
+          { "r": "PRO.22.6", "v": ["vul", "ta1884"] }
+        ]
+      },
+      {
+        "x": "El hebreo dice al pi darkó: «según su camino». No aclara cuál camino: puede ser el que debe seguir o el del propio niño. El verbo, janój, sale cinco veces en la Biblia hebrea. Las otras cuatro son estrenar una casa nueva (Deuteronomio 20:5) o dedicar el templo (1 Reyes 8:63).",
+        "p": [
+          { "r": "PRO.22.6", "v": ["wlc"], "w": ["H2596", "H1870"] },
+          { "r": "DEU.20.5", "v": ["rv1909"], "w": ["H2596"] }
+        ]
+      },
+      {
+        "x": "Samuel creció en la casa de Dios junto a Elí, cuyos hijos «no tenían conocimiento de Jehová». Los hijos de Samuel tampoco anduvieron «por los caminos de su padre».",
+        "p": [
+          { "r": "1SA.2.12", "v": ["rv1909"] },
+          { "r": "1SA.8.3", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Ezequiel dice que el hijo no carga el pecado del padre, ni el padre el del hijo. El mismo capítulo habla de un hombre justo que engendra un hijo ladrón y homicida.",
+        "p": [
+          { "r": "EZK.18.20", "v": ["rv1909"] },
+          { "r": "EZK.18.10", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "El versículo no dice que, si el hijo se aparta, la culpa sea de los padres. Tampoco habla de irse y volver: dice que de viejo no se apartará.",
+    "salidas": [
+      {
+        "q": "Es una promesa para los padres que enseñan bien",
+        "a": "Lectura común en la predicación y en muchas familias creyentes",
+        "x": "El versículo está en la Escritura, y lo que Dios dice se cumple. Si el niño fue enseñado de verdad, lo aprendido queda; aunque se vaya un tiempo, volverá. «Cuando fuere viejo» deja lugar para años lejos y un regreso tardío.",
+        "c": "Samuel, juez y profeta, tuvo hijos que no anduvieron en sus caminos. Y Ezequiel 18 dice que cada uno responde por lo suyo: la promesa dejaría en manos de los padres la decisión del hijo."
+      },
+      {
+        "q": "Es un proverbio: dice cómo suelen ir las cosas",
+        "a": "Estudiosos evangélicos de Proverbios, como Tremper Longman III, y muchos comentaristas del libro",
+        "x": "Proverbios enseña cómo funciona la vida por lo general, no garantías para cada caso. El mismo libro pone seguidos dos dichos opuestos sobre cómo responder al necio (26:4-5). Lo normal es que lo aprendido de niño se quede; no siempre.",
+        "c": "El versículo no dice «por lo general»: dice «no se apartará». Si cualquier proverbio puede fallar, queda por saber cómo se distingue lo que sí es seguro."
+      },
+      {
+        "q": "Es enseñar a la medida del niño",
+        "a": "Franz Delitzsch, en su comentario de 1873, que lo leyó según la edad del niño; otros, según su manera de ser",
+        "x": "«Según su camino» sería según lo que el niño es y puede a su edad. La enseñanza tiene que ajustarse a él, no al revés. Así el versículo es un consejo sobre cómo enseñar: lo que se aprende a la medida de uno se queda.",
+        "c": "Explica la primera mitad, pero la segunda sigue diciendo que no se apartará. Y Proverbios suele hablar de dos caminos, el del sabio y el del necio, no de uno para cada persona."
+      },
+      {
+        "q": "Es una advertencia: déjalo a su gusto y así se quedará",
+        "a": "Jay Adams y Dan Phillips, maestros evangélicos, y el comentarista Richard Clifford, que le ve algo de ironía",
+        "x": "«Su camino» sería el camino que el niño quiere. Si lo crías dándole lo que pide, de viejo seguirá igual: no se apartará de su capricho. Leído así, no es una promesa sino un aviso a los padres.",
+        "c": "El verbo janój es dedicar con intención, no dejar hacer. Y las versiones lo traducen como consejo, no como advertencia."
+      }
+    ],
+    "pregunta": "Para saber si una frase es promesa, ¿basta con cómo suena, o hace falta ver qué clase de libro la dice?"
+  }
+]

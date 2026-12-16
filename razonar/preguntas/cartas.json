@@ -1,0 +1,294 @@
+[
+  {
+    "id": "ananias-safira",
+    "t": "¿Por qué murieron Ananías y Safira si Pedro dice que la plata era de ellos?",
+    "e": "Hechos y cartas",
+    "r": "ACT.5.4",
+    "d": "Pedro le dice a Ananías que el terreno era suyo y que, vendido, el dinero seguía en su poder. Aun así Ananías cae muerto, y horas después su mujer. Lo que hicieron fue guardar una parte y callarlo.",
+    "p": [
+      { "r": "ACT.5.1-4", "v": ["rv1909"], "w": ["G3557"] },
+      { "r": "ACT.5.9-10", "v": ["rv1909"] }
+    ],
+    "pistas": [
+      { "x": "«Defraudó del precio» traduce nosfídso, que sale solo tres veces en el Nuevo Testamento. En la traducción griega antigua de Josué 7:1 es el mismo verbo: los hijos de Israel «se apropiaron» de lo consagrado a Dios cuando Acán tomó de ello. Acán murió por eso (7:25).",
+        "p": [{ "r": "ACT.5.2", "v": ["rv1909"], "w": ["G3557"] }, { "r": "JOS.7.1", "v": ["rv1909", "lxx"] }] },
+      { "x": "Justo antes, Lucas cuenta que los dueños vendían y ponían el precio a los pies de los apóstoles, y da un ejemplo con nombre: Bernabé vendió una heredad y trajo el precio.",
+        "p": [{ "r": "ACT.4.34-35", "v": ["rv1909"] }, { "r": "ACT.4.36-37", "v": ["rv1909"] }] },
+      { "x": "La ley no obligaba a prometer: quien no promete no peca, pero lo prometido se paga. En Qumrán, la Regla de la Comunidad (copia de hacia el año 100 antes de Cristo) castigaba al que mintiera sobre sus bienes con un año fuera de la comida común y un cuarto menos de ración (1QS 6:24-25).",
+        "p": [{ "r": "DEU.23.21-23", "v": ["rv1909"] }] },
+      { "x": "Hay otras muertes de golpe al empezar algo santo: Nadab y Abiú, el día en que los sacerdotes empezaron a ofrecer (Levítico 9:1), y Uza, cuando llevaban el arca a Jerusalén.",
+        "p": [{ "r": "LEV.10.1-2", "v": ["rv1909"] }, { "r": "2SA.6.6-7", "v": ["rv1909"] }] }
+    ],
+    "no": "El texto no dice que todos estuvieran obligados a vender, ni que Pedro pidiera la muerte de Ananías: a él no se la anuncia. Tampoco dice qué pasó con ellos después de morir.",
+    "salidas": [
+      { "q": "El pecado fue mentirle a Dios, no quedarse con la plata",
+        "a": "Muchos comentaristas católicos, ortodoxos y protestantes",
+        "x": "Pedro lo dice claro: la plata era suya y podía guardarla. Lo grave fue hacer creer que daban todo y mentir así al Espíritu Santo (5:3-4). Querían el nombre de Bernabé sin dar lo que él dio. La muerte muestra que Dios ve lo que se finge ante la iglesia.",
+        "c": "Otros mienten en la Biblia y no mueren. Pedro mismo negó a Jesús con juramento (Mateo 26:72) y fue perdonado. Queda sin explicar por qué esta mentira, y no otras, se paga con la muerte." },
+      { "q": "Es el Acán de la nueva comunidad",
+        "a": "Parte de los estudiosos del Nuevo Testamento",
+        "x": "Lucas usa el mismo verbo de Josué 7 en griego. Acán guardó lo que era de Dios cuando Israel entraba a la tierra; Ananías, cuando la iglesia empezaba. Como Nadab y Abiú, es un castigo al comienzo que deja claro que lo santo va en serio. Por eso el relato termina en «gran temor».",
+        "c": "Lucas no cita Josué; un verbo compartido no prueba que pensara en Acán. Y la diferencia pesa: Acán tomó lo que era de Dios, mientras que Pedro dice que lo de Ananías era suyo." },
+      { "q": "Un relato hecho para dar miedo",
+        "a": "Críticos antiguos como Porfirio y lectores escépticos de hoy",
+        "x": "Porfirio, filósofo del siglo III, acusó a Pedro de pedir la muerte de los dos. Hoy quien no cree lee una historia que termina dos veces en «gran temor» (5:5 y 5:11) y castiga con la muerte una mentira sobre plata propia. La ve como advertencia para una comunidad que vivía de lo que se donaba.",
+        "c": "Jerónimo ya respondió en el año 414 que Pedro no pidió ninguna muerte, y el texto no lo muestra pidiéndola. Juzgar el castigo por desmedido no dice nada sobre si el hecho pasó o no." }
+    ],
+    "pregunta": "Si un texto cuenta un castigo sin explicarlo, ¿de dónde sale la explicación: del mismo libro, de otros libros o de quien lee?"
+  },
+  {
+    "id": "bautismo-muertos",
+    "t": "¿Qué es eso de bautizarse por los muertos?",
+    "e": "Hechos y cartas",
+    "r": "1CO.15.29",
+    "d": "Pablo habla de unos que «se bautizan por los muertos» y lo usa como prueba de que los muertos resucitan. No explica qué hacían, ni lo manda, ni lo corrige.",
+    "p": [
+      { "r": "1CO.15.29-30", "v": ["rv1909", "blm"], "w": ["G0907", "G5228"] }
+    ],
+    "pistas": [
+      { "x": "En Corinto había quienes decían que no hay resurrección de muertos. Todo el capítulo 15 discute con ellos.",
+        "p": [{ "r": "1CO.15.12", "v": ["rv1909"] }] },
+      { "x": "«Por» es hipér, la misma palabra de 15:3: «Cristo fue muerto por nuestros pecados». Puede decir «en favor de», «en lugar de» o «por causa de».",
+        "p": [{ "r": "1CO.15.3", "v": ["rv1909"], "w": ["G5228"] }] },
+      { "x": "Un libro judío de antes de Cristo razona igual con otra práctica: si Judas Macabeo no esperara que los caídos resucitaran, sería inútil orar por los muertos. En griego, ese «por los muertos» también es hipér.",
+        "p": [{ "r": "2MA.12.44", "v": ["blm", "lxx"] }] },
+      { "x": "Pablo usa «bautizar» también en otro sentido: Israel fue bautizado en Moisés en la nube y en el mar. Jesús llama bautismo a lo que iba a sufrir.",
+        "p": [{ "r": "1CO.10.2", "v": ["rv1909"] }, { "r": "MRK.10.38", "v": ["rv1909"] }] }
+    ],
+    "no": "El texto no dice que Pablo se bautizara por nadie ni que lo enseñara. Habla de «los que» lo hacen y luego pasa a «nosotros» (15:30).",
+    "salidas": [
+      { "q": "Había un bautismo por otros, y Pablo lo cita sin aprobarlo",
+        "a": "Muchos estudiosos del Nuevo Testamento",
+        "x": "Algunos en Corinto se bautizaban en lugar de creyentes que habían muerto sin bautismo. Pablo no entra a juzgarlo: solo les muestra que ni eso tiene sentido si no hay resurrección. Hacia el año 390, Juan Crisóstomo cuenta que los marcionitas, un grupo que la iglesia rechazaba, hacían algo así.",
+        "c": "No hay testigos de esa práctica en tiempos de Pablo, solo en grupos posteriores. Y Pablo corrige muchas cosas en esta carta; extraña que deje pasar esta sin una palabra." },
+      { "q": "Es un bautismo que se hace hoy por los antepasados",
+        "a": "La Iglesia de Jesucristo de los Santos de los Últimos Días",
+        "x": "Pablo habla de la práctica como algo conocido y la usa a favor de la resurrección, sin condenarla. Pedro dice que el evangelio fue predicado también a los muertos (1 Pedro 4:6). Por eso en sus templos se bautizan vivos en nombre de personas que murieron sin bautismo.",
+        "c": "Es un solo versículo y no dice cómo se hacía ni quién. Los escritores del siglo IV que hablan de algo parecido, Epifanio y Crisóstomo, lo atribuyen a grupos que la iglesia de entonces rechazaba." },
+      { "q": "Todo bautizado se bautiza mirando a la resurrección",
+        "a": "Juan Crisóstomo; con otros matices, comentaristas católicos, ortodoxos y protestantes",
+        "x": "Crisóstomo lee «por los muertos» como «por los cuerpos muertos»: quien se bautiza confiesa que su cuerpo, que va a morir, resucitará. Otros leen que la gente se bautizaba por causa de creyentes muertos, para volver a verlos. Nadie se bautizaría así si los muertos no resucitan.",
+        "c": "Le da a «por los muertos» un sentido poco natural. Y «¿qué harán los que se bautizan?» suena a un grupo en particular, no a todos los creyentes." }
+    ],
+    "pregunta": "Cuando un autor menciona una práctica sin explicarla, ¿qué hace falta para decir si la aprobaba?"
+  },
+  {
+    "id": "aguijon-pablo",
+    "t": "¿Qué era el aguijón en la carne de Pablo?",
+    "e": "Hechos y cartas",
+    "r": "2CO.12.7",
+    "d": "Pablo dice que le dieron un aguijón en la carne, «un mensajero de Satanás que me abofetee», para que no se enalteciera. Pidió tres veces que se lo quitaran. Nunca dice qué era.",
+    "p": [
+      { "r": "2CO.12.7-9", "v": ["rv1909"], "w": ["G4647", "G2852"] }
+    ],
+    "pistas": [
+      { "x": "La palabra es skólops y sale una sola vez en el Nuevo Testamento. En la traducción griega antigua, skólopes son los pueblos que Israel no echó de la tierra: «aguijones en vuestros ojos». Ezequiel usa la misma imagen para vecinos enemigos.",
+        "p": [{ "r": "NUM.33.55", "v": ["rv1909", "lxx"] }, { "r": "EZK.28.24", "v": ["rv1909", "lxx"] }] },
+      { "x": "A los gálatas les dice que les predicó al principio por una flaqueza de la carne, que si pudieran se habrían sacado los ojos para dárselos, y que mirasen con qué letras tan grandes les escribía de su mano.",
+        "p": [{ "r": "GAL.4.13-15", "v": ["rv1909"] }, { "r": "GAL.6.11", "v": ["rv1909"] }] },
+      { "x": "«Abofetear» es kolafídso, el verbo de los golpes a Jesús en el juicio. Pablo lo usa también para sus propios maltratos: «somos heridos de golpes».",
+        "p": [{ "r": "MAT.26.67", "v": ["rv1909"], "w": ["G2852"] }, { "r": "1CO.4.11", "v": ["rv1909"], "w": ["G2852"] }] },
+      { "x": "Tertuliano, a comienzos del siglo III, recoge que se decía que era dolor de oído o de cabeza. Juan Crisóstomo, a fines del siglo IV, lo niega: dice que eran opositores, como Alejandro el calderero.",
+        "p": [{ "r": "2CO.12.10", "v": ["rv1909"] }, { "r": "2TI.4.14", "v": ["rv1909"] }] }
+    ],
+    "no": "El texto no dice que fuera una enfermedad, ni que fuera un pecado. Tampoco dice que se lo quitaran: la respuesta fue «bástate mi gracia».",
+    "salidas": [
+      { "q": "Una enfermedad del cuerpo",
+        "a": "Tertuliano lo recoge; muchos comentaristas modernos piensan en los ojos",
+        "x": "Pablo dice «en la carne» y habla de flaqueza. A los gálatas les predicó enfermo, ellos se habrían sacado los ojos por él y él escribía con letras grandes. Todo junto apunta a un mal que se veía, quizá en la vista, y que le pesaba en el trabajo.",
+        "c": "Ningún texto nombra una enfermedad. «Sacarse los ojos» puede ser un dicho de cariño, y las letras grandes pueden ser una firma para resaltar. Se arma juntando pedazos de dos cartas distintas." },
+      { "q": "Gente que se le oponía",
+        "a": "Juan Crisóstomo; también algunos protestantes y estudiosos",
+        "x": "En el griego antiguo, el aguijón de Números son enemigos. En esta misma carta Pablo llama ministros de Satanás a los falsos apóstoles (11:13-15). Un «mensajero de Satanás que abofetea» sería alguien que lo atacaba, y 12:10 habla de afrentas y persecuciones.",
+        "c": "«En la carne» suena a algo en su propio cuerpo, no fuera de él. Y a sus enemigos Pablo los nombra sin rodeos en la carta; extraña que aquí hable en imagen." },
+      { "q": "Una tentación que no lo dejaba",
+        "a": "Lectura frecuente en la Edad Media latina; Tomás de Aquino la recoge junto a la de la enfermedad",
+        "x": "La Vulgata dice stimulus carnis meae, «aguijón de mi carne», y muchos lo leyeron como tentaciones de la carne. Pablo habla de algo que lo humilla por dentro, que pide quitar y no se le quita. Cuadra con una lucha interior que le recordaba su debilidad.",
+        "c": "El griego no dice «de la carne» sino «en la carne» o «para la carne». La lectura sale más de la traducción latina que del original, y el texto no habla de pecado." }
+    ],
+    "pregunta": "Si el autor no dice qué era, ¿cuántos datos de otras cartas hacen falta para afirmarlo, y cuándo es mejor decir que no se sabe?"
+  },
+  {
+    "id": "espiritus-prision",
+    "t": "¿A qué espíritus encarcelados fue a predicar Cristo?",
+    "e": "Hechos y cartas",
+    "r": "1PE.3.19",
+    "d": "Pedro dice que Cristo, muerto en la carne y vivificado en espíritu, fue y predicó a los espíritus encarcelados que desobedecieron en los días de Noé. No dice cuándo fue ni qué les anunció.",
+    "p": [
+      { "r": "1PE.3.18-20", "v": ["rv1909"], "w": ["G5438", "G2784"] }
+    ],
+    "pistas": [
+      { "x": "La misma carta dice que el evangelio fue predicado también a los muertos. Efesios dice que Cristo descendió primero a las partes más bajas de la tierra.",
+        "p": [{ "r": "1PE.4.6", "v": ["rv1909"] }, { "r": "EPH.4.9", "v": ["rv1909"] }] },
+      { "x": "Segunda de Pedro y Judas hablan de ángeles que pecaron, guardados en prisiones de oscuridad hasta el juicio. Segunda de Pedro los pone al lado de Noé.",
+        "p": [{ "r": "2PE.2.4-5", "v": ["rv1909"] }, { "r": "JUD.1.6", "v": ["rv1909"] }] },
+      { "x": "En el libro de Enoc, que Judas 14 cita, Enoc va y les anuncia su condena a Azazel y a los Vigilantes, ángeles que tomaron mujeres antes del diluvio. Después ve un lugar que llaman «la prisión de los ángeles».",
+        "p": [{ "r": "ENO.13.1", "v": ["una"] }, { "r": "ENO.21.10", "v": ["una"] }] },
+      { "x": "Pedro dice que el Espíritu de Cristo ya hablaba en los profetas. Y Segunda de Pedro llama a Noé «pregonero de justicia».",
+        "p": [{ "r": "1PE.1.11", "v": ["rv1909"] }, { "r": "2PE.2.5", "v": ["rv1909"] }] }
+    ],
+    "no": "El texto no dice que Cristo bajara al infierno, ni que esos espíritus se salvaran. «Predicó» es kerísso, anunciar; no dice si anunció salvación o condena.",
+    "salidas": [
+      { "q": "Bajó a la morada de los muertos",
+        "a": "Iglesia católica (Catecismo 632 a 634) e Iglesia ortodoxa",
+        "x": "Entre su muerte y su resurrección, Cristo fue a donde estaban los muertos y les anunció la salvación. Lo dice el credo: «descendió a los infiernos». Pedro lo confirma en 4:6: el evangelio fue predicado también a los muertos. Los de Noé serían un ejemplo de todos ellos.",
+        "c": "El versículo 20 nombra solo a los que desobedecieron en tiempos de Noé. Agustín ya preguntó por qué solo a ellos, si la visita era para todos los muertos." },
+      { "q": "Anunció su victoria a ángeles presos",
+        "a": "Muchos estudiosos modernos de la carta",
+        "x": "«Espíritus» sin más suele ser seres espirituales. Segunda de Pedro y Judas hablan de ángeles presos junto al relato de Noé. Como Enoc fue a anunciarles su condena, Cristo va y les anuncia su triunfo. Pedro termina diciendo que los ángeles le están sujetos (3:22).",
+        "c": "Se apoya en Enoc, que casi ninguna iglesia tiene por Escritura. Y 4:6 habla de evangelio a muertos, no de condena a ángeles." },
+      { "q": "Predicó por medio de Noé, en su tiempo",
+        "a": "Agustín la propone con dudas (carta 164, año 414); hoy la sostienen algunos protestantes",
+        "x": "El Espíritu de Cristo hablaba en los profetas (1:11), y Noé fue pregonero de justicia. Cristo, en espíritu, predicó a los de tiempos de Noé mientras se hacía el arca, y no creyeron. Agustín lee «encarcelados» como presos en la oscuridad de no saber. No hace falta un viaje al mundo de los muertos.",
+        "c": "En el texto, «fue y predicó» viene después de «muerto en la carne, vivificado en espíritu». Leerlo como algo de miles de años antes cambia el orden en que Pedro lo cuenta." }
+    ],
+    "pregunta": "¿Se puede usar un libro que una iglesia no tiene por Escritura para entender un texto que sí lo es?"
+  },
+  {
+    "id": "timoteo-tito",
+    "t": "¿Por qué Pablo circuncidó a Timoteo si no dejó circuncidar a Tito?",
+    "e": "Hechos y cartas",
+    "r": "ACT.16.3",
+    "d": "Hechos cuenta que Pablo circuncidó a Timoteo «por causa de los judíos» del lugar. Pero en Gálatas cuenta que no dejó que circuncidaran a Tito, y escribe que si se circuncidan, Cristo no les aprovecha nada.",
+    "p": [
+      { "r": "ACT.16.1-3", "v": ["rv1909"], "w": ["G4059"] },
+      { "r": "GAL.5.2", "v": ["rv1909"] }
+    ],
+    "pistas": [
+      { "x": "Timoteo era hijo de una mujer judía creyente y de padre griego. Tito, dice Pablo, era griego.",
+        "p": [{ "r": "ACT.16.1", "v": ["rv1909"] }, { "r": "GAL.2.3", "v": ["rv1909"] }] },
+      { "x": "Lo de Tito fue frente a «falsos hermanos» que querían ponerlos en servidumbre. En Hechos 15 hay quienes enseñan que sin circuncisión no hay salvación.",
+        "p": [{ "r": "GAL.2.4-5", "v": ["rv1909"] }, { "r": "ACT.15.1", "v": ["rv1909"] }] },
+      { "x": "Pablo escribe que el llamado ya circuncidado se quede así y el no circuncidado no se circuncide. Y que con los judíos se hace como judío.",
+        "p": [{ "r": "1CO.7.18", "v": ["rv1909"] }, { "r": "1CO.9.20", "v": ["rv1909"] }] },
+      { "x": "En Jerusalén se decía que Pablo enseñaba a los judíos a no circuncidar a sus hijos. La Misná (hacia el año 200) dice que el hijo de una mujer no judía sigue la condición de la madre (Kidushín 3:12). De ahí sale la regla de que se es judío por la madre. Si ya valía en tiempos de Pablo se discute.",
+        "p": [{ "r": "ACT.21.21", "v": ["rv1909"] }] }
+    ],
+    "no": "Hechos no dice que Timoteo se circuncidara para salvarse. Gálatas no dice que esté prohibido circuncidar a un judío: habla a creyentes que no eran judíos.",
+    "salidas": [
+      { "q": "Timoteo era judío y Tito no",
+        "a": "Muchos comentaristas católicos y protestantes",
+        "x": "Timoteo era judío por su madre y se crió con las Escrituras (2 Timoteo 1:5 y 3:15). Para Pablo, el judío que cree sigue siendo judío (1 Corintios 7:18). Tito era griego, y circuncidarlo era decir que un no judío debía hacerse judío para salvarse.",
+        "c": "Hechos no da esa razón: dice «por causa de los judíos» del lugar, no por la ley. Y no se sabe si en tiempos de Pablo el hijo de judía se contaba ya como judío." },
+      { "q": "Fue para la misión, no para la salvación",
+        "a": "Muchos evangélicos y comentaristas de varias iglesias",
+        "x": "Con Tito estaba en juego «la verdad del evangelio» ante quienes exigían la circuncisión (Gálatas 2:5). Con Timoteo no: era para que pudiera entrar a las sinagogas sin escándalo. Es lo que Pablo dice en 1 Corintios 9:20: con los judíos, como judío.",
+        "c": "Gálatas 5:3 dice que todo el que se circuncida queda obligado a toda la ley, sin excepción por estrategia. Y Gálatas 5:11 muestra que a Pablo lo acusaban de predicar la circuncisión." },
+      { "q": "Lucas pinta a Pablo más cerca de la ley que sus cartas",
+        "a": "Parte de los estudiosos críticos del Nuevo Testamento",
+        "x": "Hechos se escribió después y busca mostrar paz entre Pablo y los creyentes judíos de Jerusalén. Por eso lo muestra circuncidando y cumpliendo la ley (Hechos 21). El Pablo de Gálatas, en cambio, choca con quienes ponen la circuncisión. Son dos retratos con intereses distintos.",
+        "c": "Pablo mismo dice que se hace judío con los judíos (1 Corintios 9:20). Gálatas habla de no judíos, no de hijos de judía, así que no hace falta un choque." }
+    ],
+    "pregunta": "Cuando dos libros cuentan a la misma persona, ¿cuál se lee primero, y por qué?"
+  },
+  {
+    "id": "pablo-pedro-antioquia",
+    "t": "¿Por qué Pablo le reclamó a Pedro delante de todos?",
+    "e": "Hechos y cartas",
+    "r": "GAL.2.11",
+    "d": "Pablo cuenta que en Antioquía le resistió a Pedro en la cara, «porque era de condenar», y le habló delante de todos. Hechos, en cambio, muestra a Pedro comiendo con gentiles y defendiéndolos en Jerusalén.",
+    "p": [
+      { "r": "GAL.2.11-12", "v": ["rv1909"], "w": ["G2786"] },
+      { "r": "GAL.2.14", "v": ["rv1909"] }
+    ],
+    "pistas": [
+      { "x": "Pedro ya había dicho que Dios le mostró que a ningún hombre llamara común o inmundo, y en Jerusalén le reclamaron haber comido con incircuncisos.",
+        "p": [{ "r": "ACT.10.28", "v": ["rv1909"] }, { "r": "ACT.11.3", "v": ["rv1909"] }] },
+      { "x": "La palabra de Gálatas 2:13 es hipókrisis: hacer un papel. Y en el concilio de Hechos 15, Pedro dice que Dios no hizo diferencia entre judíos y gentiles.",
+        "p": [{ "r": "GAL.2.13", "v": ["rv1909", "blm"], "w": ["G5272"] }, { "r": "ACT.15.9", "v": ["rv1909"] }] },
+      { "x": "Jesús manda corregir primero a solas. Primera a Timoteo manda reprender delante de todos a los que pecan, para que los demás teman.",
+        "p": [{ "r": "MAT.18.15", "v": ["rv1909"] }, { "r": "1TI.5.20", "v": ["rv1909"] }] },
+      { "x": "En el griego palabra por palabra de la app, 2:11 y 2:14 dicen Kefás, como la Vulgata y la BES; el Textus Receptus, base de la Reina-Valera, dice Pedro. Clemente de Alejandría, hacia el año 200, dijo que este Cefas era otro, uno de los setenta (lo cuenta Eusebio, Historia 1.12).",
+        "p": [{ "r": "GAL.2.11", "v": ["rv1909", "bes", "vul"], "w": ["G2786"] }, { "r": "GAL.2.9", "v": ["rv1909"] }] }
+    ],
+    "no": "Gálatas no cuenta qué respondió Pedro ni cómo terminó la discusión. Tampoco dice que Pedro enseñara algo distinto: lo que critica es que se apartó de la mesa.",
+    "salidas": [
+      { "q": "Pedro se equivocó y Pablo lo corrigió",
+        "a": "Agustín, en sus cartas a Jerónimo; la mayoría de protestantes y muchos católicos",
+        "x": "Pedro sabía que podía comer con gentiles (Hechos 10), pero por miedo se apartó cuando llegaron los de Jacobo. Eso empujaba a los gentiles a hacerse judíos. Como el error fue público, la corrección también. Muchos católicos precisan que falló en la conducta, no en lo que enseñaba.",
+        "c": "Solo tenemos la versión de Pablo. No sabemos qué razones dio Pedro ni si Pablo ganó la discusión: él no lo dice, y Hechos ni la menciona." },
+      { "q": "Fue una discusión acordada para enseñar",
+        "a": "Jerónimo, en su comentario a Gálatas (hacia el año 387)",
+        "x": "Pedro ya sabía todo esto desde la visión de Hechos 10; no podía estar en error. Los dos montaron la escena: Pedro cedió ante los judíos y Pablo lo corrigió en público, para que todos oyeran la verdad sin que Pedro tuviera que imponerla.",
+        "c": "Pablo dice «era de condenar» y llama hipocresía a lo que pasó. Agustín le objetó a Jerónimo que entonces Pablo mentiría en la carta donde jura no mentir (Gálatas 1:20)." },
+      { "q": "Ese Cefas no era el apóstol Pedro",
+        "a": "Clemente de Alejandría, según cuenta Eusebio",
+        "x": "En el griego, 2:11 dice Cefas. Clemente pensó que era otro discípulo con ese nombre, uno de los setenta. Así no habría choque entre el Pedro de Hechos, que defiende a los gentiles, y el Cefas que se aparta de ellos en Antioquía.",
+        "c": "En el mismo capítulo, Cefas es una de las columnas de Jerusalén junto a Jacobo y Juan (2:9), y en el griego palabra por palabra de 1:18 Pablo sube a Jerusalén a «ver a Cefas». Es difícil que sea otro." }
+    ],
+    "pregunta": "Si solo una de las dos partes cuenta una pelea, ¿qué se puede concluir y qué no?"
+  },
+  {
+    "id": "lo-que-detiene",
+    "t": "¿Qué o quién es lo que detiene al hombre de pecado?",
+    "e": "Hechos y cartas",
+    "r": "2TH.2.6",
+    "d": "Pablo dice que algo impide que se manifieste el hombre de pecado, y que los tesalonicenses saben qué es. En el versículo 6 dice «lo que impide» y en el 7 «el que ahora impide». No lo nombra.",
+    "p": [
+      { "r": "2TH.2.6-7", "v": ["rv1909", "blm"], "w": ["G2722"] }
+    ],
+    "pistas": [
+      { "x": "Pablo ya se lo había dicho de palabra cuando estaba con ellos. Y les pide retener lo que aprendieron por palabra o por carta.",
+        "p": [{ "r": "2TH.2.5", "v": ["rv1909"] }, { "r": "2TH.2.15", "v": ["rv1909"] }] },
+      { "x": "En Romanos, Pablo llama a la autoridad del gobierno «ministro de Dios» que castiga al que hace lo malo.",
+        "p": [{ "r": "ROM.13.4", "v": ["rv1909"] }] },
+      { "x": "En Daniel, Miguel es el gran príncipe que está por el pueblo. Viene a ayudar contra el príncipe del reino de Persia, y cuando se levanta viene un tiempo de angustia como nunca.",
+        "p": [{ "r": "DAN.10.13", "v": ["rv1909"] }, { "r": "DAN.12.1", "v": ["rv1909"] }] },
+      { "x": "Tertuliano, hacia el año 210, dice que es el Estado romano. Agustín, hacia el año 425, escribe que confiesa no saber qué quiso decir Pablo, y recoge varias opiniones (Ciudad de Dios 20.19).",
+        "p": [{ "r": "2TH.2.8", "v": ["rv1909"] }] }
+    ],
+    "no": "El texto no nombra al Espíritu Santo, ni a la iglesia, ni a Roma. Tampoco dice que «el que detiene» sea llevado al cielo: dice que es «quitado de en medio».",
+    "salidas": [
+      { "q": "El orden del Imperio romano",
+        "a": "Tertuliano y otros escritores de los primeros siglos; Agustín lo ve posible",
+        "x": "El gobierno frena el mal (Romanos 13:4). Mientras Roma mantuviera el orden, el sin ley no podía alzarse. Pablo no la nombra para no ponerse en contra del imperio en una carta. Lo neutro sería el imperio y lo masculino, el emperador.",
+        "c": "Roma cayó en Occidente en el año 476, y el hombre de pecado no apareció como lo pinta el texto. Quienes la sostienen hoy la amplían al orden de la ley en general." },
+      { "q": "El Espíritu Santo, que se va con la iglesia",
+        "a": "Muchos evangélicos que esperan que la iglesia sea arrebatada antes de la tribulación",
+        "x": "Solo Dios puede frenar al mal de verdad. En griego «espíritu» es palabra neutra, y el Espíritu es alguien: eso explica el «lo que» y el «el que». Cuando la iglesia, donde él habita, sea llevada, será quitado de en medio y el inicuo quedará libre.",
+        "c": "Pablo nombra al Espíritu sin problema en esta misma carta (2:13); extraña que aquí hable en clave. Y ningún texto dice que el Espíritu deje la tierra." },
+      { "q": "No se puede saber",
+        "a": "Agustín y muchos estudiosos de hoy",
+        "x": "Pablo dice que ellos ya sabían porque se lo dijo de palabra (2:5). Lo que habló no quedó escrito. Todo lo demás es conjetura, y el mismo Agustín se asombra de lo atrevidas que son algunas. De lo que no duda, dice él, es de que antes del juicio vendrá el Anticristo.",
+        "c": "Deja el pasaje sin uso para quien lo lee hoy. Y escritores cercanos al tiempo, como Tertuliano, sí dieron una respuesta, quizá por algo que se recordaba." }
+    ],
+    "pregunta": "Si el autor da por sabido algo que no escribió, ¿hasta dónde puede llegar quien lee siglos después?"
+  },
+  {
+    "id": "sacerdote-de-juda",
+    "t": "¿Cómo puede Jesús ser sacerdote si era de la tribu de Judá?",
+    "e": "Hechos y cartas",
+    "r": "HEB.7.14",
+    "d": "Hebreos llama a Jesús sumo sacerdote. Pero admite que nació de Judá, tribu de la que Moisés no dijo nada sobre sacerdocio. La ley daba el sacerdocio solo a los hijos de Aarón, de Leví.",
+    "p": [
+      { "r": "HEB.7.13-14", "v": ["rv1909"], "w": ["G5443", "G2409"] },
+      { "r": "HEB.8.4", "v": ["rv1909"] }
+    ],
+    "pistas": [
+      { "x": "La ley dice que el extraño que se acerque al sacerdocio morirá. El rey Uzías, de Judá, entró a quemar incienso y le salió lepra en la frente.",
+        "p": [{ "r": "NUM.3.10", "v": ["rv1909"] }, { "r": "2CH.26.18-19", "v": ["rv1909"] }] },
+      { "x": "El Salmo 110 jura «sacerdote para siempre según el orden de Melquisedec» al mismo que se sienta a la diestra. Melquisedec era a la vez rey de Salem y sacerdote.",
+        "p": [{ "r": "PSA.110.4", "v": ["rv1909", "lxx"], "w": ["H3548", "H4442"] }, { "r": "GEN.14.18", "v": ["rv1909"] }] },
+      { "x": "En hebreo, 2 Samuel 8:18 dice que los hijos de David eran kohaním, la palabra de «sacerdote». La Reina-Valera 1909 pone «príncipes»; la Vulgata y la BES ponen «sacerdotes». 1 Crónicas 18:17 dice «príncipes cerca del rey».",
+        "p": [{ "r": "2SA.8.18", "v": ["rv1909", "bes", "vul"], "w": ["H3548"] }, { "r": "1CH.18.17", "v": ["rv1909"] }] },
+      { "x": "El Testamento de Simeón espera de Leví un sumo sacerdote y de Judá un rey; es un texto judío con añadidos cristianos, de fecha discutida. La Regla de Qumrán (copia de hacia el 100 antes de Cristo) habla de «los ungidos de Aarón y de Israel» (1QS 9:11).",
+        "p": [{ "r": "T02.7.2", "v": ["una"] }] }
+    ],
+    "no": "Hebreos no dice que Jesús tuviera sangre de Leví, ni que ofreciera en el templo de Jerusalén. Dice lo contrario: en la tierra ni siquiera sería sacerdote (8:4).",
+    "salidas": [
+      { "q": "Es sacerdote de otro orden, el de Melquisedec",
+        "a": "La carta a los Hebreos y casi todas las iglesias cristianas",
+        "x": "Jesús no hereda el sacerdocio de Leví. Lo hace sacerdote un juramento de Dios (Salmo 110:4), como a Melquisedec, que aparece sin linaje (Hebreos 7:3). No es por ley de familia sino por vida que no termina (7:16). Así un hijo de Judá es sacerdote sin romper Números.",
+        "c": "Todo el argumento descansa en un versículo de Salmos y tres de Génesis. Y Hebreos mismo admite que, en la tierra y bajo la ley, Jesús no podría ser sacerdote (8:4)." },
+      { "q": "El Mesías es rey, no sacerdote",
+        "a": "Lectura judía rabínica",
+        "x": "La ley da el altar solo a los hijos de Aarón, y Uzías, rey de Judá, lo pagó con lepra. El Talmud (Nedarim 32b, terminado hacia el siglo VI) lee el Salmo 110 como dicho a Abraham, no al Mesías. Un hijo de David reinará; el altar sigue siendo de los hijos de Aarón.",
+        "c": "El Salmo 110 se dirige al que se sienta a la diestra y gobierna (110:1-2), no a Abraham. Y 2 Samuel 8:18, en hebreo, llama sacerdotes a los hijos de David." },
+      { "q": "Hebreos junta en uno lo que otros esperaban en dos",
+        "a": "Parte de los estudiosos del judaísmo antiguo y del Nuevo Testamento",
+        "x": "Hebreos dice «notorio es»: la objeción ya se conocía. Algunos judíos esperaban dos ungidos, uno sacerdote de Aarón y otro rey de Israel, como en Qumrán o en los Testamentos. Hebreos usa a Melquisedec, rey y sacerdote a la vez, para poner los dos oficios en Jesús.",
+        "c": "No se sabe quién escribió Hebreos ni si conocía esos escritos. Y si en Qumrán los ungidos eran dos personas o una se sigue discutiendo." }
+    ],
+    "pregunta": "¿Cuánto puede sostener un solo versículo cuando la ley dice otra cosa con muchas palabras?"
+  }
+]

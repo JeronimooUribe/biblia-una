@@ -1,0 +1,145 @@
+{
+  "id": "pan",
+  "t": "«Esto es mi cuerpo»: ¿es o representa?",
+  "d": "Casi todos los cristianos repiten estas palabras. Se separan al decir qué pasa con el pan, y qué recibe quien lo come.",
+  "inicio": "cena",
+  "nodos": {
+    "cena": {
+      "x": "Jesús cena con los doce la noche antes de morir. Toma pan, lo parte y dice qué es. Después hace lo mismo con la copa.",
+      "p": [{ "r": "MAT.26.26-28", "v": ["rv1909", "blm"], "w": ["G1510", "G4983"] }],
+      "q": "¿Cómo entiendes ese «es»?",
+      "op": [
+        { "b": "Como suena: lo que da a comer es su cuerpo", "s": "Si es así, lo que se come en la cena es lo que Jesús dijo, se note o no. Te toca explicar por qué Pablo, hablando de la misma cena, lo sigue llamando pan.", "va": "queda" },
+        { "b": "Como figura: el pan representa su cuerpo, igual que dijo «yo soy la puerta»", "s": "Si es así, el pan señala a Jesús y no cambia en nada. Te toca explicar los textos donde habla de comer su carne y la gente se escandaliza.", "va": "carne" },
+        { "b": "Ni cambio ni simple figura: el pan sigue igual, pero con él Cristo se da de verdad", "s": "Si es así, hay dos cosas a la vez: se come pan y se recibe a Cristo. Te toca decir cómo une esa cena con él si el pan no es él.", "va": "comunion" }
+      ]
+    },
+    "queda": {
+      "x": "Dices que lo que se come es su cuerpo. Pablo cuenta la cena, repite «esto es mi cuerpo», y tres veces seguidas dice que se come «este pan» o «aquel pan».",
+      "p": [{ "r": "1CO.11.26-28", "v": ["rv1909", "blm"], "w": ["G0740"] }],
+      "q": "Después de las palabras de Jesús, ¿sigue habiendo pan?",
+      "op": [
+        { "b": "No: se ve y sabe como pan, pero ya es otra cosa", "s": "Si es así, Pablo lo llama pan por lo que parece y por lo que era. Los sentidos no alcanzan a ver el cambio. Te toca decir qué lo hace.", "va": "cambio" },
+        { "b": "Sí: hay pan y hay cuerpo, los dos a la vez", "s": "Si es así, no hace falta que el pan desaparezca, y Pablo puede llamarlo pan y cuerpo. Te toca decir cómo un cuerpo que subió al cielo está en tantas mesas.", "va": "cielo" }
+      ]
+    },
+    "carne": {
+      "x": "Dices que «es» quiere decir «representa», como en la puerta. Pero aquí la gente se escandaliza, él insiste, y muchos de los suyos se van (6:66). Antes, en 6:35, había dicho que no tendrá hambre quien viene a él, ni sed quien cree en él.",
+      "p": [{ "r": "JHN.10.9", "v": ["rv1909"] }, { "r": "JHN.6.35", "v": ["rv1909"] }, { "r": "JHN.6.52-56", "v": ["rv1909", "blm"], "w": ["G5176", "G4561"] }],
+      "q": "¿De qué habla Jesús con «comer mi carne»?",
+      "op": [
+        { "b": "De creer en él: venir y creer en 6:35 es lo mismo que comer en 6:54", "s": "Si es así, este discurso no habla del pan de la cena, que además no había pasado aún. Te toca explicar qué quiso decir Pablo cuando sí habla de ese pan.", "va": "comunion" },
+        { "b": "De comerlo de verdad en la cena: por eso no suaviza la frase", "s": "Si es así, dejas la comparación con la puerta. Lo que se come en la cena es su carne. Te toca explicar por qué Pablo lo sigue llamando pan.", "va": "queda" }
+      ]
+    },
+    "comunion": {
+      "x": "Dices que el pan no se vuelve otra cosa. Pablo pregunta, como quien espera un sí, si ese pan no es «la comunión del cuerpo de Cristo». La palabra griega es koinonía: tener parte, compartir.",
+      "p": [{ "r": "1CO.10.16-17", "v": ["rv1909", "blm", "bsb"], "w": ["G2842"] }],
+      "q": "¿En qué tiene parte el que come?",
+      "op": [
+        { "b": "En Cristo mismo: el Espíritu une de verdad con él al que come con fe", "s": "Si es así, la cena da algo y no solo recuerda algo. Pero lo da por la fe, no por el pan. Te toca decir qué recibe el que come sin fe.", "va": "sinfe" },
+        { "b": "En lo que Cristo hizo, junto con los hermanos: lo recordamos como un solo cuerpo", "s": "Si es así, la unión está en la gente que come y en lo que recuerda, no en el pan. Te toca explicar por qué Pablo trata tan en serio el comerlo mal.", "va": "juicio" },
+        { "b": "En el cuerpo que el pan trae: quien toma el pan toma el cuerpo", "s": "Si es así, corriges lo anterior: sigue habiendo pan, pero el cuerpo está ahí con él. Te toca decir cómo un cuerpo que subió al cielo está en tantas mesas.", "va": "cielo" }
+      ]
+    },
+    "cambio": {
+      "x": "Dices que el pan deja de ser pan. En Lucas, Jesús manda hacer lo mismo en memoria de él. En Juan, cuando se escandalizan por lo de comer su carne, dice que la carne nada aprovecha y que el espíritu da vida.",
+      "p": [{ "r": "LUK.22.19", "v": ["rv1909", "blm"], "w": ["G0364"] }, { "r": "JHN.6.63", "v": ["rv1909", "blm"], "w": ["G4151", "G4561"] }],
+      "q": "¿Qué hace que el pan cambie?",
+      "op": [
+        { "b": "Las palabras de Jesús dichas por el sacerdote: cambia lo que es, no lo que parece", "s": "Si es así, «haced esto» dio a los apóstoles el encargo de repetirlo con el mismo efecto. Y «la carne» que no aprovecha es el modo humano de entender, no la de Jesús.", "va": "catolica" },
+        { "b": "El Espíritu, que la iglesia pide sobre el pan. Cómo lo hace no se explica", "s": "Si es así, «el espíritu da vida» dice quién hace el cambio. Se confiesa que es el cuerpo de Cristo y se deja el cómo sin definir, porque el texto no lo dice.", "va": "ortodoxa" },
+        { "b": "Nada: la carne no aprovecha. Da vida el Espíritu, y se la da al que come con fe", "s": "Si es así, cambias lo que dijiste del pan: sigue siendo pan. «Es mi cuerpo» vale porque el Espíritu une con Cristo al que come con fe, no porque el pan sea otra cosa.", "va": "reformada" }
+      ]
+    },
+    "cielo": {
+      "x": "Dices que hay pan y que el cuerpo está ahí. Pedro dice que el cielo tiene que tener a Jesús hasta que todo sea restaurado. Y un cuerpo de hombre, objetan muchos, está en un solo sitio a la vez.",
+      "p": [{ "r": "ACT.3.20-21", "v": ["rv1909", "blm"], "w": ["G3772"] }, { "r": "MAT.28.20", "v": ["rv1909", "blm"] }],
+      "q": "¿Cómo está su cuerpo en la mesa?",
+      "op": [
+        { "b": "De un modo que no se ve: es el cuerpo de quien es Dios, y está donde él prometió", "s": "Si es así, «el cielo» no es un lugar que lo encierre, sino que reina con Dios. No se explica cómo está en el pan: se cree porque él lo dijo.", "va": "luterana" },
+        { "b": "No baja al pan: el Espíritu nos une a él, que sigue en el cielo", "s": "Si es así, cambias lo que dijiste: en la mesa hay pan, y el cuerpo está en el cielo. La unión es de verdad, pero la hace el Espíritu y la recibe la fe.", "va": "reformada" }
+      ]
+    },
+    "sinfe": {
+      "x": "Dices que se recibe a Cristo por la fe. Pablo habla de uno que come indignamente, y dice que es culpable del cuerpo y de la sangre del Señor. No dice que sea culpable solo de un pan.",
+      "p": [{ "r": "1CO.11.27-29", "v": ["rv1909", "blm"], "w": ["G4983", "G1252"] }],
+      "q": "¿Qué recibe el que come sin fe?",
+      "op": [
+        { "b": "Pan y nada más: es culpable por despreciar a Cristo, que se le ofrecía", "s": "Si es así, se puede ofender a alguien que se ofrece sin llegar a recibirlo. Cristo se ofrece a todos en la cena, y lo recibe quien cree.", "va": "reformada" },
+        { "b": "El cuerpo mismo, para su juicio: está ahí, crea él o no", "s": "Si es así, la fe no trae el cuerpo: lo trae la palabra de Jesús, y la fe decide si hace bien o daño. Te toca decir cómo un cuerpo que subió al cielo está en tantas mesas.", "va": "cielo" }
+      ]
+    },
+    "juicio": {
+      "x": "Dices que la cena es recordar juntos. Pablo dice que por comerla sin discernir el cuerpo hay enfermos y muertos en Corinto. Poco antes los regaña porque en esa mesa uno tiene hambre y otro está embriagado.",
+      "p": [{ "r": "1CO.11.20-22", "v": ["rv1909"] }, { "r": "1CO.11.29-30", "v": ["rv1909", "blm"], "w": ["G1252", "G4983"] }],
+      "q": "Si es un recuerdo, ¿por qué es tan grave?",
+      "op": [
+        { "b": "Por lo que se recuerda: se burla su muerte y se desprecia a la iglesia, que es su cuerpo", "s": "Si es así, «discernir el cuerpo» es ver a los hermanos y lo que costaron. La gravedad está en el pecado de la mesa, no en lo que el pan lleva.", "va": "memorial" },
+        { "b": "Porque hay más que recuerdo: ahí Cristo se ofrece, y se le rechaza", "s": "Si es así, pasas de recordar a recibir. El pan sigue siendo pan, pero en la cena el Espíritu une con Cristo a quien cree.", "va": "reformada" }
+      ]
+    }
+  },
+  "llegadas": {
+    "catolica": {
+      "t": "Es: el pan deja de ser pan y queda Cristo entero",
+      "a": "La Iglesia católica. Usó la palabra «transustanciación» en el concilio de Letrán de 1215 y la definió en el de Trento, en 1551.",
+      "x": "Jesús dijo «es», y su palabra hace lo que dice. Cambia lo que la cosa es y queda lo que se ve, se toca y se prueba. Cristo está entero en el pan y en la copa, y sigue ahí después de la misa; por eso se guarda y se adora. También la misa pide al Espíritu que venga sobre el pan. Y es sacrificio: no otro, sino el de la cruz hecho presente.",
+      "f": "Mateo 26:26-28. Juan 6:51-56, donde Jesús no retira la frase aunque muchos se van. 1 Corintios 11:27. Ignacio de Antioquía, hacia el año 110, dice que la eucaristía es la carne de Jesús.",
+      "c": "Les objetan que explican el cambio con ideas de la filosofía griega que los apóstoles no usaron, y que adorar el pan guardado no está en el Nuevo Testamento, donde solo se manda tomar y comer.",
+      "pend": [
+        { "r": "HEB.10.11-14", "v": ["rv1909", "blm"], "x": "Cristo ofreció «un solo sacrificio para siempre» y se sentó. La carta lo opone al sacerdote que ofrece cada día.", "c": "Dicen que la misa no es otro sacrificio ni repite la cruz. Es aquel mismo, que se hace presente, como la Pascua hacía presente la salida de Egipto." },
+        { "r": "MAT.26.29", "v": ["rv1909", "blm"], "x": "Después de decir «esto es mi sangre», Jesús llama a lo de la copa «este fruto de la vid».", "c": "Dicen que lo nombra por lo que parece, como la serpiente de Aarón se sigue llamando «vara» en Éxodo 7:12. Y que en Lucas la frase va antes." },
+        { "r": "ACT.15.29", "v": ["rv1909", "blm"], "x": "Los apóstoles siguen prohibiendo la sangre. Beber sangre de verdad sería lo contrario de lo que mandan.", "c": "Dicen que la prohibición mira a la sangre de animales muertos. Aquí se recibe a Cristo vivo, bajo forma de vino, y por orden suya." }
+      ]
+    },
+    "ortodoxa": {
+      "t": "Es: el Espíritu lo cambia, y el cómo es un misterio",
+      "a": "Las iglesias ortodoxas. Las orientales, como la copta, la armenia y la siríaca, dicen algo muy parecido.",
+      "x": "El pan y el vino pasan a ser el cuerpo y la sangre de Cristo. Lo hace el Espíritu, al que la iglesia llama en la oración. No hace falta una teoría: algunos textos ortodoxos del siglo XVII usan una palabra parecida a la católica, pero muchos prefieren no definir. Se comulga con pan y vino, también los niños. En la cena la iglesia entra ya en la mesa del cielo.",
+      "f": "Mateo 26:26-28. Juan 6:53-56 y 6:63, el espíritu da vida. 1 Corintios 10:16. Las liturgias antiguas de oriente, que piden a Dios que envíe su Espíritu sobre el pan y la copa.",
+      "c": "Los católicos les objetan que el relato pone la fuerza en las palabras de Jesús. Los protestantes, que los evangelios no cuentan ninguna oración que cambie el pan, y que decir «misterio» deja sin contestar qué pasó.",
+      "pend": [
+        { "r": "1CO.10.17", "v": ["rv1909", "blm"], "x": "Pablo dice que todos participan «de aquel un pan». Lo llama pan en el momento de comerlo.", "c": "Dicen que Pablo lo llama de los dos modos porque es el pan del cielo, como en Juan 6:51. Nombrar el pan no niega lo que ya es." },
+        { "r": "HEB.9.25-26", "v": ["rv1909", "blm"], "x": "Cristo no se ofrece muchas veces, sino «una vez». La liturgia ortodoxa habla de ofrecer, y se celebra cada domingo.", "c": "Dicen que no se repite nada: se entra en la única ofrenda, que está siempre delante de Dios. El que ofrece y el ofrecido es Cristo." },
+        { "r": "LUK.22.19", "v": ["rv1909", "blm"], "x": "Jesús manda hacerlo «en memoria». Se recuerda a quien no está, y aquí no se nombra al Espíritu.", "c": "Dicen que en la Biblia hacer memoria ante Dios no es solo pensar en algo pasado: es tener parte en ello, como en la Pascua de Éxodo 12:14." }
+      ]
+    },
+    "luterana": {
+      "t": "Es: hay pan, y con él, el cuerpo de Cristo",
+      "a": "Las iglesias luteranas. Martín Lutero lo defendió frente a Ulrico Zuinglio en Marburgo, en 1529. Algunos anglicanos piensan parecido.",
+      "x": "«Es» quiere decir «es». El pan sigue siendo pan, como lo llama Pablo, y el cuerpo está de verdad en él, con él y bajo él. No hace falta una teoría del cambio. Lo hace la palabra de Cristo, no el sacerdote ni la fe del que come. Por eso lo recibe también el que no cree, para su juicio. Quien cree recibe ahí perdón.",
+      "f": "Mateo 26:26-28, «para remisión de los pecados». 1 Corintios 10:16, el pan es comunión del cuerpo. 1 Corintios 11:27-29, donde el indigno es culpable del cuerpo. Mateo 28:20, «yo estoy con vosotros».",
+      "c": "Los reformados les objetan que un cuerpo que está en todas partes ya no es como el nuestro. Los católicos, que Jesús dijo «esto es», y no «aquí está, con el pan».",
+      "pend": [
+        { "r": "MAT.26.11", "v": ["rv1909", "blm"], "x": "Días antes de la cena Jesús dice: «á mí no siempre me tendréis». Si su cuerpo está en cada mesa, siempre lo tienen.", "c": "Dicen que habla de tenerlo a la vista y poder servirlo, como lo hizo la mujer del perfume. En la cena está de otro modo, sin verse." },
+        { "r": "JHN.6.63", "v": ["rv1909", "blm"], "x": "«La carne nada aprovecha». Fue el texto de Zuinglio contra ellos: de nada serviría comer un cuerpo.", "c": "Dicen que no dice «mi carne». «La carne» es el hombre sin el Espíritu, como en Juan 3:6. La carne de Jesús es la que da vida al mundo (6:51)." },
+        { "r": "JHN.16.7", "v": ["rv1909", "blm"], "x": "Jesús dice que conviene que se vaya, y que en su lugar viene el Consolador. Irse es dejar de estar.", "c": "Dicen que se fue de la vista, no de los suyos. Al subir entró a reinar con Dios, y por eso puede estar cerca en todas partes." }
+      ]
+    },
+    "reformada": {
+      "t": "Ni cambio ni solo recuerdo: une con Cristo por el Espíritu",
+      "a": "Las iglesias reformadas y presbiterianas, que siguen a Juan Calvino. También muchos anglicanos y metodistas.",
+      "x": "El pan sigue siendo pan y el cuerpo de Cristo está en el cielo. Pero la cena no es una señal vacía: lo que muestra, Dios lo da. El Espíritu une al que cree con Cristo entero y lo alimenta de él, como el pan alimenta el cuerpo. Quien come sin fe se queda con el pan y con la culpa de haber rechazado a quien se le ofrecía.",
+      "f": "1 Corintios 10:16, la comunión del cuerpo. Juan 6:35 y 6:63. Hechos 3:21, el cielo lo tiene hasta el final. La Biblia llama a la señal con el nombre de lo que señala, como en Éxodo 12:11, «es la Pascua de Jehová».",
+      "c": "Los luteranos les objetan que cambian «es» por «une con». Los que ven un recuerdo, que esa unión especial no está dicha en ningún relato de la cena, y que el que cree ya está unido a Cristo sin ella.",
+      "pend": [
+        { "r": "MAT.26.26", "v": ["rv1909", "blm"], "x": "Jesús señala lo que tiene en la mano y dice lo que es. No dice que a través de eso el Espíritu los unirá a él.", "c": "Dicen que Jesús estaba sentado ahí, con su cuerpo, al decirlo. Por eso la frase habla como hablan las señales de los pactos, también «este vaso es el nuevo pacto»." },
+        { "r": "JHN.6.54", "v": ["rv1909", "blm"], "x": "El verbo griego aquí es trógo, comer, masticar. En Mateo 24:38 es comer comida común. Parece mucho para decir «recibir por la fe».", "c": "Dicen que el mismo discurso da la clave: 6:40 promete la vida y la resurrección al que «cree», con casi las mismas palabras que 6:54 al que come." },
+        { "r": "LUK.22.19", "v": ["rv1909", "blm"], "x": "La única razón que Jesús da para repetirlo es «en memoria de mí». No nombra una unión que pase al comer.", "c": "Dicen que Pablo cuenta las mismas palabras y en la misma carta llama al pan «comunión». Recordar y recibir no se excluyen." }
+      ]
+    },
+    "memorial": {
+      "t": "Representa: la cena recuerda y anuncia su muerte",
+      "a": "La mayoría de los bautistas, pentecostales, menonitas y otras iglesias evangélicas. Se une al nombre de Ulrico Zuinglio, en Zúrich, en los años 1520.",
+      "x": "Jesús estaba ahí, con su cuerpo, cuando dijo «esto es mi cuerpo»: el pan lo representaba. Jesús hablaba así a menudo, como con la puerta y la vid. La cena se hace para recordar su muerte, dar gracias y anunciarla juntos hasta que vuelva. Cristo está con los suyos por su Espíritu, en la cena como en todo momento. El pan no lo trae.",
+      "f": "Lucas 22:19 y 1 Corintios 11:24-26, «en memoria de mí» y «la muerte del Señor anunciáis». Juan 6:63 y 10:9. Hebreos 10:12. Génesis 41:26, «las siete vacas hermosas siete años son».",
+      "c": "Les objetan que los cristianos del siglo II ya hablaban del pan como carne de Cristo, y que ver solo un símbolo se defiende abiertamente mucho más tarde. Y que un simple recuerdo explica mal el tono de Pablo.",
+      "pend": [
+        { "r": "1CO.10.16", "v": ["rv1909", "blm"], "x": "Pablo no dice que el pan recuerde el cuerpo. Dice que es la comunión, el tener parte, en el cuerpo de Cristo.", "c": "Dicen que el versículo siguiente lo aclara: «muchos somos un cuerpo». Comer juntos declara de quién son y con quién están." },
+        { "r": "JHN.6.55-56", "v": ["rv1909", "blm"], "x": "Jesús dice que su carne es «verdadera comida» y que quien la come permanece en él. Un símbolo no hace permanecer.", "c": "Dicen que es verdadera frente al maná, que no dio vida para siempre. Se come creyendo, como dice 6:35. La cena ni se nombra en ese capítulo." },
+        { "r": "1CO.10.20-21", "v": ["rv1909", "blm"], "x": "Pablo compara la mesa del Señor con la de los ídolos, donde uno queda unido a los demonios. Para él, lo que se come une de verdad.", "c": "Dicen que Pablo niega que el ídolo o su carne sean algo (10:19). Lo que une no es la comida, sino a quién se honra al sentarse a esa mesa." }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "alma",
+  "t": "¿Qué es el alma?",
+  "d": "El hebreo dice néfesh y el griego psijé. A veces se traduce alma, a veces vida, a veces persona, y hasta cadáver.",
+  "pasos": [
+    {
+      "t": "El hombre «fue» un alma",
+      "x": ["Génesis 2:7 junta polvo y aliento, y el resultado es una néfesh jayá. No dice que Dios le dio un alma. Dice que el hombre fue «en alma viviente». La Biblia Libre y la Sencilla ponen «ser».", "Los animales también son néfesh jayá: en 1:20, 1:21 y 2:19. La de 1909 dice «ánima viviente», «cosa viva» y «animales vivientes», y no se ve que es lo mismo.", "Torres Amat pone «alma racional». Lo de racional no está en el hebreo ni en el latín."],
+      "p": [{ "r": "GEN.2.7", "v": ["rv1909", "blm", "kjv", "ta1884"], "w": ["H5397", "H5315"] }, { "r": "GEN.1.20", "v": ["rv1909", "sev", "kjv"], "w": ["H5315"] }, { "r": "GEN.1.21", "v": ["rv1909", "blm", "kjv"], "w": ["H5315"] }, { "r": "GEN.2.19", "v": ["rv1909", "blm"], "w": ["H5315"] }]
+    },
+    {
+      "t": "Vida, persona y cadáver",
+      "x": ["Néfesh sale 754 veces. En Levítico 17:11 es la vida que está en la sangre. En el mismo versículo la de 1909 la traduce también «persona».", "En Proverbios 23:2 es el apetito. En el Salmo 63:1 es lo que tiene sed de Dios, al lado de la carne, que también lo desea.", "Y en Números 6:6 va con «muerta»: la de 1909 dice «persona muerta» y la Biblia Libre «cadáver». Igual en Levítico 21:11."],
+      "p": [{ "r": "LEV.17.11", "v": ["rv1909", "blm", "sev", "vul"], "w": ["H5315"] }, { "r": "PRO.23.2", "v": ["rv1909", "blm"], "w": ["H5315"] }, { "r": "PSA.63.1", "v": ["rv1909", "blm"], "w": ["H5315", "H1320"] }, { "r": "NUM.6.6", "v": ["rv1909", "blm", "kjv", "lxx"], "w": ["H5315", "H4191"] }, { "r": "LEV.21.11", "v": ["rv1909", "blm"], "w": ["H5315", "H4191"] }]
+    },
+    {
+      "t": "¿Se muere o se va?",
+      "x": ["Ezequiel 18:4 dice que el alma que peca morirá. La Sencilla traduce «la persona».", "Pero Raquel muere «al salírsele el alma». Y Elías pide que el alma del niño vuelva a él. Se puede leer que algo sale y vuelve, o que se va la vida y regresa. La Sencilla pone «vida» con Elías.", "Eclesiastés 12:7 usa otra palabra, rúaj: el polvo vuelve a la tierra y el espíritu a Dios. En 9:5 el mismo libro dice que los muertos nada saben."],
+      "p": [{ "r": "EZK.18.4", "v": ["rv1909", "bes"], "w": ["H5315", "H4191"] }, { "r": "GEN.35.18", "v": ["rv1909", "bes"], "w": ["H5315"] }, { "r": "1KI.17.21", "v": ["rv1909", "bes"], "w": ["H5315"] }, { "r": "ECC.12.7", "v": ["rv1909", "blm"], "w": ["H7307"] }, { "r": "ECC.9.5", "v": ["rv1909", "blm"] }]
+    },
+    {
+      "t": "Psijé: ¿vida o alma?",
+      "x": ["En los versículos del Génesis y de la Ley que ya viste, la Septuaginta traduce néfesh con psijé. El Nuevo Testamento usa psijé 102 veces.", "En Mateo 16:25 la de 1909 pone «vida»: el que la pierda la hallará. En 16:26 pone «alma»: de qué sirve ganar el mundo y perderla. En griego es la misma las cuatro veces. La Young deja «vida» en los dos y Scío deja «alma».", "Mateo 10:28 separa: los hombres matan el cuerpo, pero no el alma. Y sigue: hay que temer al que puede destruir los dos."],
+      "p": [{ "r": "MAT.16.25", "v": ["rv1909", "scio1797", "ylt"], "w": ["G5590"] }, { "r": "MAT.16.26", "v": ["rv1909", "scio1797", "ylt"], "w": ["G5590"] }, { "r": "MAT.10.28", "v": ["rv1909", "blm", "ta1884"], "w": ["G5590", "G4983", "G0622"] }]
+    },
+    {
+      "t": "Espíritu, alma y cuerpo",
+      "x": ["Pablo pide que se guarden enteros «espíritu y alma y cuerpo». Es el único versículo del Nuevo Testamento que nombra los tres juntos.", "Hebreos 4:12 dice que la palabra de Dios llega a partir el alma y el espíritu. Se discute si los separa uno del otro o si entra en los dos.", "En otros sitios parecen lo mismo. María dice «mi alma» y en la línea siguiente «mi espíritu». Y Mateo 10:28 nombra solo cuerpo y alma."],
+      "p": [{ "r": "1TH.5.23", "v": ["rv1909", "blm", "bes"], "w": ["G4151", "G5590", "G4983"] }, { "r": "HEB.4.12", "v": ["rv1909", "blm", "ta1884"], "w": ["G5590", "G4151"] }, { "r": "LUK.1.46", "v": ["rv1909", "blm"], "w": ["G5590"] }, { "r": "LUK.1.47", "v": ["rv1909", "blm"], "w": ["G4151"] }]
+    },
+    {
+      "t": "Las almas bajo el altar",
+      "x": ["En Apocalipsis 6:9 Juan ve las almas de los que mataron por la palabra de Dios. Están bajo el altar y en el versículo siguiente claman. En 16:3 el mismo libro dice que «toda alma viviente» del mar murió.", "El libro de la Sabiduría, de las Biblias católicas y ortodoxas, dice que las almas de los justos están en la mano de Dios. Pablo quiere partir y estar con Cristo.", "Y 1 Corintios 15:53, al hablar de la resurrección, dice que lo mortal se viste de inmortalidad."],
+      "p": [{ "r": "REV.6.9", "v": ["rv1909", "blm", "kjv"], "w": ["G5590"] }, { "r": "REV.16.3", "v": ["rv1909", "blm", "kjv"], "w": ["G5590"] }, { "r": "WIS.3.1", "v": ["blm", "vul"] }, { "r": "PHP.1.23", "v": ["rv1909", "blm"] }, { "r": "1CO.15.53", "v": ["rv1909", "blm"], "w": ["G0110"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "El alma no muere", "a": "Lectura católica, ortodoxa y de la mayoría de las iglesias protestantes; también del judaísmo tradicional", "x": "La persona es cuerpo y alma unidos. La muerte los separa, pero no acaba con la persona. El alma sigue y espera la resurrección, cuando los dos vuelven a juntarse.", "f": "Se apoya en Mateo 10:28, Apocalipsis 6:9, Filipenses 1:23, Génesis 35:18, Sabiduría 3:1 y Eclesiastés 12:7, donde el espíritu vuelve a Dios.", "c": "La expresión «alma inmortal» no está en la Biblia hebrea ni en el Nuevo Testamento, y Ezequiel 18:4 habla de un alma que muere. Algunos ven la idea más cerca de Platón, hacia el 380 antes de Cristo." },
+    { "q": "El alma es la persona entera", "a": "Adventistas y Testigos de Jehová; con matices, otros cristianos y parte de los estudiosos", "x": "Uno no tiene un alma: es un alma. Al morir no queda una parte despierta. La muerte es como un sueño, y la esperanza es que Dios resucite a la persona.", "f": "Se apoya en Génesis 2:7, Ezequiel 18:4, Eclesiastés 9:5, Números 6:6 y en Juan 11:11, donde Lázaro «duerme».", "c": "En Mateo 10:28 hay algo que los hombres no pueden matar. Las almas de Apocalipsis 6 claman antes de resucitar. Ellos leen esto último como visión y símbolo." },
+    { "q": "Espíritu, alma y cuerpo: tres partes", "a": "Lectura de una parte de los evangélicos y pentecostales", "x": "El cuerpo toca el mundo. El alma piensa, siente y decide. El espíritu es la parte que trata con Dios. Crecer es que el espíritu guíe a los otros dos.", "f": "Se apoya en 1 Tesalonicenses 5:23, Hebreos 4:12 y 1 Corintios 2:14, que habla del hombre «animal», psijikós, que no percibe las cosas del Espíritu.", "c": "Lucas 1:46-47 usa alma y espíritu como si fueran lo mismo. Marcos 12:30 nombra corazón, alma, mente y fuerzas, y no se suelen contar ahí cuatro partes." },
+    { "q": "Una unidad, y algo que Dios guarda", "a": "Lectura de una parte de los biblistas actuales, católicos y protestantes", "x": "Néfesh y psijé nombran a la persona viva vista por un lado, no una pieza. Aun así, quien muere no deja de existir para Dios: está con él hasta la resurrección.", "f": "Se apoya en el uso variado de néfesh en Levítico y Salmos, y en Filipenses 1:23 junto con 1 Corintios 15:53.", "c": "Queda por explicar qué es lo que está con Cristo si no hay un alma aparte. Si hay algo, se acerca a la primera lectura. Si no hay nada, a la segunda." }
+  ],
+  "chocan": "Todas aceptan que néfesh y psijé muchas veces son vida o persona. Chocan en si además hay una parte que sigue al morir, y en si alma y espíritu son una cosa o dos.",
+  "pregunta": "Lee Mateo 16:25-26 con «vida» en los dos versículos y después con «alma» en los dos. ¿Qué es lo que se puede perder en cada caso?"
+}

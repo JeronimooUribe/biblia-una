@@ -1,0 +1,41 @@
+{
+  "id": "nombre",
+  "t": "¿Cuál es el nombre de Dios?",
+  "d": "Cuatro letras hebreas que unas Biblias escriben Jehová, otras Yahvé y otras Señor.",
+  "pasos": [
+    {
+      "t": "Un nombre de cuatro letras",
+      "x": ["En Éxodo 3:15 Dios da un nombre y dice que es para siempre. En hebreo son cuatro consonantes: YHVH. En los datos de esta app sale 6.828 veces, sumando sus dos formas escritas.", "La Reina-Valera pone Jehová, la BLM Yahvé, y otras «el Señor». La King James casi siempre dice LORD, en mayúsculas, pero en unos pocos versículos, como Éxodo 6:3, escribe JEHOVAH.", "Éxodo 6:3 dice que los patriarcas no lo conocieron por ese nombre, pero en Génesis 22:14 Abraham lo usa. Unos ven ahí relatos de distinto origen. Otros, que conocían el nombre pero no todo lo que significaba."],
+      "p": [{ "r": "EXO.3.15", "v": ["rv1909", "blm", "bes", "kjv"], "w": ["H3068", "H8034"] }, { "r": "EXO.6.3", "v": ["rv1909", "blm", "bes", "kjv"], "w": ["H3068", "H7706"] }, { "r": "GEN.22.14", "v": ["rv1909", "blm", "bes", "kjv"], "w": ["H3068"] }]
+    },
+    {
+      "t": "«Yo soy» o «yo seré»",
+      "x": ["En Éxodo 3:14, un versículo antes, Dios contesta: ehyé ashér ehyé. Ehyé viene del verbo ser, y el nombre suena parecido a ese verbo.", "En Éxodo 3:12 está la misma palabra. Allí la Reina-Valera la pone en futuro, «yo seré contigo», y la Young en presente, «I am with thee». En 3:14 todas las traducciones de esta app dicen «yo soy». El hebreo admite las dos.", "La Septuaginta, la traducción griega antigua, dice «yo soy el que es». Al final del versículo, la Vulgata y Torres Amat también ponen «el que es me envió»."],
+      "p": [{ "r": "EXO.3.14", "v": ["rv1909", "ta1884", "lxx", "vul"], "w": ["H1961"] }, { "r": "EXO.3.12", "v": ["rv1909", "blm", "kjv", "ylt"], "w": ["H1961"] }]
+    },
+    {
+      "t": "Por qué muchas dicen «Señor»",
+      "x": ["Con el tiempo los judíos dejaron de pronunciar el nombre por respeto. Al leer dicen Adonái, que es Señor. Eso se ve en Éxodo 6:3: la Vulgata y Torres Amat escriben ahí Adonai. Casi siempre la Vulgata pone «Dominus», y la Septuaginta, kírios: las dos quieren decir señor.", "En Levítico 24:16 el verbo hebreo, nakáv, también se usa para «designar». La Reina-Valera de 1909 castiga al que «blasfemare» el nombre. La de 1865 dice «pronunciare», y la Septuaginta, «el que nombre».", "En Rut, en cambio, la gente se saluda con él en el campo."],
+      "p": [{ "r": "EXO.6.3", "v": ["rv1909", "ta1884", "vul", "lxx"], "w": ["H3068"] }, { "r": "LEV.24.16", "v": ["rv1909", "rv1865", "kjv", "lxx"], "w": ["H5344", "H3068"] }, { "r": "RUT.2.4", "v": ["rv1909", "blm", "bes"], "w": ["H3068"] }]
+    },
+    {
+      "t": "De dónde salen Jehová y Yahvé",
+      "x": ["El hebreo antiguo se escribía sin vocales. Cuando los copistas judíos las añadieron, pusieron al nombre las de la palabra que se leía en su lugar. De juntar esas vocales con las cuatro letras sale Jehová, según la mayoría de los estudiosos. Se ve en textos latinos desde el siglo XIII.", "Yahvé es una reconstrucción. Se apoya en autores cristianos antiguos que lo escribieron en griego.", "La Biblia trae también una forma corta, Yah. Es la que suena al final de «aleluya»."],
+      "p": [{ "r": "PSA.83.18", "v": ["rv1909", "blm", "bes", "kjv"], "w": ["H3068"] }, { "r": "PSA.68.4", "v": ["rv1909", "blm", "bes", "kjv"], "w": ["H3050"] }, { "r": "REV.19.1", "v": ["rv1909", "blm"], "w": ["G0239"] }]
+    },
+    {
+      "t": "Qué pasa en el Nuevo Testamento",
+      "x": ["El Salmo 110 tiene dos palabras distintas: YHVH le habla a adoní, «mi señor». Cuando Mateo lo cita, el griego usa kírios las dos veces: «Dijo el Señor a mi Señor». La King James lo distingue con mayúsculas también en Mateo: LORD y Lord.", "La Reina-Valera dice Jehová en el salmo y Señor en Mateo. Igual pasa con Joel y Romanos: «el nombre de Jehová» queda como «el nombre del Señor».", "Ninguna de las versiones en español o inglés de esta app pone Jehová o Yahvé en el Nuevo Testamento."],
+      "p": [{ "r": "PSA.110.1", "v": ["rv1909", "blm", "bes", "kjv"], "w": ["H3068", "H0113"] }, { "r": "MAT.22.44", "v": ["rv1909", "blm", "bes", "kjv"], "w": ["G2962"] }, { "r": "JOL.2.32", "v": ["rv1909", "blm", "kjv"], "w": ["H3068"] }, { "r": "ROM.10.13", "v": ["rv1909", "blm", "kjv"], "w": ["G2962"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "El nombre se respeta sin pronunciarlo", "a": "Lectura judía tradicional", "x": "Las cuatro letras se escriben, pero no se dicen. Al rezar se lee Adonái, y al hablar se dice Hashem, «el Nombre».", "f": "Se apoya en Éxodo 20:7, en Levítico 24:16 y en la tradición rabínica.", "c": "En la Biblia hebrea la gente sí lo usa, como en Rut 2:4. Y la misma tradición rabínica recuerda que en el Templo los sacerdotes lo pronunciaban." },
+    { "q": "Se dice «Señor», como en el Nuevo Testamento", "a": "Lectura católica en la liturgia, ortodoxa y de muchas Biblias protestantes", "x": "Los evangelios y Pablo citan el Antiguo Testamento con kírios. Traducir Señor es seguir ese uso. En 2008 el Vaticano pidió no decir Yahvé en la misa.", "f": "Se apoya en Mateo 22:44, Romanos 10:13 y las copias de la Septuaginta que usó la Iglesia.", "c": "Señor es un título, no un nombre, y en el Salmo 110 las dos palabras quedan casi iguales. Algunas copias griegas judías muy antiguas del Antiguo Testamento conservan las letras hebreas del nombre." },
+    { "q": "Lo más probable es Yahvé", "a": "La mayoría de los académicos, y Biblias católicas como la de Jerusalén", "x": "Es la forma que mejor encaja con la gramática hebrea, con la forma corta Yah y con los testimonios en griego.", "f": "Se apoya en Clemente de Alejandría y en Teodoreto, que cuenta cómo lo decían los samaritanos.", "c": "Es una reconstrucción. Esos autores escriben siglos después y no coinciden letra por letra." },
+    { "q": "Jehová, la forma conocida", "a": "Testigos de Jehová, y muchos evangélicos de habla española por la tradición de la Reina-Valera", "x": "Dios dijo que ese era su nombre para siempre, así que debe leerse. Jehová es la forma conocida en español, como Jesús o Jeremías, que tampoco suenan como en hebreo. Los testigos lo ponen también en el Nuevo Testamento, porque creen que los copistas lo cambiaron por Señor.", "f": "Se apoya en Éxodo 3:15, Salmo 83:18 e Isaías 42:8.", "c": "Para la mayoría de los estudiosos, sus vocales son las de Adonái. Y ninguna copia griega conocida del Nuevo Testamento trae las cuatro letras." },
+    { "q": "El nombre se da a conocer en Jesús", "a": "Lectura cristiana: católica, ortodoxa y protestante", "x": "Pablo dice que Dios le dio a Jesús el nombre sobre todo nombre, y que toda lengua dirá que es Señor. Muchos entienden que ahí se le aplica el nombre de Dios.", "f": "Se apoya en Filipenses 2:9-11, que recuerda a Isaías 45:23, y en Romanos 10:9-13.", "c": "Kírios también se usa en griego para cualquier amo o dueño. El judaísmo y los testigos de Jehová no aceptan esta lectura." }
+  ],
+  "chocan": "Todas aceptan que el nombre son cuatro letras y que su sonido exacto no quedó escrito. Chocan en qué hacer con él: callarlo, cambiarlo por Señor, reconstruirlo o usar la forma ya conocida.",
+  "pregunta": "Lee el Salmo 110:1 con Jehová, con Yahvé y con Señor. ¿Qué entiendes distinto en cada una?"
+}

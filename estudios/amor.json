@@ -1,0 +1,40 @@
+{
+  "id": "amor",
+  "t": "Juan 21: ¿«me amas» o «me quieres»?",
+  "d": "Jesús pregunta tres veces. En griego hay dos verbos, y muchas traducciones ponen uno solo.",
+  "pasos": [
+    {
+      "t": "Lo que se cruza en el griego",
+      "x": ["Jesús pregunta dos veces con agapáo. Pedro responde las dos con filéo. La tercera vez Jesús cambia y pregunta con filéo, y Pedro vuelve a responder con filéo.", "Casi todas las Biblias en español de esta app, como la Reina-Valera 1909, ponen «amar» en todo, y ahí el cambio no se ve. La King James hace igual con «love». Dos sí separan: la Biblia Libre, «me amas» y «te tengo afecto»; y la Sencilla, «me amas» y «te quiero».", "La Vulgata, en latín, usa diligis y amo. La Young dice «love» y «dearly love», amar con cariño."],
+      "p": [{ "r": "JHN.21.15", "v": ["rv1909", "blm", "bes", "ylt"], "w": ["G0025", "G5368"] }, { "r": "JHN.21.16", "v": ["rv1909", "blm", "bes", "ylt"], "w": ["G0025", "G5368"] }, { "r": "JHN.21.17", "v": ["rv1909", "blm", "bes", "ylt"], "w": ["G5368"] }]
+    },
+    {
+      "t": "Por qué suenan a dos amores",
+      "x": ["Agapáo es el verbo del gran mandamiento, «Amarás pues al Señor», y el de Juan 3:16. Sale 143 veces en el Nuevo Testamento.", "Filéo sale 25 y muchas veces nombra el cariño. Cuando Jesús llora por Lázaro, la gente dice «Mirad cómo le amaba» con filéo. También quiere decir besar: es el que usa Judas para dar la señal."],
+      "p": [{ "r": "MRK.12.30", "v": ["rv1909", "blm", "kjv"], "w": ["G0025"] }, { "r": "JHN.3.16", "v": ["rv1909", "blm", "kjv"], "w": ["G0025"] }, { "r": "JHN.11.36", "v": ["rv1909", "blm", "kjv"], "w": ["G5368"] }, { "r": "MAT.26.48", "v": ["rv1909", "blm", "kjv"], "w": ["G5368"] }]
+    },
+    {
+      "t": "Juan también los intercambia",
+      "x": ["«El Padre ama al Hijo» está dos veces: en 3:35 con agapáo y en 5:20 con filéo. A Lázaro Jesús lo ama con filéo en 11:3 y con agapáo en 11:5. Y al discípulo amado, con agapáo en 13:23 y con filéo en 20:2.", "La Biblia Libre marca el cambio en 5:20 y 11:3, pero no en 20:2.", "Agapáo no es siempre un amor alto: los hombres «amaron más las tinieblas», y Demas se va «amando este siglo». Ni filéo es siempre uno menor: en 16:27 es el amor del Padre por los discípulos."],
+      "p": [{ "r": "JHN.3.35", "v": ["rv1909", "blm"], "w": ["G0025"] }, { "r": "JHN.5.20", "v": ["rv1909", "blm"], "w": ["G5368"] }, { "r": "JHN.11.3", "v": ["rv1909", "blm"], "w": ["G5368"] }, { "r": "JHN.11.5", "v": ["rv1909", "blm"], "w": ["G0025"] }, { "r": "JHN.13.23", "v": ["rv1909", "blm"], "w": ["G0025"] }, { "r": "JHN.20.2", "v": ["rv1909", "blm"], "w": ["G5368"] }, { "r": "JHN.16.27", "v": ["rv1909", "blm"], "w": ["G5368"] }, { "r": "JHN.3.19", "v": ["rv1909", "blm"], "w": ["G0025"] }, { "r": "2TI.4.10", "v": ["rv1909", "blm"], "w": ["G0025"] }]
+    },
+    {
+      "t": "No solo cambia el verbo amar",
+      "x": ["En los mismos tres versículos Jesús dice arnía, corderos, y luego próbata, ovejas. Dice bóske, dar de comer; después póimaine, pastorear; y otra vez bóske. Y Pedro usa dos verbos para «tú sabes».", "La de 1909 traduce «Apacienta» las tres veces. La Sencilla y la Berean cambian a pastorear en la segunda.", "Para unos, esto muestra que Juan varía por estilo. Para otros, que escoge cada palabra."],
+      "p": [{ "r": "JHN.21.15", "v": ["rv1909", "bes", "bsb"], "w": ["G1006", "G0721", "G1492"] }, { "r": "JHN.21.16", "v": ["rv1909", "bes", "bsb"], "w": ["G4165", "G4263", "G1492"] }, { "r": "JHN.21.17", "v": ["rv1909", "bes", "bsb"], "w": ["G1006", "G4263", "G1492", "G1097"] }]
+    },
+    {
+      "t": "Tres preguntas junto a las brasas",
+      "x": ["Pedro había negado a Jesús tres veces, mientras se calentaba en un fuego de brasas. La palabra anthrakiá, brasas, sale solo dos veces en el Nuevo Testamento: en esa noche y en esta playa.", "El texto dice por qué se entristece: porque le preguntó «la tercera vez». No comenta el cambio de verbo. Pero esa tercera pregunta es justo la que trae filéo."],
+      "p": [{ "r": "JHN.18.18", "v": ["rv1909", "blm", "kjv"], "w": ["G0439"] }, { "r": "JHN.18.27", "v": ["rv1909", "blm", "kjv"] }, { "r": "JHN.21.9", "v": ["rv1909", "blm", "kjv"], "w": ["G0439"] }, { "r": "JHN.21.17", "v": ["rv1909", "blm", "kjv"], "w": ["G5154", "G3076", "G5368"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "Jesús baja hasta donde Pedro puede", "a": "Lectura común en la predicación evangélica; Benedicto XVI la explicó así en 2006", "x": "Jesús pide un amor total. Pedro, que ya falló, solo se atreve a decir «te quiero». En la tercera pregunta Jesús acepta ese cariño y con eso le basta.", "f": "Se apoya en el orden de los verbos en Juan 21:15-17 y en que agapáo es el del gran mandamiento.", "c": "Pedro empieza con «Sí, Señor», no con un «no tanto». Y en otros pasajes de Juan los dos verbos nombran el mismo amor del Padre al Hijo." },
+    { "q": "Pedro escoge la palabra más cálida", "a": "Lectura de Richard Trench, arzobispo anglicano del siglo XIX", "x": "Es al revés: agapáo le suena frío a Pedro en ese momento. Él responde con el verbo del afecto personal, y al final Jesús adopta la palabra de Pedro.", "f": "Se apoya en que filéo es el verbo que también se usa para el beso y para el cariño por Lázaro. La Young traduce en esa línea: «dearly love».", "c": "Con los mismos verbos llega a lo contrario de la lectura anterior. Eso muestra que el matiz no es evidente." },
+    { "q": "Son sinónimos", "a": "Lectura de muchos comentaristas actuales, protestantes y católicos", "x": "Juan cambia de palabra para no repetirse, como hace con corderos y ovejas. La pregunta es la misma las tres veces.", "f": "Se apoya en Juan 3:35 y 5:20, y en 11:3 y 11:5. Agustín ya decía algo así sobre los dos verbos en latín. La Peshitta, en siríaco, usa un solo verbo en todo el diálogo.", "c": "No explica por qué el orden es tan parejo, dos y dos, y cambia justo en la tercera. Que sean parecidos en otros pasajes no prueba que aquí no haya matiz." },
+    { "q": "Lo que cuenta es el tres y el encargo", "a": "Lectura cristiana antigua, común a católicos, ortodoxos y protestantes", "x": "Tres veces negó y tres veces confiesa. Jesús lo restaura y le confía sus ovejas. El centro no es el verbo sino la tarea.", "f": "Se apoya en Juan 18:17, 18:25 y 18:27, y en «Apacienta mis ovejas».", "c": "El pasaje no menciona las negaciones: es una conexión. Y el encargo se lee distinto: los católicos ven ahí el primado de Pedro, su autoridad sobre toda la Iglesia; ortodoxos y protestantes, su regreso al servicio de apóstol y pastor, sin mando supremo sobre los demás." }
+  ],
+  "chocan": "Nadie discute que el griego cambia de verbo. Chocan en si el cambio dice algo. Y entre los que creen que sí, unos ven a Pedro quedándose corto y otros lo ven respondiendo con más cariño.",
+  "pregunta": "Si lees «¿me quieres?» en la tercera pregunta, ¿cambia lo que entiendes de la tristeza de Pedro?"
+}

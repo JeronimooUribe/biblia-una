@@ -1,0 +1,238 @@
+{
+ "id": "faltan",
+ "t": "¿Por qué unas Biblias tienen más libros que otras?",
+ "d": "Qué lista usa cada tradición, qué libros nombra la propia Biblia que no tenemos y qué se sabe de cómo se decidió.",
+ "pasos": [
+  {
+   "t": "Cada tradición tiene su lista",
+   "x": [
+    "La Biblia judía tiene 24 libros, en tres partes: Ley, Profetas y Escritos. En Lucas, Jesús nombra la Ley, los Profetas y los Salmos. Son los mismos textos que el Antiguo Testamento protestante divide en 39.",
+    "La Biblia protestante tiene 66 libros. La católica tiene 73: también están Tobías, Judit, Sabiduría, Eclesiástico, Baruc, 1 y 2 Macabeos y partes de Ester y Daniel. Las ortodoxas reciben esos y otros, como 3 Macabeos y el Salmo 151. La etíope habla de 81, con Enoc y Jubileos.",
+    "Un ejemplo: Juan nombra la fiesta de la Dedicación, y su origen se cuenta en 1 Macabeos."
+   ],
+   "p": [
+    {
+     "r": "LUK.24.44",
+     "v": [
+      "rv1909",
+      "blm"
+     ]
+    },
+    {
+     "r": "JHN.10.22",
+     "v": [
+      "rv1909",
+      "ta1884"
+     ]
+    },
+    {
+     "r": "1MA.4.59",
+     "v": [
+      "blm",
+      "ta1884"
+     ]
+    },
+    {
+     "r": "PS2.1.1",
+     "v": [
+      "blm",
+      "web"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Libros que la Biblia nombra y nadie tiene",
+   "x": [
+    "El Antiguo Testamento nombra libros que no han llegado hasta nosotros: el de las Guerras o batallas de Jehová, Jaser, los hechos de Salomón, las crónicas de Natán y de Gad.",
+    "Jaser sale dos veces, pero no siempre se nota. La Reina-Valera de 1909 dice «Jasher» en Josué y «libro del derecho» en Samuel. La de 1865 dice en Josué «libro de la rectitud», y Torres Amat, «libro de los justos». En hebreo es la misma palabra, yashár: recto. Hoy existe un libro con ese nombre, impreso en 1625, pero no hay prueba de que sea el mismo.",
+    "El texto remite a ellos como algo ya escrito. No dice si eran sagrados."
+   ],
+   "p": [
+    {
+     "r": "NUM.21.14",
+     "v": [
+      "rv1909",
+      "blm",
+      "kjv"
+     ],
+     "w": [
+      "H5612"
+     ]
+    },
+    {
+     "r": "JOS.10.13",
+     "v": [
+      "rv1909",
+      "rv1865",
+      "ta1884",
+      "kjv"
+     ],
+     "w": [
+      "H3477"
+     ]
+    },
+    {
+     "r": "2SA.1.18",
+     "v": [
+      "rv1909",
+      "rv1865",
+      "ta1884",
+      "kjv"
+     ],
+     "w": [
+      "H3477"
+     ]
+    },
+    {
+     "r": "1KI.11.41",
+     "v": [
+      "rv1909",
+      "blm"
+     ],
+     "w": [
+      "H5612"
+     ]
+    },
+    {
+     "r": "1CH.29.29",
+     "v": [
+      "rv1909",
+      "bes",
+      "kjv"
+     ],
+     "w": [
+      "H1697"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Enoc y la carta de Laodicea",
+   "x": [
+    "Judas dice que Enoc profetizó y da sus palabras. Unas casi iguales están en el libro de Enoc, capítulo 1, versículo 9. Ese libro se conserva entero solo en la lengua antigua de Etiopía, y entre los rollos del Mar Muerto hay pedazos en arameo.",
+    "Colosenses manda leer otra carta. La Reina-Valera dice «la de Laodicea». Torres Amat, «la de los Laodicenses». La Peshitta en inglés, «escrita desde Laodicea». No se sabe con certeza cuál era. Existe una carta en latín con ese nombre, pero los estudiosos la tienen por posterior a Pablo."
+   ],
+   "p": [
+    {
+     "r": "JUD.1.14",
+     "v": [
+      "rv1909",
+      "blm",
+      "kjv"
+     ],
+     "w": [
+      "G1802",
+      "G4395"
+     ]
+    },
+    {
+     "r": "ENO.1.9",
+     "v": [
+      "una",
+      "ing"
+     ]
+    },
+    {
+     "r": "COL.4.16",
+     "v": [
+      "rv1909",
+      "bes",
+      "ta1884",
+      "murdock"
+     ],
+     "w": [
+      "G1992",
+      "G2993"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Cómo se fueron fijando las listas",
+   "x": [
+    "En 367 el obispo Atanasio de Alejandría da los 27 libros del Nuevo Testamento actual. En el Antiguo cuenta Baruc, y deja solo para lectura Ester, Tobías, Judit, Sabiduría y Eclesiástico. Los concilios (reuniones de obispos) de Hipona, en 393, y Cartago, en 397, sí ponen esos libros y Macabeos en la lista.",
+    "Florencia (1442) y Trento (1546) dan la lista católica de hoy. Casiodoro de Reina, protestante, aún mezclaba esos libros con los demás en 1569. Valera los puso aparte en 1602. Hacia 1826 la Sociedad Bíblica Británica dejó de imprimirlos.",
+    "Las reglas que se conservan de Nicea (325) no traen lista de libros."
+   ],
+   "p": [
+    {
+     "r": "TOB.1.1",
+     "v": [
+      "blm",
+      "ta1884"
+     ]
+    },
+    {
+     "r": "BAR.1.1",
+     "v": [
+      "blm",
+      "ta1884"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Los motivos: lo escrito y lo que no se sabe",
+   "x": [
+    "Está escrito que Atanasio temía que libros de herejes engañaran a la gente sencilla, y decía que los libros atribuidos a Enoc no eran de él. Tertuliano cuenta que algunos no recibían Enoc porque los judíos tampoco. Jerónimo apartó lo que no estaba en la lista hebrea. Lutero, en 1534, puso aparte esos libros: no iguales a la Escritura, pero buenos para leer. En esa época 2 Macabeos 12 se citaba en la pelea por el purgatorio.",
+    "De varias exclusiones no hay acta con la razón: ni de un concilio que sacara Enoc, ni de uno judío que cerrara su lista. Tampoco se sabe por qué se perdió Jaser."
+   ],
+   "p": [
+    {
+     "r": "2MA.12.44",
+     "v": [
+      "blm",
+      "ta1884"
+     ]
+    },
+    {
+     "r": "2MA.12.45",
+     "v": [
+      "blm",
+      "ta1884"
+     ]
+    }
+   ]
+  }
+ ],
+ "lecturas": [
+  {
+   "q": "La Biblia son los 24 libros hebreos",
+   "a": "Lectura judía",
+   "x": "Dios confió a Israel la Ley, los Profetas y los Escritos. Macabeos o Eclesiástico pueden ser valiosos, pero no son Escritura.",
+   "f": "Se apoya en la tradición rabínica: el Talmud ordena los Profetas y los Escritos en el tratado Bava Batra 14b. Y 2 Esdras 14:44-46 habla de 94 libros, 70 de ellos reservados a los sabios: quedan 24.",
+   "c": "No se sabe en qué fecha quedó cerrada. Entre los rollos del Mar Muerto, que son judíos, hay copias de Enoc y de Jubileos."
+  },
+  {
+   "q": "El Antiguo Testamento es el hebreo",
+   "a": "Lectura protestante",
+   "x": "La Iglesia no crea la lista, la reconoce. Para el Antiguo Testamento vale la de Israel. Luteranos y anglicanos recomiendan leer los otros libros, pero sin fundar doctrina en ellos. Muchas iglesias evangélicas no los usan.",
+   "f": "Se apoya en Romanos 3:2, Lucas 24:44 y en la opinión de Jerónimo.",
+   "c": "La Biblia no trae una lista de sus propios libros. Y muchos cristianos antiguos, entre ellos Agustín, sí aceptaban los otros."
+  },
+  {
+   "q": "La Iglesia recibió 73",
+   "a": "Lectura católica",
+   "x": "El mismo Espíritu que inspiró los libros guió a la Iglesia para reconocerlos. Trento no añadió nada: confirmó una lista que ya venía de Hipona y Cartago.",
+   "f": "Se apoya en esos concilios, en el uso de la Biblia griega por los primeros cristianos y en pasajes como Hebreos 11:35, que recuerda a 2 Macabeos 7.",
+   "c": "Hipona y Cartago fueron concilios de una región. Antes de Trento hubo católicos con reservas sobre esos libros, como Jerónimo."
+  },
+  {
+   "q": "Manda el uso en el culto",
+   "a": "Lectura ortodoxa, y también la de la Iglesia etíope, que es de otra familia de Iglesias",
+   "x": "La Iglesia reconoce la Escritura en lo que siempre ha leído y rezado, y por eso su lista es más amplia. La etíope conserva además Enoc, que Judas cita.",
+   "f": "Se apoya en la Biblia griega, en la práctica de cada Iglesia y, en el caso etíope, en Judas 1:14.",
+   "c": "Las listas ortodoxas no coinciden del todo, y algunos ortodoxos dan menor rango a los libros que no están en la lista hebrea. Citar un libro tampoco prueba que fuera Escritura: en Tito 1:12 Pablo cita a un autor de Creta."
+  },
+  {
+   "q": "También hubo intereses de poder",
+   "a": "Algunos historiadores modernos, como Bart Ehrman y David Brakke",
+   "x": "En los primeros siglos hubo varios grupos cristianos con libros distintos. El grupo que se impuso decidió qué se leía, y una lista cerrada reforzaba la autoridad del obispo frente a otros maestros.",
+   "f": "Se apoya en que Atanasio escribe en plena disputa con otros grupos y llama inventos de herejes a los libros que rechaza. También en que Trento fija su lista en pleno choque con los protestantes.",
+   "c": "Muestra que había intereses, pero no prueba que fueran la causa de cada exclusión. Los cuatro evangelios y las cartas de Pablo ya se leían mucho antes de esos concilios."
+  }
+ ],
+ "chocan": "Todas aceptan que hubo listas distintas. Chocan en qué las cierra: la tradición de Israel, la autoridad de la Iglesia, el peso de los propios libros, el uso en el culto o, según algunos historiadores, el grupo que se impuso.",
+ "pregunta": "Si Judas cita a Enoc, ¿qué te dice eso del libro de Enoc, y qué no te dice?"
+}

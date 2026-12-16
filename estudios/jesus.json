@@ -1,0 +1,45 @@
+{
+  "id": "jesus",
+  "t": "¿De dónde sale el nombre Jesús?",
+  "d": "Jesús y Josué son el mismo nombre. Pasó del hebreo al griego, del griego al latín y del latín al español.",
+  "pasos": [
+    {
+      "t": "El nombre de Josué",
+      "x": ["En Números 13:16 Moisés le cambia el nombre a su ayudante: de Hoshéa, «Oseas», a Yehoshúa, «Josué». El nombre nuevo junta el de Dios y el verbo yashá, salvar. Se suele explicar como «Jehová salva» o «Jehová es salvación».", "Los judíos que tradujeron la Biblia al griego, la Septuaginta, pusieron Iesús. Es la misma palabra que el Nuevo Testamento usa para Jesús. Los libros de Moisés se tradujeron hacia el siglo III antes de Cristo."],
+      "p": [{ "r": "NUM.13.16", "v": ["rv1909", "blm", "kjv", "lxx"], "w": ["H1954", "H3091"] }, { "r": "EXO.17.9", "v": ["rv1909", "lxx"], "w": ["H3091"] }, { "r": "JOS.1.1", "v": ["rv1909", "lxx"], "w": ["H3091"] }]
+    },
+    {
+      "t": "La forma corta: Yeshúa",
+      "x": ["Yehoshúa sale 218 veces. La forma corta, Yeshúa, sale 29 en hebreo y una en arameo, todas en Crónicas, Esdras y Nehemías, que son libros tardíos.", "Son el mismo nombre. Nehemías 8:17 llama Yeshúa a Josué hijo de Nun. Y el sacerdote que vuelve de Babilonia es Yeshúa en Esdras y Yehoshúa en Hageo.", "En español no se nota. La de 1909 pone «Jesuá» en Esdras y «Josué» en Nehemías 8:17, y es la misma palabra. La King James deja «Jeshua» en los dos."],
+      "p": [{ "r": "NEH.8.17", "v": ["rv1909", "blm", "kjv"], "w": ["H3442"] }, { "r": "EZR.2.2", "v": ["rv1909", "kjv", "lxx"], "w": ["H3442"] }, { "r": "EZR.3.2", "v": ["rv1909", "blm"], "w": ["H3442"] }, { "r": "HAG.1.1", "v": ["rv1909", "ta1884", "vul"], "w": ["H3091"] }]
+    },
+    {
+      "t": "De Yeshúa a Jesús",
+      "x": ["El griego no tiene el sonido sh, y lo escribió con s. La a final se perdió. La s del final es la que el griego pone a muchos nombres de hombre: por eso cambia a iesún o iesú según la frase.", "El latín copió Iesus. La J nació como otra forma de escribir la I, y se volvió letra aparte hacia los siglos XVI y XVII.", "Juan 1:41 muestra que los evangelios a veces guardan una palabra de allá y la explican: Mesías, que es Cristo. Con Iesús no explican el cambio: era la forma griega ya conocida. El letrero de la cruz iba en tres lenguas: hebreo, griego y latín."],
+      "p": [{ "r": "MAT.1.25", "v": ["rv1909", "tr", "vul"], "w": ["G2424"] }, { "r": "JHN.1.41", "v": ["rv1909", "blm"], "w": ["G3323", "G5547"] }, { "r": "JHN.19.20", "v": ["rv1909", "blm"], "w": ["G1447", "G1676", "G4515"] }]
+    },
+    {
+      "t": "¿Jesús o Josué?",
+      "x": ["Hechos 7:45 y Hebreos 4:8 hablan del Josué que entró en la tierra prometida. El griego dice Iesús en los dos. La King James lo dejó: «Jesus». La de 1909 pone «Josué», y así se sabe de quién habla. La de 1996 pone «Jesús» y aclara al lado.", "La de 1865 pone «Jesús» en Hechos y «Josué» en Hebreos. Scío hace al revés.", "Torres Amat, en Zacarías 3:1, escribe los dos: «Jesus ó Josué»."],
+      "p": [{ "r": "ACT.7.45", "v": ["rv1909", "rv1865", "sev", "kjv"], "w": ["G2424"] }, { "r": "HEB.4.8", "v": ["rv1909", "scio1797", "sev", "kjv"], "w": ["G2424"] }, { "r": "ZEC.3.1", "v": ["rv1909", "ta1884", "lxx"], "w": ["H3091"] }]
+    },
+    {
+      "t": "Había otros Jesús",
+      "x": ["Era un nombre común. Pablo saluda de parte de «Jesús, el que se llama Justo». En Chipre hay un mago llamado Barjesús, «hijo de Jesús». Lucas 3:29 tiene otro entre los antepasados: la de 1909 pone «Josué» y Torres Amat «Jesus». Otras copias griegas dicen ahí José, y así la King James.", "El libro del Eclesiástico lo firma un Jesús, hijo de Sirac. Está en las Biblias católicas y ortodoxas.", "Al de los evangelios a veces lo llaman por su pueblo. En la cruz el letrero dice «JESUS NAZARENO»."],
+      "p": [{ "r": "COL.4.11", "v": ["rv1909", "blm"], "w": ["G2424"] }, { "r": "ACT.13.6", "v": ["rv1909", "blm"], "w": ["G0919"] }, { "r": "LUK.3.29", "v": ["rv1909", "ta1884", "kjv", "tr"], "w": ["G2424"] }, { "r": "SIR.50.27", "v": ["blm", "lxx"] }, { "r": "JHN.19.19", "v": ["rv1909", "blm"], "w": ["G2424", "G3480"] }]
+    },
+    {
+      "t": "«Porque él salvará»",
+      "x": ["El ángel le dice a José que lo llame Jesús «porque él salvará» a su pueblo. En griego Iesús y sósei, salvará, no se parecen. En hebreo sí: Yeshúa suena casi igual que yeshuá, salvación. Mateo no lo explica.", "Dos versículos después cita a Isaías: lo llamarán Emanuel. Ese sí lo traduce: «Con nosotros Dios». En el Nuevo Testamento Emanuel sale esa única vez, y José le pone Jesús. Se suele leer como lo que el niño significa, no como su nombre de uso."],
+      "p": [{ "r": "MAT.1.21", "v": ["rv1909", "blm", "kjv"], "w": ["G2424", "G4982"] }, { "r": "PSA.118.14", "v": ["rv1909", "blm"], "w": ["H3444"] }, { "r": "MAT.1.23", "v": ["rv1909", "blm"], "w": ["G1694"] }, { "r": "ISA.7.14", "v": ["rv1909", "blm", "lxx"], "w": ["H6005"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "Vale en cualquier idioma", "a": "Católicos, ortodoxos y la mayoría de los protestantes", "x": "El nombre es la persona, no el sonido. Jesús, Jesus o Yeshúa nombran al mismo. Los primeros cristianos lo escribieron en griego.", "f": "Se apoya en que el Nuevo Testamento dice siempre Iesús, hasta en Hechos 26:15, cuando la voz hablaba «en lengua hebraica». Y en Hechos 2, donde cada uno oye el mensaje en su lengua.", "c": "Al traducirlo se pierde el «porque» de Mateo 1:21. Y no se ve que es un nombre judío, el mismo de Josué." },
+    { "q": "Conviene decir Yeshúa", "a": "Judíos mesiánicos, que creen en Jesús y mantienen costumbres judías, y otros cristianos", "x": "Decir Yeshúa no es obligatorio, pero lo devuelve a su pueblo y a su lengua. Así se oye «salvación» en el nombre y se ve el lazo con Josué.", "f": "Se apoya en Mateo 1:21, donde el «porque» se entiende por el nombre hebreo, y en la forma Yeshúa de Esdras y Nehemías, la más cercana a su época.", "c": "El Nuevo Testamento guarda otras palabras de allá, como Abba en Romanos 8:15 y Maranatha en 1 Corintios 16:22. El nombre, en cambio, lo da en griego y no pide decirlo de otra forma." },
+    { "q": "Hay que usar el nombre hebreo", "a": "Movimiento del Nombre Sagrado y grupos de raíces hebreas, desde el siglo XX", "x": "Un nombre propio no se traduce. Si la salvación está en un nombre, hay que decir el que le dieron. Muchos prefieren Yahshúa o Yahushúa, para que se oiga el nombre de Dios.", "f": "Se apoya en Hechos 4:12, «no hay otro nombre», en Filipenses 2:10 y en Joel 2:32, sobre invocar el nombre de Jehová.", "c": "Hechos 4:10-12 está en griego y habla de Iesús. El texto hebreo trae Yehoshúa y Yeshúa, no Yahshúa. Algunos dicen que Jesús viene de Zeus, pero los judíos de la Septuaginta ya escribían Iesús por Josué." },
+    { "q": "Es un dato de historia", "a": "Historiadores y lingüistas, creyentes o no", "x": "En su casa lo llamaban en arameo o hebreo, casi seguro Yeshúa. Era un nombre corriente entre judíos. Cómo se diga hoy depende de cada lengua, igual que con Juan o María.", "f": "Se apoya en los otros Jesús de Colosenses 4:11 y Eclesiástico 50:27. Flavio Josefo, historiador judío del siglo I, nombra a varios.", "c": "Los textos más antiguos sobre él están en griego, así que la forma hebrea se deduce. Se discute si en Galilea lo decían más corto, Yeshú. Y deja fuera lo que el nombre significa para quien cree." }
+  ],
+  "chocan": "Casi nadie discute que Jesús viene de Yeshúa pasando por el griego, ni que es el nombre de Josué. Chocan en si el sonido hebreo importa: para unos es lo mismo, para otros ayuda y para otros es necesario.",
+  "pregunta": "Lee Hebreos 4:8 con «Josué» y después con «Jesús». ¿Cambia algo en lo que el autor quiere decir?"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "templo",
+  "t": "Del tabernáculo al cuerpo: ¿dónde habita Dios?",
+  "d": "Primero una tienda, después un templo de piedra, después un cuerpo, después una ciudad sin templo. La Biblia cambia de lugar la casa de Dios, y también dice que no cabe en ninguna.",
+  "pasos": [
+    {
+      "t": "Una tienda en medio del campamento",
+      "x": ["Dios pide: «hacerme han un santuario, y yo habitaré entre ellos». El verbo es shakán, habitar, y la tienda se llama mishkán, de la misma raíz: la morada.", "Cuando la terminan, la nube la cubre y la gloria la llena tanto que Moisés no puede entrar.", "La traducción griega antigua de Éxodo 25:8 no dice «habitaré»: dice «seré visto entre vosotros». A la tienda la llama skené."],
+      "p": [{ "r": "EXO.25.8", "v": ["rv1909", "lxx"], "w": ["H4720", "H7931"] }, { "r": "EXO.25.9", "v": ["rv1909", "lxx"], "w": ["H4908"] }, { "r": "EXO.40.34", "v": ["rv1909", "blm"], "w": ["H3519", "H4908"] }, { "r": "EXO.40.35", "v": ["rv1909"], "w": ["H7931", "H3519"] }]
+    },
+    {
+      "t": "El templo de Salomón: ¿cabe Dios en una casa?",
+      "x": ["Cuando dedican el templo, la gloria lo llena como llenó la tienda, y los sacerdotes no pueden quedarse.", "Pero Salomón mismo pregunta si es verdad que Dios va a morar en la tierra, si ni los cielos de los cielos lo pueden contener.", "Isaías 66 lo dice desde Dios: el cielo es mi trono, ¿qué casa me vais a edificar? Esteban cita ese texto en Hechos 7 y concluye que el Altísimo no habita en templos hechos de mano.", "En 2 Macabeos, libro que no traen todas las Biblias, los sacerdotes oran: te complaciste en que hubiera un santuario como tu morada entre nosotros."],
+      "p": [{ "r": "1KI.8.11", "v": ["rv1909"], "w": ["H3519", "H1004"] }, { "r": "1KI.8.27", "v": ["rv1909", "blm"], "w": ["H3427", "H8064"] }, { "r": "ISA.66.1", "v": ["rv1909", "blm"], "w": ["H1004"] }, { "r": "ACT.7.48", "v": ["rv1909", "blm"], "w": ["G5499", "G2730"] }, { "r": "2MA.14.35", "v": ["blm", "lxx"] }]
+    },
+    {
+      "t": "Ezequiel: la gloria se va y vuelve",
+      "x": ["En una visión, Ezequiel ve que la gloria sale del umbral del templo. Después sale de la ciudad y se para sobre el monte que está al oriente.", "Poco después Babilonia destruye el templo, en el 587 o el 586 antes de Cristo: los estudiosos discuten el año.", "Al final del libro, en otra visión, la gloria vuelve a entrar en la casa por la puerta del oriente."],
+      "p": [{ "r": "EZK.10.18", "v": ["rv1909", "blm"], "w": ["H3519", "H1004"] }, { "r": "EZK.11.23", "v": ["rv1909"], "w": ["H3519", "H2022"] }, { "r": "EZK.43.4", "v": ["rv1909"], "w": ["H3519", "H8179"] }]
+    },
+    {
+      "t": "Juan: puso su tienda entre nosotros",
+      "x": ["Juan 1:14 dice que el Verbo se hizo carne y eskénosen entre nosotros. El verbo sale de skené, la tienda de Éxodo. Y sigue: «vimos su gloria», como la gloria que llenaba la tienda.", "Ese verbo sale 5 veces en el Nuevo Testamento: aquí y cuatro en Apocalipsis.", "En Juan 2, Jesús dice: «destruid este templo, y en tres días lo levantaré». La palabra es naós, el santuario. En este evangelio sale solo en 2:19-21, y Juan explica: «hablaba del templo de su cuerpo»."],
+      "p": [{ "r": "JHN.1.14", "v": ["rv1909", "blm", "ylt"], "w": ["G4637", "G1391"] }, { "r": "JHN.2.19", "v": ["rv1909", "blm"], "w": ["G3485", "G1453"] }, { "r": "JHN.2.20", "v": ["rv1909"], "w": ["G3485"] }, { "r": "JHN.2.21", "v": ["rv1909", "blm"], "w": ["G3485", "G4983"] }]
+    },
+    {
+      "t": "Pablo: vosotros sois templo",
+      "x": ["Pablo usa la misma palabra, naós, para los creyentes. En 1 Corintios 3:16 habla al grupo: «sois templo de Dios», y el Espíritu mora en vosotros.", "En 1 Corintios 6:19 lo dice del cuerpo: «vuestro cuerpo es templo del Espíritu Santo». Ahí lo usa para hablar de la fornicación.", "Mientras tanto, Pedro y Juan siguen subiendo al templo de Jerusalén a orar, y Pablo entra en él a presentar una ofrenda."],
+      "p": [{ "r": "1CO.3.16", "v": ["rv1909", "blm"], "w": ["G3485", "G3611"] }, { "r": "1CO.6.19", "v": ["rv1909", "blm"], "w": ["G4983", "G3485"] }, { "r": "ACT.3.1", "v": ["rv1909"], "w": ["G2411"] }, { "r": "ACT.21.26", "v": ["rv1909"], "w": ["G2411", "G4376"] }]
+    },
+    {
+      "t": "Al final, una ciudad sin templo",
+      "x": ["Apocalipsis 21 vuelve a la tienda de Éxodo con el verbo de Juan 1:14: «el tabernáculo de Dios con los hombres, y morará con ellos». En griego, skené y skenósei.", "Y luego: «no vi en ella templo; porque el Señor Dios Todopoderoso es el templo de ella, y el Cordero».", "A la samaritana, Jesús ya le había dicho que vendría la hora en que no se adoraría ni en su monte ni en Jerusalén."],
+      "p": [{ "r": "REV.21.3", "v": ["rv1909", "blm"], "w": ["G4633", "G4637"] }, { "r": "REV.21.22", "v": ["rv1909", "blm"], "w": ["G3485", "G0721"] }, { "r": "JHN.4.21", "v": ["rv1909"], "w": ["G3735", "G2414"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "Jesús es el templo nuevo", "a": "Lectura común a casi todas las iglesias", "x": "Lo que la tienda y el templo anunciaban se cumple en Jesús: en él habita Dios del todo. Por eso Juan usa la palabra de la tienda y Jesús llama templo a su cuerpo.", "f": "Se apoya en Juan 1:14, Juan 2:21, Colosenses 2:9 y Apocalipsis 21:22.", "c": "Lo de Juan 2:21 es una explicación del narrador, escrita después. Y los apóstoles siguieron yendo al templo de Jerusalén, como en Hechos 3:1 y 21:26." },
+    { "q": "Dios habita en Cristo, en la Iglesia y en la eucaristía", "a": "Lectura católica y ortodoxa", "x": "Dios habita en Cristo, y por el Espíritu en la Iglesia y en cada bautizado. Cristo está presente de un modo propio en la eucaristía. Por eso hay templos cristianos, y en las iglesias católicas un sagrario, que también se llama tabernáculo.", "f": "Se apoya en 1 Corintios 3:16, 1 Corintios 10:16, Juan 6:56 y en la tienda de Éxodo como figura.", "c": "Hechos 7:48 y 17:24 dicen que Dios no habita en templos hechos de mano. Y el Nuevo Testamento nunca llama templo a un edificio de los cristianos." },
+    { "q": "El templo es la gente, no el edificio", "a": "Lectura protestante y evangélica", "x": "Después de Jesús, Dios no tiene casa de piedra. El Espíritu vive en cada creyente y en la comunidad reunida. El lugar de reunión es solo un lugar.", "f": "Se apoya en 1 Corintios 3:16 y 6:19, Hechos 7:48 y 17:24, y Juan 4:21-24.", "c": "1 Corintios 3:16 habla del grupo en plural; leerlo solo de cada persona deja eso de lado. Y Pablo mismo fue al templo de Jerusalén a ofrecer, en Hechos 21:26." },
+    { "q": "Dios está en todas partes y aun así eligió una casa", "a": "Lectura judía", "x": "El cielo no lo contiene, pero Dios hizo morar su presencia en el templo, y Ezequiel la ve volver. Los rabinos la llaman Shejiná, de shakán. Sin templo desde el año 70, dicen que la presencia está donde se estudia la Torá.", "f": "Se apoya en Éxodo 25:8, 1 Reyes 8:27, Ezequiel 43:4 y en la Misná, escrita hacia el año 200: Avot 3:2 dice que cuando dos se sientan a hablar de la Torá, la Shejiná está entre ellos.", "c": "La palabra Shejiná no está en la Biblia hebrea; es de los rabinos. Y en Ezequiel la gloria vuelve a una casa en un lugar, no a un grupo que estudia." },
+    { "q": "Habrá otro templo en Jerusalén", "a": "Lectura judía tradicional y de cristianos dispensacionalistas, que esperan que Israel vuelva a tener templo antes del fin", "x": "La visión de Ezequiel 40 a 48 describe un templo que nunca se construyó así. Por eso se espera un tercer templo, y la Amidá, la oración judía de cada día, pide que vuelva el servicio del templo. Algunos cristianos lo unen con 2 Tesalonicenses 2:4 y Apocalipsis 11:1.", "f": "Se apoya en Ezequiel 40 a 48 y 43:4, 2 Tesalonicenses 2:4 y Apocalipsis 11:1.", "c": "Apocalipsis 21:22 dice que en la ciudad final no hay templo. Y Hebreos dice que el sacrificio de Jesús fue una sola vez, así que muchos cristianos no ven para qué otro altar." }
+  ],
+  "chocan": "Todas aceptan que Dios no cabe en un lugar y que aun así la Biblia lo pone a morar en uno. Chocan en dónde está esa morada hoy: en Jesús, en la Iglesia, en cada creyente, en la Torá estudiada o en un templo que falta.",
+  "pregunta": "Lee Éxodo 25:8, Juan 1:14 y Apocalipsis 21:3. ¿Qué palabra se repite, y qué cambia de un texto a otro?"
+}

@@ -1,0 +1,371 @@
+[
+  {
+    "id": "judas",
+    "t": "¿Cómo murió Judas?",
+    "d": "Mateo dice que se ahorcó. Hechos dice que cayó de cabeza y reventó.",
+    "p": [
+      { "r":"MAT.27.5", "v":["rv1909", "bes"],"w":["G0519"] },
+      { "r":"MAT.27.6-8", "v":["rv1909", "bes"] },
+      { "r":"ACT.1.18", "v":["rv1909", "bes", "vul"],"w":["G4248", "G2932"] },
+      { "r":"ACT.1.19", "v":["rv1909", "bes"] }
+    ],
+    "choca": "Chocan en tres cosas. Cómo muere: ahorcado o de una caída. Quién compra el campo: los sacerdotes o Judas. Y por qué se llama Campo de Sangre: en Mateo, por el dinero; en Hechos, por lo que le pasó a él.",
+    "prueba": [
+      { "q":"¿Hablan de lo mismo?", "r":"si", "x":"Los dos hablan de Judas, del dinero de la entrega y de un campo llamado Campo de Sangre." },
+      { "q":"¿Hablan del mismo momento?", "r":"nose", "x":"Mateo lo pone cuando Jesús ya fue condenado. En Hechos lo cuenta Pedro más tarde y no dice qué día pasó." },
+      { "q":"¿Usan las palabras en el mismo sentido?", "r":"nose", "x":"Mateo usa un verbo que es ahorcarse. Hechos dice prenés, «de cabeza», que en el Nuevo Testamento sale solo ahí. La Vulgata puso «suspensus», colgado, y la Reina-Valera de 1909 «colgándose»." }
+    ],
+    "salidas": [
+      { "q":"Se ahorcó y después cayó", "a":"Explicación antigua, que muchos comentaristas cristianos siguen dando", "x":"Mateo cuenta cómo murió y Hechos cómo quedó el cuerpo, que cayó y se reventó. El campo lo compraron los sacerdotes con la plata de Judas, y por eso Pedro puede decir que él lo adquirió.", "c":"Ningún texto cuenta las dos cosas. El griego de Hechos no menciona cuerda ni dice que ya estuviera muerto. Y los dos motivos del nombre siguen siendo distintos." },
+      { "q":"Son dos relatos que se contradicen", "a":"Buena parte de la crítica académica, también autores creyentes", "x":"Sobre Judas corrieron versiones diferentes y cada autor recogió la suya. Coinciden en lo básico: murió mal, hubo un campo ligado a ese dinero y el nombre quedó. En el resto no encajan.", "c":"Esas versiones previas no se conservan: se deducen de la diferencia. Y que un relato calle algo que el otro cuenta no siempre es negarlo." },
+      { "q":"Cada uno lo cuenta con un modelo detrás", "a":"Parte de los estudiosos de la Biblia", "x":"Mateo lo acerca a Ahitofel, que abandonó a David y se ahorcó: el griego antiguo de 2 Samuel 17:23 usa el mismo verbo. Hechos cita los Salmos y cuenta el fin de un malvado. Importa el sentido más que el detalle.", "c":"Mateo no nombra a Ahitofel. Y aunque cada uno tenga un modelo, queda sin responder qué le pasó a Judas." }
+    ],
+    "pregunta": "Si dos relatos dan detalles que no encajan, ¿qué necesitas para decir que hablan de la misma muerte?"
+  },
+  {
+    "id": "censo",
+    "t": "¿Quién movió a David a contar al pueblo?",
+    "d": "Un libro dice que lo incitó Dios, airado. El otro dice que Satanás.",
+    "p": [
+      { "r":"2SA.24.1", "v":["rv1909", "bes"],"w":["H5496"] },
+      { "r":"1CH.21.1", "v":["rv1909", "bes", "lxx"],"w":["H7854", "H5496"] },
+      { "r":"1KI.11.14", "v":["rv1909"],"w":["H7854"] },
+      { "r":"JOB.1.12", "v":["rv1909"],"w":["H7854"] }
+    ],
+    "choca": "Es el mismo censo y el mismo verbo hebreo, vayáset, «incitó». En Samuel el sujeto es Jehová o su furor. En Crónicas es satán. Y en los dos libros David confiesa después que pecó al hacerlo.",
+    "prueba": [
+      { "q":"¿Hablan de lo mismo?", "r":"si", "x":"En los dos está Joab, que se opone; el conteo entre Dan y Beerseba; el profeta Gad; y una peste con setenta mil muertos." },
+      { "q":"¿Hablan del mismo momento?", "r":"si", "x":"Es un solo censo, con las mismas escenas y en el mismo orden. Cambian cifras, como el número de soldados y el precio de la era." },
+      { "q":"¿Usan las palabras en el mismo sentido?", "r":"nose", "x":"«Incitó» es la misma palabra. Lo discutido es satán: en hebreo es «adversario», y en 1 Reyes 11:14 es un hombre. En 1 Crónicas 21:1 va sin artículo; en Job 1 va con artículo." }
+    ],
+    "salidas": [
+      { "q":"Dios lo permitió y Satanás lo hizo", "a":"Muchos comentaristas cristianos, antiguos y de hoy", "x":"Un libro mira quién manda y el otro quién ejecuta. En Job, Satán actúa solo hasta donde Jehová le deja. Así el mismo hecho puede contarse de las dos maneras.", "c":"Samuel no dice que lo permitió. Dice que lo incitó, con el mismo verbo que Crónicas le da a Satanás. El permiso hay que traerlo de Job." },
+      { "q":"Crónicas cambió el relato", "a":"Buena parte de la crítica académica", "x":"Crónicas se escribió después y usa Samuel. A su autor le chocaba que Dios empujara a pecar y luego castigara, y puso a otro en ese lugar. Los textos se contradicen, y la diferencia muestra cómo cambió una idea.", "c":"Crónicas no quita todo lo duro. En 21:14 la peste la manda Jehová, y en 2 Crónicas 18:22 Jehová pone espíritu de mentira en unos profetas." },
+      { "q":"Era un adversario humano", "a":"Algunos estudiosos judíos y cristianos", "x":"Satán puede ser un enemigo de carne y hueso, como Adad contra Salomón (1 Reyes 11:14). Un enemigo se levanta contra Israel y David cuenta sus tropas. Samuel da la causa de fondo; Crónicas, la ocasión.", "c":"Crónicas no nombra a ningún enemigo ni cuenta un ataque en ese capítulo. Y el griego antiguo puso diábolos, igual que en Job; a Adad, en cambio, lo llama satán." }
+    ],
+    "pregunta": "Cuando un libro dice «Dios» y otro dice «satán», ¿lees dos causas, dos autores o dos épocas?"
+  },
+  {
+    "id": "necio",
+    "t": "¿Al necio se le responde o no?",
+    "d": "Dos proverbios seguidos. Uno dice que no le respondas. El otro, que sí.",
+    "p": [
+      { "r":"PRO.26.4", "v":["rv1909", "bes"],"w":["H6030", "H0200"] },
+      { "r":"PRO.26.5", "v":["rv1909", "bes", "lxx"],"w":["H6030", "H0200"] },
+      { "r":"ECC.3.7", "v":["rv1909"] }
+    ],
+    "choca": "La orden es opuesta y la expresión es la misma: keivaltó, «conforme a su necedad». Van uno detrás del otro, y ninguno dice cuándo se aplica.",
+    "prueba": [
+      { "q":"¿Hablan de lo mismo?", "r":"si", "x":"Los dos tratan de responder a un necio, kesíl en hebreo, y de hacerlo conforme a su necedad." },
+      { "q":"¿Hablan del mismo momento?", "r":"nose", "x":"El texto no da la ocasión. Solo da el motivo de cada orden: no parecerte a él, o que él no se crea sabio." },
+      { "q":"¿Usan las palabras en el mismo sentido?", "r":"nose", "x":"Las palabras son iguales. Pero «conforme a su necedad» puede ser ponerte a su altura o contestarle lo que su necedad merece, y el hebreo no lo aclara." }
+    ],
+    "salidas": [
+      { "q":"Depende de la ocasión", "a":"Muchos comentaristas judíos y cristianos", "x":"Un proverbio no es una ley para todos los casos. Los motivos muestran dos riesgos: volverte como él o dejarlo creído. Están juntos para que quien lee mire cuál de los dos pesa más esta vez.", "c":"El texto no da la regla para escoger. Y el primero dice «nunca» en la Reina-Valera de 1909, sin señalar excepción." },
+      { "q":"Son dos temas distintos", "a":"El Talmud, compilado hacia el año 500, en el tratado Shabat", "x":"Los sabios vieron el choque y lo repartieron: en asuntos de la Torá se responde; en asuntos corrientes, no. Cada proverbio vale en su campo y no estorba al otro.", "c":"Esa división no está en Proverbios. Muestra que el choque ya se notaba, pero la solución viene de fuera del texto." },
+      { "q":"Son dos dichos que se contradicen", "a":"Parte de los estudiosos de la literatura de sabiduría", "x":"Eran refranes sueltos y opuestos, como los hay en muchos pueblos. Quien reunió el libro los dejó uno al lado del otro y no los arregló.", "c":"No se sabe cómo circularon antes. Y el griego antiguo los une con alá, «sino» o «pero», como si el segundo siguiera al primero." }
+    ],
+    "pregunta": "¿Un consejo deja de servir si el consejo contrario también sirve?"
+  },
+  {
+    "id": "ver-a-dios",
+    "t": "¿Alguien ha visto a Dios?",
+    "d": "Juan dice que nadie, jamás. Éxodo dice que Moisés y los ancianos lo vieron y comieron.",
+    "p": [
+      { "r":"JHN.1.18", "v":["rv1909", "bes"],"w":["G3708"] },
+      { "r":"EXO.24.9-11", "v":["rv1909", "bes", "lxx"],"w":["H7200", "H2372"] },
+      { "r":"EXO.33.11", "v":["rv1909", "bes"],"f":"Y hablaba Jehová á Moisés cara á cara, como habla cualquiera á su compañero.", "w":["H6440"] },
+      { "r":"EXO.33.20", "v":["rv1909", "bes"],"w":["H6440"] }
+    ],
+    "choca": "Juan 1:18 no deja excepciones en el pasado. Éxodo 24 dice dos veces que vieron a Dios. Y en Éxodo 33 Moisés habla con él cara a cara, y nueve versículos después se le dice que nadie puede verlo y vivir.",
+    "prueba": [
+      { "q":"¿Hablan de lo mismo?", "r":"nose", "x":"Los dos hablan de ver a Dios. Juan 6:46 dice algo parecido, pero del Padre. El griego antiguo de Éxodo 24:10 pone que vieron «el lugar donde estaba» el Dios de Israel." },
+      { "q":"¿Hablan del mismo momento?", "r":"si", "x":"Éxodo cuenta lo que pasó en el Sinaí y Juan escribe siglos después. Pero «jamás» abarca todo lo anterior, también aquello. La distancia en el tiempo no los separa." },
+      { "q":"¿Usan las palabras en el mismo sentido?", "r":"nose", "x":"Dentro del mismo capítulo 33 están «cara a cara» y «no podrás ver mi rostro». O la palabra cambia de sentido, o hay dos voces en el capítulo." }
+    ],
+    "salidas": [
+      { "q":"Vieron algo de Dios, no a Dios como es", "a":"Muchos intérpretes judíos y cristianos", "x":"Los ancianos vieron una señal o una forma que Dios dio para ser visto. En Éxodo 33:23 Moisés ve las espaldas, no el rostro. «Cara a cara» es hablar sin intermediario, como «boca a boca» en Números 12:8. Juan habla de verlo como es.", "c":"Éxodo no dice «una forma» ni «una señal». Dice que vieron a Dios. La distinción la pone el lector." },
+      { "q":"Vieron al Hijo", "a":"Cristianos antiguos como Justino, hacia el año 155, y parte de los de hoy", "x":"El Padre nunca fue visto. El que se aparecía en el Antiguo Testamento era el Hijo antes de nacer. Por eso Juan puede decir «nadie» y añadir que el Hijo lo dio a conocer.", "c":"Éxodo no lo dice: habla del Dios de Israel. La lectura parte de la fe cristiana, y un lector judío no la encuentra en el texto." },
+      { "q":"Son tradiciones que se contradicen", "a":"Buena parte de la crítica académica", "x":"En Israel hubo relatos donde a Dios se le ve y otros donde verlo mata. Éxodo guarda los dos y Juan sigue el segundo. No encajan porque no vienen de la misma mano.", "c":"Quien armó Éxodo 33 dejó las dos frases a nueve versículos. Hay que explicar por qué no le molestó. Y las fuentes se deducen; no se conservan." }
+    ],
+    "pregunta": "¿Qué tendría que pasar para que digas que alguien «vio a Dios»?"
+  },
+  {
+    "id": "abraham-fe-obras",
+    "t": "¿Abraham fue justificado por fe o por obras?",
+    "d": "Pablo y Santiago citan la misma frase del Génesis y llegan a frases opuestas.",
+    "p": [
+      { "r":"ROM.4.2-3", "v":["rv1909", "bes"],"w":["G1344", "G2041"] },
+      { "r":"ROM.3.28", "v":["rv1909", "bes"],"w":["G1344", "G4102"] },
+      { "r":"JAS.2.21-23", "v":["rv1909", "bes"],"w":["G1344", "G2041"] },
+      { "r":"JAS.2.24", "v":["rv1909", "bes"],"w":["G1344", "G4102"] }
+    ],
+    "choca": "Pablo dice que el hombre es justificado por fe, sin obras de la ley. Santiago dice que por las obras, y no solamente por la fe. Los dos usan el mismo verbo, la misma expresión «por obras» y el mismo versículo, Génesis 15:6.",
+    "prueba": [
+      { "q":"¿Hablan de lo mismo?", "r":"si", "x":"Los dos hablan de Abraham, de ser justificado y de la frase «creyó Abraham a Dios»." },
+      { "q":"¿Hablan del mismo momento?", "r":"no", "x":"Pablo parte de Génesis 15, cuando Abraham cree la promesa. Santiago parte de Génesis 22, cuando ofrece a Isaac, y dice que ahí se cumplió la frase de Génesis 15." },
+      { "q":"¿Usan las palabras en el mismo sentido?", "r":"nose", "x":"Las palabras son las mismas. Pero Santiago habla de una fe que también tienen los demonios, y Pablo en 3:28 habla de obras «de la ley». Si eso cambia el sentido es lo que se discute." }
+    ],
+    "salidas": [
+      { "q":"Pablo habla de la raíz; Santiago, de la prueba", "a":"Lectura protestante clásica", "x":"Dios declara justo a Abraham cuando cree. Años después la obra muestra que esa fe estaba viva. En Santiago «justificar» es dejar ver que alguien es justo.", "c":"Santiago no dice «mostrado justo». Dice justificado, con el mismo verbo que Pablo, y añade «no solamente por la fe»." },
+      { "q":"Son dos etapas de lo mismo", "a":"Lectura católica, expresada en el concilio de Trento en 1547; muchos ortodoxos leen algo parecido", "x":"Nadie se gana el primer paso con obras, y de eso habla Pablo. Quien ya cree crece en justicia con lo que hace, y de eso habla Santiago. La fe sola, sin obras, no basta.", "c":"Pablo no avisa que hable solo del comienzo. En Romanos 4:5 dice del que no obra, pero cree, que la fe le es contada por justicia." },
+      { "q":"Se contradicen", "a":"Parte de la crítica académica. Lutero ya los vio opuestos en 1522", "x":"Santiago responde a Pablo o a su frase. Toma el mismo ejemplo y la misma cita y cierra al revés. Son dos posturas que hubo entre los primeros cristianos, y el Nuevo Testamento guardó las dos.", "c":"Santiago no nombra a Pablo. Puede discutir con quien usaba la fe como excusa. Y Pablo también habla, en Gálatas 5:6, de la fe que obra por la caridad." }
+    ],
+    "pregunta": "Cuando dices «fe», ¿ya incluyes lo que la persona hace, o lo cuentas aparte?"
+  },
+  {
+    "id": "ocozias",
+    "t": "¿Qué edad tenía Ocozías al empezar a reinar?",
+    "d": "Reyes dice 22 años. Crónicas, en hebreo, dice 42.",
+    "p": [
+      { "r":"2KI.8.26", "v":["rv1909", "wlc"],"w":["H6242"] },
+      { "r":"2CH.22.2", "v":["rv1909", "wlc", "lxx"],"w":["H0705"] },
+      { "r":"2CH.22.2", "v":["bes", "ylt", "sev"] },
+      { "r":"2CH.21.20", "v":["rv1909"],"f":"Cuando comenzó á reinar era de treinta y dos años, y reinó en Jerusalem ocho años" }
+    ],
+    "choca": "Son veinte años de diferencia. Y 42 choca además con Crónicas mismo: el padre, Joram, empezó a los 32 y reinó ocho años. Murió hacia los 40, y Ocozías era su hijo menor.",
+    "prueba": [
+      { "q":"¿Hablan de lo mismo?", "r":"si", "x":"Es el mismo rey, con la misma madre, Atalía, y el mismo reinado de un año en Jerusalén." },
+      { "q":"¿Hablan del mismo momento?", "r":"si", "x":"Las dos frases dicen «cuando comenzó a reinar»." },
+      { "q":"¿Usan las palabras en el mismo sentido?", "r":"si", "x":"El hebreo usa la misma fórmula, «hijo de tantos años». Solo cambia la decena: esrím, veinte, o arbaím, cuarenta." }
+    ],
+    "salidas": [
+      { "q":"Es un error de copia", "a":"La mayoría de los comentaristas, también muchos que defienden una Biblia sin errores en el original", "x":"Alguien copió mal la decena en Crónicas. El padre murió hacia los 40, así que el número no cabe. La edición de 1996 de las Sagradas Escrituras anota ahí mismo «otro texto: veintidós años», y la BES y la de Young ponen 22.", "c":"El hebreo que tenemos dice 42, y también la Vulgata. El griego antiguo de esta app no dice 22 ni 42: dice 20. Corregir es escoger." },
+      { "q":"Es otra cuenta", "a":"Antiguos rabinos y algunos comentaristas cristianos", "x":"Los 42 no serían la edad de Ocozías sino los años desde que la casa de Omrí, la familia de su madre, emparentó con la de David o, según otros, empezó a reinar. Reyes da la edad y Crónicas mira hacia el fin de esa casa.", "c":"La fórmula es la misma que Crónicas usa para la edad de los otros reyes. Nada en el versículo avisa que aquí cuente otra cosa." },
+      { "q":"Los textos se contradicen", "a":"Parte de la crítica académica y muchos lectores no creyentes", "x":"Tal como están en hebreo, los dos números no pueden ser ciertos a la vez. Si hubo un original sin el error, no se conserva. El texto que se lee tiene ahí un dato equivocado.", "c":"Un número mal copiado muestra un fallo de copia, no del autor. Para decir que el autor se equivocó haría falta el original, y no existe." }
+    ],
+    "pregunta": "Si una Biblia dice 42 y otra 22, ¿prefieres que traduzcan lo que hay o lo que creen que había?"
+  },
+  {
+    "id": "culpa-padres",
+    "t": "¿Pagan los hijos por los padres?",
+    "d": "Éxodo dice que Dios visita la maldad hasta la cuarta generación. Ezequiel dice que no.",
+    "p": [
+      { "r":"EXO.20.5", "v":["rv1909", "bes"],"w":["H5771", "H0001"] },
+      { "r":"EZK.18.20", "v":["rv1909", "bes"],"w":["H5771", "H0001"] },
+      { "r":"DEU.24.16", "v":["rv1909", "bes"] },
+      { "r":"EZK.18.2-3", "v":["rv1909", "bes"] }
+    ],
+    "choca": "En Éxodo la maldad de los padres cae sobre los hijos. En Ezequiel el hijo no lleva la maldad del padre. La palabra hebrea es la misma, avón, y en los dos habla Dios.",
+    "prueba": [
+      { "q":"¿Hablan de lo mismo?", "r":"nose", "x":"Los dos tratan de la maldad de los padres y los hijos. Éxodo habla de quienes adoran imágenes. Ezequiel parte de un refrán de los israelitas y habla del pecado en general." },
+      { "q":"¿Hablan del mismo momento?", "r":"no", "x":"Éxodo lo pone en el monte Sinaí. Ezequiel habla siglos después, a gente llevada a Babilonia que siente que paga por otros." },
+      { "q":"¿Usan las palabras en el mismo sentido?", "r":"nose", "x":"Éxodo dice «visito la maldad» y añade «a los que me aborrecen». Ezequiel dice que el hijo no la «lleva» y que muere quien peca. Puede ser consecuencia en un caso y culpa en el otro, pero el texto no lo separa." }
+    ],
+    "salidas": [
+      { "q":"Una cosa es la consecuencia y otra la culpa", "a":"Muchos comentaristas cristianos", "x":"Los hijos sufren lo que hicieron los padres, y de eso habla Éxodo. Pero Dios no los juzga como culpables, y de eso habla Ezequiel. Deuteronomio ya mandaba que cada uno muera por su pecado.", "c":"Éxodo no dice que los hijos sufran efectos. Dice que Dios visita la maldad sobre ellos: es Dios quien actúa." },
+      { "q":"Solo si los hijos repiten lo de los padres", "a":"El Talmud, compilado hacia el año 500, y lectores cristianos", "x":"«A los que me aborrecen» incluye a los hijos. El castigo sigue en la familia mientras siga el odio a Dios. El hijo que se aparta, como el de Ezequiel 18, no lo carga.", "c":"Si cada uno paga porque él mismo peca, no hacía falta nombrar a los padres. Y Éxodo 34:7 dice algo muy parecido sin añadir «los que me aborrecen»." },
+      { "q":"Ezequiel cambia la regla", "a":"Un dicho del Talmud, en el tratado Makot, y parte de la crítica académica", "x":"El Talmud trae el dicho de que Moisés lo decretó y Ezequiel lo anuló. Los textos se contradicen: el refrán no se repetirá más. La culpa pasó de la familia a la persona.", "c":"Ezequiel no cita Éxodo; cita un refrán. Y en Deuteronomio están las dos ideas en un solo libro: 5:9 repite la frase de Éxodo y 24:16 dice que cada uno muere por su pecado." }
+    ],
+    "pregunta": "¿Qué separa heredar un daño de heredar una culpa?"
+  },
+  {
+    "id": "hora-cruz",
+    "t": "¿A qué hora crucificaron a Jesús?",
+    "d": "En Marcos es la hora tercera. En Juan, hacia la sexta, Pilato aún no lo entrega.",
+    "p": [
+      { "r":"MRK.15.25", "v":["rv1909", "blm"],"w":["G5610", "G5154"] },
+      { "r":"JHN.19.14", "v":["rv1909", "bes"],"w":["G5610", "G1623"] },
+      { "r":"MRK.15.33", "v":["rv1909"] },
+      { "r":"JHN.1.39", "v":["rv1909"],"w":["G5610"] }
+    ],
+    "choca": "Si las horas se cuentan desde que sale el sol, la tercera es hacia las nueve de la mañana y la sexta hacia el mediodía. En Marcos ya está en la cruz unas tres horas antes de que, en Juan, Pilato diga «He aquí vuestro Rey».",
+    "prueba": [
+      { "q":"¿Hablan de lo mismo?", "r":"si", "x":"Los dos cuentan el mismo día: Pilato, la gente que pide la cruz y la crucifixión." },
+      { "q":"¿Hablan del mismo momento?", "r":"no", "x":"Marcos da la hora en que lo crucificaron. Juan da la de antes, con Pilato en el tribunal. Eso no acerca las horas: las separa más." },
+      { "q":"¿Usan las palabras en el mismo sentido?", "r":"nose", "x":"Es la misma palabra, hóra. Juan escribe «como la sexta», aproximada; Marcos no pone «como». Si Juan contaba las horas de otra manera es lo que se discute." }
+    ],
+    "salidas": [
+      { "q":"Son horas a ojo", "a":"Muchos comentaristas", "x":"Sin reloj, el día se partía en tramos de unas tres horas. Una media mañana avanzada podía ser «la tercera» para uno y «como la sexta» para otro. Juan avisa que es aproximada.", "c":"Juan menciona también la hora décima y la séptima, así que no redondeaba siempre de tres en tres. Y entre media mañana y mediodía la diferencia se nota." },
+      { "q":"Juan cuenta desde la medianoche", "a":"Algunos comentaristas, sobre todo desde el siglo XIX", "x":"Para los romanos el día civil empezaba a medianoche. La sexta de Juan serían las seis de la mañana, con Pilato, y la tercera de Marcos las nueve, en la cruz. Todo queda en orden.", "c":"Que se numeraran así las horas está muy discutido: los relojes de sol romanos cuentan desde que sale el sol. Juan no avisa de otro sistema." },
+      { "q":"Un copista cambió el número", "a":"Explicación antigua, atribuida a Eusebio, del siglo IV", "x":"Tercera y sexta se podían escribir con letras que hacían de número, fáciles de confundir. Al principio los dos dirían lo mismo, y alguien copió mal uno.", "c":"La gran mayoría de los manuscritos de Juan dice sexta. Los pocos que dicen tercera pueden ser el arreglo de alguien que notó el choque." },
+      { "q":"Se contradicen", "a":"Buena parte de la crítica académica", "x":"Marcos ordena el día de tres en tres horas. Juan lo pone en la víspera de la Pascua, hacia el mediodía, el día en que se mataban los corderos. Cada uno da una hora con sentido, y no coinciden.", "c":"Juan no dice que escogiera la hora por los corderos. Se deduce, en parte porque en 1:29 a Jesús se le llama Cordero de Dios." }
+    ],
+    "pregunta": "¿Cuánta precisión le pides a un relato antiguo cuando da una hora?"
+  },
+  {
+    "id": "tumba",
+    "t": "¿Cuántas mujeres y cuántos ángeles hubo en la tumba?",
+    "d": "Los cuatro evangelios cuentan la mañana del domingo. Los números no coinciden.",
+    "p": [
+      { "r":"MAT.28.1-2", "v":["rv1909", "bes"] },
+      { "r":"MRK.16.1-5", "v":["rv1909"] },
+      { "r":"LUK.24.1-4", "v":["rv1909"] },
+      { "r":"JHN.20.11-12", "v":["rv1909", "bes"] }
+    ],
+    "choca": "Mujeres: Mateo nombra dos, Marcos tres, Lucas tres y «las demás» (24:10), y Juan una. Ángeles: Mateo uno, sentado en la piedra; Marcos un mancebo sentado adentro; Lucas dos varones; Juan dos ángeles, sentados donde estuvo el cuerpo.",
+    "prueba": [
+      { "q":"¿Hablan de lo mismo?", "r":"si", "x":"Los cuatro cuentan el primer día de la semana, el sepulcro abierto y a María Magdalena." },
+      { "q":"¿Hablan del mismo momento?", "r":"nose", "x":"En Mateo, Marcos y Lucas ocurre cuando las mujeres llegan. En Juan, María ve a los dos ángeles más tarde, cuando Pedro y el otro discípulo ya se fueron." },
+      { "q":"¿Usan las palabras en el mismo sentido?", "r":"nose", "x":"Marcos dice mancebo y Lucas varones. Más adelante, en 24:23, dos discípulos lo cuentan como «visión de ángeles». Los números no tienen doble sentido, pero ninguno de los cuatro escribe «solo»." }
+    ],
+    "salidas": [
+      { "q":"Nadie dijo «solo»", "a":"Muchos comentaristas cristianos, antiguos y de hoy", "x":"Cada uno nombra a quien le importa. Donde hubo dos ángeles hubo uno, y se menciona al que habla. En Juan, María aparece sola pero dice «no sabemos», en plural.", "c":"Ninguno avisa que deja gente por fuera. Y no es solo el número: también cambia dónde estaban y qué dijeron." },
+      { "q":"Fueron varias visitas", "a":"Autores cristianos que unen los cuatro relatos en uno", "x":"María Magdalena corre primero a avisar. Las otras se quedan y ven a los ángeles. Ella vuelve después y ve dos. Cada evangelio cuenta una parte de esa mañana.", "c":"El relato completo no está en ningún evangelio. Y Mateo pone a María Magdalena con la otra María ante el ángel, y luego ante Jesús en el camino." },
+      { "q":"Los relatos se contradicen", "a":"Buena parte de la crítica académica", "x":"Cada evangelio recibió y contó la historia a su modo, y los detalles no encajan. Coinciden en lo común: María Magdalena y el sepulcro vacío el primer día de la semana.", "c":"Entre testigos de un mismo hecho también hay diferencias de número. No encajar en el detalle no dice si alguno inventó ni cuál se acerca más." }
+    ],
+    "pregunta": "¿Qué te daría más confianza: cuatro relatos iguales o cuatro que difieren?"
+  },
+  {
+    "id": "abuelo",
+    "t": "¿Quién era el padre de José?",
+    "d": "Mateo dice que Jacob. Lucas dice que Elí. Las dos listas se separan desde David.",
+    "p": [
+      { "r":"MAT.1.16", "v":["rv1909", "bes"],"w":["G1080"] },
+      { "r":"LUK.3.23", "v":["rv1909", "bes"],"w":["G2242"] },
+      { "r":"MAT.1.6", "v":["rv1909"] },
+      { "r":"LUK.3.31", "v":["rv1909"] }
+    ],
+    "choca": "El mismo José sale con dos padres. Mateo baja de David por Salomón y Lucas por Nathán. Entre David y José coinciden Salathiel y Zorobabel, y casi nada más.",
+    "prueba": [
+      { "q":"¿Hablan de lo mismo?", "r":"si", "x":"Las dos son listas de antepasados de Jesús, y las dos pasan por José y por David." },
+      { "q":"¿Hablan del mismo momento?", "r":"si", "x":"Es la misma generación, la anterior a José. El nombre del abuelo tampoco coincide, aunque se parece: Mathán en Mateo, Mathat en Lucas." },
+      { "q":"¿Usan las palabras en el mismo sentido?", "r":"nose", "x":"Mateo dice «engendró». Lucas en griego dice solo «de Elí», sin repetir «hijo», y antes pone «como se creía». Puede ser padre de sangre, padre legal o suegro." }
+    ],
+    "salidas": [
+      { "q":"Uno era padre de sangre y otro legal", "a":"Julio Africano, hacia el año 220, y muchos después de él", "x":"Elí murió sin hijos y su medio hermano Jacob tuvo a José con la viuda, como mandaba Deuteronomio 25. José era de Jacob por sangre y de Elí por ley.", "c":"Ninguno de los dos evangelios lo cuenta. Hay que suponer que Jacob y Elí eran hijos de la misma madre y de padres distintos." },
+      { "q":"Elí era el padre de María", "a":"Lectura difundida desde finales del siglo XV, sobre todo entre protestantes", "x":"Lucas daría la familia de María, que aparece mucho en sus primeros capítulos. José sería hijo de Elí por ser su yerno, y por eso dice «como se creía».", "c":"Lucas no nombra a María en la lista: nombra a José. Y en 1:27 es José quien es «de la casa de David»." },
+      { "q":"Las listas se contradicen", "a":"Buena parte de la crítica académica", "x":"No son registros de archivo. Mateo arma tres grupos de catorce, de Abraham a Jesús. Lucas sube hasta Adán. Cada lista dice quién es Jesús, y en los nombres no coinciden.", "c":"Que una lista tenga intención no prueba que sea inventada. Y las dos coinciden en algo de fondo: José desciende de David." }
+    ],
+    "pregunta": "¿Para qué crees que se escribe una lista de antepasados?"
+  },
+  {
+    "id": "voz-damasco",
+    "t": "¿Oyeron la voz los que iban con Pablo?",
+    "d": "Hechos 9 dice que la oyeron. Hechos 22 dice que no. Es el mismo libro.",
+    "p": [
+      { "r":"ACT.9.7", "v":["rv1909", "bes", "kjv"],"w":["G0191", "G5456"] },
+      { "r":"ACT.22.9", "v":["rv1909", "bes", "kjv"],"w":["G0191", "G5456"] },
+      { "r":"ACT.9.4", "v":["rv1909", "tr"],"w":["G0191", "G5456"] },
+      { "r":"ACT.22.7", "v":["rv1909", "tr"],"w":["G0191", "G5456"] }
+    ],
+    "choca": "Verbo y nombre son los mismos: akúo, oír, y foné, voz o sonido. En 9:7 la oyen y en 22:9 no la oyeron. En lo que vieron no chocan por fuerza: en 9:7 no ven a nadie y en 22:9 ven la luz.",
+    "prueba": [
+      { "q":"¿Hablan de lo mismo?", "r":"si", "x":"Los dos hablan de los compañeros de Saulo en el camino a Damasco." },
+      { "q":"¿Hablan del mismo momento?", "r":"si", "x":"Es la misma escena. En el capítulo 9 la cuenta el narrador; en el 22 la cuenta Pablo, ante la gente de Jerusalén." },
+      { "q":"¿Usan las palabras en el mismo sentido?", "r":"nose", "x":"En 9:7 «voz» va en genitivo, tes fonés, y en 22:9 en acusativo, ten fonén. Para unos eso separa oír un sonido de entender lo dicho. Pero de Pablo, que sí entendió, se usan los dos: acusativo en 9:4 y genitivo en 22:7." }
+    ],
+    "salidas": [
+      { "q":"Oyeron el sonido y no entendieron", "a":"Muchos comentaristas y versiones. La BLM, la BES y Torres Amat ponen «entendieron» en 22:9", "x":"Akúo también puede ser entender. Los hombres oyeron algo, pero no las palabras dirigidas a Pablo. Algo parecido cuenta Juan 12:29: viene una voz del cielo y unos dicen que fue un trueno.", "c":"El caso del griego no alcanza para probarlo, porque con Pablo salen los dos. Y al poner «entendieron», el choque se quita al traducir." },
+      { "q":"Los relatos se contradicen", "a":"Parte de la crítica académica", "x":"Hechos cuenta la escena tres veces y no cuida ese detalle. Una vez oyen y otra no. Puede venir de dos versiones que el autor recibió o de un descuido suyo al escribir.", "c":"Es un mismo autor y un mismo libro. Hay que explicar por qué no lo vio él ni lo corrigió, si el choque era tan visible." },
+      { "q":"El autor varía a propósito", "a":"Parte de los estudiosos de Hechos como obra literaria", "x":"En el capítulo 9 los compañeros son testigos de que pasó algo. En el 22 Pablo se defiende, y lo que importa es que el mensaje fue para él. Cada versión sirve a su escena.", "c":"Explica por qué cambia, no cuál pasó. Si oyeron o no oyeron sigue sin respuesta. Y el libro no avisa que adapte la escena." }
+    ],
+    "pregunta": "Cuando una Biblia traduce «entendieron», ¿te ayuda o te esconde la pregunta?"
+  },
+  {
+    "id": "arrepentirse",
+    "t": "¿Dios se arrepiente?",
+    "d": "En el mismo capítulo, Dios dice que le pesa y Samuel dice que Dios no se arrepiente.",
+    "p": [
+      { "r":"1SA.15.11", "v":["rv1909", "bes"],"w":["H5162"] },
+      { "r":"1SA.15.29", "v":["rv1909", "bes"],"w":["H5162"] },
+      { "r":"1SA.15.35", "v":["rv1909", "bes"],"w":["H5162"] },
+      { "r":"NUM.23.19", "v":["rv1909", "bes"],"w":["H5162"] }
+    ],
+    "choca": "Los cuatro versículos usan el mismo verbo hebreo, najám. En 15:11 lo dice Dios de sí mismo y en 15:35 lo repite el narrador. En 15:29 Samuel lo niega, y en Números lo niega Balaam.",
+    "prueba": [
+      { "q":"¿Hablan de lo mismo?", "r":"si", "x":"En 1 Samuel 15 todo trata de Dios y de Saúl como rey. Números habla de Dios en general, frente a Israel." },
+      { "q":"¿Hablan del mismo momento?", "r":"si", "x":"Los tres de Samuel son del mismo episodio. Números es de otra época." },
+      { "q":"¿Usan las palabras en el mismo sentido?", "r":"nose", "x":"Najám puede ser pesar, cambiar de parecer o consolarse. La BES separa: «lamento» en 15:11 y «cambia de propósito» en 15:29. La Reina-Valera de 1909 pone «pésame» y «se arrepentirá»." }
+    ],
+    "salidas": [
+      { "q":"Es una manera humana de hablar", "a":"Lectura clásica judía y cristiana, como la de Maimónides y la de Calvino", "x":"Dios no cambia. Cuando dice que le pesa, el texto le presta un sentimiento nuestro para que se entienda que cambia su trato con Saúl. 15:29 da la regla y 15:11 la imagen.", "c":"El texto no marca cuál frase es regla y cuál imagen. La que se toma como imagen es la que dice Dios con su propia voz." },
+      { "q":"Cambia su trato, no su palabra firme", "a":"Muchos comentaristas judíos y cristianos", "x":"Jeremías 18 dice que Dios se arrepiente del mal o del bien anunciado según lo que haga la gente. Con Saúl responde a su desobediencia. Pero ya dada la sentencia, no da marcha atrás.", "c":"15:29 no dice «esta vez». Da una razón general: no es hombre para que se arrepienta. Y en 15:35, con la sentencia ya dada, el texto repite que le pesó." },
+      { "q":"Dios sí cambia de parecer", "a":"Una corriente cristiana de finales del siglo XX, el teísmo abierto, y otros lectores", "x":"Se toman 15:11 y 15:35 como suenan, junto con Génesis 6:6 y Jonás 3:10. Dios vive la historia con la gente y le duele cómo sale. 15:29 dice que no es caprichoso ni miente.", "c":"Números 23:19 y 1 Samuel 15:29 niegan el verbo mismo, no solo el capricho. Y dan una razón que vale siempre: Dios no es hombre." },
+      { "q":"Son dos voces que se contradicen", "a":"Parte de la crítica académica", "x":"El capítulo reúne manos distintas. Una contaba que a Dios le pesó. Otra, más tarde, añadió la frase de 15:29 para cuidar la idea de Dios.", "c":"No se conserva un capítulo sin esa frase. Y quien la habría añadido dejó el choque a la vista, incluso al cerrar en 15:35." }
+    ],
+    "pregunta": "¿Te resulta más difícil un Dios al que le pesa o uno al que no?"
+  },
+  {
+    "id": "orden-creacion",
+    "t": "¿Qué fue primero, los animales o el hombre?",
+    "d": "En Génesis 1 los animales van antes. En Génesis 2 parecen ir después.",
+    "p": [
+      { "r":"GEN.1.25-26", "v":["rv1909", "bes"],"w":["H0120"] },
+      { "r":"GEN.2.7", "v":["rv1909", "bes"],"w":["H3335", "H0120"] },
+      { "r":"GEN.2.18-19", "v":["rv1909", "bes"],"w":["H3335"] },
+      { "r":"GEN.2.19", "v":["ta1884", "vul", "ylt"],"w":["H3335"] }
+    ],
+    "choca": "En el capítulo 1 Dios hace los animales y luego al hombre, varón y hembra. En el 2 forma al hombre, dice que no es bueno que esté solo, forma los animales, se los lleva y al final hace a la mujer.",
+    "prueba": [
+      { "q":"¿Hablan de lo mismo?", "r":"nose", "x":"Los dos hablan de cómo Dios hizo al hombre y a los animales. El capítulo 1 recorre el cielo y la tierra en días numerados. El 2 cuenta lo del huerto, sin numerar días." },
+      { "q":"¿Hablan del mismo momento?", "r":"nose", "x":"Si el capítulo 2 amplía el día sexto, es el mismo momento contado de cerca. El texto no lo dice." },
+      { "q":"¿Usan las palabras en el mismo sentido?", "r":"nose", "x":"Mucho depende de un verbo, vayitsér: «formó» o «había formado». La Vulgata y Torres Amat lo ponen como ya hecho. La Reina-Valera de 1909 y la de Young, no." }
+    ],
+    "salidas": [
+      { "q":"Los animales ya estaban formados", "a":"Muchos comentaristas cristianos y algunas versiones", "x":"Se lee así: los animales ya estaban formados y Dios los trajo a Adán. El capítulo 2 no da el orden, lo supone. La Reina-Valera de 1909 hace algo así en 2:8: «había Jehová Dios plantado un huerto».", "c":"Es la misma forma del verbo que en 2:7, «formó al hombre». Y los animales llegan justo después de que Dios dice que el hombre está solo." },
+      { "q":"El orden del capítulo 2 es por tema", "a":"Parte de los comentaristas judíos y cristianos", "x":"El capítulo 2 no hace una lista de días. Pone en el centro al hombre y va nombrando lo que le sirve: el huerto, los animales, la mujer. Cuenta para qué, no cuándo.", "c":"El relato avanza con una falta y su solución: está solo, no halla ayuda, entonces la mujer. Ese hilo necesita un antes y un después." },
+      { "q":"Son dos relatos que se contradicen", "a":"Buena parte de la crítica académica, desde el siglo XVIII", "x":"Cambia el orden y también el nombre: Dios en el 1, Jehová Dios en el 2. Cambia el modo: en el 1 sobre todo ordena con la palabra, en el 2 forma con polvo. Vienen de manos distintas.", "c":"Las fuentes se deducen del texto y su reparto se discute. Quien juntó los dos capítulos los puso seguidos y los dejó así." }
+    ],
+    "pregunta": "¿Lees Génesis 1 y 2 como un relato con un acercamiento o como dos relatos?"
+  },
+  {
+    "id": "baston",
+    "t": "¿Podían llevar bastón?",
+    "d": "Jesús envía a los doce. En Marcos pueden llevar bastón. En Mateo y Lucas, no.",
+    "p": [
+      { "r":"MAT.10.9-10", "v":["rv1909", "bes"],"w":["G2932", "G4464"] },
+      { "r":"MRK.6.8-9", "v":["rv1909", "bes"],"w":["G0142", "G4464"] },
+      { "r":"LUK.9.3", "v":["rv1909", "bes"],"w":["G0142", "G4464"] }
+    ],
+    "choca": "Marcos dice que nada «sino solamente báculo». Mateo y Lucas ponen el bastón entre lo que no se lleva. Además Marcos manda calzar sandalias y Mateo las pone en la lista de lo que no.",
+    "prueba": [
+      { "q":"¿Hablan de lo mismo?", "r":"si", "x":"Los tres cuentan el envío de los doce y enumeran lo que pueden llevar." },
+      { "q":"¿Hablan del mismo momento?", "r":"si", "x":"Es el mismo envío. El de los setenta, en Lucas 10, es otro, y allí no se habla del bastón." },
+      { "q":"¿Usan las palabras en el mismo sentido?", "r":"nose", "x":"El bastón es la misma palabra, rábdos. El verbo no: Marcos y Lucas usan áiro, tomar o llevar; Mateo usa ktáomai, que es adquirir. Entre Marcos y Lucas no queda esa salida." }
+    ],
+    "salidas": [
+      { "q":"No hay que conseguir otro", "a":"Muchos comentaristas cristianos", "x":"Mateo prohíbe adquirir cosas para el viaje. Cada uno va con lo que tiene: su bastón y sus sandalias, como en Marcos, pero nada de repuesto. La BES añade «de repuesto» a las sandalias de Mateo.", "c":"Lucas no dice «adquirir». Usa el mismo verbo que Marcos y dice que el bastón no. Y «de repuesto» no está en el griego de Mateo." },
+      { "q":"«Bastón» tiene dos sentidos", "a":"Agustín, hacia el año 400", "x":"Jesús pudo decir las dos cosas. Una, en sentido propio: ni siquiera lleven bastón. Otra, figurada: lleven solo la autoridad que les da. Cada evangelio guardó una.", "c":"Nada en Marcos avisa que el bastón sea una figura. Va en una lista con pan, alforja, dinero y sandalias." },
+      { "q":"Los relatos se contradicen", "a":"Buena parte de la crítica académica", "x":"La instrucción circuló en dos formas, una más estricta que otra. La de Marcos deja bastón y sandalias. La otra quita el bastón y, en Mateo, también el calzado. Lo común se mantiene: sin alforja, sin dinero y sin dos túnicas.", "c":"La otra forma no se conserva aparte: se deduce de lo que Mateo y Lucas comparten y Marcos no. Y Mateo usa otro verbo, así que puede prohibir otra cosa." }
+    ],
+    "pregunta": "Si la idea es «vayan con poco», ¿cambia algo para ti que haya bastón o no?"
+  },
+  {
+    "id": "padre-uno-mayor",
+    "t": "¿Jesús es uno con el Padre o menor que él?",
+    "d": "En el mismo evangelio Jesús dice las dos cosas.",
+    "p": [
+      { "r":"JHN.10.30", "v":["rv1909", "bes"],"w":["G1520"] },
+      { "r":"JHN.14.28", "v":["rv1909", "bes"],"f":"porque el Padre mayor es que yo", "w":["G3173"] },
+      { "r":"JHN.17.22", "v":["rv1909", "bes"],"w":["G1520"] },
+      { "r":"JHN.10.33", "v":["rv1909"] }
+    ],
+    "choca": "«Yo y el Padre una cosa somos» suena a igualdad, y así lo toman los que cogen piedras. «El Padre mayor es que yo» suena a diferencia. Las dos frases son de Jesús y están en Juan.",
+    "prueba": [
+      { "q":"¿Hablan de lo mismo?", "r":"nose", "x":"Las dos hablan de Jesús y el Padre. En 10:28-30 el tema es que nadie les quita las ovejas. En 14:28 el tema es que Jesús se va al Padre." },
+      { "q":"¿Hablan del mismo momento?", "r":"no", "x":"Una la dice en el templo, en una discusión. La otra, a los discípulos, la noche antes de morir." },
+      { "q":"¿Usan las palabras en el mismo sentido?", "r":"nose", "x":"«Uno» es hen, neutro: una cosa. En 17:22 la misma palabra se usa para los discípulos entre sí. «Mayor» es méidson, que puede ser en rango o en ser. El texto no precisa." }
+    ],
+    "salidas": [
+      { "q":"Igual como Dios, menor como hombre", "a":"Lectura de Agustín, hacia el año 400, y de la mayoría de católicos y protestantes", "x":"Jesús es uno con el Padre en lo que es. Al hacerse hombre tomó forma de siervo, y desde ahí dice que el Padre es mayor. Filipenses 2:6-7 une las dos cosas.", "c":"En 14:28 Jesús no dice que hable solo como hombre. La separación entre dos maneras de hablar la pone el lector." },
+      { "q":"Igual en ser, pero el Padre es el origen", "a":"Cristianos griegos del siglo IV, como Basilio, y la tradición ortodoxa", "x":"El Hijo tiene todo lo que es el Padre, pero lo recibe de él. El Padre es mayor como la fuente, no porque el Hijo sea de otra clase.", "c":"Juan no explica «mayor» así. La distinción entre ser y origen se afinó en las discusiones del siglo IV." },
+      { "q":"Uno en voluntad, no en ser", "a":"Los seguidores de Arrio en el siglo IV y hoy varios grupos cristianos que no aceptan la Trinidad", "x":"Son uno porque quieren y hacen lo mismo, como pide 17:22 para los discípulos. 14:28 se toma como suena: el Padre es más que el Hijo. En 10:36 Jesús dice de sí «Hijo de Dios soy».", "c":"Hay que explicar Juan 1:1, donde el Verbo era Dios, y 20:28, donde Tomás le dice «¡Señor mío, y Dios mío!»." },
+      { "q":"Juan junta dos voces que se contradicen", "a":"Parte de la crítica académica", "x":"El evangelio guarda frases que suben a Jesús hasta Dios y frases que lo ponen por debajo, quizá de etapas distintas de la comunidad. No las une en una doctrina.", "c":"Las etapas se deducen; no se conservan. Y las dos maneras van a veces seguidas, como en 5:18 y 5:19, lo que puede apuntar a una sola idea." }
+    ],
+    "pregunta": "Cuando dices que dos son «uno», ¿en qué tienen que ser iguales?"
+  },
+  {
+    "id": "goliat",
+    "t": "¿Quién mató a Goliat?",
+    "d": "David, según 1 Samuel 17. Elhanán, según 2 Samuel 21. Crónicas habla de un hermano.",
+    "p": [
+      { "r":"1SA.17.50-51", "v":["rv1909"] },
+      { "r":"2SA.21.19", "v":["rv1909", "blm", "ylt"],"w":["H0445", "H1555"] },
+      { "r":"1CH.20.5", "v":["rv1909", "bes"],"w":["H3902", "H0251", "H1555"] },
+      { "r":"1SA.21.9", "v":["rv1909"],"w":["H1555"] }
+    ],
+    "choca": "El hebreo de 2 Samuel 21:19 dice que Elhanán, de Belén, mató a Goliat de Gat. La Reina-Valera de 1909 lo deja así. La BLM, la King James y la BSB añaden «hermano de»; la de Young lo pone entre corchetes.",
+    "prueba": [
+      { "q":"¿Hablan de lo mismo?", "r":"nose", "x":"Mismo nombre, mismo pueblo y una lanza descrita igual, como un enjullo de telar. Si es el mismo hombre o no es lo que se discute." },
+      { "q":"¿Hablan del mismo momento?", "r":"nose", "x":"1 Samuel 17 ocurre cuando Saúl es rey. 2 Samuel 21 lo pone en una guerra en Gob, sin decir el año." },
+      { "q":"¿Usan las palabras en el mismo sentido?", "r":"si", "x":"«Hirió a Goliat» no tiene doble sentido. Lo que cambia en Crónicas es el texto: aparecen Lahmi y la palabra ají, «hermano de»." }
+    ],
+    "salidas": [
+      { "q":"Se dañó el texto de 2 Samuel", "a":"Muchos comentaristas cristianos y las versiones que añaden «hermano»", "x":"Crónicas guarda lo que decía Samuel: mató a Lahmi, hermano de Goliat. Un copista confundió palabras parecidas: «Lahmi» quedó dentro de «belenita», beit halajmí, y «hermano» se perdió.", "c":"El griego antiguo y la Vulgata de 2 Samuel también dicen Goliat, sin hermano. Si hubo error, es muy antiguo. Y pudo ser Crónicas la que arregló." },
+      { "q":"Elhanán es David", "a":"Lectura judía antigua, la del Targum de Samuel", "x":"Los dos son de Belén y matan a Goliat de Gat. Elhanán sería otro nombre de David, como Salomón también se llamó Jedidías. Así 2 Samuel recuerda la misma victoria. Y 21:22 cuenta a David entre los que vencieron.", "c":"Ese capítulo nombra a David aparte y cuenta hazañas de sus siervos. Y el padre de Elhanán no se llama Isaí." },
+      { "q":"La hazaña pasó de Elhanán a David", "a":"Buena parte de la crítica académica", "x":"La nota breve sería la más vieja: un soldado poco conocido mató a Goliat. Después se contó de David, el rey famoso. Los textos se contradicen, y Crónicas lo resolvió poniendo un hermano.", "c":"También 1 Samuel 21:9 une a David con Goliat y su espada. Y que un relato sea corto no prueba que sea el más viejo." }
+    ],
+    "pregunta": "En 2 Samuel, ¿una Biblia debe añadir «hermano de», como en Crónicas, o traducir solo lo que hay ahí?"
+  }
+]

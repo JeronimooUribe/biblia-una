@@ -1,0 +1,341 @@
+[
+  {
+    "id": "caifas-vestiduras",
+    "t": "¿Por qué Caifás se rasgó las vestiduras si la ley se lo prohibía?",
+    "e": "Juicio y cruz",
+    "r": "MAT.26.65",
+    "d": "Al oír la respuesta de Jesús, el sumo sacerdote se rasga la ropa. Levítico 21 le prohíbe al sumo sacerdote romper sus vestidos.",
+    "p": [
+      { "r": "MAT.26.64-65", "v": ["rv1909", "blm"], "w": ["G1284"] },
+      { "r": "MRK.14.63", "v": ["rv1909"] }
+    ],
+    "pistas": [
+      { "x": "La ley se lo prohíbe al sumo sacerdote. En la traducción griega antigua, que leían muchos judíos de entonces, el verbo es diarréjo, el mismo que usa Mateo. El versículo siguiente dice de qué habla: del luto por un muerto.",
+        "p": [{ "r": "LEV.21.10", "v": ["rv1909", "lxx"], "w": ["H6533"] }, { "r": "LEV.21.11", "v": ["rv1909"] }] },
+      { "x": "La ropa del sumo sacerdote se hacía para que no se rompiera. En la cruz, Jesús tiene una túnica sin costura y los soldados dicen «no la partamos»: el verbo es sjízo, el mismo del velo que se rompe en Mateo 27:51. Juan no dice que fuera ropa de sacerdote.",
+        "p": [{ "r": "EXO.28.32", "v": ["rv1909"], "w": ["H7167"] }, { "r": "JHN.19.23-24", "v": ["rv1909"], "w": ["G4977"] }] },
+      { "x": "Rasgarse la ropa al oír palabras contra Dios ya pasa en tiempos de Ezequías. La Misná, escrita hacia el año 200, manda a los jueces rasgarse la ropa cuando oyen la blasfemia de boca de los testigos (Sanedrín 7:5).",
+        "p": [{ "r": "2KI.18.37", "v": ["rv1909"] }, { "r": "2KI.19.1", "v": ["rv1909"] }] },
+      { "x": "Juan cuenta que Caifás, por ser sumo sacerdote aquel año, profetizó sin saberlo que Jesús moriría por la nación. Hebreos dice que Jesús tiene un sacerdocio aparábaton: que no pasa a otro.",
+        "p": [{ "r": "JHN.11.51", "v": ["rv1909"] }, { "r": "HEB.7.24", "v": ["rv1909"], "w": ["G0531"] }] }
+    ],
+    "no": "El texto no dice que Caifás perdiera el cargo ni que supiera quién era Jesús. Y quien se rasga la ropa es Caifás; Pilato no rasga nada: se lava las manos (Mateo 27:24).",
+    "salidas": [
+      { "q": "Sin saberlo, rompió su propio sacerdocio",
+        "a": "Lectura de predicadores y de algunos comentaristas cristianos",
+        "x": "Levítico le prohíbe rasgarse y él lo hace delante de Jesús, a quien Hebreos llama el gran sumo sacerdote. Su oficio queda roto, como el velo esa tarde, y la túnica de Jesús queda entera. Juan ya lo mostró hablando sin entender lo que decía.",
+        "c": "Ningún texto dice que perdiera el cargo: Hechos 4:6 lo sigue nombrando con los sacerdotes, y el historiador Josefo cuenta que lo quitó Vitelio, gobernador de Siria, hacia el año 36 o 37 (Antigüedades 18.95). Levítico 21 habla del luto, no de la blasfemia." },
+      { "q": "Hizo lo que se hacía ante una blasfemia",
+        "a": "Lectura judía histórica y muchos comentaristas",
+        "x": "Levítico 21 prohíbe rasgarse por un muerto. Ante palabras contra Dios la costumbre era otra: así lo hacen los hombres de Ezequías, y la Misná se lo manda a los jueces. Caifás hace lo que creía correcto en un juicio por blasfemia.",
+        "c": "La Misná se escribió unos 170 años después; no se sabe si en el juicio de Jesús se hacía igual. Y deja sin explicar por qué Mateo y Marcos cuentan el gesto." },
+      { "q": "Mateo lo cuenta para que el lector lo note",
+        "a": "Parte de los estudiosos del Nuevo Testamento",
+        "x": "El gesto puede ser legal y aun así decir algo: el sumo sacerdote rompe su ropa frente a Jesús, y horas después se rompe el velo del templo. Mateo no lo explica. Lo pone y deja que quien conoce Levítico haga la cuenta.",
+        "c": "Mateo no cita Levítico ni dice que el gesto signifique algo. Y el verbo del velo, sjízo, no es el de la ropa. Es una lectura del sentido, no un dato." }
+    ],
+    "pregunta": "Para decir que un gesto significa algo, ¿basta con que encaje, o hace falta que el texto lo diga?"
+  },
+  {
+    "id": "pilato-manos",
+    "t": "¿Por qué Pilato, un romano, se lava las manos como manda la ley de Moisés?",
+    "e": "Juicio y cruz",
+    "r": "MAT.27.24",
+    "d": "Solo Mateo lo cuenta. Pilato toma agua, se lava las manos delante del pueblo y dice «inocente soy yo de la sangre de este justo». Ese gesto, con casi esas palabras, ya está en Deuteronomio.",
+    "p": [
+      { "r": "MAT.27.24", "v": ["rv1909", "blm"], "w": ["G0633", "G0121"] }
+    ],
+    "pistas": [
+      { "x": "Deuteronomio 21 manda que, si aparece un muerto y no se sabe quién lo mató, los ancianos de la ciudad se laven las manos y digan: «nuestras manos no han derramado esta sangre».",
+        "p": [{ "r": "DEU.21.1", "v": ["rv1909"] }, { "r": "DEU.21.6-7", "v": ["rv1909"] }] },
+      { "x": "El Salmo 26 dice «lavaré en inocencia mis manos». En la traducción griega antigua, la palabra para inocente es athóos, la misma que dice Pilato. En el Nuevo Testamento sale dos veces: aquí y en Judas, «he pecado entregando la sangre inocente».",
+        "p": [{ "r": "PSA.26.6", "v": ["rv1909", "lxx"] }, { "r": "MAT.27.4", "v": ["rv1909"], "w": ["G0121"] }] },
+      { "x": "Antes del lavado, Mateo cuenta dos cosas que Pilato tenía delante: sabía que se lo entregaban por envidia, y su mujer le mandó decir que no se metiera con «ese justo».",
+        "p": [{ "r": "MAT.27.18-19", "v": ["rv1909"] }] },
+      { "x": "En Juan, Pilato mismo dice que tiene poder para soltarlo o para crucificarlo. Y en Hechos, los apóstoles cuentan a Pilato entre los que se juntaron contra Jesús.",
+        "p": [{ "r": "JHN.19.10", "v": ["rv1909"] }, { "r": "ACT.4.27", "v": ["rv1909"] }] }
+    ],
+    "no": "El texto no dice que Pilato conociera Deuteronomio, ni que el agua lo dejara sin culpa. Marcos, Lucas y Juan no cuentan el lavado.",
+    "salidas": [
+      { "q": "Usó un gesto que el pueblo entendía",
+        "a": "Comentaristas que leen la escena como hecho histórico",
+        "x": "Pilato llevaba años gobernando Judea. Ante un motín, hablarle al pueblo con sus propios gestos era lo útil. Lavarse las manos para decir «no tengo culpa» estaba en su ley y en sus salmos, y la gente lo entendía sin explicación.",
+        "c": "Ninguna fuente fuera de Mateo lo cuenta. Josefo y Filón, escritores judíos del siglo I, cuentan que Pilato metió en Jerusalén imágenes y escudos que ofendían a los judíos, no que usara sus ritos." },
+      { "q": "El agua no le quita la culpa",
+        "a": "Lectura cristiana tradicional; el credo de los apóstoles dice que Jesús «padeció bajo Poncio Pilato»",
+        "x": "Deuteronomio da el lavado a quien no sabe quién mató. Pilato sí sabe: sabía que era por envidia y tenía poder para soltarlo. Lavarse no cambia lo que hizo. Por eso Hechos lo pone entre los que se juntaron contra Jesús, y el credo lo nombra.",
+        "c": "Mateo no juzga el gesto ni dice que no sirviera. Y el mismo Mateo muestra a Pilato ofreciendo soltar a Jesús dos veces, con lo que su culpa queda menos clara que la de otros." },
+      { "q": "Mateo lo cuenta para mover la culpa",
+        "a": "Parte de los estudiosos académicos del Nuevo Testamento",
+        "x": "Solo Mateo trae el sueño de la mujer, el lavado y el grito del pueblo. Leídos juntos, dejan a Roma con menos culpa y la cargan en otros. Estos estudiosos lo leen como escrito para lectores a quienes no les convenía aparecer contra Roma.",
+        "c": "Es una idea sobre la intención del autor, no un dato. Que una escena tenga propósito no prueba que no pasó. Y Mateo deja que Pilato azote a Jesús y lo entregue para ser crucificado (27:26)." }
+    ],
+    "pregunta": "Cuando un gesto de la Biblia aparece en otra escena, ¿significa lo mismo, o hay que ver quién lo hace y qué sabe?"
+  },
+  {
+    "id": "jesus-calla",
+    "t": "¿Por qué Jesús calla ante Pilato, si podía defenderse?",
+    "e": "Juicio y cruz",
+    "r": "MAT.27.14",
+    "d": "Los sacerdotes y los ancianos lo acusan. Pilato le pregunta si no oye todo lo que dicen contra él. Jesús no responde ni una palabra, y el gobernador se maravilla mucho.",
+    "p": [
+      { "r": "MAT.27.12-14", "v": ["rv1909", "bes"], "w": ["G0611"] }
+    ],
+    "pistas": [
+      { "x": "Isaías 53 habla de uno que, angustiado, no abrió su boca, como cordero llevado al matadero. En Hechos 8, Felipe lee ese texto con un etíope y desde ahí le anuncia a Jesús.",
+        "p": [{ "r": "ISA.53.7", "v": ["rv1909"] }, { "r": "ACT.8.32-35", "v": ["rv1909"] }] },
+      { "x": "No calla en todo. Cuando Pilato le pregunta si es el rey de los judíos, responde «tú lo dices». Ante el sumo sacerdote también calla, y habla cuando este lo conjura por el Dios vivo.",
+        "p": [{ "r": "MAT.27.11", "v": ["rv1909"] }, { "r": "MAT.26.63-64", "v": ["rv1909"] }] },
+      { "x": "Juan cuenta más: Jesús habla con Pilato del reino y de la verdad, calla ante «¿de dónde eres tú?», y vuelve a hablar del poder dado de arriba. Una carta a Timoteo dice que dio testimonio delante de Poncio Pilato.",
+        "p": [{ "r": "JHN.19.9-11", "v": ["rv1909"] }, { "r": "1TI.6.13", "v": ["rv1909"] }] },
+      { "x": "Ante Herodes también calla. Lucas dice que Herodes llevaba tiempo queriendo verlo, porque esperaba verle hacer alguna señal.",
+        "p": [{ "r": "LUK.23.8-9", "v": ["rv1909"] }] }
+    ],
+    "no": "Ningún evangelio dice por qué calla, ni cita Isaías en esa escena. Y el silencio no es total: responde a la pregunta de si es rey.",
+    "salidas": [
+      { "q": "Cumplía lo escrito en Isaías",
+        "a": "Lectura cristiana antigua y común, desde Hechos 8",
+        "x": "Isaías describe al que sufre sin abrir la boca, como oveja delante de quien la trasquila. Felipe ya lee ese texto pensando en Jesús. El silencio ante los acusadores es el del cordero que va a morir sin defenderse.",
+        "c": "Mateo no cita Isaías ahí. Y Jesús sí habla: dice que es rey y, en Juan, conversa largo con Pilato. El silencio de Isaías es total; el de Jesús, no." },
+      { "q": "Calla ante la acusación, habla sobre quién es",
+        "a": "Comentaristas que comparan las escenas del juicio",
+        "x": "El patrón se repite: no contesta los cargos, pero sí la pregunta sobre quién es. Al sumo sacerdote le dice que es el Cristo; a Pilato, que es rey. Defenderse de cargos falsos no le interesaba; decir quién era, sí.",
+        "c": "Ante Herodes calla aunque le preguntan mucho, y en Juan calla ante «¿de dónde eres tú?», que es una pregunta sobre quién es. El patrón no encaja en todo." },
+      { "q": "Sabía que nada iba a cambiar el resultado",
+        "a": "Lecturas históricas del juicio, de creyentes y de quienes no creen",
+        "x": "Mateo dice que Pilato sabía que lo entregaban por envidia. Los acusadores ya habían decidido. Responder no lo iba a salvar, y Jesús había dicho que su reino no era de este mundo y que por eso sus servidores no peleaban (Juan 18:36).",
+        "c": "Supone lo que Jesús pensaba, y el texto no lo dice. Y en Juan, Pilato procura soltarlo (19:12): una defensa le habría servido." },
+      { "q": "Los evangelios lo cuentan con los salmos y los profetas",
+        "a": "Parte de los estudiosos académicos",
+        "x": "Isaías 53 y el Salmo 38, «como un mudo que no abre su boca», ya traían la imagen del justo callado. Los primeros cristianos leían esos textos, y los evangelios cuentan la escena con esas palabras de fondo.",
+        "c": "Explica cómo se escribió, no qué pasó. Y si los autores ajustaran la escena a Isaías, sería raro que dejaran a Jesús hablando con Pilato." }
+    ],
+    "pregunta": "Si un texto antiguo se parece a una escena, ¿cómo se sabe si el autor lo tuvo en mente cuando no lo cita?"
+  },
+  {
+    "id": "barrabas-nombre",
+    "t": "¿Quiere decir algo que el preso que soltaron se llamara Barrabás?",
+    "e": "Juicio y cruz",
+    "r": "MAT.27.17",
+    "d": "Pilato pone al pueblo a escoger entre dos presos: Barrabás o Jesús. Barrabás suele leerse como arameo: bar es hijo y abbá es padre. Mateo no explica el nombre.",
+    "p": [
+      { "r": "MAT.27.16-17", "v": ["rv1909", "murdock"], "w": ["G0912"] }
+    ],
+    "pistas": [
+      { "x": "En arameo, bar es hijo: Jesús llama a Pedro Barioná, «hijo de Jonás». Y abbá es padre: Jesús ora «Abba, Padre» en Getsemaní. La Peshitta, la Biblia siria antigua, escribe el nombre en dos palabras: Bar Aba.",
+        "p": [{ "r": "MAT.16.17", "v": ["rv1909"], "w": ["G0920"] }, { "r": "MRK.14.36", "v": ["rv1909"], "w": ["G0005"] }] },
+      { "x": "Unos pocos manuscritos de Mateo dicen «Jesús Barrabás»: el códice de Koridethi, la familia 1 y la siria del Sinaí. Un comentario atribuido a Orígenes, del siglo III, ya la discute. Las ediciones Nestle-Aland 26 a 28 ponen «Jesús» entre corchetes, como dudoso. Ninguna versión de la app lo trae.",
+        "p": [{ "r": "MAT.27.16-17", "v": ["tr", "bsb"] }] },
+      { "x": "En el Día de la Expiación se echaban suertes sobre dos machos cabríos: uno era para Jehová y el otro se presentaba vivo y se enviaba al desierto.",
+        "p": [{ "r": "LEV.16.8", "v": ["rv1909"] }, { "r": "LEV.16.10", "v": ["rv1909"] }] },
+      { "x": "Mateo dice que soltar un preso en la fiesta era costumbre del gobernador; Juan, que era costumbre de ellos. Fuera de los evangelios no se conoce esa costumbre. La Misná, escrita hacia el año 200, menciona a alguien a quien «prometieron sacar de la cárcel» para la Pascua (Pesajim 8:6).",
+        "p": [{ "r": "MAT.27.15", "v": ["rv1909"] }, { "r": "JHN.18.39", "v": ["rv1909"] }] }
+    ],
+    "no": "Mateo no dice que el nombre signifique algo ni lo une a los machos cabríos de Levítico: eso lo hacen lectores después. Y el sentido no es seguro: Jerónimo, en su comentario a Mateo (398), cuenta que el evangelio de los hebreos lo traducía «hijo de su maestro».",
+    "salidas": [
+      { "q": "Dos hijos del padre: el culpable sale libre",
+        "a": "Lectura de predicadores y de algunos comentaristas cristianos",
+        "x": "Pilato pone delante a dos: uno se llama «hijo del padre» y el otro llama a Dios «Abba, Padre». Sale libre el que mató y muere el que no tenía culpa. Como en el Día de la Expiación, uno muere y otro se va vivo. La escena muestra un cambio de lugar.",
+        "c": "Mateo no traduce el nombre ni cita Levítico. Y en Levítico el chivo que se va vivo es el que lleva los pecados; si Barrabás fuera ese chivo, la figura se enreda." },
+      { "q": "Era un nombre común, sin mensaje",
+        "a": "Lectura histórica, de creyentes y de quienes no creen",
+        "x": "Bar Abá era un nombre que se usaba: el Talmud nombra maestros así, como Rabí Jiyá bar Abá. Jesús también era un nombre común. Mateo cuenta un hecho con los nombres que había; buscarle un mensaje es poner algo que el texto no pone.",
+        "c": "Si la lectura «Jesús Barrabás» es la original, Pilato pregunta por dos Jesús: el Barrabás y el que se dice el Cristo. Ese choque de nombres parece buscado." },
+      { "q": "El nombre completo era Jesús Barrabás",
+        "a": "Parte de los críticos del texto; las ediciones Nestle-Aland 26 a 28 lo imprimen entre corchetes",
+        "x": "Es más fácil que un copista le quitara «Jesús» a un criminal, por respeto, que se lo añadiera. El comentario atribuido a Orígenes muestra que esa lectura molestaba. Así Pilato ofrece a dos que se llaman igual, y la pregunta queda más afilada.",
+        "c": "La traen pocos manuscritos, y la mayoría de los griegos antiguos no. Otros críticos piensan que un copista la añadió. Sigue discutido." }
+    ],
+    "pregunta": "Cuando un nombre parece decir algo, ¿cómo se distingue lo que quiso el autor de lo que ve el lector?"
+  },
+  {
+    "id": "sangre-sobre-nosotros",
+    "t": "¿A quién alcanza «su sangre sea sobre nosotros y sobre nuestros hijos»?",
+    "e": "Juicio y cruz",
+    "r": "MAT.27.25",
+    "d": "Pilato dice que es inocente de esa sangre. Mateo cuenta que todo el pueblo respondió con esa frase. Ningún otro evangelio la trae.",
+    "p": [
+      { "r": "MAT.27.24-25", "v": ["rv1909", "blm"], "w": ["G2992"] }
+    ],
+    "pistas": [
+      { "x": "La frase sigue una fórmula de la Biblia: la sangre cae sobre la cabeza de quien se declara culpable. David la usa con el que dijo haber matado al ungido. En Hechos, los sacerdotes se quejan de que los apóstoles quieren «echar sobre nosotros la sangre de este hombre».",
+        "p": [{ "r": "2SA.1.16", "v": ["rv1909"] }, { "r": "ACT.5.28", "v": ["rv1909"] }] },
+      { "x": "Mateo cambia de palabra: en 27:24 la gente es ójlos, el gentío; en 27:25 responde «todo el pueblo», pas ho laós. Laós es la palabra de 1:21: «él salvará a su pueblo de sus pecados».",
+        "p": [{ "r": "MAT.27.24", "v": ["rv1909"], "w": ["G3793"] }, { "r": "MAT.1.21", "v": ["rv1909"], "w": ["G2992"] }] },
+      { "x": "En la cruz, según Lucas, Jesús dice: «Padre, perdónalos, porque no saben lo que hacen» (la frase falta en algunos manuscritos antiguos). Días después, Pedro le dice al pueblo de Jerusalén que lo hicieron por ignorancia, como sus jefes.",
+        "p": [{ "r": "LUK.23.34", "v": ["rv1909"] }, { "r": "ACT.3.17", "v": ["rv1909"] }] },
+      { "x": "Ezequiel 18: el hijo no llevará el pecado del padre. Este versículo de Mateo se usó durante siglos para culpar a todos los judíos. El Concilio Vaticano II (1965) dijo que la pasión no se puede cargar a todos los judíos de entonces ni a los de hoy.",
+        "p": [{ "r": "EZK.18.20", "v": ["rv1909"] }] }
+    ],
+    "no": "El texto no dice que Dios aceptara ese grito ni hasta dónde llegaría. Lo dice la gente en el relato, y Mateo no le añade comentario.",
+    "salidas": [
+      { "q": "Culpa del pueblo judío y de sus hijos",
+        "a": "Lectura extendida entre autores cristianos antiguos y medievales; hoy la rechazan la Iglesia católica y muchas otras",
+        "x": "Mateo dice «todo el pueblo» y usa la palabra que en su evangelio nombra a Israel. Ellos mismos pidieron que la sangre cayera sobre sus hijos. Quienes lo leían así veían en la caída de Jerusalén y en lo que vino después el cumplimiento del grito.",
+        "c": "Ezequiel dice que el hijo no paga por el padre. Jesús pidió perdón para ellos y Pedro habló de ignorancia. Y esta lectura alimentó siglos de persecución contra los judíos." },
+      { "q": "Solo alcanza a los que gritaron",
+        "a": "Iglesia católica desde el Concilio Vaticano II y muchos cristianos de hoy",
+        "x": "Los que gritaron eran una multitud reunida esa mañana, movida por los sacerdotes y los ancianos (27:20). Según Ezequiel, nadie carga con la culpa de otro. La frase habla de ellos y de su momento, no de todo un pueblo para siempre.",
+        "c": "Mateo no escribe «el gentío» sino «todo el pueblo», y no pone límite a la frase. Leerla así es usar otros textos para recortar este." },
+      { "q": "Esa sangre no condena, perdona",
+        "a": "Algunos teólogos; Benedicto XVI en su libro Jesús de Nazaret (2011)",
+        "x": "Hebreos dice que la sangre de Jesús habla mejor que la de Abel: la de Abel pedía castigo, la de Jesús trae perdón. Sin saberlo, pidieron que cayera sobre ellos la sangre que limpia. Leída así, la frase no es una maldición.",
+        "c": "Los que gritaron no pedían perdón: aceptaban la culpa. Leerla como bendición le da a la frase un sentido que no tenía en boca de ellos." },
+      { "q": "Mateo mira a la caída de Jerusalén",
+        "a": "Parte de los estudiosos académicos del Nuevo Testamento",
+        "x": "Para estos estudiosos, Mateo escribe después de que Roma destruyó Jerusalén en el año 70. Jesús ya había dicho que toda la sangre justa vendría «sobre esta generación». «Nuestros hijos» serían los de esa generación, no los judíos de siglos después.",
+        "c": "La fecha de Mateo es discutida, y la lectura depende de ella. Además supone que Mateo piensa en hechos que el texto no menciona." }
+    ],
+    "pregunta": "Cuando la Biblia pone una frase en boca de alguien, ¿cómo se sabe si el autor la enseña o solo la cuenta?"
+  },
+  {
+    "id": "pilato-letrero",
+    "t": "¿Por qué Pilato no quiso cambiar el letrero de la cruz?",
+    "e": "Juicio y cruz",
+    "r": "JHN.19.22",
+    "d": "Los sacerdotes le piden que no escriba «Rey de los Judíos» sino «que él dijo: Rey soy de los Judíos». Pilato responde: «Lo que he escrito, he escrito». El mismo que lo entregó se niega a quitarle el título.",
+    "p": [
+      { "r": "JHN.19.19-22", "v": ["rv1909"], "w": ["G1125"] }
+    ],
+    "pistas": [
+      { "x": "Juan dice que el letrero estaba en hebreo, griego y latín, y que muchos lo leyeron porque el lugar estaba cerca de la ciudad. Lucas 23:38 nombra las tres lenguas en la Reina-Valera 1909 y en la King James; esas palabras faltan en varios manuscritos antiguos, y la Berean (bsb) no las trae.",
+        "p": [{ "r": "JHN.19.20", "v": ["rv1909"] }, { "r": "LUK.23.38", "v": ["rv1909", "bsb"] }] },
+      { "x": "Poco antes, los acusadores lo apretaron con César: «si a este sueltas, no eres amigo de César». Y los sacerdotes dijeron: «no tenemos rey sino a César».",
+        "p": [{ "r": "JHN.19.12", "v": ["rv1909"] }, { "r": "JHN.19.15", "v": ["rv1909"] }] },
+      { "x": "En Juan, Pilato dice tres veces que no halla crimen en él. Y cuando oye que Jesús se hizo Hijo de Dios, tiene más miedo.",
+        "p": [{ "r": "JHN.18.38", "v": ["rv1909"] }, { "r": "JHN.19.7-8", "v": ["rv1909"] }] },
+      { "x": "Lucas menciona a unos galileos «cuya sangre Pilato había mezclado con sus sacrificios». Filón, escritor judío del siglo I, cuenta que Pilato puso escudos dorados en Jerusalén para molestar a los judíos, y que Tiberio le mandó quitarlos.",
+        "p": [{ "r": "LUK.13.1", "v": ["rv1909"] }] }
+    ],
+    "no": "El texto no dice que Pilato creyera en Jesús ni por qué se negó. Tampoco que lo escribiera con su mano: pudo mandar que lo escribieran.",
+    "salidas": [
+      { "q": "Sin saberlo, anunció la verdad",
+        "a": "Lectura cristiana tradicional",
+        "x": "Como Caifás profetizó sin saberlo que Jesús moriría por la nación, Pilato pone en tres lenguas que Jesús es rey y no deja que se lo quiten. Lo que se escribió como causa de la condena queda como anuncio para todos los que pasan.",
+        "c": "Juan dice de Caifás que profetizó; de Pilato no dice nada parecido. Es un paralelo que pone el lector." },
+      { "q": "Les devolvía el golpe a los sacerdotes",
+        "a": "Comentaristas que leen la escena en clave política",
+        "x": "Lo obligaron con César a crucificar a quien él decía inocente. El letrero les responde: «este es su rey», colgado por Roma. Negarse a cambiarlo era mostrar quién mandaba. Filón y Josefo lo pintan duro y terco con los judíos.",
+        "c": "Juan da la frase, no la intención. Leer una venganza en una frase tan corta es suponer mucho." },
+      { "q": "Pilato intuyó quién era Jesús",
+        "a": "Tradición de la Iglesia etíope, que lo recuerda como santo; Tertuliano, hacia el año 197, lo llamó cristiano en su conciencia",
+        "x": "Tuvo miedo al oír «Hijo de Dios», procuró soltarlo, dijo tres veces que no hallaba crimen, y su mujer le avisó por un sueño. Mantener el letrero sería su manera de confesar lo que no se atrevió a defender.",
+        "c": "Igual lo azotó y lo entregó para ser crucificado (Juan 19:1 y 19:16). Hechos lo cuenta entre los que se juntaron contra Jesús, y Lucas recuerda su sangre con los galileos." }
+    ],
+    "pregunta": "Para saber por qué alguien hizo algo en un relato, ¿basta con lo que hizo, o hace falta que el texto diga lo que pensaba?"
+  },
+  {
+    "id": "eli-eli",
+    "t": "¿Por qué Jesús grita en la cruz las primeras palabras del Salmo 22?",
+    "e": "Juicio y cruz",
+    "r": "MAT.27.46",
+    "d": "Jesús grita a gran voz: «Elí, Elí, ¿lama sabachtani?», «Dios mío, Dios mío, ¿por qué me has desamparado?». Son las primeras palabras del Salmo 22, y las únicas que Mateo y Marcos le ponen en la cruz.",
+    "p": [
+      { "r": "MAT.27.46", "v": ["rv1909", "kjv"], "w": ["G2241", "G4518"] },
+      { "r": "PSA.22.1", "v": ["rv1909", "wlc"], "w": ["H5800"] }
+    ],
+    "pistas": [
+      { "x": "El salmo en hebreo dice elí, elí, lamá azavtáni. Mateo trae sabajtháni, que es el verbo en arameo, la lengua que se hablaba entonces; Marcos pone Eloí. Algunos de los que oyeron creyeron que llamaba a Elías.",
+        "p": [{ "r": "MRK.15.34", "v": ["rv1909"], "w": ["G1682"] }, { "r": "MAT.27.47", "v": ["rv1909"] }] },
+      { "x": "En el salmo, los que ven al que sufre menean la cabeza y dicen «remítese a Jehová, líbrelo». En la cruz, Mateo cuenta que los que pasaban meneaban la cabeza, y que los sacerdotes decían «confió en Dios: líbrele ahora».",
+        "p": [{ "r": "PSA.22.7-8", "v": ["rv1909"] }, { "r": "MAT.27.39-43", "v": ["rv1909"] }] },
+      { "x": "El mismo salmo cambia de tono al final: Dios «no escondió de él su rostro; sino que cuando clamó a él, oyóle», y «volveránse a Jehová todos los términos de la tierra».",
+        "p": [{ "r": "PSA.22.24", "v": ["rv1909"] }, { "r": "PSA.22.27", "v": ["rv1909"] }] },
+      { "x": "Pablo escribe que a Jesús, que no conoció pecado, Dios «hizo pecado por nosotros», y que Cristo fue hecho maldición, porque maldito es el colgado en un madero.",
+        "p": [{ "r": "2CO.5.21", "v": ["rv1909"] }, { "r": "GAL.3.13", "v": ["rv1909"] }] }
+    ],
+    "no": "El texto no dice que Jesús siguiera rezando el resto del salmo, ni que el Padre se apartara de él. Solo da el grito.",
+    "salidas": [
+      { "q": "Rezaba el salmo entero",
+        "a": "Muchos comentaristas cristianos de distintas iglesias",
+        "x": "Quien conoce el salmo lo oye entero: empieza en angustia y termina en que Dios escuchó. Mateo pinta la escena con ese salmo: la burla, la cabeza que se menea, «confió en Dios». El grito abre el salmo; no cierra la esperanza.",
+        "c": "Jesús dice solo el primer versículo, y a gran voz. Que pensara en el resto no está en el texto: quien lo afirma lo supone." },
+      { "q": "Cargó de verdad la lejanía de Dios",
+        "a": "Teología reformada desde Calvino (Institución, libro 2, capítulo 16) y muchos evangélicos",
+        "x": "Al ser hecho pecado y maldición por otros, Jesús sufrió el juicio que les tocaba a ellos, también el de sentirse lejos de Dios. Calvino escribió que nada se habría hecho si Cristo solo hubiera sufrido la muerte del cuerpo: cargó en el alma los tormentos del condenado. El grito dice lo que pasaba.",
+        "c": "El salmo dice que Dios no escondió su rostro del que sufría, y Jesús había dicho «no estoy solo, porque el Padre está conmigo» (Juan 16:32). Otros objetan que el Padre no se aparta del Hijo." },
+      { "q": "Lo dijo en nombre de los que están lejos",
+        "a": "Iglesia católica, Catecismo, número 603",
+        "x": "Jesús no fue rechazado por Dios como si él hubiera pecado. Pero tomó la condición de los que se alejan de Dios, y desde ahí gritó en nombre de ellos. El abandono es de los hombres; Jesús lo pone en su boca y lo lleva al Padre.",
+        "c": "La diferencia entre sentir el abandono y vivirlo no está en el texto. Mateo da el grito sin explicar en nombre de quién lo dice." },
+      { "q": "Cada evangelio cuenta esa muerte distinto",
+        "a": "Estudiosos académicos, creyentes y no creyentes",
+        "x": "Mateo y Marcos dan el grito del salmo; Lucas, «en tus manos encomiendo mi espíritu»; Juan, «consumado es». Cada autor muestra una cara de esa muerte. Quien no cree ve aquí a un hombre que murió sintiéndose solo.",
+        "c": "Describe cómo escribió cada autor, pero no dice qué quiso decir Jesús con el grito, que es lo que se pregunta. Y no explica por qué Mateo y Marcos lo dejan en la lengua en que se dijo." }
+    ],
+    "pregunta": "Cuando alguien cita el comienzo de un texto, ¿se puede saber si quiere decir todo el texto o solo esas palabras?"
+  },
+  {
+    "id": "piernas-sin-quebrar",
+    "t": "¿Por qué a Jesús no le quebraron las piernas como a los otros dos?",
+    "e": "Juicio y cruz",
+    "r": "JHN.19.33",
+    "d": "Piden a Pilato quebrar las piernas de los crucificados para bajarlos antes del sábado. Los soldados se las quiebran a los otros dos. A Jesús no, porque ya estaba muerto. Juan dice que lo cuenta un testigo.",
+    "p": [
+      { "r": "JHN.19.31-33", "v": ["rv1909"], "w": ["G2608"] },
+      { "r": "JHN.19.35", "v": ["rv1909"] }
+    ],
+    "pistas": [
+      { "x": "Juan dice que pasó para que se cumpliera «hueso no quebrantaréis de él». La ley de la Pascua manda eso sobre el cordero, en Éxodo 12:46 y en Números.",
+        "p": [{ "r": "JHN.19.36", "v": ["rv1909"], "w": ["G4937"] }, { "r": "NUM.9.12", "v": ["rv1909"] }] },
+      { "x": "El Salmo 34 dice del justo: «ni uno de ellos será quebrantado». La cita de Juan en griego, sintribésetai, «será quebrado», tiene la forma de este salmo, aunque la Reina-Valera 1909 pone «no quebrantaréis». El Éxodo griego dice «no quebraréis»: una orden a los que comen.",
+        "p": [{ "r": "PSA.34.20", "v": ["rv1909", "lxx"] }, { "r": "EXO.12.46", "v": ["rv1909", "lxx"] }] },
+      { "x": "Juan da como razón el sábado. Deuteronomio ya mandaba no dejar al colgado en el madero durante la noche, «porque maldición de Dios es el colgado».",
+        "p": [{ "r": "DEU.21.23", "v": ["rv1909"] }] },
+      { "x": "Marcos cuenta que Pilato se sorprendió de que Jesús ya estuviera muerto, y llamó al centurión para preguntárselo.",
+        "p": [{ "r": "MRK.15.44", "v": ["rv1909"] }] }
+    ],
+    "no": "Juan no dice aquí que Jesús sea el cordero de la Pascua, ni dice de qué libro toma la cita. La frase encaja con Éxodo, con Números y con el Salmo 34.",
+    "salidas": [
+      { "q": "Ya estaba muerto: no hacía falta",
+        "a": "Lectura histórica, de creyentes y de quienes no creen",
+        "x": "Quebrar las piernas servía para que los crucificados murieran pronto y se pudieran bajar antes del sábado. Jesús había muerto antes que los otros, tanto que Pilato se sorprendió. Los soldados no tenían para qué hacerlo. Juan cuenta un hecho práctico.",
+        "c": "Explica por qué no lo hicieron, pero no por qué Juan lo cuenta con tanto cuidado, asegura que hubo un testigo y lo une a la Escritura." },
+      { "q": "Es el cordero de la Pascua",
+        "a": "Lectura cristiana tradicional, de muchas iglesias",
+        "x": "Juan lo presentó desde el comienzo como «el Cordero de Dios», y Pablo dice que «nuestra pascua, que es Cristo, fue sacrificada». La ley manda no quebrar hueso del cordero pascual, y a Jesús no se lo quebraron. En la cruz se cumple la Pascua.",
+        "c": "Juan no dice «cordero» en esta escena, y la forma de su cita es la del Salmo 34, no la de la orden del Éxodo. La ley habla de quien come el cordero, no de quien lo mata." },
+      { "q": "Es el justo del Salmo 34",
+        "a": "Parte de los comentaristas, que siguen la forma de la cita",
+        "x": "Juan cita «no será quebrado», como el Salmo 34, que habla del justo al que Dios guarda. Dios cuida el cuerpo de su justo aun en la muerte: los soldados no le hacen lo que les hicieron a los otros dos.",
+        "c": "El salmo habla de justos a quienes Dios libra de sus males en vida; Jesús murió. Y la cita dice «hueso de él», como Éxodo y Números; el Salmo 34 en griego habla de los huesos de los justos, en plural." }
+    ],
+    "pregunta": "Si una cita del Antiguo Testamento encaja con dos textos distintos, ¿cómo se decide cuál tenía en mente el autor, o si eran los dos?"
+  },
+  {
+    "id": "velo-arriba-abajo",
+    "t": "¿Por qué Mateo dice que el velo del templo se rompió de arriba abajo?",
+    "e": "Juicio y cruz",
+    "r": "MAT.27.51",
+    "d": "Jesús da el espíritu, y en ese momento el velo del templo se rompe en dos, de arriba abajo, y la tierra tiembla. Mateo no dice qué significa ni de cuál velo habla.",
+    "p": [
+      { "r": "MAT.27.50-51", "v": ["rv1909"], "w": ["G2665", "G0509"] }
+    ],
+    "pistas": [
+      { "x": "En el tabernáculo, el velo separaba el lugar santo del santísimo, donde estaba el arca. Solo el sumo sacerdote entraba ahí, una vez al año y con sangre.",
+        "p": [{ "r": "EXO.26.33", "v": ["rv1909"] }, { "r": "HEB.9.7", "v": ["rv1909"] }] },
+      { "x": "Hebreos dice que hay entrada al santuario por la sangre de Jesús, «por el velo, esto es, por su carne». La palabra para velo, katapétasma, es la misma de Mateo.",
+        "p": [{ "r": "HEB.10.19-20", "v": ["rv1909"], "w": ["G2665"] }] },
+      { "x": "En el Éxodo griego, katapétasma nombra el velo de adentro y también la cortina de la entrada. Josefo, que conoció el templo, describe una cortina babilónica ante las puertas, bordada con figuras del cielo (Guerra de los judíos 5.212-214).",
+        "p": [{ "r": "EXO.26.37", "v": ["rv1909", "lxx"] }] },
+      { "x": "El verbo es sjízo: el mismo de las piedras que se hienden en ese versículo, y el que usa Marcos cuando Jesús ve «abrirse los cielos» en el bautismo. Lucas cuenta el velo roto antes de que Jesús muera.",
+        "p": [{ "r": "MRK.1.10", "v": ["rv1909"], "w": ["G4977"] }, { "r": "LUK.23.45-46", "v": ["rv1909"] }] }
+    ],
+    "no": "Mateo no dice qué velo era, quién lo rompió ni qué significa. «De arriba abajo» también puede querer decir solo que se partió entero.",
+    "salidas": [
+      { "q": "Dios abrió el camino a su presencia",
+        "a": "Lectura cristiana tradicional, siguiendo a Hebreos",
+        "x": "Un velo roto desde arriba no lo rompe una mano humana: lo rompe Dios. Lo que separaba a todos del lugar santísimo se abre cuando muere Jesús. Hebreos lo dice: hay entrada por el velo, que es su carne.",
+        "c": "Mateo no cita Hebreos ni da esa explicación. Y si era la cortina de la entrada y no la de adentro, la imagen cambia." },
+      { "q": "Anuncio de que el templo iba a caer",
+        "a": "Parte de los comentaristas y estudiosos",
+        "x": "Jesús había dicho que del templo no quedaría piedra sobre piedra. Rasgar era también un gesto de duelo, como la ropa del sumo sacerdote horas antes. El Talmud cuenta que en los últimos cuarenta años del templo sus puertas se abrían solas.",
+        "c": "El velo roto no es la caída del templo, que llegó unos cuarenta años después. Y el verbo de la ropa de Caifás, diarréjo, no es el del velo." },
+      { "q": "Una señal que solo cuentan los evangelios",
+        "a": "Estudiosos que no aceptan milagros y algunos historiadores",
+        "x": "Ninguna fuente judía ni romana cuenta un velo roto ese año, aunque Josefo y el Talmud recogen otras señales del templo. Marcos lo puso como signo de lo que significaba esa muerte, y Mateo y Lucas lo siguieron.",
+        "c": "Es un argumento desde el silencio: que nadie más lo escribiera no prueba que no pasó. Y supone que Mateo y Lucas copiaron de Marcos, cosa que no todos aceptan." }
+    ],
+    "pregunta": "Cuando un relato da un detalle sin explicarlo, ¿cuánto puede añadir el lector antes de dejar de leer y empezar a inventar?"
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "id": "mesias",
+  "t": "¿Qué esperaban del Mesías?",
+  "d": "Mesías y Cristo quieren decir lo mismo: ungido. En la Biblia hay muchos ungidos, y en tiempos de Jesús no todos esperaban lo mismo.",
+  "pasos": [
+    {
+      "t": "Mashíaj quiere decir ungido",
+      "x": ["Mashíaj sale 39 veces en el Antiguo Testamento hebreo. Quiere decir ungido: alguien sobre quien se derramó aceite para un cargo. La Reina-Valera de 1909 escribe «Mesías» solo tres veces, en 1 Samuel 2:10 y en Daniel 9:25 y 26. En las demás pone «ungido».", "Es ungido el sacerdote. Es ungido el rey Saúl: David no lo toca porque es «el ungido de Jehová». La Septuaginta traduce jristós, de donde viene la palabra Cristo."],
+      "p": [{ "r": "LEV.4.3", "v": ["rv1909", "blm"], "w": ["H4899"] }, { "r": "1SA.24.6", "v": ["rv1909", "lxx"], "w": ["H4899"] }]
+    },
+    {
+      "t": "Hasta Ciro es ungido",
+      "x": ["Isaías llama ungido a Ciro, rey de Persia, que no era israelita. Dios lo toma de la mano para que venza a los pueblos, reedifique la ciudad y suelte a los cautivos.", "El Salmo 2 habla de los reyes de la tierra que se juntan «contra Jehová, y contra su ungido». Ese ungido es el rey puesto en Sion. Muchos leyeron después en este salmo al rey que había de venir."],
+      "p": [{ "r": "ISA.45.1", "v": ["rv1909", "lxx"], "w": ["H4899"] }, { "r": "ISA.45.13", "v": ["rv1909"] }, { "r": "PSA.2.2", "v": ["rv1909", "lxx"], "w": ["H4899"] }]
+    },
+    {
+      "t": "Un rey hijo de David",
+      "x": ["Isaías 11 anuncia un retoño del tronco de Isaí, el padre de David. Sobre él reposa el espíritu de Jehová; juzga con justicia a los pobres y mata al impío con el aliento de sus labios. No usa la palabra mashíaj.", "Zacarías 9:9 anuncia un rey justo y salvador que llega humilde, montado en un asno. Daniel 9 habla de un ungido príncipe y de un ungido que «será cortado», yikarét; la Reina-Valera de 1909 pone «se quitará la vida al Mesías». Se discute si es el mismo, y quién es."],
+      "p": [{ "r": "ISA.11.1", "v": ["rv1909", "blm"], "w": ["H2415", "H5342"] }, { "r": "ISA.11.4", "v": ["rv1909"], "w": ["H1800", "H7626", "H7307"] }, { "r": "ZEC.9.9", "v": ["rv1909"], "w": ["H6041", "H2543"] }, { "r": "DAN.9.25", "v": ["rv1909", "blm"], "w": ["H4899", "H5057"] }, { "r": "DAN.9.26", "v": ["rv1909", "ylt"], "w": ["H3772", "H4899"] }]
+    },
+    {
+      "t": "Lo que se esperaba en tiempos de Jesús",
+      "x": ["Los Salmos de Salomón, de hacia el siglo I antes de Cristo, piden un rey hijo de David que limpie Jerusalén de las naciones. En 17:32 el griego dice «ungido Señor», y muchos lo corrigen a «ungido del Señor». En Qumrán, la Regla de la Comunidad espera a un profeta y a «los mesías de Aarón y de Israel». Muchos ven ahí dos mesías, un sacerdote y un rey; otros leen uno solo.","En Juan, Andrés dice «hemos hallado al Mesías», y la samaritana espera al Mesías que lo declarará todo. Juan es el único que escribe messías, y lo traduce: el Cristo."],
+      "p": [{ "r": "PSS.17.21", "v": ["una"] }, { "r": "PSS.17.32", "v": ["una"] }, { "r": "JHN.1.41", "v": ["rv1909", "blm"], "w": ["G3323", "G5547"] }, { "r": "JHN.4.25", "v": ["rv1909"], "w": ["G3323", "G5547"] }]
+    },
+    {
+      "t": "Esperaban otra cosa",
+      "x": ["Pedro confiesa: «Tú eres el Cristo». Pero cuando Jesús anuncia que va a padecer y morir, Pedro lo reprende. En Juan 6 la gente quiere llevárselo a la fuerza para hacerlo rey, y él se retira al monte.", "Después de la cruz, dos discípulos dicen: «nosotros esperábamos que él era el que había de redimir a Israel». Y con Jesús ya resucitado le preguntan: «¿restituirás el reino a Israel en este tiempo?»."],
+      "p": [{ "r": "MAT.16.16", "v": ["rv1909"], "w": ["G5547"] }, { "r": "MAT.16.22", "v": ["rv1909", "blm"] }, { "r": "JHN.6.15", "v": ["rv1909"], "w": ["G0726"] }, { "r": "LUK.24.21", "v": ["rv1909", "blm"], "w": ["G1679", "G3084"] }, { "r": "ACT.1.6", "v": ["rv1909"], "w": ["G0600", "G0932"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "Un rey que todavía no ha venido", "a": "Lectura judía rabínica", "x": "El Mesías es un hombre, descendiente de David, que reinará en Israel, juntará a los desterrados, reconstruirá el templo y traerá paz a las naciones. No es Dios ni muere por los pecados. Como el mundo sigue sin esa paz, todavía no ha llegado.", "f": "Se apoya en Isaías 11, Jeremías 23:5, Ezequiel 37:24 y Zacarías 9:10. Maimónides, hacia el año 1180, escribe que si un rey hijo de David no logra estas cosas, o lo matan, no es el Mesías prometido.", "c": "Daniel 9:26 habla de un ungido que será cortado, e Isaías 53:8 de un siervo herido «por la rebelión de mi pueblo». Esta lectura dice que el siervo es Israel, como en Isaías 49:3; se discute cómo puede ser herido por la rebelión de su propio pueblo." },
+    { "q": "Jesús es el Mesías, rey y siervo", "a": "Lectura cristiana", "x": "Jesús es el hijo de David y el ungido. Su reino empezó con la cruz y la resurrección, y se completará cuando vuelva. Los discípulos esperaban solo al rey; tuvieron que aprender que el Mesías tenía que padecer primero.", "f": "Se apoya en Lucas 24:26 («¿No era necesario que el Cristo padeciera estas cosas?»), Mateo 16:21, Daniel 9:26 e Isaías 53, y en Hechos 1:7, donde Jesús no niega el reino a Israel: solo dice que no les toca saber el tiempo.", "c": "La paz entre las naciones, los desterrados reunidos y el reino de mar a mar de Zacarías 9:10 no se ven cumplidos. Esta lectura los deja para la segunda venida o los lee en sentido espiritual." },
+    { "q": "Un rey político", "a": "Lectura de algunos historiadores, desde Reimarus, publicado por Lessing en 1778", "x": "Jesús, o al menos sus seguidores, esperaban un reino de este mundo: echar a Roma y restaurar Israel. Cuando murió en la cruz, la esperanza se convirtió en un reino del cielo.", "f": "Se apoya en Lucas 24:21, Hechos 1:6 y Juan 6:15, en la causa escrita sobre la cruz, «el Rey de los Judíos» (Mateo 27:37), y en que la cruz era el castigo romano para esclavos y rebeldes.", "c": "Los mismos evangelios dicen que Jesús se retira cuando quieren hacerlo rey y que dijo «Mi reino no es de este mundo» (Juan 18:36). Esta lectura tiene que sostener que esas frases se añadieron después." }
+  ],
+  "chocan": "Las tres aceptan que en tiempos de Jesús muchos esperaban un rey hijo de David que liberara a Israel. Chocan en si ese rey tenía que morir, en si Jesús lo fue, y en si su reino es de este mundo.",
+  "pregunta": "Lee Lucas 24:21 y después Hechos 1:6. ¿Qué esperaban los discípulos antes de la cruz y qué siguen esperando después de la resurrección? ¿Cambió la pregunta o solo el momento?"
+}

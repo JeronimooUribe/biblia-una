@@ -1,0 +1,424 @@
+{
+  "id": "milenio",
+  "t": "¿Qué son los mil años de Apocalipsis 20?",
+  "d": "Juan ve al diablo atado y a los santos reinando mil años con Cristo. Unos los esperan después de la venida, otros los ven ahora y otros ya cumplidos.",
+  "inicio": "mil",
+  "nodos": {
+    "mil": {
+      "x": "Juan ve a un ángel atar al diablo por mil años, para que no engañe más a las naciones. Luego ve almas que vivieron y reinaron con Cristo mil años: «Esta es la primera resurrección». En el Nuevo Testamento, «mil años» solo sale en este capítulo, seis veces, y en 2 Pedro 3:8.",
+      "p": [
+        {
+          "r": "REV.20.1-3",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G1210",
+            "G5507"
+          ]
+        },
+        {
+          "r": "REV.20.4-5",
+          "v": [
+            "rv1909"
+          ],
+          "w": [
+            "G2198",
+            "G0386"
+          ]
+        }
+      ],
+      "q": "¿Cuándo son esos mil años?",
+      "op": [
+        {
+          "b": "Después de que Cristo vuelva: el capítulo 19 cuenta su venida y el 20 sigue",
+          "s": "Si es así, hay dos resurrecciones con mil años en medio y un reino en la tierra antes del fin. Te toca explicar los textos que ponen la resurrección de todos y el fuego en un mismo día.",
+          "va": "hora"
+        },
+        {
+          "b": "Ahora: es el tiempo entre la primera venida de Cristo y la segunda",
+          "s": "Si es así, el diablo ya está atado y la primera resurrección ya sucede. Te toca explicar por qué Pedro dice que el diablo anda como león buscando a quién devorar.",
+          "va": "atado"
+        },
+        {
+          "b": "Ya pasaron: el libro anuncia «las cosas que deben suceder presto» (1:1), en el siglo I",
+          "s": "Si es así, lo que Juan vio se cumplió en aquella generación, con la caída de Jerusalén en el año 70. Te toca decir si también pasó ya la venida que esperaban los apóstoles.",
+          "va": "venida"
+        }
+      ]
+    },
+    "hora": {
+      "x": "Jesús dice que vendrá hora en que todos los que están en los sepulcros oirán su voz, buenos y malos, y saldrán a vida o a condenación. Pedro dice que el día del Señor viene como ladrón, y en él la tierra y sus obras serán quemadas.",
+      "p": [
+        {
+          "r": "JHN.5.28-29",
+          "v": [
+            "rv1909",
+            "blm"
+          ]
+        },
+        {
+          "r": "2PE.3.10",
+          "v": [
+            "rv1909",
+            "blm"
+          ]
+        }
+      ],
+      "q": "Si la resurrección y el fuego vienen en el día del Señor, ¿dónde caben mil años?",
+      "op": [
+        {
+          "b": "Dentro de ese día, que es largo: «un día delante del Señor es como mil años» (2 P 3:8)",
+          "s": "Si es así, «hora» y «día» abarcan un tiempo largo, como la hora de Juan 5:25, que «ahora es». Entre la resurrección de los justos y la de los demás corren los mil años. Te toca ordenar los hechos de la venida.",
+          "va": "arrebato"
+        },
+        {
+          "b": "No caben: la resurrección y el juicio son de una sola venida, al final",
+          "s": "Si es así, los mil años no vienen después de la venida: van antes, y ya corren. Te toca decir cómo estará el mundo cuando él vuelva.",
+          "va": "mundo"
+        }
+      ]
+    },
+    "arrebato": {
+      "x": "Pablo dice que el Señor descenderá, que los muertos en Cristo resucitarán primero y que los vivos serán arrebatados a recibirlo en el aire. Jesús dice que de dos en el campo uno será tomado y el otro dejado. Poco antes, en Mateo 24:29-31, junta a sus escogidos «después de la aflicción».",
+      "p": [
+        {
+          "r": "1TH.4.16-17",
+          "v": [
+            "rv1909",
+            "blm"
+          ]
+        },
+        {
+          "r": "MAT.24.40-41",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G3880"
+          ]
+        }
+      ],
+      "q": "¿Ese encuentro en el aire es antes de la gran aflicción o después de ella?",
+      "op": [
+        {
+          "b": "Antes: Dios no nos puso para ira (1 Ts 5:9); Mateo 24 habla del final",
+          "s": "Si es así, la venida tiene dos tiempos: primero por los suyos y, siete años después, a la vista de todos. Te toca mostrar que la iglesia sale antes de que aparezca el hombre de pecado.",
+          "va": "apostasia"
+        },
+        {
+          "b": "Después: es una sola venida, y la iglesia pasa por la aflicción",
+          "s": "Si es así, los creyentes viven la tribulación y son reunidos cuando él viene a la vista de todos. Después vienen los mil años en la tierra.",
+          "va": "historico"
+        }
+      ]
+    },
+    "apostasia": {
+      "x": "Pablo habla de la venida y de «nuestro recogimiento á él». Pide no creer que el día del Señor esté cerca, porque antes vendrá la apostasía y se manifestará el hombre de pecado. Los que esperan un arrebatamiento antes leen en Daniel 9:27 una última semana de siete años.",
+      "p": [
+        {
+          "r": "2TH.2.1-3",
+          "v": [
+            "rv1909",
+            "blm"
+          ]
+        },
+        {
+          "r": "DAN.9.27",
+          "v": [
+            "rv1909"
+          ]
+        }
+      ],
+      "q": "¿Ve la iglesia al hombre de pecado antes de ser reunida con Cristo?",
+      "op": [
+        {
+          "b": "No: Pablo habla del día del Señor, que empieza cuando la iglesia ya fue reunida",
+          "s": "Si es así, el recogimiento del versículo 1 va antes que el día de los versículos 2 y 3, y la última semana de Daniel queda para después de que la iglesia salga.",
+          "va": "pretrib"
+        },
+        {
+          "b": "Sí: Pablo pone el recogimiento después de que se manifieste el hombre de pecado",
+          "s": "Si es así, la iglesia vive la aflicción y espera una sola venida, al final de ella, con los mil años después.",
+          "va": "historico"
+        }
+      ]
+    },
+    "atado": {
+      "x": "Pedro dice que el diablo anda como león rugiente buscando a quién devorar. Jesús dice que nadie saquea la casa del valiente si primero no lo prende. El verbo griego es déo, atar: el mismo que usa Juan para el dragón en Apocalipsis 20:2.",
+      "p": [
+        {
+          "r": "1PE.5.8",
+          "v": [
+            "rv1909",
+            "blm"
+          ]
+        },
+        {
+          "r": "MAT.12.29",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G1210"
+          ]
+        }
+      ],
+      "q": "¿Cómo puede estar atado un diablo que anda como león?",
+      "op": [
+        {
+          "b": "Atado para no engañar a las naciones: ya no puede detener el evangelio",
+          "s": "Si es así, la cadena le quita algo preciso y no todo. Mientras dura, el evangelio llega a todos los pueblos. Te toca decir hasta dónde llegará antes del fin.",
+          "va": "mundo"
+        },
+        {
+          "b": "No lo está todavía: por eso los mil años tienen que venir después",
+          "s": "Si es así, los mil años quedan para después de que Cristo vuelva. Te toca explicar los textos que ponen la resurrección de todos y el fuego en un mismo día.",
+          "va": "hora"
+        }
+      ]
+    },
+    "mundo": {
+      "x": "Jesús compara el reino con la levadura que una mujer esconde en la harina hasta que toda queda leuda. En otra parábola pregunta si el Hijo del hombre, cuando venga, hallará fe en la tierra.",
+      "p": [
+        {
+          "r": "MAT.13.33",
+          "v": [
+            "rv1909",
+            "blm"
+          ]
+        },
+        {
+          "r": "LUK.18.8",
+          "v": [
+            "rv1909",
+            "blm"
+          ]
+        }
+      ],
+      "q": "Antes de que Cristo vuelva, ¿ganará el evangelio a la mayor parte del mundo?",
+      "op": [
+        {
+          "b": "Sí: el reino crece como la levadura hasta llenarlo todo, y luego él viene",
+          "s": "Si es así, los mil años son una edad de evangelio que crece, y la venida corona un mundo ganado en su mayor parte.",
+          "va": "posmil"
+        },
+        {
+          "b": "No: trigo y cizaña crecen juntos hasta la siega (Mateo 13:30)",
+          "s": "Si es así, los mil años son el reino de Cristo desde el cielo, con la iglesia en la tierra entre pruebas. Bien y mal crecen juntos hasta que él venga.",
+          "va": "amil"
+        }
+      ]
+    },
+    "venida": {
+      "x": "Los ángeles dicen que Jesús vendrá «así como le habéis visto ir al cielo». Pablo cuenta de Himeneo y Fileto, que decían que la resurrección ya había sucedido, y dice que trastornan la fe. Jesús había dicho: «no pasará esta generación» (Mateo 24:34).",
+      "p": [
+        {
+          "r": "ACT.1.11",
+          "v": [
+            "rv1909",
+            "blm"
+          ]
+        },
+        {
+          "r": "2TI.2.17-18",
+          "v": [
+            "rv1909",
+            "blm"
+          ]
+        }
+      ],
+      "q": "¿Ya pasaron la venida de Cristo y la resurrección de los muertos?",
+      "op": [
+        {
+          "b": "Sí: vino en juicio en el año 70, y la resurrección no era la de los cuerpos",
+          "s": "Si es así, no queda una venida por esperar: todo lo anunciado está cumplido. Te toca separar tu lectura de la de Himeneo y Fileto, que Pablo condena.",
+          "va": "preterista"
+        },
+        {
+          "b": "No: Jerusalén cayó en el 70 como se anunció, pero la venida y la resurrección faltan",
+          "s": "Si es así, buena parte del libro ya se cumplió y los mil años corren ahora. Te toca decir cómo estará el mundo cuando él vuelva.",
+          "va": "mundo"
+        }
+      ]
+    }
+  },
+  "llegadas": {
+    "pretrib": {
+      "t": "Premilenial, con arrebatamiento antes de la tribulación",
+      "a": "El dispensacionalismo. Lo difundió John Nelson Darby, de los Hermanos de Plymouth, en la década de 1830, y la Biblia de estudio Scofield desde 1909. Hoy, muchas iglesias evangélicas y pentecostales.",
+      "x": "Antes de la gran aflicción, Cristo saca de la tierra a su iglesia. Siguen siete años, la última semana de Daniel. Al final viene a la vista de todos, ata al diablo y reina mil años en la tierra, con Israel restaurado. Juan lo cuenta en orden: la venida en el capítulo 19 y los mil años en el 20. Después vienen el último juicio y la tierra nueva.",
+      "f": "Apocalipsis 3:10 y 20:1-6. 1 Tesalonicenses 4:16-17 y 5:9. Daniel 9:27. Hechos 1:6-7, el reino a Israel. Isaías 65:20, gente que muere de cien años.",
+      "c": "Les objetan que ningún texto separa dos venidas por siete años, que Mateo 24 junta a los escogidos después de la aflicción, y que antes del siglo XIX no se encuentra enseñada así, cosa que ellos discuten.",
+      "pend": [
+        {
+          "r": "MAT.24.29-31",
+          "v": [
+            "rv1909"
+          ],
+          "x": "Jesús junta a sus escogidos con trompeta «después de la aflicción de aquellos días», no antes.",
+          "c": "Dicen que esos escogidos son los que creen durante la tribulación, sobre todo de Israel, y que la iglesia ya fue reunida antes."
+        },
+        {
+          "r": "2TH.2.3",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Pablo dice que antes vendrán la apostasía y el hombre de pecado, y escribe a una iglesia que lo espera.",
+          "c": "Dicen que eso marca el día del Señor, no el arrebatamiento, y algunos leen «apostasía» como la partida de la iglesia."
+        },
+        {
+          "r": "MAT.24.34",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Jesús dice que no pasará esta generación sin que todo acontezca. Si todo es futuro, hay que explicar «esta generación».",
+          "c": "Dicen que «generación» es la que vea las señales, o el pueblo judío, que no pasará hasta el fin."
+        }
+      ]
+    },
+    "historico": {
+      "t": "Premilenial histórico: una sola venida, después de la tribulación",
+      "a": "Papías, en el siglo II. Justino Mártir, hacia 160, que admite que otros buenos cristianos no lo creían. Ireneo, hacia 180. En el siglo XX, George Eldon Ladd, en «The Blessed Hope», de 1956.",
+      "x": "Cristo vuelve una sola vez, al final de la gran aflicción, que la iglesia atraviesa. Los muertos en Cristo resucitan y los vivos son arrebatados a su encuentro. Entonces ata al diablo y reina mil años en la tierra con los suyos. Al final de los mil años el diablo es soltado, y vienen el juicio y la resurrección de los demás.",
+      "f": "Apocalipsis 19:11 a 20:6, en orden. Mateo 24:29-31. 2 Tesalonicenses 2:1-3. 1 Corintios 15:23-24, «cada uno en su orden». Isaías 65:20.",
+      "c": "Les objetan que Juan 5:28-29 pone a buenos y malos en la misma hora, que 2 Pedro 3:10 trae el fuego con el día del Señor, y que no dicen bien quién vive en la tierra con cuerpo mortal esos mil años.",
+      "pend": [
+        {
+          "r": "JHN.5.28-29",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Una sola hora, y en ella todos los que están en los sepulcros, buenos y malos, oyen la voz y salen.",
+          "c": "Dicen que la «hora» de Juan puede ser larga, como en 5:25, donde esa hora «ahora es» y dura siglos."
+        },
+        {
+          "r": "MAT.25.31-32",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Cuando el Hijo del hombre venga en su gloria, se sienta a juzgar a todas las gentes. El juicio va con la venida, sin mil años en medio.",
+          "c": "Dicen que ese juicio es el de las naciones vivas al empezar el reino, distinto del juicio final de Apocalipsis 20:11-15."
+        }
+      ]
+    },
+    "amil": {
+      "t": "Amilenial: los mil años son ahora",
+      "a": "Agustín, en La ciudad de Dios, libro XX, obra escrita entre 413 y 426. La Confesión de Augsburgo (1530) y el Catecismo católico (676) rechazan un reino de los santos en este mundo antes del fin.",
+      "x": "Los mil años dicen un tiempo largo y completo: el que va de la primera venida de Cristo a la segunda. El diablo está atado para no impedir el evangelio a las naciones. La primera resurrección es pasar de muerte a vida, y los que mueren en Cristo reinan con él en el cielo. Al final hay una sola venida, con la resurrección de todos y el juicio.",
+      "f": "Mateo 12:29, el mismo verbo atar. Juan 5:24-29. Mateo 13:30. 2 Pedro 3:8-10. Apocalipsis 20:4, donde Juan ve «las almas».",
+      "c": "Les objetan que Juan usa el mismo «vivieron» para las dos resurrecciones, que un diablo que anda como león no parece atado, y que Isaías pone muerte dentro de la tierra nueva.",
+      "pend": [
+        {
+          "r": "REV.20.5",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G2198"
+          ],
+          "x": "En el griego de la app, Juan usa el mismo verbo, édsesan, para los que reinan y para los otros muertos: si una es del cuerpo, la otra también. El Textus Receptus pone en 20:5 anédsesan, «volvieron a vivir», y la rv1909, «tornaron á vivir».",
+          "c": "Dicen que Juan mismo la llama «primera resurrección», distinta de la otra, y que Jesús usa dos sentidos de vivir en Juan 5:25 y 5:28-29."
+        },
+        {
+          "r": "ISA.65.20",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "En los cielos nuevos y la tierra nueva (65:17), el que muere de cien años es un niño. Hay muerte, y eso no cuadra con el estado final.",
+          "c": "Dicen que el profeta describe la vida perfecta con palabras de su tiempo: larga vida, casas y viñas propias, no una lista exacta."
+        },
+        {
+          "r": "ACT.1.6-7",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Los apóstoles preguntan si Jesús restituirá el reino a Israel, y él no dice que no: dice que no les toca saber cuándo.",
+          "c": "Dicen que enseguida, en el versículo 8, Jesús les da otra tarea, el Espíritu y el testimonio hasta lo último de la tierra."
+        }
+      ]
+    },
+    "posmil": {
+      "t": "Posmilenial: el evangelio gana al mundo y luego él viene",
+      "a": "A Daniel Whitby se le atribuye ordenarlo como sistema, en 1703. Jonathan Edwards en el siglo XVIII y Charles Hodge en el XIX. Hoy, parte de los reformados.",
+      "x": "Los mil años son una edad larga en la que el evangelio, por la predicación y el Espíritu, gana a la mayor parte de los pueblos. No es Cristo presente en la tierra, sino su reino que crece como la levadura. Al final de esa edad el diablo es soltado un poco, y Cristo vuelve con la resurrección y el juicio.",
+      "f": "Mateo 13:31-33. Mateo 28:18-20. Salmo 2:8. 1 Corintios 15:25, «es menester que él reine, hasta poner á todos sus enemigos». Isaías 2:4.",
+      "c": "Les objetan que Jesús anuncia poca fe y días como los de Noé antes de su venida, que el Nuevo Testamento espera persecución hasta el fin, y que la historia no ha mostrado ese avance.",
+      "pend": [
+        {
+          "r": "MAT.24.37-39",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "La venida será como en los días de Noé: la gente come, bebe y se casa sin darse cuenta, hasta que llega el diluvio. No describe un mundo ganado.",
+          "c": "Dicen que Jesús compara lo repentino de la venida, no cuánta gente cree, y que muchos lo leen del juicio sobre Jerusalén."
+        },
+        {
+          "r": "2TI.3.13",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Pablo dice que los malos hombres y los engañadores irán de mal en peor.",
+          "c": "Dicen que habla de los falsos maestros de su tiempo, no de cómo irá el mundo hasta el final."
+        },
+        {
+          "r": "REV.20.7-8",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Al final de los mil años, Satanás engaña a naciones tan numerosas como la arena del mar. Un mundo ganado termina así.",
+          "c": "Dicen que es una rebelión corta al final, que no borra lo que el evangelio logró antes."
+        }
+      ]
+    },
+    "preterista": {
+      "t": "Preterista: todo se cumplió hacia el año 70",
+      "a": "El preterismo total. Max King lo expuso en «The Spirit of Prophecy», de 1971. Los preteristas parciales sí esperan la venida. El jesuita Luis de Alcázar leyó así casi todo el Apocalipsis, en 1614.",
+      "x": "Jesús dijo que todo sucedería antes de que pasara aquella generación, y Juan escribe «las cosas que deben suceder presto». Así fue: Jerusalén y su templo cayeron en el año 70. Esa fue la venida en juicio, y con ella terminó el pacto viejo. Los mil años son una cifra del reino de Cristo, ya cumplido. No queda una venida por esperar.",
+      "f": "Mateo 24:34 y 16:28, «hay algunos de los que están aquí». Apocalipsis 1:1 y 1:3, «el tiempo está cerca». Lucas 21:20-22. Daniel 9:26.",
+      "c": "Les objetan que Pablo condena decir que la resurrección ya pasó, que la muerte sigue, y que los credos antiguos esperan una venida futura.",
+      "pend": [
+        {
+          "r": "2TI.2.18",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Pablo dice que Himeneo y Fileto se descaminaron diciendo que la resurrección ya había sucedido.",
+          "c": "Dicen que Himeneo lo decía antes del año 70, cuando la resurrección aún no había llegado, y que su error fue de fecha."
+        },
+        {
+          "r": "REV.21.4",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "En lo que Juan ve, la muerte no será más, ni llanto ni dolor. La gente sigue muriendo.",
+          "c": "Dicen que habla de la vida del pueblo de Dios en el pacto nuevo, donde la muerte ya no separa de Dios."
+        },
+        {
+          "r": "1CO.15.54",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Pablo dice que la muerte será sorbida cuando lo mortal se vista de inmortalidad.",
+          "c": "Leen 1 Corintios 15 como la resurrección del pueblo de Dios, que pasó del pacto viejo al nuevo, no como la de cada cuerpo enterrado."
+        }
+      ]
+    }
+  }
+}

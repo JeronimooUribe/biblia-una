@@ -1,0 +1,40 @@
+{
+  "id": "paz",
+  "t": "Shalom: ¿solo no haber guerra?",
+  "d": "En español «paz» suele ser lo contrario de la guerra. En hebreo, shalóm es también la palabra con que se pregunta si alguien está bien.",
+  "pasos": [
+    {
+      "t": "Una pregunta de saludo",
+      "x": ["Shalóm sale unas 237 veces, y muchas no tienen que ver con guerra. En Génesis 43:27 José pregunta a sus hermanos por su shalóm y por el de su padre: si está bien, si vive. La Reina-Valera pone «cómo estaban» y «¿lo pasa bien?». La Septuaginta pregunta si tiene salud.", "Ellos responden con la misma palabra. En 2 Samuel 18:29 David pregunta si el joven Absalom tiene paz, y Absalom ya está muerto. Esa escena está en el estudio del evangelio."],
+      "p": [{ "r": "GEN.43.27", "v": ["rv1909", "ylt", "lxx"], "w": ["H7965"] }, { "r": "GEN.43.28", "v": ["rv1909", "kjv"], "w": ["H7965"] }, { "r": "2SA.18.29", "v": ["rv1909", "ylt"], "w": ["H7965"] }]
+    },
+    {
+      "t": "La paz que pone Dios",
+      "x": ["La bendición de los sacerdotes termina: «ponga en ti paz». Gedeón ve al ángel y teme morir; Jehová le dice «Paz á ti», y él levanta un altar que llama Jehová-salom. Isaías llama al niño que nace Príncipe de paz, y dice que la paz no tendrá término.", "En Isaías 9:6 la Septuaginta es muy distinta: lo llama «mensajero del gran consejo», y sigue: «traeré paz sobre los príncipes»."],
+      "p": [{ "r": "NUM.6.26", "v": ["rv1909", "blm"], "w": ["H7965"] }, { "r": "JDG.6.23", "v": ["rv1909", "blm"], "w": ["H7965"] }, { "r": "JDG.6.24", "v": ["rv1909", "kjv"], "w": ["H7965"] }, { "r": "ISA.9.6", "v": ["rv1909", "lxx"], "w": ["H7965"] }, { "r": "ISA.9.7", "v": ["rv1909"], "w": ["H7965"] }]
+    },
+    {
+      "t": "Paz que no hay, paz que cuesta",
+      "x": ["Jeremías acusa a profetas y sacerdotes de curar la herida del pueblo con liviandad, «diciendo, Paz, paz; y no hay paz». A los llevados a Babilonia les manda procurar la paz de esa ciudad, «porque en su paz tendréis vosotros paz».", "En Isaías 53:5 el siervo es herido por las rebeliones de otros, y «el castigo de nuestra paz» cae sobre él. El texto une la paz de muchos con las heridas de uno."],
+      "p": [{ "r": "JER.6.14", "v": ["rv1909", "blm"], "w": ["H7965"] }, { "r": "JER.29.7", "v": ["rv1909", "kjv"], "w": ["H7965"] }, { "r": "ISA.53.5", "v": ["rv1909", "bsb"], "w": ["H7965"] }]
+    },
+    {
+      "t": "Eiréne: la paz que da Jesús",
+      "x": ["En el Nuevo Testamento la palabra es eiréne, 92 veces. Jesús dice «mi paz os doy: no como el mundo la da», y ya resucitado saluda: «Paz á vosotros».", "Pablo escribe que, justificados por la fe, «tenemos paz para con Dios». Varias copias antiguas, como el Sinaítico y el Vaticano en su primera mano, dicen «tengamos». En griego las dos formas sonaban casi igual. La Vulgata pone habeamus, y Scío, «tengamos»."],
+      "p": [{ "r": "JHN.14.27", "v": ["rv1909", "blm"], "w": ["G1515"] }, { "r": "JHN.20.19", "v": ["rv1909", "blm"], "w": ["G1515"] }, { "r": "ROM.5.1", "v": ["rv1909", "vul", "scio1797"], "w": ["G1515", "G2192"] }]
+    },
+    {
+      "t": "Paz entre dos pueblos, y una espada",
+      "x": ["Efesios 2 dice que Cristo «es nuestra paz»: de judíos y gentiles hizo uno, derribando la pared de separación, y vino a anunciar la paz a los de lejos y a los de cerca.", "En Mateo 10:34 Jesús dice: «no he venido para meter paz, sino espada». Lo que sigue es la casa dividida: el hombre contra su padre. Lucas, en el mismo dicho, pone «disensión».", "Lo de la pared y la ley está en el camino «¿Hay que guardar hoy la ley de Moisés?»."],
+      "p": [{ "r": "EPH.2.14", "v": ["rv1909", "blm"], "w": ["G1515"] }, { "r": "EPH.2.15", "v": ["rv1909", "blm"], "w": ["G1515"] }, { "r": "EPH.2.17", "v": ["rv1909", "ylt"], "w": ["G1515"] }, { "r": "MAT.10.34", "v": ["rv1909", "blm"], "w": ["G1515", "G3162"] }, { "r": "MAT.10.35", "v": ["rv1909"] }, { "r": "LUK.12.51", "v": ["rv1909", "kjv"], "w": ["G1515"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "Paz con Dios, y desde ahí paz por dentro", "a": "Lectura de buena parte de la teología protestante y evangélica. Juan Calvino, en su comentario a Romanos, de 1540, explica esa paz como la calma de la conciencia que se sabe reconciliada con Dios", "x": "La paz de fondo es dejar de ser enemigo de Dios. El que cree es justificado y tiene paz con Dios, y de ahí sale la paz del corazón que el mundo no da. La paz con los demás viene después.", "f": "Se apoya en Romanos 5:1, Juan 14:27, Isaías 53:5 y Colosenses 1:20, «pacificando por la sangre de su cruz».", "c": "En el Antiguo Testamento shalóm casi nunca es solo algo de adentro: es salud, familia y ciudad. En Efesios 2 la paz es también entre dos pueblos. Y si en Romanos 5:1 va «tengamos», la frase es una exhortación." },
+    { "q": "Shalóm entero: justicia y bienestar", "a": "Lectura de muchos teólogos de hoy. Nicholas Wolterstorff, en «Until Justice and Peace Embrace», de 1983, trata la justicia como parte de la shalóm; Walter Brueggemann escribió sobre lo mismo en «Living Toward a Vision», de 1976", "x": "Shalóm es que todo esté bien: con Dios, con uno mismo, con los demás y con la tierra. Por eso Jeremías manda buscar la paz de la ciudad y denuncia a los que dicen «paz» sin que la haya.", "f": "Se apoya en Génesis 43:27, Jeremías 6:14 y 29:7, Isaías 9:7, «en juicio y en justicia», y Efesios 2:14-17.", "c": "Jesús dice que su paz no es como la da el mundo, y en Mateo 10:34 trae espada y división. La paz con Dios de Romanos 5:1 no depende de cómo vaya la ciudad." },
+    { "q": "El que sigue a Cristo no usa la espada", "a": "Lectura anabautista y menonita. La Confesión de Schleitheim, de 1527, que se atribuye sobre todo a Michael Sattler, dice que la espada es orden de Dios fuera de la perfección de Cristo", "x": "Si Cristo es nuestra paz e hizo la paz en la cruz, el que lo sigue no mata ni hace la guerra. La espada de Mateo 10:34 es la división que trae seguirlo, no un arma.", "f": "Se apoya en Mateo 5:9, «Bienaventurados los pacificadores», Efesios 2:14-17 y Lucas 12:51, que pone «disensión» donde Mateo dice «espada».", "c": "Romanos 13:4 dice que la autoridad «no en vano lleva el cuchillo». A los soldados que le preguntan, Juan el Bautista no les manda dejar las armas. Y la paz de Isaías 9:7 la trae un rey que gobierna." },
+    { "q": "La paz llega con el Mesías, y todavía no llegó", "a": "Lectura judía. Maimónides, en el siglo XII, cierra su Mishné Torá diciendo que en los días del Mesías no habrá hambre ni guerra", "x": "Los profetas prometen un rey cuya paz no tendrá término, y pueblos que vuelven las espadas en rejas de arado. Mientras haya guerra, esa paz no ha venido. Shalóm es algo que se ve en el mundo, no solo en el alma.", "f": "Se apoya en Isaías 2:4, «no alzará espada gente contra gente», Isaías 9:7 y Jeremías 6:14.", "c": "Isaías 53:5 une la paz con las heridas de un siervo, no con un rey que vence; la lectura judía ve en ese siervo a Israel. Y Juan 14:27 habla de una paz que se da antes del final." }
+  ],
+  "chocan": "Casi todas aceptan que shalóm es más que no haber guerra y que en la Biblia viene de Dios. Chocan en dónde empieza: en la paz con Dios, en la justicia entre la gente, en no usar la espada o en un mundo sin guerra que todavía no llega.",
+  "pregunta": "Lee Juan 14:27 pensando en la pregunta de José: «¿Vuestro padre lo pasa bien?». ¿Qué cambia si la paz que deja Jesús es ese «estar bien»?"
+}

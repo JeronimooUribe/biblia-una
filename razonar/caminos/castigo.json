@@ -1,0 +1,415 @@
+{
+  "id": "castigo",
+  "t": "¿El castigo de los que se pierden es para siempre?",
+  "d": "Jesús habla de un castigo eterno. Otros textos hablan de destrucción, y de que Dios reconciliará todas las cosas. Cada respuesta deja unos u otros por explicar.",
+  "inicio": "eterno",
+  "nodos": {
+    "eterno": {
+      "x": "Jesús cierra la escena del juicio de las naciones. En la misma frase usa la misma palabra, aiónios, para el castigo y para la vida.",
+      "p": [
+        {
+          "r": "MAT.25.46",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G2851",
+            "G0166"
+          ]
+        }
+      ],
+      "q": "¿Qué dice aquí «eterno» del castigo?",
+      "op": [
+        {
+          "b": "Lo mismo que de la vida: si la vida no se acaba, el castigo tampoco",
+          "s": "Si es así, el castigo dura sin fin. Te toca decir si quien lo sufre sigue existiendo y consciente, cuando otros textos hablan de destruir y perecer.",
+          "va": "destruir"
+        },
+        {
+          "b": "Que no tiene vuelta atrás: es una destrucción que vale para siempre",
+          "s": "Si es así, «castigo eterno» es como «eterna redención» en Hebreos 9:12: se hace una vez y su efecto no acaba. Te toca explicar los textos de tormento sin reposo.",
+          "va": "humo"
+        },
+        {
+          "b": "Que es del siglo venidero: dice de qué tiempo es, no cuánto dura",
+          "s": "Si es así, el castigo pertenece a la edad que viene y puede tener fin. Te toca explicar por qué la vida, en la misma frase, no lo tiene, y si alguien queda fuera.",
+          "va": "nacido"
+        }
+      ]
+    },
+    "destruir": {
+      "x": "Para ti el castigo dura como la vida. Jesús dice que hay que temer a quien puede destruir el alma y el cuerpo en la Gehena. El verbo, apolésai, es el mismo de «no se pierda», apóletai, en Juan 3:16.",
+      "p": [
+        {
+          "r": "MAT.10.28",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G0622",
+            "G1067"
+          ]
+        }
+      ],
+      "q": "¿Qué es «destruir» el alma en la Gehena?",
+      "op": [
+        {
+          "b": "Arruinarla, no borrarla: sigue existiendo, perdida y lejos de Dios",
+          "s": "Si es así, destruir y perecer hablan de ruina y no de dejar de existir, como los cueros de vino que «se pierden» en Mateo 9:17. Te toca decir cómo queda Dios «todo en todos».",
+          "va": "todos"
+        },
+        {
+          "b": "Dejar de existir: Dios le quita la vida al que no la quiso",
+          "s": "Si es así, corriges tu primera respuesta: lo eterno no es el sufrimiento sino la muerte, que no tiene vuelta. Te toca explicar los textos donde se dice tormento día y noche.",
+          "va": "humo"
+        }
+      ]
+    },
+    "humo": {
+      "x": "Dices que al final los perdidos son destruidos. Juan ve a los que adoran a la bestia: son atormentados con fuego y azufre, y el humo de su tormento sube para siempre jamás.",
+      "p": [
+        {
+          "r": "REV.14.10-11",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G0929",
+            "G0165"
+          ]
+        }
+      ],
+      "q": "¿Qué es lo que dura para siempre: el tormento o el humo?",
+      "op": [
+        {
+          "b": "El humo: es señal de una destrucción que ya se cumplió, como la de Edom",
+          "s": "Si es así, el humo que sube dice que el juicio fue completo, como en Isaías 34:10, donde el humo de Edom sube perpetuamente. Te toca mostrar que otras imágenes hablan de fin.",
+          "va": "ceniza"
+        },
+        {
+          "b": "El tormento: el texto dice que no tienen reposo día ni noche",
+          "s": "Si es así, los perdidos no se acaban: sufren conscientes sin fin. Si antes dijiste que eran destruidos, aquí lo corriges. Te toca decir cómo queda Dios «todo en todos».",
+          "va": "todos"
+        }
+      ]
+    },
+    "ceniza": {
+      "x": "Para ti el castigo termina en destrucción. Malaquías anuncia un día que arde como horno: a los malos no les quedará raíz ni rama, y serán ceniza bajo los pies de los justos.",
+      "p": [
+        {
+          "r": "MAL.4.1",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "H7179"
+          ]
+        },
+        {
+          "r": "MAL.4.3",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "H0665"
+          ]
+        }
+      ],
+      "q": "Si quedan hechos ceniza, ¿cuánto sufren antes?",
+      "op": [
+        {
+          "b": "Lo justo por lo que hicieron, y luego dejan de existir para siempre",
+          "s": "Si es así, el fuego es eterno por lo que hace, como el de Sodoma en Judas 7, que hoy no arde. La vida sin fin es un don solo para los que creen.",
+          "va": "acaban"
+        },
+        {
+          "b": "La mayoría, un tiempo corto; solo unos pocos quedan en castigo sin fin",
+          "s": "Si es así, el castigo tiene medida y casi todos terminan en ceniza, como dice Malaquías. Te toca decir quiénes quedan fuera de esa medida, y por qué.",
+          "va": "rabinos"
+        }
+      ]
+    },
+    "nacido": {
+      "x": "Dices que el castigo es del siglo venidero y que puede terminar. De quien lo entrega, Jesús dice esto.",
+      "p": [
+        {
+          "r": "MRK.14.21",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G1080",
+            "G2570"
+          ]
+        }
+      ],
+      "q": "Si al final todos se salvan, ¿cómo le puede ser mejor no haber nacido?",
+      "op": [
+        {
+          "b": "Es una forma de hablar del horror de lo que hizo, no del final",
+          "s": "Si es así, las frases duras de Jesús muestran la gravedad del pecado, no cuentan el final. Te toca decir si aun los peores, y el diablo, vuelven a Dios.",
+          "va": "diablo"
+        },
+        {
+          "b": "No puede: alguno queda fuera para siempre. Corrijo lo del siglo venidero",
+          "s": "Si es así, «eterno» sí habla de duración, al menos para algunos. Te toca decir cómo queda Dios «todo en todos» si alguien queda fuera para siempre.",
+          "va": "todos"
+        },
+        {
+          "b": "No lo sé: se puede esperar que todos se salven, no afirmarlo",
+          "s": "Si es así, dejas abiertos los dos grupos de textos: los que advierten de perderse para siempre y los que dicen que Dios quiere salvar a todos.",
+          "va": "esperanza"
+        }
+      ]
+    },
+    "diablo": {
+      "x": "Dices que el castigo corrige y termina. Juan ve al diablo, a la bestia y al falso profeta en el lago de fuego. Más adelante, al lago van también los que no están en el libro de la vida.",
+      "p": [
+        {
+          "r": "REV.20.10",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G0928",
+            "G0165"
+          ]
+        },
+        {
+          "r": "REV.20.15",
+          "v": [
+            "rv1909",
+            "blm"
+          ]
+        }
+      ],
+      "q": "¿Alguien sale del lago de fuego?",
+      "op": [
+        {
+          "b": "Sí: el lago purifica, y al final aun los peores vuelven a Dios",
+          "s": "Si es así, «para siempre jamás», eis tus aiónas ton aiónon, dice siglos y no fin absoluto. El juicio es real y duro, pero su meta es la vuelta.",
+          "va": "salvos"
+        },
+        {
+          "b": "No lo dice: puedo esperar que todos salgan, pero no afirmarlo",
+          "s": "Si es así, no tienes un texto que diga que salen. Lo que queda es la esperanza puesta en textos como 1 Timoteo 2:4, sin certeza.",
+          "va": "esperanza"
+        }
+      ]
+    },
+    "todos": {
+      "x": "Para ti hay quienes quedan fuera para siempre. Pablo dice que al final Dios será todo en todos, y que por la cruz reconciliará todas las cosas, en la tierra y en los cielos.",
+      "p": [
+        {
+          "r": "1CO.15.28",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G3956"
+          ]
+        },
+        {
+          "r": "COL.1.20",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G0604"
+          ]
+        }
+      ],
+      "q": "¿Entran en «todas las cosas» los que se perdieron?",
+      "op": [
+        {
+          "b": "No: todo queda sometido a Dios, pero no todo reconciliado con él",
+          "s": "Si es así, «pacificar» incluye vencer al enemigo y dejarlo sin rebelión. Los perdidos siguen existiendo bajo el juicio, sin paz con Dios.",
+          "va": "consciente"
+        },
+        {
+          "b": "Sí: el castigo los corrige, y al final todos se vuelven a Dios",
+          "s": "Si es así, corriges lo anterior: el castigo existe pero acaba. Te toca explicar los textos donde el lago de fuego no tiene salida.",
+          "va": "diablo"
+        },
+        {
+          "b": "Puede ser: se puede esperar que entren, pero no afirmarlo",
+          "s": "Si es así, el castigo sin fin queda como posibilidad real, no como certeza sobre nadie. Dejas los dos grupos de textos sin juntar.",
+          "va": "esperanza"
+        }
+      ]
+    }
+  },
+  "llegadas": {
+    "consciente": {
+      "t": "Castigo consciente que no termina",
+      "a": "Agustín, en La ciudad de Dios (libro 21), escrita entre 413 y 426. Hoy, la Iglesia católica, las ortodoxas y la mayoría de las protestantes y evangélicas.",
+      "x": "El alma no deja de existir. Los que rechazan a Dios hasta el final quedan separados de él para siempre, conscientes. La palabra eterno dice lo mismo del castigo que de la vida. Muchos explican que lo peor no es un fuego físico, sino quedar sin Dios, y que fue la persona quien lo escogió. Todo queda sometido a Dios, aun ellos, pero no reconciliado.",
+      "f": "Mateo 25:41 y 46. Marcos 9:48, el gusano que no muere y el fuego que no se apaga. Apocalipsis 14:11 y 20:10. Lucas 16:23-26, el rico en tormentos y la sima que no se cruza.",
+      "c": "Les objetan que un sufrimiento sin fin por los pecados de una vida no guarda medida, y que la Biblia habla mucho de muerte, destrucción y perecer. También, que la idea de un alma que no puede morir viene más de los griegos que de los hebreos.",
+      "pend": [
+        {
+          "r": "MAT.10.28",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Jesús dice que Dios puede destruir el alma, no solo atormentarla.",
+          "c": "Dicen que «destruir» es ruina total y no dejar de existir. En Mateo 9:17 el mismo verbo se usa para los cueros de vino que «se pierden»: ya no sirven, pero siguen ahí."
+        },
+        {
+          "r": "ROM.6.23",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "La paga del pecado es muerte, y la vida eterna es un don. Quien sufre sin fin tiene también una vida sin fin.",
+          "c": "Dicen que la muerte aquí es estar separado de Dios, que es la vida, y que Apocalipsis 20:14 la llama muerte segunda sin decir que sea dejar de existir."
+        },
+        {
+          "r": "1CO.15.28",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Al final Dios será todo en todos. Un lugar de rebelión o de dolor sin fin parece quedar fuera de ese «todo».",
+          "c": "Dicen que «todo en todos» habla del reino de los que se salvan, y que los perdidos están sometidos a Dios aunque no en paz con él."
+        }
+      ]
+    },
+    "acaban": {
+      "t": "Los perdidos son destruidos y dejan de existir",
+      "a": "Los adventistas del séptimo día, los testigos de Jehová y los cristadelfianos, cada uno a su modo. Desde los ochenta, algunos teólogos evangélicos y anglicanos. Se le llama inmortalidad condicional.",
+      "x": "Solo Dios es inmortal, y la vida sin fin es un don para los que creen. Los perdidos resucitan para el juicio, reciben castigo según lo que hicieron, y luego mueren la muerte segunda: dejan de existir. El fuego es eterno por lo que hace, no porque siga quemando a alguien. Lo que no tiene vuelta es la pérdida.",
+      "f": "Mateo 10:28. Juan 3:16, perecer o tener vida. Romanos 6:23. 2 Tesalonicenses 1:9, «eterna perdición». Malaquías 4:1-3. Judas 7, el fuego eterno de Sodoma. 1 Timoteo 6:16, Dios «sólo tiene inmortalidad».",
+      "c": "Les objetan que Apocalipsis habla de tormento día y noche para siempre, y que Mateo 25:46 pone el castigo junto a la vida con la misma palabra. Si la vida no se acaba, el castigo tampoco.",
+      "pend": [
+        {
+          "r": "REV.20.10",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Al diablo, la bestia y el falso profeta les toca tormento día y noche para siempre jamás.",
+          "c": "Dicen que la bestia y el falso profeta son figuras de poderes, no personas, y que en 20:14 hasta la muerte y el infierno caen al lago: el lago acaba con lo que recibe."
+        },
+        {
+          "r": "MAT.25.46",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Pone el castigo y la vida juntos, con la misma palabra.",
+          "c": "Dicen que eterno es el castigo, no el castigar, como el «juicio eterno» de Hebreos 6:2, que no dura sin fin sino que su resultado queda."
+        },
+        {
+          "r": "LUK.16.23-24",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "El rico está en tormentos, consciente, ve, habla y pide agua.",
+          "c": "Dicen que es una parábola, que pasa en el Hades antes del juicio final, y que no enseña cuánto dura el castigo."
+        }
+      ]
+    },
+    "salvos": {
+      "t": "Al final todos se salvan",
+      "a": "Orígenes, hacia el año 230, según muchos lo leen, y quizá Gregorio de Nisa en el siglo IV; las dos atribuciones se discuten. Hoy, algunos teólogos y grupos universalistas cristianos.",
+      "x": "Dios quiere que todos se salven, y lo que Dios quiere al final se cumple. El castigo es real y duro, pero sirve para corregir, no para siempre. Aiónios dice de qué siglo es el castigo, no que no acabe. Al final todo se reconcilia con Dios, y él es todo en todos. Para unos, aun el diablo; para otros, solo los hombres.",
+      "f": "1 Corintios 15:22 y 28. Colosenses 1:20. Romanos 5:18 y 11:32. 1 Timoteo 2:4 y 4:10. Filipenses 2:10-11, toda lengua confiesa. Lamentaciones 3:31, «el Señor no desechará para siempre».",
+      "c": "Les objetan que la Biblia nunca dice que alguien salga del lago de fuego, que Jesús habla de un pecado sin perdón en el siglo venidero, y que si todos se salvan, el llamado a decidir hoy pierde peso.",
+      "pend": [
+        {
+          "r": "MRK.14.21",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Si todos se salvan al final, no se entiende que a alguien le sea mejor no haber nacido.",
+          "c": "Dicen que una eternidad con Dios después de mucho castigo sigue valiendo la pena, y que la frase muestra el horror del acto, no el final."
+        },
+        {
+          "r": "MAT.12.32",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Hay un pecado que no se perdona ni en este siglo ni en el venidero.",
+          "c": "Dicen que lo que no se perdona se paga, y que el castigo corrige. Otros, que quien se arrepiente ya dejó de cometer ese pecado."
+        },
+        {
+          "r": "JHN.3.36",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Del que no cree dice que no verá la vida y que la ira de Dios queda sobre él.",
+          "c": "Dicen que habla del que sigue sin creer. Quien al final cree, ya no es incrédulo, y la ira deja de estar sobre él."
+        }
+      ]
+    },
+    "esperanza": {
+      "t": "Se puede esperar que todos se salven, sin afirmarlo",
+      "a": "El teólogo católico Hans Urs von Balthasar, en un libro de 1986, y otros teólogos católicos y protestantes después de él.",
+      "x": "La Biblia trae dos grupos de textos: unos advierten que es posible perderse para siempre; otros dicen que Dios quiere salvar a todos y lo reconciliará todo. No se pueden juntar en una cuenta final. El infierno es una posibilidad real que nadie debe tomar a la ligera, pero se puede orar y esperar que quede vacío. No se afirma ni lo uno ni lo otro.",
+      "f": "1 Timoteo 2:4. Romanos 11:32, «para tener misericordia de todos». Colosenses 1:20. Y del otro lado, Mateo 25:46. La Iglesia católica declara santos a algunos, pero nunca ha dicho de nadie en concreto que esté en el infierno.",
+      "c": "Unos le objetan que esperar lo que Jesús dijo que no pasaría es no tomarle la palabra. Otros, que si se puede esperar, también se podría afirmar, y que la postura queda a medio camino.",
+      "pend": [
+        {
+          "r": "MAT.7.13-14",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Jesús dice que muchos entran por la puerta que lleva a perdición, y que pocos hallan la vida.",
+          "c": "Dicen que Jesús llama a decidir hoy y no cuenta el final. Describir el riesgo no es dar el número de los que se pierden."
+        },
+        {
+          "r": "MAT.25.41",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Jesús pone en boca del Rey una sentencia contra un grupo, no una advertencia: «Apartaos de mí, malditos».",
+          "c": "Dicen que es una parábola del juicio que muestra lo que está en juego, y que no dice quiénes, ni cuántos, estarán a la izquierda."
+        }
+      ]
+    },
+    "rabinos": {
+      "t": "Castigo por un tiempo; solo unos pocos, sin fin",
+      "a": "Muchos sabios del Talmud. La Misná (Eduyot 2:10), hacia el año 200, dice que el juicio de los malvados en la Gehena dura doce meses. En el judaísmo no hay una sola opinión.",
+      "x": "El castigo tiene medida. Una enseñanza que trae el Talmud (Rosh Hashaná 16b-17a) pone tres grupos. Los de en medio bajan a la Gehena, se limpian y suben. Los que pecaron con su cuerpo, judíos o no, son juzgados doce meses y luego quedan hechos ceniza bajo los pies de los justos, como dice Malaquías. Solo unos pocos, como los que niegan la resurrección o hacen pecar a muchos, son juzgados por generaciones.",
+      "f": "Malaquías 4:1-3. Isaías 66:23, «de mes en mes», que la Misná usa para fijar los doce meses. Del Talmud, Rosh Hashaná 16b-17a.",
+      "c": "Los cristianos les objetan que Jesús no pone plazo al castigo y lo llama eterno, como la vida. Y otros judíos, como Maimónides, hablan más bien de un alma que es cortada y se pierde.",
+      "pend": [
+        {
+          "r": "DAN.12.2",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Unos despiertan para vida eterna y otros para vergüenza y confusión perpetua. No hay plazo.",
+          "c": "El mismo pasaje del Talmud (16b) cita este versículo para los del todo malvados, no para la mayoría. Otros leen que lo perpetuo es la vergüenza, no un dolor sin fin."
+        },
+        {
+          "r": "ISA.66.24",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Su gusano nunca morirá ni su fuego se apagará. Es el versículo que sigue al que la Misná usa para los doce meses.",
+          "c": "El Talmud (17a) usa este versículo justo para los pocos que son juzgados por generaciones, no para todos. Además, lo que se ve son cadáveres, no vivos que sufren."
+        }
+      ]
+    }
+  }
+}

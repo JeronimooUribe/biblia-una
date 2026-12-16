@@ -1,0 +1,501 @@
+[
+  {
+    "id": "matias-suertes",
+    "t": "¿Por qué eligen a Matías echando suertes, y después no se le vuelve a nombrar?",
+    "e": "Hechos y cartas",
+    "r": "ACT.1.26",
+    "d": "Los once proponen a dos hombres, oran y echan suertes. Sale Matías y queda contado con los apóstoles. Es la única vez que la iglesia decide así, y Lucas no vuelve a decir nada de él.",
+    "p": [
+      { "r": "ACT.1.23-26", "v": ["rv1909"], "w": ["G2819", "G3159"] }
+    ],
+    "pistas": [
+      {
+        "x": "La ley mandaba echar suertes para escoger entre los dos machos cabríos del día de la expiación: uno por Jehová y otro por Azazel. Proverbios dice: la suerte se echa en el seno, mas de Jehová es el juicio de ella. La palabra es gorál.",
+        "p": [
+          { "r": "PRO.16.33", "v": ["rv1909"], "w": ["H1486"] },
+          { "r": "LEV.16.8", "v": ["rv1909"], "w": ["H1486"] }
+        ]
+      },
+      {
+        "x": "En tiempos de Jesús se seguía haciendo: a Zacarías le tocó por suerte ofrecer el incienso (élaje). Pedro usa el mismo verbo para decir que Judas «tenía suerte» en este ministerio.",
+        "p": [
+          { "r": "LUK.1.9", "v": ["rv1909"], "w": ["G2975"] },
+          { "r": "ACT.1.17", "v": ["rv1909"], "w": ["G2975"] }
+        ]
+      },
+      {
+        "x": "Después de Pentecostés no se vuelven a echar suertes. A los siete los escoge la multitud, y a Bernabé y Saulo los aparta el Espíritu Santo mientras ayunan.",
+        "p": [
+          { "r": "ACT.6.3", "v": ["rv1909"] },
+          { "r": "ACT.13.2", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Matías sale solo dos veces en todo el Nuevo Testamento, las dos en este capítulo. Luego Lucas habla de «los doce» (6:2). Cuando Herodes mata a Jacobo, hermano de Juan, nadie ocupa su lugar.",
+        "p": [
+          { "r": "ACT.6.2", "v": ["rv1909"], "w": ["G1427"] },
+          { "r": "ACT.12.2", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "El texto no dice que los apóstoles se equivocaran al echar suertes, ni que el puesto fuera para Pablo. Tampoco dice que Matías hiciera poco: solo que Lucas no cuenta más de él.",
+    "salidas": [
+      {
+        "q": "Dios escogió por medio de la suerte",
+        "a": "Iglesias católica y ortodoxa, que lo celebran como apóstol, y muchos protestantes",
+        "x": "Antes de echar suertes oran: «Tú, Señor, que conoces los corazones, muestra cuál escoges» (1:24). La suerte era un medio de la ley, y Proverbios dice que la decisión es de Jehová. Lucas cierra con que Matías fue contado con los once, y desde ahí son «los doce».",
+        "c": "Si fue tan claro, no se explica por qué la iglesia no vuelve a usar la suerte ni por qué Lucas no cuenta nada de Matías. El texto dice que oraron, no cómo respondió Dios aparte de la suerte."
+      },
+      {
+        "q": "Se adelantaron: el elegido de Dios era Pablo",
+        "a": "Algunos predicadores y comentaristas protestantes",
+        "x": "Pedro decide llenar el puesto antes de que llegue el Espíritu prometido. Usan un método viejo que la iglesia nunca repite, y Matías desaparece del relato. A Pablo, en cambio, lo llama Jesús en persona: apóstol «no de los hombres, ni por hombre» (Gálatas 1:1).",
+        "c": "Lucas no critica la elección. Pablo no cumple lo que pide 1:21-22: haber andado con Jesús desde el bautismo de Juan. Y él mismo se cuenta aparte de «los doce» (1 Corintios 15:5-8) y se llama el más pequeño de los apóstoles."
+      },
+      {
+        "q": "Lo que importa es que vuelvan a ser doce",
+        "a": "Parte de los estudiosos del Nuevo Testamento",
+        "x": "Jesús prometió a los suyos tronos para juzgar a las doce tribus de Israel (Lucas 22:30). Antes de Pentecostés, Lucas cuenta cómo se completa el número. Le importa el grupo, no la persona: por eso no vuelve a nombrar a Matías, como tampoco cuenta nada de varios de los otros once.",
+        "c": "Si el número era tan importante, no se explica que nadie reemplace a Jacobo cuando lo matan (12:2). Se responde que Judas perdió el puesto y Jacobo no, pero eso el texto no lo dice."
+      }
+    ],
+    "pregunta": "Si un relato no aprueba ni critica lo que hacen sus personajes, ¿cómo se sabe si lo cuenta como ejemplo o solo como hecho?"
+  },
+  {
+    "id": "judas-cita-enoc",
+    "t": "¿Por qué la carta de Judas cita como profecía un libro de Enoc que casi ninguna Biblia trae?",
+    "e": "Hechos y cartas",
+    "r": "JUD.1.14",
+    "d": "Judas dice que Enoc, «séptimo desde Adam», profetizó, y da sus palabras. No están en el Antiguo Testamento. Antes cuenta que Miguel disputó con el diablo por el cuerpo de Moisés, y eso tampoco está.",
+    "p": [
+      { "r": "JUD.1.14-15", "v": ["rv1909"], "w": ["G4395", "G1442"] },
+      { "r": "JUD.1.9", "v": ["rv1909"], "w": ["G3413"] }
+    ],
+    "pistas": [
+      {
+        "x": "El libro de Enoc, que la app trae, empieza casi con las mismas palabras: «Él viene con decenas de millares de sus santos para ejecutar juicio sobre todos». Y Enoc sí es el séptimo en la lista: Adam, Set, Enós, Cainán, Mahalaleel, Jared, Enoc.",
+        "p": [
+          { "r": "ENO.1.9", "v": ["una"] },
+          { "r": "1CH.1.1-3", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "«El Señor te reprenda» es lo que dice Jehová al satán en Zacarías. La traducción griega antigua usa ahí el mismo verbo que Judas: epitimésai. Del cuerpo de Moisés, Deuteronomio solo dice que nadie sabe dónde está su sepulcro.",
+        "p": [
+          { "r": "ZEC.3.2", "v": ["rv1909", "lxx"] },
+          { "r": "DEU.34.6", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Orígenes, entre los años 220 y 230, dice que la disputa de Miguel venía de un librito, la Ascensión de Moisés. Se suele identificar con la Asunción de Moisés que trae la app, cuya única copia, en latín, se corta a media frase antes de la muerte de Moisés.",
+        "p": [
+          { "r": "ASM.12.13", "v": ["una"] }
+        ]
+      },
+      {
+        "x": "Pablo cita a un poeta de Creta y lo llama «propio profeta de ellos»: profétes, de la misma familia que el verbo que usa Judas para Enoc. En Atenas cita a poetas griegos.",
+        "p": [
+          { "r": "TIT.1.12", "v": ["rv1909"], "w": ["G4396"] },
+          { "r": "ACT.17.28", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "Judas no llama «Escritura» al libro de Enoc ni dice «está escrito». Dice que Enoc profetizó. Tampoco dice de dónde sacó lo de Miguel y el cuerpo de Moisés.",
+    "salidas": [
+      {
+        "q": "Cita una profecía verdadera, no aprueba todo el libro",
+        "a": "La mayoría de comentaristas católicos, ortodoxos y protestantes",
+        "x": "Judas toma una frase que tiene por verdadera y que sus lectores conocían, como Pablo toma versos de poetas griegos. Que una frase sea cierta no vuelve inspirado el libro entero. Por eso las iglesias que leen la carta de Judas no ponen a Enoc en su Biblia.",
+        "c": "Pablo llama al poeta «profeta de ellos»; Judas dice que Enoc profetizó sobre estos mismos impíos. Suena a profecía, no a cita de cultura. Jerónimo, hacia el año 392, cuenta que muchos rechazaban la carta justo por citar a Enoc."
+      },
+      {
+        "q": "Enoc es Escritura",
+        "a": "La Iglesia ortodoxa de Etiopía, que lo tiene en su Biblia, y antes Tertuliano",
+        "x": "Tertuliano, hacia el año 200, defendía el libro porque tiene el testimonio del apóstol Judas. Si una carta inspirada dice que Enoc profetizó, sus palabras son profecía. La iglesia de Etiopía guardó el libro como parte del Antiguo Testamento, y por ella se conoce completo.",
+        "c": "El mismo Tertuliano admite que los judíos no lo tenían entre sus libros. En Qumrán salieron copias en arameo de partes del libro, pero no de todas, y las demás iglesias no lo aceptaron."
+      },
+      {
+        "q": "La lista de libros santos aún no estaba cerrada",
+        "a": "Estudiosos de la historia del judaísmo y del Nuevo Testamento",
+        "x": "En tiempos de Judas, Enoc se copiaba y se leía entre judíos, como muestran las copias de Qumrán. Judas usa ese libro y la historia de Miguel sin explicarlos, porque sus lectores ya los conocían. La lista se fijó después, y la carta muestra cómo se leía antes.",
+        "c": "Que Judas lo cite no dice qué pensaba del libro entero. Y que la lista se fijara después no prueba que Enoc contara como Escritura: solo que algunos lo leían."
+      }
+    ],
+    "pregunta": "Si un autor de la Biblia cita un libro, ¿qué hace falta saber para concluir qué autoridad le daba?"
+  },
+  {
+    "id": "efesios-dio-dones",
+    "t": "¿Por qué Pablo dice que «dio dones» si el Salmo 68 dice que los tomó?",
+    "e": "Hechos y cartas",
+    "r": "EPH.4.8",
+    "d": "Pablo cita el salmo con un «dice»: subió a lo alto, llevó cautiva la cautividad y dio dones a los hombres. En el salmo, el que sube no da dones: los toma.",
+    "p": [
+      { "r": "EPH.4.8-11", "v": ["rv1909"], "w": ["G1325"] }
+    ],
+    "pistas": [
+      {
+        "x": "En hebreo el salmo dice lakájta matanót: «tomaste dones». La traducción griega antigua dice lo mismo: élabes, «tomaste». Las dos dicen tomar, no dar.",
+        "p": [
+          { "r": "PSA.68.18", "v": ["rv1909", "wlc", "lxx"], "w": ["H3947", "H4979"] }
+        ]
+      },
+      {
+        "x": "En Números salen las dos palabras juntas: Dios «tomó» (lakájti) a los levitas y los dio como don (mataná). En Efesios, lo que Cristo da son personas: apóstoles, profetas, evangelistas, pastores y doctores.",
+        "p": [
+          { "r": "NUM.18.6", "v": ["rv1909"], "w": ["H3947", "H4979"] },
+          { "r": "EPH.4.11", "v": ["rv1909"], "w": ["G1325"] }
+        ]
+      },
+      {
+        "x": "En Pentecostés, Pedro dice de Jesús las dos cosas: fue levantado, recibió del Padre la promesa del Espíritu Santo y ha derramado esto que veían y oían.",
+        "p": [
+          { "r": "ACT.2.33", "v": ["rv1909"], "w": ["G2983", "G1632"] }
+        ]
+      },
+      {
+        "x": "El Targum de los Salmos, versión judía en arameo puesta por escrito siglos después de Pablo, dice que Moisés subió, recibió la ley y la dio a los hombres. La Peshitta siria también trae «dar». La fecha del Targum se discute.",
+        "p": [
+          { "r": "EXO.19.20", "v": ["rv1909"] },
+          { "r": "EXO.31.18", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "Pablo no dice que esté corrigiendo el salmo ni que use otra versión. Solo dice «por lo cual dice». Tampoco explica quién es «la cautividad».",
+    "salidas": [
+      {
+        "q": "Recibió para repartir",
+        "a": "Muchos comentaristas católicos, ortodoxos y protestantes",
+        "x": "El que vence toma el botín y luego lo reparte; el mismo salmo dice que partían los despojos (68:12). Pablo cuenta el final de esa escena. Pedro dice igual en Pentecostés: Jesús recibe el Espíritu del Padre y lo derrama. Tomar y dar son dos partes del mismo hecho.",
+        "c": "El versículo citado dice «tomaste», no «repartiste». Si Pablo resume la escena, lo hace con una palabra que el salmo no tiene, y la presenta con un «dice», como cita."
+      },
+      {
+        "q": "Pablo sigue una lectura judía que ya decía «dio»",
+        "a": "Parte de los estudiosos del Nuevo Testamento",
+        "x": "El Targum y la Peshitta traen «dar» en ese salmo, y el Targum lo aplica a Moisés, que sube y entrega la ley. Si esa lectura ya circulaba, Pablo no cambia nada: cita una forma conocida del salmo y la aplica a Cristo, que sube y da dones a su iglesia.",
+        "c": "El Targum se puso por escrito siglos después, y la Peshitta pudo tomar la lectura del Targum o de Pablo. No se puede probar que esa lectura existiera cuando él escribió."
+      },
+      {
+        "q": "Pablo adapta el salmo a lo que va a enseñar",
+        "a": "Otros estudiosos y lectores críticos",
+        "x": "Pablo lee el salmo desde Cristo y lo ajusta a su punto: en 4:11 Cristo da personas a la iglesia. Cambia el verbo para que el salmo diga lo que él va a explicar. Leído así, la cita no prueba nada a quien abra el salmo, pero muestra cómo leía Pablo.",
+        "c": "Pablo no avisa ningún cambio y usa «dice», como cita. Si lo cambió a propósito, queda abierto hasta dónde se puede cambiar un texto al citarlo, y eso es justo lo que se discute."
+      }
+    ],
+    "pregunta": "Cuando una cita no coincide con el texto citado, ¿qué hace falta revisar antes de decir que el autor lo cambió?"
+  },
+  {
+    "id": "numero-616",
+    "t": "¿Qué número escribió Juan: 666 o 616?",
+    "e": "Hechos y cartas",
+    "r": "REV.13.18",
+    "d": "Juan pide calcular el número de la bestia y dice que es número de hombre. Casi todas las Biblias dicen seiscientos sesenta y seis. Pero hay copias antiguas que dicen seiscientos dieciséis.",
+    "p": [
+      { "r": "REV.13.17-18", "v": ["rv1909"], "w": ["G5585", "G0706"] }
+    ],
+    "pistas": [
+      {
+        "x": "Un papiro hallado en Oxirrinco, Egipto, del siglo III o comienzos del IV, dice 616. El Códice Efraimita, del siglo V, también. Otro papiro del siglo III, de la colección Chester Beatty, dice 666. Los dos papiros están entre las copias más antiguas de este capítulo.",
+        "p": [
+          { "r": "REV.13.18", "v": ["rv1909", "tr"] }
+        ]
+      },
+      {
+        "x": "Ireneo, hacia el año 180, defiende el 666: dice que está en las copias buenas y antiguas y que lo confirman quienes vieron a Juan. Sabe que otros leen 616 y lo cree error de copia. Juan dice que es el número «de su nombre».",
+        "p": [
+          { "r": "REV.15.2", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "El verbo es psefídso: calcular, como el que calcula los gastos antes de hacer una torre. En griego y en hebreo las letras servían de números. Escrito en letras hebreas, «Nerón César» suma 666; sin la segunda n, como se dice en latín, suma 616.",
+        "p": [
+          { "r": "LUK.14.28", "v": ["rv1909"], "w": ["G5585"] }
+        ]
+      },
+      {
+        "x": "El 666 ya sale en el Antiguo Testamento: los talentos de oro que recibía Salomón cada año y los hijos de Adonicam que volvieron del destierro.",
+        "p": [
+          { "r": "1KI.10.14", "v": ["rv1909"] },
+          { "r": "EZR.2.13", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "El texto no da ningún nombre. Y «número de hombre» no lleva artículo en griego: puede ser «de un hombre» o «de los hombres», como la «medida de hombre» de 21:17.",
+    "salidas": [
+      {
+        "q": "Juan escribió 666; el 616 es error de copia",
+        "a": "Ireneo y la mayoría de quienes estudian las copias del Nuevo Testamento",
+        "x": "Casi todas las copias, en griego, latín y otras lenguas, dicen 666. Ireneo, que escribió unos cien años después de Juan, dice que esa era la lectura de las copias antiguas y de los que conocieron a Juan. Un copista pudo cambiar una sola letra y pasar de sesenta a diez.",
+        "c": "Una de las copias más viejas que existen de ese versículo dice 616. Y lo de los que vieron a Juan lo cuenta Ireneo de oídas: no hay nada escrito por ellos."
+      },
+      {
+        "q": "Es Nerón, y por eso hay dos números",
+        "a": "Muchos estudiosos de la historia del cristianismo antiguo",
+        "x": "En letras hebreas, Nerón César suma 666; con la forma latina del nombre suma 616. Eso explicaría que circularan los dos números. Nerón persiguió a los cristianos en Roma, y la bestia de Juan hace guerra contra los santos (13:7).",
+        "c": "Pide que lectores de griego sumaran un nombre latino escrito en letras hebreas. Ireneo, que conocía las dos lecturas, no pensó en Nerón: propuso otros nombres y no se decidió por ninguno."
+      },
+      {
+        "q": "Es un símbolo, no un nombre para descifrar",
+        "a": "Muchos comentaristas cristianos de varias iglesias",
+        "x": "En Apocalipsis el siete marca lo completo: siete iglesias, siete sellos, siete trompetas. El seis, tres veces, siempre se queda corto. La bestia imita a Dios y nunca llega. Por eso Juan habla de sabiduría y entendimiento, no de una suma.",
+        "c": "Juan dice «cuente», con el verbo de calcular, y dice que es el número de un nombre (15:2). Si es solo un símbolo, el 616 de las copias antiguas no tiene explicación."
+      },
+      {
+        "q": "Es alguien que todavía no ha venido",
+        "a": "Lecturas que esperan al anticristo al final de los tiempos, ya desde Ireneo",
+        "x": "Ireneo decía que era más seguro esperar a que se cumpliera la profecía que adivinar el nombre. Muchos lectores de hoy piensan igual: el número se entenderá cuando aparezca el hombre al que señala, y no antes.",
+        "c": "Cada siglo ha tenido sus candidatos y ninguno resultó. Y Juan escribe a iglesias de su tiempo y les pide que calculen ya."
+      }
+    ],
+    "pregunta": "Cuando las copias antiguas no dicen lo mismo, ¿qué pesa más para decidir: la más vieja, la más repetida o la que mejor explica a las otras?"
+  },
+  {
+    "id": "angeles-y-cabeza",
+    "t": "¿Qué tienen que ver los ángeles con que la mujer se cubra la cabeza?",
+    "e": "Hechos y cartas",
+    "r": "1CO.11.10",
+    "d": "Pablo da razones para que la mujer ore con la cabeza cubierta: la cabeza, la naturaleza, la costumbre de las iglesias. En medio pone una que no explica: «por causa de los ángeles».",
+    "p": [
+      { "r": "1CO.11.10", "v": ["rv1909", "blm"], "w": ["G1849", "G0032"] },
+      { "r": "1CO.11.5", "v": ["rv1909"] }
+    ],
+    "pistas": [
+      {
+        "x": "La palabra griega es exusía: autoridad, potestad. «Señal de» no está en el griego; lo añaden algunas versiones. Al pie de la letra: la mujer debe tener autoridad sobre su cabeza. Es la misma forma de «tienen poder sobre las aguas».",
+        "p": [
+          { "r": "1CO.11.10", "v": ["rv1909", "blm", "bes"], "w": ["G1849"] },
+          { "r": "REV.11.6", "v": ["rv1909"], "w": ["G1849"] }
+        ]
+      },
+      {
+        "x": "En Génesis 6, los hijos de Dios ven que las hijas de los hombres son hermosas y las toman. El libro de Enoc, que la app trae, los llama ángeles. Tertuliano, a comienzos del siglo III, unió esa historia con «por causa de los ángeles».",
+        "p": [
+          { "r": "GEN.6.2", "v": ["rv1909"] },
+          { "r": "ENO.6.2", "v": ["una"] }
+        ]
+      },
+      {
+        "x": "Donde el hebreo del Salmo 138 dice «delante de los dioses», la traducción griega antigua dice «delante de los ángeles». Una regla hallada en Qumrán dejaba fuera de la asamblea a quien tuviera ciertos defectos, porque había ángeles santos en ella.",
+        "p": [
+          { "r": "PSA.138.1", "v": ["rv1909", "lxx"] }
+        ]
+      },
+      {
+        "x": "Pablo pone a los ángeles como testigos: los apóstoles son espectáculo «a los ángeles», y a Timoteo le encarga «delante de sus ángeles escogidos». En esta misma carta dice que los creyentes juzgarán a los ángeles (6:3).",
+        "p": [
+          { "r": "1CO.4.9", "v": ["rv1909"] },
+          { "r": "1TI.5.21", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "Pablo no dice qué ángeles son, ni si son buenos o caídos. En este versículo no dice «velo»: dice autoridad. Y en 11:5 da por hecho que la mujer ora y profetiza en la reunión.",
+    "salidas": [
+      {
+        "q": "Por los ángeles que cayeron por las mujeres",
+        "a": "Tertuliano y algunos estudiosos de hoy",
+        "x": "Génesis 6 cuenta que unos hijos de Dios desearon a las mujeres, y Enoc y Judas 6 hablan de ángeles que dejaron su lugar. Cubrir la cabeza protege a la mujer, y a los mismos ángeles, de que se repita esa historia. Tertuliano lo aplicaba sobre todo a las vírgenes.",
+        "c": "Pablo no nombra Génesis 6 ni dice que los ángeles corran peligro. Y si fuera por el deseo, lo lógico sería cubrirse siempre, no solo al orar o profetizar."
+      },
+      {
+        "q": "Por los ángeles buenos que asisten al culto",
+        "a": "Muchos comentaristas católicos, ortodoxos y protestantes",
+        "x": "Los ángeles acompañan la reunión de los creyentes, como dice el salmo en griego y como creían en Qumrán. El orden de la asamblea se guarda delante de ellos. Lo que deshonra ante Dios deshonra ante sus testigos, y la mujer muestra ante ellos el orden que Pablo enseña.",
+        "c": "Explica por qué importa el orden, no por qué una cabeza cubierta le dice algo a un ángel. Y la regla de Qumrán habla de defectos del cuerpo, no de ropa ni de mujeres."
+      },
+      {
+        "q": "La autoridad es de la mujer",
+        "a": "Parte de los estudiosos del Nuevo Testamento",
+        "x": "El griego dice «tener autoridad sobre su cabeza», como los testigos que «tienen poder sobre las aguas». La mujer que ora y profetiza tiene autoridad para hacerlo, y los ángeles lo ven. Enseguida Pablo dice que en el Señor ni el varón es sin la mujer ni la mujer sin el varón (11:11).",
+        "c": "Pablo acaba de decir que la mujer que ora sin cubrirse afrenta su cabeza (11:5). Leer la frase como libertad de la mujer va contra lo que el párrafo pide."
+      }
+    ],
+    "pregunta": "Si un autor da una razón sin explicarla, ¿basta con hallar un texto de su época que la aclare, o hace falta que él lo diga?"
+  },
+  {
+    "id": "engendrando-hijos",
+    "t": "¿Cómo se salva una mujer «engendrando hijos»?",
+    "e": "Hechos y cartas",
+    "r": "1TI.2.15",
+    "d": "Después de decir que no fue Adam el engañado sino la mujer, la carta dice que la mujer «se salvará engendrando hijos». En la misma carta, Cristo vino al mundo para salvar a los pecadores (1:15).",
+    "p": [
+      { "r": "1TI.2.13-15", "v": ["rv1909"], "w": ["G5042", "G4982"] }
+    ],
+    "pistas": [
+      {
+        "x": "La sentencia contra la mujer en Génesis cae en el parto: «con dolor parirás los hijos». Justo antes, Dios habla de la simiente de la mujer que herirá a la serpiente en la cabeza.",
+        "p": [
+          { "r": "GEN.3.16", "v": ["rv1909"] },
+          { "r": "GEN.3.15", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "En griego, «se salvará» va en singular y «si permanecen» en plural (méinosin). Reina-Valera 1909 pone las dos en singular. La King James y la de Young dejan el plural: «if they continue». Y dice «el» engendrar hijos, con artículo: teknogonía, palabra que solo sale aquí en el Nuevo Testamento.",
+        "p": [
+          { "r": "1TI.2.15", "v": ["rv1909", "kjv", "ylt"], "w": ["G3306", "G5042"] }
+        ]
+      },
+      {
+        "x": "El verbo sódso es salvar, pero también guardar sano; una versión pone «será guardada a través de la maternidad». En esta carta el mismo verbo es salvar a los pecadores, y Timoteo se salvará si persiste en la doctrina.",
+        "p": [
+          { "r": "1TI.1.15", "v": ["rv1909"], "w": ["G4982"] },
+          { "r": "1TI.4.16", "v": ["rv1909"], "w": ["G4982"] }
+        ]
+      },
+      {
+        "x": "La carta habla de unos que prohíben casarse, y pide que las viudas jóvenes se casen y tengan hijos: teknogonéin, verbo de la misma familia, que también sale una sola vez.",
+        "p": [
+          { "r": "1TI.4.3", "v": ["rv1909"] },
+          { "r": "1TI.5.14", "v": ["rv1909"], "w": ["G5041"] }
+        ]
+      }
+    ],
+    "no": "El texto no dice que la mujer sin hijos se pierda, ni que el parto quite pecados. Tampoco dice quiénes son los que «permanecen»: si las mujeres, la pareja o los hijos.",
+    "salidas": [
+      {
+        "q": "Se salva por el nacimiento de Cristo",
+        "a": "Algunos comentaristas católicos y protestantes",
+        "x": "El griego dice «el» engendrar, con artículo. Por Eva vino la caída, y por una mujer viene el que salva: la simiente prometida en Génesis 3:15. La mujer se salva por ese nacimiento, si permanece en la fe. Así el versículo no choca con que Cristo vino a salvar a los pecadores.",
+        "c": "Teknogonía es tener hijos en general: el verbo de la misma familia, en 5:14, habla de viudas jóvenes que tienen hijos. Y el párrafo no nombra a María ni a Cristo."
+      },
+      {
+        "q": "Se salva viviendo su llamado con fe",
+        "a": "Juan Crisóstomo, a fines del siglo IV, y muchas lecturas tradicionales",
+        "x": "La mujer no queda perdida por lo de Eva. Crisóstomo leía que el versículo no habla de Eva sino de las mujeres en general, y que se salvan si después de tener los hijos los crían en caridad y pureza. Pesa la condición: fe, caridad, santidad, modestia. Los hijos son el camino, no la causa.",
+        "c": "Deja sin resolver a la mujer que no tiene hijos o que no se casa, cuando Pablo alaba a la doncella que cuida de las cosas del Señor (1 Corintios 7:34). La frase sigue sonando a que el parto salva."
+      },
+      {
+        "q": "Será guardada en el parto",
+        "a": "Algunos traductores y comentaristas",
+        "x": "Sódso también es guardar sano. La pena de Eva fue el dolor del parto, y la mujer creyente pasa ese peligro bajo el cuidado de Dios. Así lo traduce una versión en español sencillo: «será guardada a través de la maternidad». La salvación del alma se trata en otras partes de la carta.",
+        "c": "En esta carta el verbo siempre habla de salvación del pecado (1:15, 2:4, 4:16). Y muchas mujeres creyentes han muerto de parto: leída así, la promesa no siempre se cumple."
+      },
+      {
+        "q": "Una respuesta a los que prohibían casarse",
+        "a": "Estudiosos que leen la carta en su contexto; muchos dudan que la escribiera Pablo",
+        "x": "La carta enfrenta a maestros que prohíben casarse (4:3) y que se meten en las casas a llevarse a mujeres (2 Timoteo 3:6). Frente a eso, pone en alto la vida de esposa y madre: no hay que dejarla para salvarse. El versículo defiende el hogar más que explicar cómo se salva el alma.",
+        "c": "Explica por qué la carta lo dice, no qué significa «se salvará». Y que el autor fuera otro no cambia lo que la frase afirma."
+      }
+    ],
+    "pregunta": "Si una palabra puede significar dos cosas, ¿qué pesa más para elegir: cómo la usa el mismo libro o la que resuelve el problema?"
+  },
+  {
+    "id": "tibio-laodicea",
+    "t": "¿Por qué «ojalá fueses frío o caliente», si lo frío parece peor que lo tibio?",
+    "e": "Hechos y cartas",
+    "r": "REV.3.15",
+    "d": "A la iglesia de Laodicea le dice: «¡Ojalá fueses frío, o caliente!». Por ser tibia, la vomitará de su boca. Si lo caliente es lo bueno, uno esperaría que lo tibio fuera mejor que lo frío.",
+    "p": [
+      { "r": "REV.3.15-17", "v": ["rv1909"], "w": ["G5593", "G5513"] }
+    ],
+    "pistas": [
+      {
+        "x": "Frío (psijrós) sale en el Nuevo Testamento solo aquí y en Mateo 10:42, donde un vaso de agua fría dado a un discípulo tiene recompensa. Tibio (jliarós) sale una sola vez: aquí.",
+        "p": [
+          { "r": "MAT.10.42", "v": ["rv1909"], "w": ["G5593"] },
+          { "r": "REV.3.16", "v": ["rv1909"], "w": ["G5513"] }
+        ]
+      },
+      {
+        "x": "En otros textos lo caliente es bueno y enfriarse es malo: «ardientes en espíritu» (dséontes) y «la caridad de muchos se resfriará».",
+        "p": [
+          { "r": "ROM.12.11", "v": ["rv1909"], "w": ["G2204"] },
+          { "r": "MAT.24.12", "v": ["rv1909"], "w": ["G5594"] }
+        ]
+      },
+      {
+        "x": "Colosenses nombra juntas a Laodicea y Hierápolis, vecinas de Colosas. Estrabón, geógrafo de comienzos del siglo I, cuenta que el agua de las fuentes de Hierápolis se vuelve piedra, y que con los ríos de Laodicea pasa lo mismo, aunque su agua se puede beber.",
+        "p": [
+          { "r": "COL.4.13", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "La iglesia dice «yo soy rico y no tengo necesidad de ninguna cosa». Tácito cuenta que en el año 60 un terremoto derribó Laodicea y que la ciudad se levantó con sus propios recursos, sin ayuda de Roma.",
+        "p": [
+          { "r": "REV.3.17", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "El texto no habla de agua ni de Hierápolis. Tampoco dice qué significa frío: no dice «incrédulo» ni «enemigo». Dice «yo conozco tus obras».",
+    "salidas": [
+      {
+        "q": "Frío es el que no cree; tibio, el que cree a medias",
+        "a": "Lectura común entre predicadores y comentaristas cristianos",
+        "x": "Caliente es el fervor. Frío es el que no conoce a Cristo o lo rechaza, y al menos sabe dónde está. El tibio es peor porque se cree bien: «soy rico, no tengo necesidad». Al frío se le puede predicar; al tibio, satisfecho de sí, no le llega nada.",
+        "c": "Que Cristo prefiera al que lo rechaza choca con Mateo 24:12, donde enfriarse es caer. Y el texto no dice que frío sea incrédulo: esa definición la pone quien lee."
+      },
+      {
+        "q": "Agua caliente que sana, agua fría que refresca",
+        "a": "Los estudiosos Rudwick y Green en 1958, y otros después",
+        "x": "Hierápolis tenía aguas calientes que se usaban para sanar; Colosas, según esta lectura, agua fría. Las dos sirven. Laodicea recibía agua tibia y cargada de cal, que da ganas de vomitar. Frío y caliente serían los dos buenos; lo malo es no servir. Eso cuadra con «te vomitaré».",
+        "c": "No se sabe con certeza de dónde venía el agua de Laodicea ni si llegaba tibia; otros estudiosos lo discuten. Y el texto no menciona el agua."
+      },
+      {
+        "q": "Habla de obras y de una ciudad satisfecha",
+        "a": "Estudiosos que leen las siete cartas con la historia de cada ciudad",
+        "x": "Lo que se juzga son «tus obras». La iglesia se parece a su ciudad: rica, que se rehízo sola tras el terremoto y dice «no tengo necesidad de ninguna cosa». Frío o caliente es lo que sirve para algo; tibio, lo que no hace nada porque no siente necesidad de nadie.",
+        "c": "Tácito habla de la ciudad, no de la iglesia. Unir un dato de historia con un versículo es una lectura posible, no algo que el texto afirme."
+      }
+    ],
+    "pregunta": "Cuando una imagen se puede leer desde la doctrina o desde la historia del lugar, ¿qué haría falta para preferir una?"
+  },
+  {
+    "id": "lienzo-de-pedro",
+    "t": "Lo que Dios limpió en la visión de Pedro, ¿eran animales o personas?",
+    "e": "Hechos y cartas",
+    "r": "ACT.10.15",
+    "d": "Pedro ve animales impuros y oye «mata y come». Dice que no. La voz responde: «Lo que Dios limpió, no lo llames tú común». Después, Pedro no habla de comida sino de hombres.",
+    "p": [
+      { "r": "ACT.10.12-15", "v": ["rv1909"], "w": ["G2511"] },
+      { "r": "ACT.10.28", "v": ["rv1909"] }
+    ],
+    "pistas": [
+      {
+        "x": "Pedro contesta «Señor, no»: en griego, medamós, Kírie. Con esas mismas palabras, en la traducción griega antigua, se niega Ezequiel cuando Dios le manda cocer su pan de forma inmunda.",
+        "p": [
+          { "r": "ACT.10.14", "v": ["rv1909"], "w": ["G3365"] },
+          { "r": "EZK.4.14", "v": ["rv1909", "lxx"] }
+        ]
+      },
+      {
+        "x": "La ley une las dos separaciones: Israel debe distinguir el animal limpio del inmundo porque Dios lo apartó de los pueblos.",
+        "p": [
+          { "r": "LEV.20.25-26", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "En Marcos 7:19 las versiones no dicen lo mismo. Reina-Valera 1909: «haciendo limpias todas las viandas»: Jesús las declara limpias. Stendal: «y purga todas las viandas»: el cuerpo las purga. Las copias griegas difieren en una letra de katharízon, y de esa letra depende quién limpia.",
+        "p": [
+          { "r": "MRK.7.19", "v": ["rv1909", "sev", "tr"], "w": ["G2511"] }
+        ]
+      },
+      {
+        "x": "En el concilio de Jerusalén, Pedro dice que Dios limpió por la fe los corazones de los gentiles: el mismo verbo de la visión. Y la carta del concilio todavía pide a los gentiles apartarse de sangre y de ahogado.",
+        "p": [
+          { "r": "ACT.15.9", "v": ["rv1909"], "w": ["G2511"] },
+          { "r": "ACT.15.29", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "El texto no dice que Pedro comiera de esos animales, ni que la visión anule la ley para los judíos. Lo que le reprochan después es que entró en casa de incircuncisos y comió con ellos (11:3).",
+    "salidas": [
+      {
+        "q": "Dios limpió las comidas y a los gentiles",
+        "a": "La mayoría de comentaristas católicos, ortodoxos y protestantes",
+        "x": "La voz habla de animales y dice «mata y come». La ley de comidas separaba a Israel de los pueblos (Levítico 20:25-26); al caer una frontera cae la otra. Marcos dice que Jesús hizo limpias todas las viandas, y Pablo sabe que nada es inmundo de suyo (Romanos 14:14).",
+        "c": "Pedro explica la visión hablando solo de hombres (10:28). En Hechos 15 aún se pide apartarse de sangre y de ahogado. Y la lectura de Marcos 7:19 depende de la versión."
+      },
+      {
+        "q": "Habla de personas; la ley de comidas sigue",
+        "a": "Judíos mesiánicos y algunos estudiosos",
+        "x": "Pedro dice lo que entendió: «a ningún hombre llame común o inmundo». Los animales son una figura, como en un sueño. La visión se repite tres veces y en ese momento lo buscan tres hombres de Cornelio (10:19). Pedro puede entrar en casa de gentiles; nadie le dice que deje la ley.",
+        "c": "La voz manda comer y llama limpio lo que Pedro llama inmundo, y eso son animales. Y luego Pablo le reprocha a Pedro que «vive como los gentiles» (Gálatas 2:14)."
+      },
+      {
+        "q": "Lucas cuenta cómo nació la mesa común",
+        "a": "Estudiosos que leen Hechos como historia de la iglesia primera",
+        "x": "Lucas cuenta la visión dos veces (capítulos 10 y 11) y la recuerda en el concilio (15:9). Lo que estaba en juego era comer juntos, judíos y gentiles en la misma mesa. Para eso hacían falta las dos cosas: no llamar impura a la persona ni a lo que sirve. Lucas no separa una de la otra.",
+        "c": "Dice por qué importaba el relato, no qué quiso decir la voz. Y Hechos 15:29 muestra que algunas reglas de comida siguieron pidiéndose a los gentiles."
+      }
+    ],
+    "pregunta": "Cuando un personaje explica su propia visión, ¿esa explicación cierra el sentido o puede quedarse corta?"
+  }
+]

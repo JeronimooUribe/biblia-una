@@ -1,0 +1,40 @@
+{
+  "id": "ladrones",
+  "t": "¿Por qué lo crucificaron entre dos ladrones?",
+  "d": "De qué lo acusaron, qué palabra usa el griego y dónde aparece el robo de ser igual a Dios.",
+  "pasos": [
+    {
+      "t": "De qué lo acusaron",
+      "x": ["Ante los sacerdotes la acusación es blasfemia: hacerse Dios o Hijo de Dios. Ante Pilato la cambian por una política: decir que es rey.", "En estas escenas ninguna de las versiones de esta app, ni en español ni en inglés, usa la palabra robo. Hay que buscarla en otra parte."],
+      "p": [{ "r": "MAT.26.65", "v": ["rv1909", "kjv"], "w": ["G0987", "G0988"] }, { "r": "JHN.10.33", "v": ["rv1909", "kjv"], "w": ["G0988"] }, { "r": "JHN.19.7", "v": ["rv1909", "kjv"] }, { "r": "LUK.23.2", "v": ["rv1909", "kjv"] }]
+    },
+    {
+      "t": "El versículo que sí habla de robo",
+      "x": ["Pablo escribe harpagmós, de la familia de «arrebatar». Es una palabra rara: en toda la Biblia sale solo aquí. Puede ser el acto de robar, o la cosa que uno agarra y no suelta.", "Por eso las versiones se separan. La King James dice «robbery» (robo), la Vulgata «rapinam» y la Reina-Valera de 1865 «rapiña». La de 1909 dice «usurpación» y otras «aferrarse».", "Ojo con quién habla: no es la acusación de los jueces. Es Pablo, y dice lo contrario: que Jesús NO tuvo por robo ser igual a Dios."],
+      "p": [{ "r": "PHP.2.6", "v": ["rv1865", "rv1909", "blm", "kjv", "vul", "ylt", "etheridge"], "w": ["G0725"] }]
+    },
+    {
+      "t": "Quiénes eran los dos",
+      "x": ["El griego tiene dos palabras que en español casi siempre salen «ladrón». Kléptes es el que roba a escondidas, como Judas. Lestés es el que asalta con violencia.", "Los dos crucificados son lestái. Lucas los llama de otra forma: malhechores."],
+      "p": [{ "r": "MAT.27.38", "v": ["rv1909", "kjv", "bsb"], "w": ["G3027"] }, { "r": "LUK.23.32", "v": ["rv1909", "kjv"], "w": ["G2557"] }, { "r": "JHN.10.1", "v": ["rv1909", "kjv"], "w": ["G2812", "G3027"] }, { "r": "JHN.12.6", "v": ["rv1909", "kjv"], "w": ["G2812"] }]
+    },
+    {
+      "t": "Barrabás lleva la misma palabra",
+      "x": ["Juan llama lestés a Barrabás, y Marcos explica qué había hecho: estaba preso por una revuelta con muertos. Por eso la Berean traduce ahí «insurrectionist», rebelde.", "Y cuando arrestan a Jesús, él mismo pregunta si salieron por él como por un lestés."],
+      "p": [{ "r": "JHN.18.40", "v": ["rv1909", "kjv", "bsb"], "w": ["G3027"] }, { "r": "MRK.15.7", "v": ["rv1909", "kjv", "bsb"] }, { "r": "MAT.26.55", "v": ["rv1909", "kjv", "bsb"], "w": ["G3027"] }]
+    },
+    {
+      "t": "Lo que ya estaba escrito",
+      "x": ["Isaías había dicho que sería contado con los transgresores. Jesús lo aplica a sí mismo la noche del arresto.", "La ley de Moisés castigaba la blasfemia con piedras, no con cruz. La cruz era el castigo romano."],
+      "p": [{ "r": "ISA.53.12", "v": ["rv1909", "rv1865", "kjv"] }, { "r": "LUK.22.37", "v": ["rv1909", "kjv"] }, { "r": "LEV.24.16", "v": ["rv1909", "kjv"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "Contado como ladrón de la identidad de Dios", "a": "Lectura pastoral", "x": "A cada quien se le juzga con los de su delito. A Jesús lo condenan por hacerse igual a Dios, y Filipenses 2:6 muestra que eso se podía ver como un robo. Por eso va entre ladrones.", "f": "Se apoya en Juan 10:33, Juan 19:7 y Filipenses 2:6 en la King James, la Vulgata y la Reina-Valera de 1865.", "c": "Es una conexión entre pasajes: ningún versículo dice que lo crucificaran con ladrones por esa razón. Y muchos estudiosos leen harpagmós como «algo a qué aferrarse», no como robo." },
+    { "q": "Ejecutado como rebelde contra Roma", "a": "Lectura histórica", "x": "Lestés también nombraba a los insurrectos. Roma crucificaba rebeldes, y el letrero de la cruz decía «Rey de los judíos». Jesús ocupa el lugar de Barrabás, entre gente de su clase.", "f": "Se apoya en Marcos 15:7, Juan 18:40, Lucas 23:2 y en el uso de la palabra en Flavio Josefo.", "c": "Lucas no dice que los dos fueran rebeldes; solo los llama malhechores." },
+    { "q": "Para que se cumpliera Isaías", "a": "Lectura cristiana tradicional: católica, ortodoxa y protestante", "x": "Muere entre transgresores porque así estaba anunciado, y porque ocupa el lugar de los pecadores.", "f": "Se apoya en Isaías 53:12 y Lucas 22:37.", "c": "Explica el sentido, no el motivo que tuvieron los soldados." },
+    { "q": "Isaías 53 habla de Israel", "a": "Lectura judía mayoritaria desde Rashi", "x": "El siervo contado con los transgresores es el pueblo de Israel, que sufre entre las naciones.", "f": "Se apoya en Isaías 41:8 y 49:3, donde el siervo es llamado Israel.", "c": "Otras fuentes judías antiguas sí leyeron partes del pasaje como referidas al Mesías." }
+  ],
+  "chocan": "Todas aceptan los mismos hechos: la acusación fue blasfemia y los otros dos eran lestái. Chocan en el porqué: si la compañía de ladrones es un mensaje sobre la acusación, un asunto de orden público romano o una profecía.",
+  "pregunta": "¿Qué cambia en Filipenses 2:6 si lees «robo», «usurpación» o «aferrarse»?"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "sacerdote",
+  "t": "Jesús sumo sacerdote: ¿qué sacerdocio le da Hebreos?",
+  "d": "La ley de Moisés da el sacerdocio a los hijos de Aarón, de la tribu de Leví. Jesús era de Judá. Hebreos lo reconoce y aun así lo llama sumo sacerdote. Aquí se sigue qué sacerdocio le da, dónde lo pone y quién más queda como sacerdote.",
+  "pasos": [
+    {
+      "t": "La ley: solo los hijos de Aarón",
+      "x": ["Éxodo escoge a Aarón y a sus hijos para ser sacerdotes, «por fuero perpetuo». Aarón es levita. Números añade: el extraño que se acerque, morirá.", "Cuando el rey Uzías, de la casa de David, quiso quemar incienso en el templo, los sacerdotes lo sacaron: eso les tocaba a los hijos de Aarón, no al rey."],
+      "p": [{ "r": "EXO.28.1", "v": ["rv1909", "blm"], "w": ["H0175", "H3547"] }, { "r": "EXO.4.14", "v": ["rv1909"], "w": ["H3881"] }, { "r": "EXO.29.9", "v": ["rv1909"], "w": ["H3550", "H5769"] }, { "r": "NUM.3.10", "v": ["rv1909", "blm"], "w": ["H2114"] }, { "r": "2CH.26.18", "v": ["rv1909"], "w": ["H0175"] }]
+    },
+    {
+      "t": "Hebreos no lo esconde",
+      "x": ["Hebreos dice que el Señor nació de Judá, y que de esa tribu Moisés no habló nada del sacerdocio. Más adelante añade: si estuviera en la tierra, ni siquiera sería sacerdote, porque ya hay sacerdotes que ofrecen según la ley.", "En el Nuevo Testamento, solo Hebreos llama a Jesús sumo sacerdote. La Reina-Valera de 1909 dice «pontífice». En griego es arjieréus, el mismo título que lleva Caifás en los evangelios.", "La pregunta de cómo puede ser sacerdote uno de Judá tiene su propia ficha en Razonar."],
+      "p": [{ "r": "HEB.7.13", "v": ["rv1909", "blm"], "w": ["G5443"] }, { "r": "HEB.7.14", "v": ["rv1909", "blm", "kjv"], "w": ["G2448", "G5443"] }, { "r": "HEB.8.4", "v": ["rv1909", "blm"], "w": ["G2409", "G3551"] }, { "r": "HEB.4.14", "v": ["rv1909", "blm", "kjv"], "w": ["G0749"] }]
+    },
+    {
+      "t": "Otro orden: Melquisedec",
+      "x": ["En el Antiguo Testamento Melquisedec sale solo dos veces. En Génesis 14 es rey de Salem y sacerdote del Dios alto, y le saca pan y vino a Abram. Eso es antes de que nazca Leví.", "En el Salmo 110 Dios jura: «Tú eres sacerdote para siempre según el orden de Melquisedec».", "Hebreos toma ese salmo y lo aplica a Jesús. Nota que Génesis no le da a Melquisedec padre, ni madre, ni linaje, y de ahí saca un sacerdote que no depende de familia."],
+      "p": [{ "r": "GEN.14.18", "v": ["rv1909", "blm"], "w": ["H4442", "H3548"] }, { "r": "PSA.110.4", "v": ["rv1909", "blm", "kjv"], "w": ["H3548", "H4442"] }, { "r": "HEB.5.6", "v": ["rv1909"], "w": ["G3198"] }, { "r": "HEB.7.3", "v": ["rv1909", "blm"], "w": ["G0540", "G0035"] }, { "r": "HEB.7.11", "v": ["rv1909", "blm"], "w": ["G3198", "G0002"] }]
+    },
+    {
+      "t": "Si cambia el sacerdocio, cambia la ley",
+      "x": ["Hebreos saca una consecuencia: mudado el sacerdocio, también hay mudanza de la ley.", "Los sacerdotes de Leví fueron muchos porque la muerte no los dejaba seguir. A Jesús no lo hace sacerdote un mandamiento de familia sino una «vida indisoluble». Su sacerdocio es aparábaton, palabra que sale solo aquí: se traduce «que no cambia» o «que no pasa a otro».", "Y no ofrece cada día: lo hizo una sola vez, ofreciéndose a sí mismo."],
+      "p": [{ "r": "HEB.7.12", "v": ["rv1909", "blm"], "w": ["G2420", "G3551"] }, { "r": "HEB.7.16", "v": ["rv1909", "blm"], "w": ["G0179"] }, { "r": "HEB.7.23", "v": ["rv1909"], "w": ["G2288"] }, { "r": "HEB.7.24", "v": ["rv1909", "blm", "kjv"], "w": ["G0531"] }, { "r": "HEB.7.27", "v": ["rv1909"], "w": ["G2178"] }]
+    },
+    {
+      "t": "En el cielo, y en la tierra Caifás",
+      "x": ["Hebreos pone ese sacerdocio en el cielo: Jesús pasó los cielos y entró con su propia sangre en un tabernáculo no hecho de manos.", "En la tierra, la noche del juicio, el sumo sacerdote era Caifás. Mateo cuenta que rasgó sus vestidos, y Levítico 21:10, hablando del luto, se lo prohíbe al sumo sacerdote. Esa pregunta tiene su propia ficha en Razonar, con las respuestas que se dan."],
+      "p": [{ "r": "HEB.4.15", "v": ["rv1909", "blm"], "w": ["G0749"] }, { "r": "HEB.9.11", "v": ["rv1909", "blm"], "w": ["G0749", "G4633", "G5499"] }, { "r": "HEB.9.12", "v": ["rv1909"], "w": ["G0129", "G2178"] }, { "r": "MAT.26.65", "v": ["rv1909"], "w": ["G0749", "G1284"] }, { "r": "LEV.21.10", "v": ["rv1909"], "w": ["H6533"] }]
+    },
+    {
+      "t": "Juan 17 y un pueblo de sacerdotes",
+      "x": ["A Juan 17 se le llama «oración sacerdotal» desde el siglo XVI: el luterano David Chytraeus la tituló así. El capítulo no usa la palabra sacerdote. Jesús dice: «por ellos yo me santifico a mí mismo».", "Éxodo 19 llama a todo Israel reino de sacerdotes. 1 Pedro usa para los creyentes las mismas dos palabras que la traducción griega de ese versículo, y Apocalipsis dice que Jesús los hizo sacerdotes."],
+      "p": [{ "r": "JHN.17.19", "v": ["rv1909", "blm"], "w": ["G0037"] }, { "r": "EXO.19.6", "v": ["rv1909", "lxx"], "w": ["H4467", "H3548"] }, { "r": "1PE.2.9", "v": ["rv1909", "blm"], "w": ["G0934", "G2406"] }, { "r": "REV.1.6", "v": ["rv1909"], "w": ["G2409"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "Sumo sacerdote según Melquisedec", "a": "Lectura que sigue a Hebreos, común a casi todas las iglesias", "x": "Jesús no es sacerdote por sangre sino por juramento de Dios y por una vida que no se acaba. El sacerdocio de Leví era una figura; Jesús lo cumple ofreciéndose una sola vez.", "f": "Se apoya en Hebreos 7, Salmo 110:4 y Génesis 14:18.", "c": "Casi todo sale de un solo libro, Hebreos, cuyo autor se discute desde la antigüedad, y de dos menciones de Melquisedec. Ningún otro texto del Nuevo Testamento lo llama sumo sacerdote." },
+    { "q": "Un solo sacerdote, con ministros que hacen presente su ofrenda", "a": "Lectura católica y ortodoxa", "x": "Cristo es el único sumo sacerdote. En la última cena hizo sacerdotes a los apóstoles para que ofrecieran su cuerpo y su sangre. La misa, o la divina liturgia de los ortodoxos, no es otro sacrificio: hace presente el de la cruz.", "f": "Se apoya en Lucas 22:19 y Hebreos 5:1. Por el lado católico, el Concilio de Trento, en 1562, enseñó que con «haced esto en memoria de mí» Cristo hizo sacerdotes a los apóstoles.", "c": "Hebreos insiste en «una sola vez» (7:27, 10:12). En el Nuevo Testamento la palabra sacerdote, hieréus, nunca se usa para un dirigente de las iglesias." },
+    { "q": "Sacerdocio de todos los creyentes", "a": "Lectura protestante", "x": "Jesús es el único mediador. Todos los creyentes son sacerdotes y se acercan a Dios por él, sin una clase aparte. Los pastores tienen un oficio, no otro sacerdocio.", "f": "Se apoya en 1 Pedro 2:9, Apocalipsis 1:6 y 1 Timoteo 2:5. Lutero lo defendió en 1520, en su escrito a la nobleza cristiana alemana.", "c": "1 Pedro 2:9 repite Éxodo 19:6, dicho a todo Israel, que igual tuvo sacerdotes aparte. Que el pueblo entero sea sacerdotal no prueba por sí solo que no haya ministros." },
+    { "q": "El sacerdocio es de Aarón; el Mesías, de David", "a": "Lectura judía", "x": "La ley da el sacerdocio para siempre a los hijos de Aarón. El Mesías esperado viene de David, de Judá: es rey, no sacerdote. El Talmud de Babilonia, terminado hacia el siglo VI, lee el Salmo 110 como dicho a Abraham: Dios le pasa a él el sacerdocio de Melquisedec (Nedarim 32b).", "f": "Se apoya en Éxodo 29:9, Números 25:13 y 2 Crónicas 26:18. En Qumrán, la Regla de la Comunidad habla de los mesías de Aarón y de Israel, dos figuras distintas, aunque esa lectura se discute.", "c": "El Salmo 110 llama sacerdote para siempre a alguien que no es de Aarón, y Zacarías 6:13 pone a un sacerdote sentado en un trono. Desde que cayó el templo, en el año 70, no hay sumo sacerdote." }
+  ],
+  "chocan": "Todas aceptan que la ley da el sacerdocio a Aarón y que Jesús era de Judá. Chocan en si el Salmo 110 abre otro sacerdocio, y en si después de Jesús quedan sacerdotes en la tierra.",
+  "pregunta": "Lee Hebreos 7:14 y 8:4. ¿Qué gana y qué pierde Hebreos al reconocer que, según la ley de Moisés, Jesús no sería sacerdote?"
+}

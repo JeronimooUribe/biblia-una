@@ -1,0 +1,39 @@
+{
+  "id": "tradicion",
+  "t": "¿Esto sí lo dice la Biblia?",
+  "d": "El buey y el asno, los tres reyes, Joaquín y Ana, Dimas y Gestas: qué está en la Biblia y qué viene de otros libros.",
+  "pasos": [
+    {
+      "t": "El buey y el asno",
+      "x": ["Lucas solo habla de un pesebre. No nombra ningún animal junto al niño.", "El Pseudo-Mateo, una obra latina varios siglos posterior, pone al buey y al asno adorándolo, y cita a Isaías. El verso de Isaías habla de Israel, que no reconoce a su dueño."],
+      "p": [{ "r": "LUK.2.7", "v": ["rv1909", "kjv"], "w": ["G5336"] }, { "r": "ISA.1.3", "v": ["rv1909", "kjv"] }, { "r": "PMT.14.1", "v": ["una"], "f": "la muy bienaventurada María salió de la cueva, y entrando en un establo, puso al niño en el pesebre, y el buey y el asno lo adoraron." }]
+    },
+    {
+      "t": "La cueva y los tres reyes",
+      "x": ["Mateo dice «magos». No dice cuántos eran, ni que fueran reyes, ni cómo se llamaban. Y los pone entrando en una casa.", "La cueva está en el Protoevangelio de Santiago. El tres sale de los regalos: oro, incienso y mirra. El Pseudo-Mateo ya reparte uno a cada uno."],
+      "p": [{ "r": "MAT.2.1", "v": ["rv1909", "kjv"] }, { "r": "MAT.2.11", "v": ["rv1909", "kjv"], "w": ["G3614"] }, { "r": "SAN.18.1", "v": ["una"] }, { "r": "PMT.16.1", "v": ["una"], "f": "E igualmente uno dio oro, otro incienso, y el tercero mirra." }]
+    },
+    {
+      "t": "Los padres de María y los hijos de José",
+      "x": ["La Biblia no dice cómo se llamaban los padres de María. Joaquín y Ana aparecen en el Protoevangelio y en los libros que lo siguen.", "Mateo nombra a cuatro hermanos de Jesús. El Protoevangelio presenta a José como un hombre viejo que ya tenía hijos; así, esos hermanos serían hijos de él y no de María."],
+      "p": [{ "r": "NMR.1.1", "v": ["una"], "f": "Su padre se llamaba Joaquín, y su madre Ana." }, { "r": "MAT.13.55", "v": ["rv1909", "kjv"], "w": ["G0080"] }, { "r": "SAN.9.1", "v": ["una"], "f": "Pero José se negaba, diciendo: «Tengo hijos, y soy un hombre viejo, y ella es una muchacha." }]
+    },
+    {
+      "t": "Los nombres de la cruz",
+      "x": ["Los evangelios no dan el nombre de los dos ladrones ni el del soldado de la lanza.", "Dimas, Gestas y Longino salen en el Evangelio de Nicodemo. El Evangelio árabe de la infancia les pone otros nombres a los ladrones: Tito y Dúmaco. Los propios apócrifos no se ponen de acuerdo."],
+      "p": [{ "r": "LUK.23.39", "v": ["rv1909", "kjv"], "w": ["G2557"] }, { "r": "NIC.10.3", "v": ["una"], "f": "Y Dimas, respondiendo, lo reprendió, diciendo: «¿No temes a Dios, estando en la misma condenación?" }, { "r": "INA.23.1", "v": ["una"], "f": "y estos dos ladrones serán levantados en la cruz junto conmigo, Tito a mi derecha y Dúmaco a mi izquierda;" }, { "r": "JHN.19.34", "v": ["rv1909", "kjv"], "w": ["G3057"] }, { "r": "NIC.16.7", "v": ["una"], "f": "y Longino el soldado le traspasó el costado con una lanza" }]
+    },
+    {
+      "t": "La bajada a los muertos",
+      "x": ["Pedro dice en una frase que Cristo predicó a los espíritus encarcelados. No cuenta cómo fue, y los cristianos discuten qué significa.", "El Evangelio de Nicodemo cuenta una escena completa: puertas de bronce rotas, Satanás encadenado y Jesús levantando a Adán de la mano."],
+      "p": [{ "r": "1PE.3.19", "v": ["rv1909", "kjv"], "w": ["G5438"] }, { "r": "NIC.21.3", "v": ["una"], "f": "las puertas de bronce fueron hechas pedazos, y las barras de hierro quebradas," }, { "r": "NIC.24.1", "v": ["una"], "f": "el Rey de gloria extendió su mano derecha, y tomó a nuestro primer padre Adán, y lo levantó." }]
+    }
+  ],
+  "lecturas": [
+    { "q": "La tradición también guarda memoria", "a": "Lectura católica y ortodoxa", "x": "Estos libros no son Escritura, pero la Iglesia puede conservar recuerdos que los evangelios no contaron. Por eso celebra a san Joaquín y santa Ana.", "f": "Se apoya en Juan 21:25, que dice que Jesús hizo muchas cosas que no están escritas, y en 2 Tesalonicenses 2:15.", "c": "Juan no dice cuáles son esas cosas, y los libros que las cuentan son posteriores y a veces se contradicen." },
+    { "q": "Solo obliga lo que está escrito", "a": "Lectura protestante", "x": "Se pueden leer como historia o costumbre, pero nada de esto se debe enseñar como si fuera Palabra de Dios.", "f": "Se apoya en 2 Timoteo 3:16-17 y 1 Corintios 4:6.", "c": "La Biblia tampoco trae la lista de sus propios libros: esa lista también llegó por la comunidad que los recibió." },
+    { "q": "Relatos que llenan los vacíos", "a": "Lectura histórica", "x": "La gente quería saber lo que los evangelios callan: la infancia, los nombres, qué pasó entre la muerte y la resurrección. Estos libros responden a esa curiosidad.", "f": "Se apoya en las fechas, en los nombres que cambian de un libro a otro y en que varios copian escenas de Mateo y Lucas.", "c": "Que un relato sea tardío hace dudar de él, pero no prueba que cada dato sea inventado." }
+  ],
+  "chocan": "Todas aceptan que estos detalles no están en los evangelios. Chocan en cuánto peso darles: memoria que vale la pena guardar, costumbre que no obliga o relato nacido de la curiosidad.",
+  "pregunta": "¿Qué otra cosa das por segura de la Biblia sin haberla buscado nunca?"
+}

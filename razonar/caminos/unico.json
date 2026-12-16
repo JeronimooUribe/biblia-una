@@ -1,0 +1,452 @@
+{
+  "id": "unico",
+  "t": "¿Solo se salva quien conoce a Jesús?",
+  "d": "Unos textos dicen que no hay otro nombre para salvarse. Otros, que Dios acepta en toda nación al que le teme. Cada respuesta deja unos u otros por explicar.",
+  "inicio": "nombre",
+  "nodos": {
+    "nombre": {
+      "x": "Jesús dice que nadie va al Padre sino por él. Pedro, ante los príncipes y ancianos de Israel, dice que no hay otro nombre en que podamos ser salvos.",
+      "p": [
+        {
+          "r": "JHN.14.6",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G3762"
+          ]
+        },
+        {
+          "r": "ACT.4.12",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G3686",
+            "G4991"
+          ]
+        }
+      ],
+      "q": "¿Qué piden estos textos al que se salva?",
+      "op": [
+        {
+          "b": "Que crea en Jesús de forma consciente: que oiga de él y lo confiese",
+          "s": "Si es así, quien muere sin haber oído de Jesús no se salva. Te toca explicar a los que Dios mismo dice aceptar fuera de Israel y de la iglesia.",
+          "va": "cornelio"
+        },
+        {
+          "b": "Que se salve por Jesús: él salva, aunque la persona no sepa su nombre",
+          "s": "Si es así, separas dos cosas: por quién se salva uno y qué sabe el que se salva. Te toca explicar por qué Pablo dice que no se puede creer sin haber oído.",
+          "va": "oir"
+        },
+        {
+          "b": "Hablan de la fe de ellos; hay otros caminos hacia Dios",
+          "s": "Si es así, «nadie» y «ningún otro» son lenguaje de fe de una comunidad, no una regla para todos los pueblos. Te toca explicar los textos que se dirigen a todos.",
+          "va": "atenas"
+        }
+      ]
+    },
+    "cornelio": {
+      "x": "Para ti hace falta fe consciente. Cornelio era un centurión de la compañía Italiana, no judío, «temeroso de Dios», que oraba y daba limosnas (10:1-2). Al llegar a su casa, Pedro dice esto.",
+      "p": [
+        {
+          "r": "ACT.10.34-35",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G1184",
+            "G1484"
+          ]
+        }
+      ],
+      "q": "¿Cornelio ya era aceptado por Dios antes de oír de Jesús?",
+      "op": [
+        {
+          "b": "No: era apto para oír, no salvo. Por eso Dios le mandó a Pedro",
+          "s": "Si es así, temer a Dios abre la puerta pero no basta. El ángel le dice que Pedro le traerá palabras por las cuales será salvo (11:14). Te toca decir qué pasa con quien nunca recibe a un Pedro.",
+          "va": "conciencia"
+        },
+        {
+          "b": "Sí: ya era aceptado, como los creyentes antes de Cristo; Pedro le dio el nombre",
+          "s": "Si es así, alguien puede estar bien con Dios sin conocer aún a Jesús. Corriges tu primera respuesta: la fe consciente en Jesús no es la única puerta.",
+          "va": "oir"
+        }
+      ]
+    },
+    "conciencia": {
+      "x": "Dices que sin oír de Jesús no hay salvación. Pablo habla de gentiles sin ley que hacen por naturaleza lo de la ley, y cuya conciencia los acusa o los excusa en el día del juicio.",
+      "p": [
+        {
+          "r": "ROM.2.14-16",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G4893"
+          ]
+        }
+      ],
+      "q": "¿Puede la conciencia de alguien excusarlo ante Dios?",
+      "op": [
+        {
+          "b": "No del todo: nadie cumple ni su propia ley; la conciencia lo deja sin excusa",
+          "s": "Si es así, Romanos 2 prepara 3:23, «todos pecaron». Quien no oye de Cristo queda sin salida, y Dios es justo al juzgarlo por lo que sí sabía.",
+          "va": "explicita"
+        },
+        {
+          "b": "Puede, y si Dios lo acepta es por Cristo, aunque la persona no lo sepa",
+          "s": "Si es así, corriges tu primera respuesta: Cristo salva a algunos que no lo conocieron. Te toca explicar por qué Pablo insiste en que hay que oír.",
+          "va": "oir"
+        },
+        {
+          "b": "Dios no condena sin dar ocasión: el que no oyó en vida, oye después",
+          "s": "Si es así, nadie se pierde sin haber oído de Cristo, y el que no oyó en vida oye después de morir. Te toca mostrar que la Biblia habla de anunciarlo a los muertos.",
+          "va": "muertos"
+        }
+      ]
+    },
+    "oir": {
+      "x": "Dices que Cristo puede salvar a quien no supo su nombre. Pablo encadena preguntas: no se invoca sin creer, no se cree sin oír, no se oye sin quien predique.",
+      "p": [
+        {
+          "r": "ROM.10.13-14",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G0191",
+            "G2784"
+          ]
+        }
+      ],
+      "q": "Si uno se puede salvar sin oír, ¿para qué esta cadena?",
+      "op": [
+        {
+          "b": "Es el camino que Dios manda usar; él no está atado a ese camino",
+          "s": "Si es así, la predicación es la vía ordinaria, y Dios puede obrar fuera de ella con quien lo busca. No sabes a quiénes alcanza, y por eso hay que predicar igual.",
+          "va": "inclusiva"
+        },
+        {
+          "b": "Tiene razón: sin oír no hay fe. Así que todos oyen alguna vez, aunque sea muertos",
+          "s": "Si es así, la cadena de Pablo se cumple para todos, pero no siempre en esta vida. Te toca mostrar que hay predicación después de la muerte.",
+          "va": "muertos"
+        },
+        {
+          "b": "Al final todos invocan su nombre, porque Dios es Salvador de todos",
+          "s": "Si es así, la cadena se cumple al final para todos, y nadie queda fuera. Te toca explicar los textos que dicen que el que no cree no verá la vida.",
+          "va": "salvador"
+        }
+      ]
+    },
+    "muertos": {
+      "x": "Dices que quien no oyó en vida oye después. Pedro dice que Cristo fue y predicó a los espíritus encarcelados, los desobedientes del tiempo de Noé. Más adelante dice que el evangelio fue anunciado a los muertos.",
+      "p": [
+        {
+          "r": "1PE.3.19-20",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G2784"
+          ]
+        },
+        {
+          "r": "1PE.4.6",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G3498",
+            "G2097"
+          ]
+        }
+      ],
+      "q": "¿A quiénes y para qué se predicó?",
+      "op": [
+        {
+          "b": "A los muertos que no oyeron: Dios les da ocasión de creer",
+          "s": "Si es así, la muerte no cierra la puerta a quien no oyó. Cristo bajó a los muertos, y el que no lo conoció en vida puede creer después.",
+          "va": "despues"
+        },
+        {
+          "b": "A los del tiempo de Noé, por medio de Noé, cuando aún vivían",
+          "s": "Si es así, Pedro no abre una puerta después de la muerte, y 4:6 habla de los que oyeron en vida y ya murieron. Vuelves a la fe en esta vida como única vía.",
+          "va": "explicita"
+        },
+        {
+          "b": "A todos los muertos: nadie queda al final sin ser alcanzado",
+          "s": "Si es así, la predicación a los muertos no es para unos pocos: llega a todos, y al final nadie queda sin creer. Dios es Salvador de todos, y lo que quiere se cumple.",
+          "va": "todos"
+        }
+      ]
+    },
+    "salvador": {
+      "x": "Dices que al final todos llegan. Pablo llama a Dios «Salvador de todos los hombres, mayormente de los que creen». Juan dice del que no cree que no verá la vida.",
+      "p": [
+        {
+          "r": "1TI.4.10",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G4990",
+            "G3122"
+          ]
+        },
+        {
+          "r": "JHN.3.36",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G3708"
+          ]
+        }
+      ],
+      "q": "¿Cómo se juntan estos dos textos?",
+      "op": [
+        {
+          "b": "Todos se salvan; «no verá la vida» es mientras siga sin creer",
+          "s": "Si es así, la ira de Dios queda sobre el que no cree solo mientras no crea, y al final todos creen. «Mayormente» dice que los que creen lo gozan desde ya.",
+          "va": "todos"
+        },
+        {
+          "b": "Dios cuida a todos en esta vida; salvarse para siempre pide creer",
+          "s": "Si es así, «Salvador de todos» habla de lo que Dios da a todos, como la vida y el sustento. La salvación plena pide fe, y vuelves a ella como condición.",
+          "va": "explicita"
+        },
+        {
+          "b": "Salva a muchos que no saben su nombre; el que lo rechaza, no",
+          "s": "Si es así, «el que no cree» es el que oye y rechaza, no el que nunca oyó. Dios es Salvador de todos los que se salvan, sepan o no su nombre.",
+          "va": "inclusiva"
+        }
+      ]
+    },
+    "atenas": {
+      "x": "Dices que hay otros caminos. En Atenas, Pablo les habla a griegos que adoraban a otros dioses. Les dice que Dios disimuló, o pasó por alto, los tiempos de ignorancia, y que ahora manda a todos, en todo lugar, que se arrepientan.",
+      "p": [
+        {
+          "r": "ACT.17.30",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G0052",
+            "G3837"
+          ]
+        }
+      ],
+      "q": "¿Qué haces con ese «ahora, a todos, en todo lugar»?",
+      "op": [
+        {
+          "b": "Es el mensaje de Pablo; cada religión tiene su propia revelación",
+          "s": "Si es así, ningún libro de una religión manda sobre las otras, y la Biblia es una voz entre varias. Te toca decir qué hace buena a una religión.",
+          "va": "plural"
+        },
+        {
+          "b": "Leo desde la Torá: Dios pide a las naciones lo que pidió a Noé, no que se conviertan",
+          "s": "Si es así, la Biblia hebrea basta, y las naciones pueden estar bien con Dios sin hacerse judías ni cristianas. Las palabras de Pablo no te obligan.",
+          "va": "judia"
+        },
+        {
+          "b": "Dios pasó por alto la ignorancia: no culpa al que nunca pudo oír",
+          "s": "Si es así, corriges tu primera respuesta: no todas las religiones salvan, pero Dios no condena por lo que no se pudo saber. Te toca explicar la cadena de Romanos 10.",
+          "va": "oir"
+        }
+      ]
+    }
+  },
+  "llegadas": {
+    "explicita": {
+      "t": "Solo se salva quien cree en Jesús de forma consciente",
+      "a": "Muchas iglesias evangélicas y reformadas. La Confesión de Westminster (1646) y el Pacto de Lausana (1974) niegan que se salve uno por otras religiones.",
+      "x": "Todos pecaron. La creación y la conciencia dejan a todos sin excusa, pero no salvan. La salvación viene por oír de Cristo y creer en él; por eso la iglesia tiene que predicar en todo lugar. Quien muere sin creer queda fuera. Dios es justo, porque nadie merece ser salvo. Muchos de esta postura dejan aparte a los niños y a quienes no pueden entender.",
+      "f": "Juan 14:6. Hechos 4:12. Romanos 10:13-17. Juan 3:18 y 3:36. Romanos 1:20, «son inexcusables». Hechos 11:14, donde a Cornelio se le anuncia que Pedro le dirá palabras por las cuales será salvo.",
+      "c": "Les objetan que así el destino de millones depende de dónde nacieron, cuando Dios no hace acepción de personas. También, que los creyentes de antes de Cristo, como Abraham, no supieron su nombre y fueron justos.",
+      "pend": [
+        {
+          "r": "MAT.25.37-40",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Los justos no sabían que servían a Cristo: «¿cuándo te vimos?». Se salvan por lo que hicieron con los pequeños.",
+          "c": "Dicen que «mis hermanos pequeñitos» son los discípulos, y que las naciones se juzgan por cómo trataron a los mensajeros de Cristo. Los justos ya eran suyos."
+        },
+        {
+          "r": "ACT.17.30",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Dios pasó por alto los tiempos de ignorancia. Eso parece decir que no condenó a los que no podían saber.",
+          "c": "Dicen que «pasar por alto» es no castigar en seguida, por paciencia, como Romanos 3:25 dice de los pecados pasados, aunque allí la palabra griega es otra. El llamado de ahora deja claro que hace falta arrepentirse."
+        },
+        {
+          "r": "ACT.10.34-35",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "En toda nación, Dios se agrada del que le teme y obra justicia. No dice «del que cree en Jesús».",
+          "c": "Dicen que «acepto» quiere decir que Dios no excluye a nadie por su nación, no que ya esté salvo. Por eso Cornelio necesitó oír a Pedro."
+        }
+      ]
+    },
+    "inclusiva": {
+      "t": "Cristo salva aun a quien no lo conoció",
+      "a": "La Iglesia católica, sobre todo desde el Concilio Vaticano II (Lumen gentium 16, 1964); Karl Rahner lo explicó con la idea de «cristianos anónimos». También algunos teólogos evangélicos.",
+      "x": "Nadie se salva sino por Cristo, pero no todos los que Cristo salva saben su nombre. Dios da su gracia a quien lo busca con sinceridad y sigue su conciencia, como a los justos de antes de Cristo. Si se salva, es por Cristo y no por su religión. La predicación sigue siendo necesaria: da a conocer lo que Dios ya obra en secreto, y no se sabe a quién alcanza.",
+      "f": "Hechos 10:34-35. Romanos 2:14-16. Mateo 25:37-40, «¿cuándo te vimos?». 1 Timoteo 2:4 y 4:10. Juan 1:9, la luz que alumbra a todo hombre. Hechos 14:17, Dios no se dejó sin testimonio.",
+      "c": "Les objetan que si se puede salvar sin oír, predicar ya no es urgente, y que Romanos 10 dice que la fe viene por el oír. También, que llamar cristiano a quien no quiere serlo no respeta lo que él cree.",
+      "pend": [
+        {
+          "r": "ROM.10.14",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Pablo dice que no se puede creer en aquel de quien no se ha oído.",
+          "c": "Dicen que habla de la fe plena en Cristo, y que Dios obra antes de esa fe, como con Abraham, que creyó a Dios sin saber el nombre de Jesús (Romanos 4:3)."
+        },
+        {
+          "r": "JHN.3.18",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "El que no cree ya es condenado, porque no creyó en el nombre del Hijo.",
+          "c": "Dicen que habla del que oye y rechaza la luz, como explica el versículo siguiente, no del que nunca oyó."
+        },
+        {
+          "r": "ACT.4.12",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "No hay otro nombre «en que podamos ser salvos». Parece que hay que invocar ese nombre.",
+          "c": "Dicen que el texto habla de por quién se salva uno, no de qué sabe el que se salva: todo el que se salva, se salva por ese nombre."
+        }
+      ]
+    },
+    "despues": {
+      "t": "Quien no oyó en vida, oye de Cristo después de morir",
+      "a": "Clemente de Alejandría, hacia el año 200, enseñó que el Señor predicó el evangelio en el Hades. Hoy, algunos teólogos protestantes, y los Santos de los Últimos Días con su propia doctrina.",
+      "x": "Nadie se salva sin Cristo, y nadie se pierde sin haber oído de él. El que no lo conoció en vida tiene ocasión de oírlo después de la muerte, y allí cree o no. Cristo bajó a los muertos y les anunció el evangelio. Así se juntan los textos que piden fe en él con los que dicen que Dios quiere salvar a todos.",
+      "f": "1 Pedro 3:18-20 y 4:6. Efesios 4:9, «había descendido primero á las partes más bajas de la tierra». Juan 5:25, «los muertos oirán la voz del Hijo de Dios». 1 Timoteo 2:4.",
+      "c": "Les objetan que Pedro habla solo de los del tiempo de Noé, que no dice que alguno creyera allí, y que Hebreos 9:27 pone el juicio después de la muerte, no otra ocasión.",
+      "pend": [
+        {
+          "r": "HEB.9.27",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Está establecido morir una vez, y después el juicio.",
+          "c": "Dicen que el juicio no impide oír antes de ser juzgado: 1 Pedro 4:6 dice que el evangelio se anunció a muertos para que vivan en espíritu."
+        },
+        {
+          "r": "LUK.16.26",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Entre los muertos hay una gran sima que nadie puede cruzar.",
+          "c": "Dicen que el rico y sus hermanos tenían a Moisés y a los profetas en vida (16:29). La parábola habla de los que oyeron, no de los que nunca oyeron."
+        }
+      ]
+    },
+    "todos": {
+      "t": "Al final todos se salvan por Cristo",
+      "a": "Orígenes, hacia el año 230, según muchos lo leen; se discute si lo enseñó así. Hoy, algunos teólogos y grupos universalistas cristianos.",
+      "x": "Cristo es el único camino, y por ese camino al final pasan todos. Dios es Salvador de todos, y lo que quiere se cumple. Unos creen en vida; otros, después de un juicio que corrige. Toda rodilla se doblará y toda lengua confesará a Jesús. Nadie se salva sin él, pero nadie queda fuera de él.",
+      "f": "1 Timoteo 2:4 y 4:10. Filipenses 2:10-11. Romanos 5:18 y 11:32. 1 Corintios 15:22. Colosenses 1:20. 1 Pedro 4:6.",
+      "c": "Les objetan que Jesús habla de quienes van al castigo eterno y de un pecado sin perdón en el siglo venidero. Y que si todos se salvan, el llamado a decidir hoy pierde peso.",
+      "pend": [
+        {
+          "r": "MAT.25.46",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Castigo y vida van juntos, con la misma palabra, eterno.",
+          "c": "Dicen que aiónios dice a qué siglo pertenece el castigo, no que no acabe. La vida no acaba por otra razón: porque es la vida de Dios."
+        },
+        {
+          "r": "2TH.1.9",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Habla de una perdición eterna, lejos de la presencia del Señor.",
+          "c": "Dicen que es perdición del siglo venidero, y que lo que se destruye es la rebeldía, no la persona que Dios quiere salvar."
+        }
+      ]
+    },
+    "plural": {
+      "t": "Hay varios caminos hacia el mismo Dios",
+      "a": "El filósofo cristiano John Hick, desde 1973, y otros teólogos pluralistas. En el hinduismo se cita mucho un verso del Rig Veda (1.164.46): lo que es, es uno; los sabios lo nombran de muchos modos.",
+      "x": "Dios, o lo real, es más grande que cualquier religión. Cada tradición lo conoce en parte, con su lengua y su cultura, y cada una produce gente buena y santa. Los textos que dicen «nadie» y «ningún otro» son el lenguaje de quien ama lo suyo, no un juicio sobre los demás. Lo que salva es dejar el egoísmo y volverse a lo real.",
+      "f": "Hechos 10:34-35. Hechos 17:26-28, Dios no está lejos de nadie. Romanos 2:14-15. Malaquías 1:11, «grande es mi nombre entre las gentes; y en todo lugar se ofrece á mi nombre».",
+      "c": "Les objetan que las religiones no dicen lo mismo: unas tienen un Dios personal y otras no; unas esperan resurrección y otras volver a nacer. Decir que todas hablan de lo mismo es poner una idea propia por encima de todas.",
+      "pend": [
+        {
+          "r": "ACT.4.12",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Pedro no dice «nuestro nombre», sino que no hay otro debajo del cielo.",
+          "c": "Dicen que es la confesión de una comunidad perseguida, no una teoría sobre religiones que Pedro no conocía."
+        },
+        {
+          "r": "JHN.14.6",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Jesús no se pone como un camino entre varios, sino como el camino al Padre.",
+          "c": "Dicen que Juan muestra la fe de su iglesia, y que el mismo evangelio habla de una luz que alumbra a todo hombre (1:9)."
+        }
+      ]
+    },
+    "judia": {
+      "t": "Lectura judía: los justos de las naciones tienen parte",
+      "a": "El judaísmo. En la Tosefta (Sanedrín 13), hacia el siglo III, el rabí Josué dice, contra el rabí Eliezer, que los justos de las naciones tienen parte en el mundo venidero. Maimónides lo recoge.",
+      "x": "Israel tiene la Torá y su pacto, pero Dios es juez de todos los pueblos y no pide a todos hacerse judíos. A los hijos de Noé, que son toda la humanidad, les pidió pocos mandamientos: no adorar ídolos, no matar, no robar, hacer justicia. Quien los guarda es justo y tiene parte en el mundo venidero, sin conocer a Jesús ni hacerse judío.",
+      "f": "Génesis 9:1-7, lo que Dios manda a Noé y a sus hijos. Jonás 3:10, Dios perdona a Nínive, que no se hizo parte de Israel. Malaquías 1:11. Isaías 56:7, «casa de oración... de todos los pueblos».",
+      "c": "Los cristianos les objetan que los profetas esperan que las naciones vengan al Dios de Israel por su Mesías. Y dentro del judaísmo se discute si basta guardar esos mandamientos o hay que guardarlos porque Dios los mandó.",
+      "pend": [
+        {
+          "r": "ACT.4.12",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Pedro, judío, se lo dice a los jefes de Israel: no hay otro nombre para salvarse, tampoco para judíos.",
+          "c": "Leen que es la fe de los seguidores de Jesús, que el judaísmo no acepta. La Biblia hebrea no pone la salvación en el nombre de un hombre."
+        },
+        {
+          "r": "ISA.45.22-23",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Dios llama a todos los términos de la tierra a mirarlo y ser salvos. Pablo aplica a Jesús lo de «toda rodilla» (Filipenses 2:10).",
+          "c": "Leen que habla del Dios de Israel, al que las naciones vendrán, y que aplicarlo a Jesús es una lectura cristiana."
+        }
+      ]
+    }
+  }
+}

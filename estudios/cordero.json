@@ -1,0 +1,46 @@
+{
+  "id": "cordero",
+  "t": "El cordero de Dios: ¿de qué cordero hablan?",
+  "d": "Juan el Bautista dice «el Cordero de Dios, que quita el pecado del mundo». En la Biblia hay varios corderos, y no todos quitan pecados.",
+  "pasos": [
+    {
+      "t": "Dos palabras para cordero",
+      "x": ["Juan el Bautista dice amnós. Esa palabra sale 4 veces en el Nuevo Testamento: dos en Juan 1, una en Hechos 8, que cita a Isaías, y una en 1 Pedro.", "Apocalipsis usa otra, arníon, 29 veces. Todas menos una son para el Cordero; la otra es la bestia con «dos cuernos semejantes á los de un cordero» (13:11). En 5:6 el Cordero está en medio del trono, «como inmolado», con siete cuernos.", "El verbo de «quita el pecado» es áiro: levantar, cargar, llevar fuera."],
+      "p": [{ "r": "JHN.1.29", "v": ["rv1909", "blm", "kjv"], "w": ["G0286", "G0142", "G0266"] }, { "r": "JHN.1.36", "v": ["rv1909"], "w": ["G0286"] }, { "r": "REV.5.6", "v": ["rv1909", "blm"], "w": ["G0721", "G4969", "G2768"] }, { "r": "REV.13.11", "v": ["rv1909"], "w": ["G0721"] }]
+    },
+    {
+      "t": "El cordero de Pascua",
+      "x": ["En Éxodo 12 cada familia toma un cordero el día diez y lo mata el catorce, entre las dos tardes. Puede ser «de las ovejas o de las cabras», sin defecto.", "Su sangre va en las puertas como señal: Dios ve la sangre y pasa de largo. Éxodo 12 no usa ninguna palabra de pecado ni de expiación. Lo que se cuenta es una liberación.", "Una regla más: no se le quiebra ningún hueso."],
+      "p": [{ "r": "EXO.12.3", "v": ["rv1909"], "w": ["H7716"] }, { "r": "EXO.12.5", "v": ["rv1909", "blm"], "w": ["H8549", "H5795"] }, { "r": "EXO.12.6", "v": ["rv1909"], "w": ["H7819"] }, { "r": "EXO.12.13", "v": ["rv1909", "blm"], "w": ["H1818", "H6452"] }, { "r": "EXO.12.46", "v": ["rv1909"], "w": ["H6106", "H7665"] }]
+    },
+    {
+      "t": "Isaac y el siervo de Isaías",
+      "x": ["Abraham le dice a Isaac: «Dios se proveerá de cordero». Es la misma palabra hebrea del cordero de Pascua, se. Pero al final Dios no da un cordero: da un carnero, áyil, y muere en lugar de Isaac.", "Isaías 53 dice del siervo que fue llevado «como cordero» al matadero, callado. La traducción griega antigua pone «como oveja al matadero» y «como cordero delante del que lo trasquila»: ahí usa amnós, la palabra del Bautista. En Hechos 8 Felipe le explica ese texto a un etíope hablando de Jesús."],
+      "p": [{ "r": "GEN.22.8", "v": ["rv1909", "blm"], "w": ["H7716"] }, { "r": "GEN.22.13", "v": ["rv1909"], "w": ["H0352"] }, { "r": "ISA.53.7", "v": ["rv1909", "lxx"], "w": ["H7716"] }, { "r": "ACT.8.32", "v": ["rv1909"], "w": ["G0286"] }]
+    },
+    {
+      "t": "El que carga los pecados es un macho cabrío",
+      "x": ["En el día de la expiación hay dos machos cabríos, no corderos. Uno se sacrifica. Sobre el otro, Aarón pone las manos, confiesa los pecados del pueblo y lo manda al desierto. Ese «llevará sobre sí todas las iniquidades».", "El verbo hebreo es nasá. Es el mismo de Isaías 53:12: el siervo «llevó el pecado de muchos». En estos textos el que carga los pecados es el macho cabrío o el siervo. Del cordero de Pascua no se dice."],
+      "p": [{ "r": "LEV.16.8", "v": ["rv1909"], "w": ["H8163", "H5799"] }, { "r": "LEV.16.21", "v": ["rv1909"], "w": ["H8163", "H5771"] }, { "r": "LEV.16.22", "v": ["rv1909", "blm"], "w": ["H5375", "H5771"] }, { "r": "ISA.53.12", "v": ["rv1909"], "w": ["H5375", "H2399"] }]
+    },
+    {
+      "t": "La fecha: Juan y los otros tres",
+      "x": ["En Marcos, la cena se prepara el día «cuando sacrificaban la pascua», para comerla con Jesús. En Juan, la mañana del juicio los judíos aún no han comido la pascua, y Pilato presenta a Jesús en «la víspera de la Pascua, y como la hora de sexta».", "Josefo cuenta que los corderos se mataban de la hora novena a la undécima. Así, en el orden de Juan, Jesús muere el día en que se mataban los corderos.", "Otros leen «víspera de la Pascua» como el viernes de la semana de fiesta, y «comer la pascua» en 18:28 como otra comida de esos días. Así las fechas coinciden. Se discute."],
+      "p": [{ "r": "MRK.14.12", "v": ["rv1909", "blm"], "w": ["G3957", "G2380"] }, { "r": "JHN.18.28", "v": ["rv1909"], "w": ["G3957"] }, { "r": "JHN.19.14", "v": ["rv1909", "blm", "kjv"], "w": ["G3904", "G3957"] }]
+    },
+    {
+      "t": "Pablo y Pedro ya lo dicen",
+      "x": ["Pablo, en una carta de hacia el año 55, escribe: «nuestra pascua, que es Cristo, fue sacrificada». Pedro habla de la sangre de Cristo «como de un cordero sin mancha».", "Juan cuenta que a Jesús no le quebraron las piernas: «hueso no quebrantaréis de él». La frase puede venir de la regla de la Pascua, en Éxodo y en Números, o del Salmo 34, que habla del justo. Juan no dice cuál; esa pregunta tiene su ficha en Razonar."],
+      "p": [{ "r": "1CO.5.7", "v": ["rv1909", "blm", "kjv"], "w": ["G3957", "G2380"] }, { "r": "1PE.1.19", "v": ["rv1909", "blm"], "w": ["G0286", "G0299"] }, { "r": "JHN.19.36", "v": ["rv1909"], "w": ["G3747", "G4937"] }, { "r": "NUM.9.12", "v": ["rv1909"], "w": ["H6106", "H6453"] }, { "r": "PSA.34.20", "v": ["rv1909"], "w": ["H6106", "H7665"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "Es el cordero de Pascua", "a": "Lectura de muchos comentaristas católicos, ortodoxos y protestantes", "x": "Juan arma su relato para que Jesús muera como el cordero pascual: el día de la preparación, a la hora de los corderos, sin hueso quebrado. Su sangre libra como la de las puertas en Egipto.", "f": "Se apoya en Juan 19:14 y 19:36, 1 Corintios 5:7 y Éxodo 12. Melitón de Sardes, en el siglo II, ya predica la Pascua así.", "c": "En Éxodo el cordero de Pascua no quita pecados, y Juan 1:29 dice «que quita el pecado del mundo». Además, Marcos pone otra fecha." },
+    { "q": "Es el siervo de Isaías 53", "a": "Lectura de una parte de los estudiosos", "x": "El Bautista piensa en el siervo que va callado como cordero y lleva el pecado de muchos. Por eso el cordero «quita el pecado».", "f": "Se apoya en Isaías 53:7, que en griego usa amnós, en Isaías 53:12 y en Hechos 8:32-35.", "c": "Isaías dice «como cordero»: es una comparación, no un animal de sacrificio. Juan 1:29 no cita a Isaías. Y si hablaba del siervo, se pregunta por qué no dijo «siervo de Dios»." },
+    { "q": "Todos los sacrificios en uno", "a": "Lectura de muchos Padres de la Iglesia y de predicadores", "x": "Juan junta a propósito el cordero de Pascua, el carnero de Isaac, el siervo de Isaías y los sacrificios por el pecado. Ninguna figura sola dice todo lo que hace Jesús.", "f": "Se apoya en Génesis 22:8, Éxodo 12, Levítico 16 e Isaías 53. Melitón de Sardes ya une a Isaac, el carnero y el cordero.", "c": "Si cabe todo, la palabra deja de decir algo preciso. Y Levítico 16 usa machos cabríos, no corderos." },
+    { "q": "Es un cordero que vence", "a": "Lectura de C. H. Dodd y otros estudiosos del siglo XX", "x": "El cordero de Juan es como el de Apocalipsis: un jefe del rebaño, con cuernos, que acaba con el pecado venciéndolo, no como ofrenda. Enoc 90:9 habla de corderos a los que les crecen cuernos.", "f": "Se apoya en Apocalipsis 5:6 y 17:14 y en las visiones de animales de 1 Enoc 89-90.", "c": "Apocalipsis usa arníon y Juan 1:29 amnós. Y en Enoc el cordero que guía tiene que volverse otro animal; otros estudiosos, como Loren Johns, dicen que no hay ahí un mesías cordero." },
+    { "q": "La Pascua recuerda una liberación", "a": "Lectura judía", "x": "El cordero de Pascua se comía para recordar la salida de Egipto, no para quitar pecados. Desde que cayó el templo, en el año 70, ya no se sacrifica. Isaías 53, para muchos comentaristas judíos, como Rashi hacia el año 1100, habla de Israel.", "f": "Se apoya en Éxodo 12:13-14 y 12:26-27, y en que el día de la expiación, Levítico 16, es otra fiesta con otros animales.", "c": "El Talmud de Babilonia (Sanedrín 98b) aplica Isaías 53:4 al Mesías: entre los mismos rabinos hubo otra lectura." }
+  ],
+  "chocan": "Casi todas aceptan que el Bautista usa la palabra amnós y que Juan pone la muerte de Jesús en «la víspera de la Pascua», aunque no todas leen esa fecha igual. Chocan en cuál cordero tenía en mente y en si el que quita pecados puede ser el de Pascua.",
+  "pregunta": "Lee Éxodo 12:13 y Levítico 16:22. ¿Qué hace cada animal? ¿Cuál de los dos se parece más a «quita el pecado del mundo»?"
+}

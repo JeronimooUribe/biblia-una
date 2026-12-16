@@ -1,0 +1,40 @@
+{
+  "id": "satan",
+  "t": "¿Quién es el satán?",
+  "d": "En hebreo satán es una palabra común: adversario. En unos textos lleva artículo, en otros no, y en el Nuevo Testamento ya es un nombre.",
+  "pasos": [
+    {
+      "t": "Satán es una palabra común",
+      "x": ["Satán sale 27 veces en el Antiguo Testamento hebreo. Quiere decir adversario, el que se pone en contra. Fuera de Job, Zacarías y 1 Crónicas sale nueve veces: dos para el ángel de Jehová, seis para personas y una en el Salmo 109.", "El primero al que la Biblia llama satán es el ángel de Jehová, que se pone en el camino de Balaam «por adversario suyo». Él mismo dice: «yo he salido para contrarrestarte». Y Dios levanta un satán contra Salomón: Adad, un príncipe de Edom."],
+      "p": [{ "r": "NUM.22.22", "v": ["rv1909", "ylt"], "w": ["H4397", "H7854"] }, { "r": "NUM.22.32", "v": ["rv1909", "ylt"], "w": ["H7854"] }, { "r": "1KI.11.14", "v": ["rv1909"], "w": ["H7854"] }, { "r": "PSA.109.6", "v": ["rv1909", "blm"], "w": ["H7854"] }]
+    },
+    {
+      "t": "El satán, con artículo",
+      "x": ["En Job 1 y 2 y en Zacarías 3 el hebreo dice hasatán, «el satán». Con artículo suena a cargo: el adversario, el acusador. En Job sale 14 veces y las 14 con artículo. Young traduce «the Adversary», sin nombre propio.", "Ese satán se presenta ante Jehová entre los hijos de Dios, y para tocar a Job necesita que Jehová se lo permita. En Zacarías está a la derecha del sumo sacerdote Josué «para serle adversario», con el verbo de la misma raíz. Y Jehová le dice: «Jehová te reprenda»."],
+      "p": [{ "r": "JOB.1.6", "v": ["rv1909", "ylt"], "w": ["H7854"] }, { "r": "JOB.1.12", "v": ["rv1909"], "w": ["H7854"] }, { "r": "ZEC.3.1", "v": ["rv1909", "ylt"], "w": ["H7854", "H7853"] }, { "r": "ZEC.3.2", "v": ["rv1909"], "w": ["H7854"] }]
+    },
+    {
+      "t": "Sin artículo: el censo de David",
+      "x": ["En 1 Crónicas 21:1 satán va sin artículo. Por eso se discute si ahí ya es un nombre, Satanás, como pone la Reina-Valera de 1909, o «un adversario», como traduce Young.", "El mismo hecho está en 2 Samuel 24:1. Allí se enciende la ira de Jehová y el hebreo dice «e incitó», sin nombrar a nadie más: casi todas las versiones entienden que fue Jehová. Young pone entre corchetes «un adversario», tomado de Crónicas. Crónicas se escribió después de Samuel, y en ese lugar pone a satán."],
+      "p": [{ "r": "1CH.21.1", "v": ["rv1909", "ylt"], "w": ["H7854", "H5496"] }, { "r": "2SA.24.1", "v": ["rv1909", "ylt"], "w": ["H3068", "H5496"] }]
+    },
+    {
+      "t": "La serpiente no se llama satán",
+      "x": ["En Génesis 3 habla una serpiente, najásh, «astuta, más que todos los animales del campo». El texto no la llama satán ni diablo, y la palabra satán no sale en todo Génesis.", "La unión llega después. Sabiduría 2:24 dice que la muerte entró en el mundo «por la envidia del diablo», sin nombrar la serpiente. Apocalipsis 12:9 junta los nombres: el dragón, la serpiente antigua, que se llama Diablo y Satanás."],
+      "p": [{ "r": "GEN.3.1", "v": ["rv1909"], "w": ["H5175", "H6175"] }, { "r": "WIS.2.24", "v": ["ta1884", "blm"] }, { "r": "REV.12.9", "v": ["rv1909"], "w": ["G3789", "G1228", "G4567"] }]
+    },
+    {
+      "t": "En el Nuevo Testamento ya es alguien",
+      "x": ["Mateo cuenta que Jesús fue tentado por el diábolos, el diablo, palabra griega que también se usa para el calumniador. Al final Jesús le dice: «Vete, Satanás».", "En Juan 8:44 el diablo es homicida desde el principio y padre de la mentira. Pero en Mateo 16 Jesús llama Satanás a Pedro, cuando Pedro quiere apartarlo de la cruz: la palabra sigue sirviendo para quien estorba."],
+      "p": [{ "r": "MAT.4.1", "v": ["rv1909", "blm"], "w": ["G1228"] }, { "r": "MAT.4.10", "v": ["rv1909"], "w": ["G4567"] }, { "r": "JHN.8.44", "v": ["rv1909"], "w": ["G1228", "G5583"] }, { "r": "MAT.16.23", "v": ["rv1909"], "w": ["G4567"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "Un ángel caído", "a": "Lectura cristiana tradicional, católica, ortodoxa y protestante", "x": "Satanás es un ángel creado bueno que se rebeló y arrastró a otros. Es el mismo en Génesis 3, en Job, en Zacarías y en los evangelios. La Biblia lo va mostrando cada vez más claro.", "f": "Se apoya en Juan 8:44, Apocalipsis 12:9, Lucas 10:18 («veía a Satanás, como un rayo, que caía del cielo») y 2 Pedro 2:4. Muchos leen también Isaías 14 y Ezequiel 28 como su caída.", "c": "Ningún texto del Antiguo Testamento cuenta esa caída ni llama satán a la serpiente. Isaías 14 habla del rey de Babilonia y Ezequiel 28 del rey de Tiro." },
+    { "q": "El acusador al servicio de Dios", "a": "Lectura de muchos estudiosos del Antiguo Testamento, judíos y cristianos", "x": "En Job y en Zacarías el satán es un cargo en la corte del cielo: el fiscal que pone a prueba y acusa. No es el enemigo de Dios; actúa con su permiso. La figura del rival de Dios aparece más tarde.", "f": "Se apoya en el artículo de Job 1:6 y Zacarías 3:1, en el permiso de Job 1:12 y 2:6, y en que Números 22:22 llama satán al mismo ángel de Jehová.", "c": "Ya en Job el satán busca que Job blasfeme contra Dios (1:11), y en Zacarías Jehová le dice «Jehová te reprenda». No parece un funcionario neutral." },
+    { "q": "El impulso al mal (yétser hará)", "a": "Lectura judía rabínica", "x": "Dios hizo al ser humano con dos impulsos, al bien y al mal. El satán es otra manera de nombrar el impulso al mal: primero tienta y después acusa. La palabra yétser ya sale en Génesis 8:21, «el intento del corazón del hombre es malo».", "f": "Se apoya en Génesis 6:5 y 8:21. En el Talmud de Babilonia, reunido hacia el año 500, Resh Laquish dice que Satanás, el impulso al mal y el ángel de la muerte son uno, y para unir al satán de Job con el impulso al mal usa Génesis 6:5. Sirácida 21:27 dice que el impío que maldice al adversario maldice su propia alma; en griego la palabra es Satanás.", "c": "En Job el satán habla con Dios aparte, antes de que Job haga nada. Y en los evangelios tienta a Jesús desde fuera." },
+    { "q": "Una figura del mal, no un ser aparte", "a": "Lectura de algunos teólogos modernos y de grupos como los cristadelfianos", "x": "Satanás es una manera de hablar del mal: la oposición a Dios en las personas y en los poderes. Se le da nombre y figura para mostrar que el mal es real y fuerte, no para afirmar un ser invisible aparte.", "f": "Se apoya en que satán es palabra común en el Antiguo Testamento, en que Jesús llama Satanás a Pedro en Mateo 16:23, y en que Apocalipsis 12:3 lo pinta como un dragón de siete cabezas, lenguaje de imágenes.", "c": "Los evangelios cuentan diálogos de Jesús con Satanás y le dan voluntad propia, como en Lucas 22:31: «Satanás os ha pedido para zarandaros»." }
+  ],
+  "chocan": "Todas aceptan que satán quiere decir adversario y que la palabra sirve también para personas. Chocan en si el satán de Job, la serpiente y el Satanás de los evangelios son el mismo, y en si es un ser con voluntad propia.",
+  "pregunta": "Lee 2 Samuel 24:1 y 1 Crónicas 21:1 uno detrás del otro. ¿Qué te dice que el mismo hecho se cuente con Jehová en uno y con satán en el otro?"
+}

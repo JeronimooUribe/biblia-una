@@ -1,0 +1,610 @@
+{
+  "id": "mal",
+  "t": "Si Dios es bueno y todo lo puede, ¿por qué hay mal?",
+  "d": "Son tres piezas: Dios es bueno, Dios puede, el mal existe. Cada respuesta precisa una, y eso obliga a explicar otra cosa.",
+  "inicio": "a",
+  "nodos": {
+    "a": {
+      "x": "Habacuc junta las tres piezas y reclama. Dios es tan limpio que no puede ver el mal, y aun así ve al impío destruir al más justo y calla. Eclesiastés añade que a los justos les toca a veces lo de los impíos.",
+      "p": [
+        {
+          "r": "HAB.1.13",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "H7451"
+          ]
+        },
+        {
+          "r": "ECC.8.14",
+          "v": [
+            "rv1909"
+          ]
+        }
+      ],
+      "q": "Dios es bueno, Dios puede, el mal existe. ¿Cuál pieza hay que precisar?",
+      "op": [
+        {
+          "b": "«Bueno»: Dios permite el mal por una razón que vale la pena",
+          "s": "Si es así, ser bueno no es lo mismo que evitar todo dolor. Las tres piezas caben, pero queda la deuda de decir cuál es esa razón.",
+          "va": "b"
+        },
+        {
+          "b": "«Puede»: ni Dios puede hacer gente libre y a la vez manejarla",
+          "s": "Si es así, «todo lo puede» no incluye lo que se contradice solo. Las tres piezas caben, pero hay que explicar por qué no detiene al que va a hacer daño.",
+          "va": "c"
+        },
+        {
+          "b": "«Mal»: lo que se sufre es casi siempre lo que alguien se buscó",
+          "s": "Si es así, el mal es justicia y no choca con un Dios bueno. Pero entonces, ante cada persona que sufre, hay que poder decir qué hizo.",
+          "va": "d"
+        },
+        {
+          "b": "Ninguna: las tres no caben juntas",
+          "s": "Si es así, una de las tres es falsa. Pero para decir que no caben hay que mostrar que no existe ninguna razón posible, no solo que no se ve.",
+          "va": "j"
+        }
+      ]
+    },
+    "b": {
+      "x": "Lamentaciones dice que Dios no aflige de corazón a los hombres. En Job, Dios mismo dice que a Job lo arruinaron «sin causa». Si hay una razón, ahí no es un castigo.",
+      "p": [
+        {
+          "r": "LAM.3.32-33",
+          "v": [
+            "rv1909",
+            "blm"
+          ]
+        },
+        {
+          "r": "JOB.2.3",
+          "v": [
+            "rv1909"
+          ],
+          "w": [
+            "H2600"
+          ]
+        }
+      ],
+      "q": "¿Cuál es la razón por la que un Dios bueno permite el mal?",
+      "op": [
+        {
+          "b": "Formar a la persona: sin dificultad no hay paciencia ni valor",
+          "s": "Se precisa «bueno»: bueno es el que hace crecer, no el que evita todo golpe. Entonces hay que explicar el dolor que no hace crecer a nadie.",
+          "va": "f"
+        },
+        {
+          "b": "Que haya gente libre: ese bien trae el riesgo del mal",
+          "s": "Entonces Dios no quiere el mal; quiere la libertad y acepta el riesgo. Hay que explicar por qué no detiene la mano antes de lo peor.",
+          "va": "c"
+        },
+        {
+          "b": "No la sabemos: Dios tiene un propósito y no siempre lo dice",
+          "s": "Entonces se confía en que la razón existe sin poder mostrarla. Hay que decir al menos si Dios quiere ese mal o solo lo deja pasar.",
+          "va": "g"
+        }
+      ]
+    },
+    "c": {
+      "x": "La mujer y el hombre comen del árbol que Dios les prohibió, y él no les detiene la mano. Más adelante le dice a Israel que escoja entre la vida y la muerte. Los dos caminos están abiertos.",
+      "p": [
+        {
+          "r": "GEN.3.6",
+          "v": [
+            "rv1909"
+          ]
+        },
+        {
+          "r": "DEU.30.19",
+          "v": [
+            "rv1909",
+            "blm"
+          ]
+        }
+      ],
+      "q": "Si Dios puede, ¿por qué no detuvo la mano?",
+      "op": [
+        {
+          "b": "Pudo, pero si frena cada mala elección, ya no hay elección",
+          "s": "Se precisa «puede»: no hay forma de dar libertad y a la vez no darla. Entonces queda explicado el mal que hace la gente. Falta el que nadie escoge.",
+          "va": "h"
+        },
+        {
+          "b": "Al crear seres libres dejó de controlarlo todo, y sufre con ellos",
+          "s": "Se precisa «puede»: su poder tiene un límite, puesto por él o por lo que es amar. Hay que explicar los textos donde nada le es difícil.",
+          "va": "i"
+        }
+      ]
+    },
+    "d": {
+      "x": "Le preguntan a Jesús quién pecó para que uno naciera ciego, y dice que ni él ni sus padres. De los dieciocho que mató una torre dice que no eran más culpables. En Juan 5:14, en cambio, une el pecado con «alguna cosa peor».",
+      "p": [
+        {
+          "r": "JHN.9.1-3",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G2443"
+          ]
+        },
+        {
+          "r": "LUK.13.4-5",
+          "v": [
+            "rv1909"
+          ]
+        }
+      ],
+      "q": "Cuando el que sufre no se lo buscó, ¿cómo se explica su mal?",
+      "op": [
+        {
+          "b": "Vive en un mundo dañado: el pecado entró y alcanza a todos",
+          "s": "Entonces el mal no es el pago de cada uno, sino algo que heredan todos. Falta explicar cómo llega eso hasta una torre que se cae.",
+          "va": "h"
+        },
+        {
+          "b": "Hay un para qué: «para que las obras de Dios se manifiesten»",
+          "s": "Entonces la pieza que se precisa es «bueno»: Dios tiene un fin con ese mal. Hay que decir si él mandó esa ceguera o la aprovechó.",
+          "va": "g"
+        },
+        {
+          "b": "No se explica: sufre sin merecerlo, y eso es lo que no cuadra",
+          "s": "Entonces la justicia no resuelve el problema. Queda por ver si no encontrar la razón prueba que no la hay.",
+          "va": "j"
+        },
+        {
+          "b": "Sí hay causa, aunque no se vea: nadie sufre sin que le toque",
+          "s": "Se precisa «mal»: no hay sufrimiento inocente, solo causas que no se conocen. Hay que explicar por qué en Job es Dios mismo quien dice que fue «sin causa».",
+          "va": "L6"
+        }
+      ]
+    },
+    "f": {
+      "x": "Santiago dice que la prueba produce paciencia. Herodes manda matar a los niños de Belén. Mateo no dice que eso le enseñara algo a alguien: dice que Raquel «no quiso ser consolada».",
+      "p": [
+        {
+          "r": "JAS.1.2-4",
+          "v": [
+            "rv1909",
+            "blm"
+          ]
+        },
+        {
+          "r": "MAT.2.18",
+          "v": [
+            "rv1909"
+          ]
+        }
+      ],
+      "q": "¿Dónde entra el dolor que no forma a nadie?",
+      "op": [
+        {
+          "b": "Esta vida no es toda: lo que falta crecer se completa después",
+          "s": "Entonces la cuenta no se cierra aquí y todo depende de que haya otra vida. Sin ella, esos niños se quedan sin respuesta.",
+          "va": "L2"
+        },
+        {
+          "b": "El peligro tiene que ser de verdad; no viene a la medida de cada uno",
+          "s": "Entonces Dios quiso un mundo con riesgo, no cada desgracia. Hay que explicar por qué tanto riesgo, si con menos también se aprende.",
+          "va": "L2"
+        },
+        {
+          "b": "No entra ahí: tiene que haber otra razón, y no la vemos",
+          "s": "Entonces formar a la persona explica unos males y otros no. Para los demás hay que decir si Dios los quiere o solo los deja pasar.",
+          "va": "g"
+        }
+      ]
+    },
+    "g": {
+      "x": "En Isaías, Dios dice que hace la paz y cría el mal; el hebreo ra sirve para maldad y para desgracia. Santiago dice que Dios no tienta a nadie. José les dice a sus hermanos que ellos pensaron mal y Dios lo encaminó a bien.",
+      "p": [
+        {
+          "r": "ISA.45.7",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "H7451"
+          ]
+        },
+        {
+          "r": "JAS.1.13",
+          "v": [
+            "rv1909"
+          ]
+        },
+        {
+          "r": "GEN.50.20",
+          "v": [
+            "rv1909"
+          ]
+        }
+      ],
+      "q": "Si Dios tiene un propósito con ese mal, ¿lo dispone o solo lo deja pasar?",
+      "op": [
+        {
+          "b": "Lo dispone sin culpa: quiere un bien donde otro quiere un daño",
+          "s": "Se precisa «bueno»: se mide por el fin que Dios busca. Entonces nada se le sale de la mano, y hay que explicar por qué culpa al que hizo lo dispuesto.",
+          "va": "L3"
+        },
+        {
+          "b": "Lo deja pasar: el mal lo hacen otros y él lo endereza",
+          "s": "Se precisa «puede»: podría impedirlo y se aguanta, por lo que creó. Entonces el mal sale de las criaturas, y falta explicar el que nadie escogió.",
+          "va": "h"
+        },
+        {
+          "b": "En los dos casos lo quiso o lo aceptó, y eso no es ser bueno",
+          "s": "Entonces «bueno» tiene que significar lo mismo en Dios que en la gente. Si el propósito no lo disculpa, una de las tres piezas se cae.",
+          "va": "e"
+        }
+      ]
+    },
+    "h": {
+      "x": "Una torre cae y mata a dieciocho; el texto no nombra a nadie que la tumbara. En Génesis, después de que comen del árbol, Dios le dice al hombre que la tierra será maldita por él. Pablo dice que la creación quedó sujeta a vanidad «no de grado», con esperanza.",
+      "p": [
+        {
+          "r": "LUK.13.4",
+          "v": [
+            "rv1909"
+          ]
+        },
+        {
+          "r": "GEN.3.17",
+          "v": [
+            "rv1909"
+          ]
+        },
+        {
+          "r": "ROM.8.20-22",
+          "v": [
+            "rv1909"
+          ],
+          "w": [
+            "G5293"
+          ]
+        }
+      ],
+      "q": "¿De dónde viene el mal que nadie escogió?",
+      "op": [
+        {
+          "b": "Del pecado: dañó a la gente y también a la creación",
+          "s": "Entonces toda desgracia cuelga de una libertad mal usada, humana o de otros seres. Hay que explicar cómo una mala elección llega a tumbar una torre o a enfermar a un niño.",
+          "va": "L1"
+        },
+        {
+          "b": "De un mundo con leyes fijas, donde se puede crecer y también caer",
+          "s": "Se precisa «bueno»: Dios quiso un sitio donde hacerse persona, no uno cómodo. Entonces hay que explicar a los que mueren sin haber podido crecer.",
+          "va": "L2"
+        },
+        {
+          "b": "No nos lo dijeron: solo que ese gemido tiene final",
+          "s": "Entonces la libertad explica una parte y el resto queda en manos de Dios. Toca sostener que hay una razón sin poder decirla.",
+          "va": "L3"
+        }
+      ]
+    },
+    "i": {
+      "x": "Job le dice a Dios que todo lo puede, y Jeremías, que no hay nada difícil para él. Isaías cuenta que, en la angustia de su pueblo, Dios también fue angustiado.",
+      "p": [
+        {
+          "r": "JOB.42.2",
+          "v": [
+            "rv1909",
+            "bes"
+          ]
+        },
+        {
+          "r": "JER.32.17",
+          "v": [
+            "rv1909"
+          ]
+        },
+        {
+          "r": "ISA.63.9",
+          "v": [
+            "rv1909"
+          ]
+        }
+      ],
+      "q": "Si Dios sufre con la gente y nada le es difícil, ¿por qué no lo para?",
+      "op": [
+        {
+          "b": "Se limitó él mismo al dejar libres a los que hizo",
+          "s": "Entonces tiene el poder y decide no usarlo siempre. Hay que explicar por qué unas veces interviene, como en Egipto, y otras no.",
+          "va": "L4"
+        },
+        {
+          "b": "Su poder es el del amor: llama y acompaña, no obliga",
+          "s": "Entonces «todo lo puede» no quiere decir que controle todo. Nada malo es suyo, pero hay que decir qué asegura que al final gane el bien.",
+          "va": "L4"
+        },
+        {
+          "b": "Si pudo y no lo hizo, acompañar no responde la pregunta",
+          "s": "Entonces sufrir con el otro no basta: quien puede salvar a alguien y solo lo acompaña tiene que dar razón. Una de las tres piezas queda en el aire.",
+          "va": "e"
+        }
+      ]
+    },
+    "j": {
+      "x": "Job pide una razón y Dios le contesta con preguntas sobre la creación. No le cuenta lo que el lector sabe por los capítulos 1 y 2. Después dice que Job habló lo recto, y que sus amigos, que le buscaban la culpa, no.",
+      "p": [
+        {
+          "r": "JOB.38.4",
+          "v": [
+            "rv1909"
+          ]
+        },
+        {
+          "r": "JOB.42.7",
+          "v": [
+            "rv1909",
+            "blm"
+          ]
+        }
+      ],
+      "q": "Que no veamos una razón, ¿prueba que no la hay?",
+      "op": [
+        {
+          "b": "No lo prueba: Dios puede saber algo que uno no alcanza a ver",
+          "s": "Entonces las tres piezas pueden caber, aunque no se vea cómo. Hay que decir si Dios quiere ese mal o solo lo deja pasar.",
+          "va": "g"
+        },
+        {
+          "b": "Cuenta en contra: con tanto dolor, alguien bueno daría la razón",
+          "s": "Entonces la respuesta a Job no alcanza y el silencio pesa como indicio. Toca decir cuál de las tres piezas se suelta.",
+          "va": "e"
+        }
+      ]
+    },
+    "e": {
+      "x": "Este salmo pregunta cuatro veces «¿hasta cuándo?». Nadie le explica nada, y aun así termina diciendo que confía. Quien suelta una pieza también tiene que decir qué pone en su lugar.",
+      "p": [
+        {
+          "r": "PSA.13.1-2",
+          "v": [
+            "rv1909"
+          ]
+        },
+        {
+          "r": "PSA.13.5-6",
+          "v": [
+            "rv1909",
+            "blm"
+          ]
+        }
+      ],
+      "q": "Si ninguna razón convence, ¿qué se suelta?",
+      "op": [
+        {
+          "b": "A Dios: el mundo se ve como se vería si nadie lo cuidara",
+          "s": "Entonces el mal deja de ser un enigma: detrás no hay nadie que debiera evitarlo. Hay que decir con qué medida se le llama malo, y no solo doloroso.",
+          "va": "L5"
+        },
+        {
+          "b": "«Puede»: Dios es bueno, pero no controla todo lo que pasa",
+          "s": "Entonces Dios no es culpable y está del lado del que sufre. Hay que explicar los textos que dicen que hace todo lo que quiere.",
+          "va": "L4"
+        },
+        {
+          "b": "Nada: se reclama y se espera, como en el salmo",
+          "s": "Entonces se acepta vivir sin la razón y seguir hablándole a Dios. Hay que sostener que es bueno por otros motivos, no por este.",
+          "va": "L3"
+        }
+      ]
+    }
+  },
+  "llegadas": {
+    "L1": {
+      "t": "El mal viene de la libertad",
+      "a": "Muy extendida entre católicos, ortodoxos y evangélicos. Agustín la escribió hacia el año 395. Muchos judíos también parten de la libertad, sin pecado heredado.",
+      "x": "Se precisa «puede». Dios hizo seres capaces de amar, y eso exige que puedan negarse. El mal no lo hizo él: entró por una mala elección y dañó a la gente y a la creación. Dios lo permite por ahora y lo va a quitar.",
+      "f": "Génesis 1:31 y 3:17, Deuteronomio 30:19, Romanos 5:12, Santiago 1:13-14 y Mateo 23:37, donde Jesús quiso juntarlos y ellos no quisieron.",
+      "c": "Si en el cielo habrá gente libre que no peca, Dios podía hacerla así desde el principio. Y cuesta ver cómo una elección humana causa un terremoto.",
+      "pend": [
+        {
+          "r": "EXO.4.11",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Dios dice que él hace al mudo, al sordo y al ciego. Ahí no le echa la culpa a una mala elección de nadie.",
+          "c": "Dios le responde a Moisés que él manda sobre su boca. No está explicando de dónde viene cada enfermedad."
+        },
+        {
+          "r": "EXO.9.12",
+          "v": [
+            "rv1909"
+          ],
+          "x": "Dios endurece el corazón de Faraón. Si lo hace él, la elección no parece libre.",
+          "c": "En otros versículos, como 8:15, Faraón se endurece solo. Dios lo deja firme en lo que ya había escogido."
+        },
+        {
+          "r": "AMO.3.6",
+          "v": [
+            "rv1909",
+            "bes"
+          ],
+          "x": "Pregunta si hay algún mal en la ciudad que Jehová no haya hecho. La respuesta que espera es que no.",
+          "c": "Habla de desgracias que Dios manda como juicio contra Israel. No habla de la maldad de la gente."
+        }
+      ]
+    },
+    "L2": {
+      "t": "El mundo es un lugar para hacerse persona",
+      "a": "Se apoya en ideas de Ireneo, hacia el año 180. John Hick la desarrolló en 1966. La usan cristianos de varias iglesias.",
+      "x": "Se precisa «bueno». Dios no buscaba gente cómoda, sino gente buena, y eso no se puede dar hecho: se aprende escogiendo con algo en juego. Por eso el mundo tiene leyes firmes, peligro y pérdida.",
+      "f": "Santiago 1:2-4, Romanos 5:3-5, Hebreos 12:10-11 y 1 Pedro 1:6-7, que compara la prueba con el fuego que limpia el oro.",
+      "c": "El dolor también rompe a la gente, y hay mucho más del que haría falta para aprender. Además, usa el sufrimiento de unos para que crezcan otros.",
+      "pend": [
+        {
+          "r": "JOB.1.8",
+          "v": [
+            "rv1909"
+          ],
+          "x": "Job ya era «perfecto y recto» antes de perderlo todo. No sufre porque le faltara formarse.",
+          "c": "Al final Job dice que antes conocía a Dios de oídas y ahora lo ve (42:5). Algo le faltaba, aunque no tuviera culpa."
+        },
+        {
+          "r": "ECC.4.1",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Muestra oprimidos que lloran y nadie los consuela. No cuenta que salgan mejores.",
+          "c": "Eclesiastés mira solo «debajo del sol». Lo que aquí no se completa, Dios lo puede completar después."
+        },
+        {
+          "r": "REV.21.4",
+          "v": [
+            "rv1909"
+          ],
+          "x": "Promete un mundo sin muerte, llanto ni dolor. Si allá se puede ser bueno sin sufrir, quizá aquí también.",
+          "c": "Los que llegan allá ya pasaron por aquí. El final sin dolor es el de gente ya formada."
+        }
+      ]
+    },
+    "L3": {
+      "t": "Hay un propósito que no se ve",
+      "a": "Los reformados o calvinistas, que dicen que Dios lo dispone todo. También creyentes de muchas iglesias que no saben el porqué y esperan, como Job.",
+      "x": "Se precisa «bueno»: Dios es bueno aunque no dé la razón. Nada se le sale de la mano y lo que permite o dispone tiene un fin. La respuesta no es una explicación, sino confiar en quien sí la sabe. También se le puede reclamar.",
+      "f": "Job 38 a 42, Génesis 50:20, Hechos 4:27-28, donde la cruz estaba determinada, Romanos 8:28, y los salmos que reclaman, como el 13.",
+      "c": "Con una razón que no se puede decir se puede defender cualquier cosa. Y si Dios dispone hasta el pecado, cuesta no hacerlo responsable.",
+      "pend": [
+        {
+          "r": "JER.19.5",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "De los niños quemados Dios dice que no lo mandó ni le vino al pensamiento. Parece algo fuera de su propósito.",
+          "c": "Dice que nunca lo ordenó ni lo aprobó. Que algo vaya contra su ley no quiere decir que se le haya escapado."
+        },
+        {
+          "r": "1JN.1.5",
+          "v": [
+            "rv1909"
+          ],
+          "x": "En Dios no hay ningunas tinieblas. Si el mal estaba en su plan, hay que explicar cómo no hay sombra en él.",
+          "c": "El mal está en quien lo hace con mala intención. En la venta de José, los hermanos querían daño y Dios, salvar vidas."
+        },
+        {
+          "r": "EZK.18.23",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Dios dice que no quiere la muerte del impío. Entonces pasan cosas que él no quiere.",
+          "c": "Distinguen entre lo que a Dios le agrada y lo que decide permitir por un fin mayor."
+        }
+      ]
+    },
+    "L4": {
+      "t": "Dios se limita y sufre con nosotros",
+      "a": "El teísmo abierto y la teología del proceso, del siglo XX. Con otro acento, teólogos como Jürgen Moltmann, que ponen el centro en la cruz.",
+      "x": "Se precisa «puede». Dios no maneja cada cosa que pasa, porque así lo quiso o porque el amor no obliga. El mal va contra él. No lo mira de lejos: lo carga, sufre con la gente y trabaja con ella para sacar bien.",
+      "f": "Génesis 6:6, donde a Dios le pesa; Isaías 63:9, Oseas 11:8, Mateo 23:37, Juan 11:35 y Mateo 27:46, con Jesús que se siente desamparado.",
+      "c": "Muchos dicen que ese no es el Todopoderoso de la Biblia. Y si Dios no controla lo que pasa, no se ve cómo puede prometer que el mal se acaba.",
+      "pend": [
+        {
+          "r": "PSA.135.6",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Dice que Jehová ha hecho todo lo que quiso, en el cielo, la tierra y el mar. No suena a alguien con límites.",
+          "c": "Si lo que quiso fue un mundo con seres libres, hizo lo que quiso. El límite no se lo puso otro."
+        },
+        {
+          "r": "ISA.46.10",
+          "v": [
+            "rv1909"
+          ],
+          "x": "Dios anuncia el final desde el principio y dice que su consejo permanecerá.",
+          "c": "Anuncia lo que él mismo va a hacer, y eso lo cumple. No dice que todo lo que hace la gente esté fijado."
+        },
+        {
+          "r": "EXO.3.7-8",
+          "v": [
+            "rv1909"
+          ],
+          "x": "Dios ve el dolor en Egipto y baja a librarlos. Si esa vez pudo, queda la pregunta por las demás.",
+          "c": "Aun ahí trabaja con personas: manda a Moisés y discute con él. Baja a librar, pero no mueve a todos como fichas."
+        }
+      ]
+    },
+    "L5": {
+      "t": "El mal no cuadra con un Dios así",
+      "a": "Ateos y agnósticos. También mucha gente que dejó de creer por esta pregunta, a veces después de una pérdida.",
+      "x": "Se suelta una pieza: no hay un Dios bueno que todo lo pueda. El mal no tiene un porqué escondido. Viene de la naturaleza y de lo que hace la gente, y por eso toca a la gente aliviarlo.",
+      "f": "Habacuc 1:13, Eclesiastés 4:1 y 8:14 ponen el problema sin cerrarlo. La forma más conocida se le atribuye a Epicuro; la cita Lactancio hacia el año 313.",
+      "c": "Si no hay Dios, hay que decir de dónde sale la medida para llamar malo al mal. Y muchos filósofos, creyentes o no, aceptan que Dios y el mal no se contradicen por pura lógica.",
+      "pend": [
+        {
+          "r": "ROM.1.20",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Pablo dice que el poder de Dios se echa de ver en lo creado. El mundo no trae solo dolor: también hay orden y belleza.",
+          "c": "El orden se puede explicar por las leyes de la naturaleza. Y el mismo mundo que muestra orden muestra enfermedad."
+        },
+        {
+          "r": "GEN.50.20",
+          "v": [
+            "rv1909"
+          ],
+          "x": "José ve después para qué sirvió lo que sufrió. Muestra que una razón puede existir y no verse a tiempo.",
+          "c": "Que de un mal salga algo bueno no prueba que alguien lo planeara. Y muchas historias no terminan como la de José."
+        },
+        {
+          "r": "HAB.3.17-18",
+          "v": [
+            "rv1909"
+          ],
+          "x": "El mismo que reclamó termina alegrándose en Dios, aunque falte todo. El dolor no lo llevó a soltarlo.",
+          "c": "Respetan esa confianza, pero dicen que muestra cómo se sostiene una persona, no que haya alguien al otro lado."
+        }
+      ]
+    },
+    "L6": {
+      "t": "Cada uno recibe lo que le toca",
+      "a": "Los amigos de Job. Hoy, cristianos que ven tras la desgracia un pecado o falta de fe. El karma hindú y budista se le parece, con varias vidas y sin este Dios; muchos budistas no le achacan todo dolor.",
+      "x": "Se precisa «mal»: lo que se sufre es la cosecha de lo que se sembró. Si a alguien no se le conoce culpa, la tiene guardada o viene de antes. Así las tres piezas caben: Dios es bueno porque es justo, todo lo puede, y ningún mal cae donde no toca. El que cambia puede esperar que le vaya mejor.",
+      "f": "Job 4:7-8, en boca de Elifaz; Proverbios 12:21, «Ninguna adversidad acontecerá al justo»; Deuteronomio 28, con bendiciones y maldiciones; Juan 5:14 y Gálatas 6:7, lo que uno siembra lo siega.",
+      "c": "Les objetan que así se culpa al que sufre: al niño enfermo o al que perdió a su familia. Y que en Job 42:7 Dios se enoja con los amigos que hablaron de esa manera.",
+      "pend": [
+        {
+          "r": "JOB.42.7",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Dios le dice a Elifaz, el que dijo que el inocente no se pierde, que no habló lo recto.",
+          "c": "Dicen que el error fue señalar a Job sin saber, no la regla. Y notan que al final Job recibe el doble: la cuenta se cerró."
+        },
+        {
+          "r": "JHN.9.2-3",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Los discípulos preguntan quién pecó para que ese hombre naciera ciego. Jesús contesta que ni él ni sus padres.",
+          "c": "Dicen que Jesús habla de ese caso y no de todos. En Juan 5:14, a otro que sanó, le avisa que no peque más para que no le venga algo peor."
+        },
+        {
+          "r": "PSA.73.12-14",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "El que canta ve a los impíos tranquilos y ricos, y a él, que se ha cuidado, lo golpean cada mañana.",
+          "c": "Dicen que falta ver el final: el salmo mismo cambia cuando mira en qué acaban los impíos (73:17-19)."
+        }
+      ]
+    }
+  }
+}

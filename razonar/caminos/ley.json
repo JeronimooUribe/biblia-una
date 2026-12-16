@@ -1,0 +1,564 @@
+{
+  "id": "ley",
+  "t": "¿Hay que guardar hoy la ley de Moisés?",
+  "d": "Jesús dijo que no venía a abrogar la ley. Pablo dice que el que cree no está bajo ella. Cada respuesta deja textos por explicar.",
+  "inicio": "jota",
+  "nodos": {
+    "jota": {
+      "x": "Jesús enseña en el monte. Dice que no vino a abrogar la ley sino a cumplirla; el verbo griego, plerósai, es también llenar. Y añade que ni una jota pasará de la ley «hasta que todas las cosas sean hechas».",
+      "p": [
+        {
+          "r": "MAT.5.17-19",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G2647",
+            "G4137"
+          ]
+        }
+      ],
+      "q": "¿Sigue en pie hoy la ley de Moisés?",
+      "op": [
+        {
+          "b": "Entera: ni una jota ha pasado, porque el cielo y la tierra siguen ahí",
+          "s": "Si es así, obliga lo que manda Levítico tanto como lo que manda Éxodo. Te toca decir a quién, porque los apóstoles no se la impusieron a los gentiles.",
+          "va": "concilio"
+        },
+        {
+          "b": "En parte: lo moral sigue; los ritos eran figura de Cristo y ya se cumplieron",
+          "s": "Si es así, la ley se puede partir en clases. Te toca mostrar dónde hace el texto ese corte, porque Jesús habla hasta de los mandamientos «muy pequeños».",
+          "va": "tablas"
+        },
+        {
+          "b": "Como código no: Jesús la cumplió, y lo que manda ahora es lo que él enseñó",
+          "s": "Si es así, la ley de Moisés no rige al que cree en Jesús. Te toca explicar por qué Pablo dice que la fe no deshace la ley, sino que la establece.",
+          "va": "establece"
+        },
+        {
+          "b": "Para Israel: es el pacto de Dios con ese pueblo, no con las demás naciones",
+          "s": "Si es así, la ley obliga al judío y no al que no lo es. Te toca explicar qué pide la ley al extranjero que vive en medio de Israel.",
+          "va": "extranjero"
+        }
+      ]
+    },
+    "concilio": {
+      "x": "En Jerusalén, unos fariseos que habían creído piden circuncidar a los gentiles y mandarles guardar la ley de Moisés. Pedro la llama un yugo que ni sus padres ni ellos pudieron llevar (15:10). Los apóstoles deciden no ponerles más carga que cuatro cosas.",
+      "p": [
+        {
+          "r": "ACT.15.5",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G3551"
+          ]
+        },
+        {
+          "r": "ACT.15.28-29",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G0922"
+          ]
+        }
+      ],
+      "q": "Si la ley sigue entera, ¿por qué a los gentiles solo les piden cuatro cosas?",
+      "op": [
+        {
+          "b": "Para empezar: lo demás lo oirían cada sábado, porque Moisés se leía en las sinagogas",
+          "s": "Si es así, el versículo 21 explica el 29: el gentil empieza con cuatro cosas y va creciendo hasta guardar toda la ley. Te toca explicar lo que Jesús dijo de las comidas.",
+          "va": "comidas"
+        },
+        {
+          "b": "Porque la ley es para Israel: el judío que cree la guarda; el gentil, esas cuatro",
+          "s": "Si es así, en la iglesia hay dos maneras de vivir, una para el judío y otra para el gentil. Te toca explicar por qué Pablo dice que Cristo derribó lo que los separaba.",
+          "va": "pared"
+        }
+      ]
+    },
+    "comidas": {
+      "x": "Levítico prohíbe el cerdo. Le preguntan a Jesús por qué sus discípulos comen sin lavarse (7:5), y él dice que lo que entra no contamina. El griego que trae la app pone «limpiando» con Jesús, como la rv1909: «Esto decía, haciendo limpias todas las viandas». El Textus Receptus cambia una letra, y la King James no lo pone en boca de Jesús.",
+      "p": [
+        {
+          "r": "LEV.11.7-8",
+          "v": [
+            "rv1909"
+          ]
+        },
+        {
+          "r": "MRK.7.19",
+          "v": [
+            "rv1909",
+            "kjv"
+          ],
+          "w": [
+            "G2511"
+          ]
+        }
+      ],
+      "q": "¿Declaró Jesús limpias todas las comidas?",
+      "op": [
+        {
+          "b": "No: la discusión era sobre comer sin lavarse las manos, no sobre comer cerdo",
+          "s": "Si es así, Levítico 11 sigue en pie para todo el que cree. Te toca explicar por qué Pedro oye en su visión «lo que Dios limpió, no lo llames tú común» (Hechos 10:15).",
+          "va": "raices"
+        },
+        {
+          "b": "Sí: y si las comidas cambiaron, no toda la ley sigue igual que antes",
+          "s": "Si es así, Jesús mismo cambió algo de la ley. Te toca decir qué ley queda para ti, porque Jeremías promete que Dios escribirá en el corazón «mi ley».",
+          "va": "corazon"
+        }
+      ]
+    },
+    "tablas": {
+      "x": "Moisés llama al pacto «las diez palabras», escritas en dos tablas. Hebreos cita a Jeremías: al decir «nuevo pacto», Dios dio por viejo al primero, y lo viejo está cerca de desaparecer. Uno de los diez es el sábado, y el diezmo es de la ley de Moisés: los dos tienen su propio camino.",
+      "p": [
+        {
+          "r": "DEU.4.13",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "H1285"
+          ]
+        },
+        {
+          "r": "HEB.8.13",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G3822"
+          ]
+        }
+      ],
+      "q": "Si el primer pacto envejeció, ¿envejecieron con él los diez mandamientos?",
+      "op": [
+        {
+          "b": "No: lo moral es de siempre; lo que envejece es el sacerdocio, el templo y sus ritos",
+          "s": "Si es así, separas el pacto del Sinaí de la ley moral que lleva dentro. Te toca decir qué pasa con lo tercero: las leyes con que se gobernaba Israel.",
+          "va": "civil"
+        },
+        {
+          "b": "Como pacto sí; lo moral de ellos vuelve a mandarse en Cristo y los apóstoles",
+          "s": "Si es así, lo que te obliga no es Moisés sino lo que manda el Nuevo Testamento. Te toca explicar por qué Jeremías promete escribir en el corazón «mi ley».",
+          "va": "corazon"
+        }
+      ]
+    },
+    "establece": {
+      "x": "Pablo acaba de decir que el hombre es justificado por fe sin las obras de la ley (3:28). Enseguida pregunta si así deshace la ley, y responde que no: la establece. Más adelante llama a la ley santa, y al mandamiento santo, justo y bueno.",
+      "p": [
+        {
+          "r": "ROM.3.31",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G2673"
+          ]
+        },
+        {
+          "r": "ROM.7.12",
+          "v": [
+            "rv1909",
+            "blm"
+          ]
+        }
+      ],
+      "q": "Si la ley de Moisés no rige, ¿qué ley establece la fe?",
+      "op": [
+        {
+          "b": "La moral: lo santo, justo y bueno de la ley no caduca",
+          "s": "Si es así, una parte de la ley de Moisés sigue mandando. Te toca decir dónde está el corte, porque la ley se presenta como un solo pacto.",
+          "va": "tablas"
+        },
+        {
+          "b": "La ley de Cristo: lo que la ley pedía se cumple amando (Gálatas 5:14)",
+          "s": "Si es así, la ley queda establecida en lo que buscaba y no en su letra. Te toca explicar por qué Jeremías dice que Dios escribirá en el corazón «mi ley», y no otra.",
+          "va": "corazon"
+        }
+      ]
+    },
+    "extranjero": {
+      "x": "La ley pone una misma ley para el natural y para el extranjero que vive en Israel. Levítico prohíbe la sangre al israelita y también al extranjero. Hechos 15 prohíbe la sangre a los gentiles que creen.",
+      "p": [
+        {
+          "r": "EXO.12.49",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "H8451"
+          ]
+        },
+        {
+          "r": "LEV.17.10",
+          "v": [
+            "rv1909"
+          ]
+        }
+      ],
+      "q": "Si la ley es de Israel, ¿qué le toca al que no es judío?",
+      "op": [
+        {
+          "b": "Al que se hace judío, toda la ley; a las naciones, las siete leyes de Noé",
+          "s": "Si es así, la ley se guarda dentro del pueblo, y las naciones tienen sus mandatos desde Noé. Nadie más está obligado al sábado ni a las comidas.",
+          "va": "judia"
+        },
+        {
+          "b": "Al gentil que cree en Jesús, lo de Hechos 15, que sale de lo que la ley pide al extranjero",
+          "s": "Si es así, judío y gentil viven distinto dentro de la misma fe. Te toca explicar por qué Pablo dice que Cristo derribó la pared que los separaba.",
+          "va": "pared"
+        },
+        {
+          "b": "Toda la ley: es una misma para el natural y el extranjero, y el que cree se une a Israel",
+          "s": "Si es así, el gentil que cree guarda la Torá entera: sábado, fiestas y comidas. Te toca explicar por qué los apóstoles le pidieron solo cuatro cosas.",
+          "va": "concilio"
+        }
+      ]
+    },
+    "pared": {
+      "x": "Pablo escribe a gentiles: Cristo de los dos hizo uno, derribó la pared de separación y quitó «la ley de los mandamientos en orden á ritos». En Antioquía le reclama a Pedro, que era judío: «vives como los Gentiles y no como Judío».",
+      "p": [
+        {
+          "r": "EPH.2.14-15",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G2673"
+          ]
+        },
+        {
+          "r": "GAL.2.14",
+          "v": [
+            "rv1909",
+            "blm"
+          ]
+        }
+      ],
+      "q": "¿Debe el judío que cree en Jesús seguir guardando la ley?",
+      "op": [
+        {
+          "b": "Sí: Pablo mismo se purificó en el templo para mostrar que la guardaba (Hch 21:24-26)",
+          "s": "Si es así, lo que Cristo quitó fue la enemistad y no la ley del judío, y el reclamo a Pedro fue por apartarse de la mesa de los gentiles (2:12). Judío y gentil son uno sin vivir igual.",
+          "va": "mesianica"
+        },
+        {
+          "b": "No: Cristo quitó esa ley de mandamientos, y en él judío y gentil viven igual",
+          "s": "Si es así, la ley de Moisés ya no rige a nadie como código. Te toca decir qué ley rige, porque Jeremías promete «mi ley» escrita en el corazón.",
+          "va": "corazon"
+        }
+      ]
+    },
+    "corazon": {
+      "x": "Jeremías promete un pacto nuevo con Israel. Dios dice: «daré mi ley en sus entrañas». La palabra hebrea es toratí, «mi torá», la misma que nombra la ley de Moisés. Pablo dice que no está sin ley de Dios, sino «en la ley de Cristo».",
+      "p": [
+        {
+          "r": "JER.31.33",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "H8451"
+          ]
+        },
+        {
+          "r": "1CO.9.21",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G1772"
+          ]
+        }
+      ],
+      "q": "¿Qué ley escribe Dios en el corazón en el pacto nuevo?",
+      "op": [
+        {
+          "b": "La de Cristo: recoge lo moral de Moisés, pero no es el código del Sinaí",
+          "s": "Si es así, te obliga lo que mandan Cristo y sus apóstoles, venga o no de Moisés. Un mandamiento de Moisés vale para ti cuando el Nuevo Testamento lo repite.",
+          "va": "cristo"
+        },
+        {
+          "b": "La de Moisés en lo moral: los diez, que ahora se aman y no solo se cumplen",
+          "s": "Si es así, los diez mandamientos siguen como regla del que cree, y lo demás del Sinaí quedó atrás. El corazón nuevo cumple la misma ley moral.",
+          "va": "tripartita"
+        },
+        {
+          "b": "La Torá misma: el pacto es con la casa de Israel, y el judío que cree la guarda",
+          "s": "Si es así, el pacto nuevo no cambia la ley de Israel: la pone por dentro. Al judío que cree le toca guardarla; al gentil, lo que pidieron los apóstoles.",
+          "va": "mesianica"
+        }
+      ]
+    },
+    "civil": {
+      "x": "La ley no solo mandaba no adulterar: ponía la pena de muerte al adúltero. En Corinto un hombre tiene la mujer de su padre (5:1). Pablo no pide que lo maten: manda quitarlo de la iglesia y deja a Dios juzgar a los de afuera.",
+      "p": [
+        {
+          "r": "LEV.20.10",
+          "v": [
+            "rv1909",
+            "blm"
+          ]
+        },
+        {
+          "r": "1CO.5.12-13",
+          "v": [
+            "rv1909",
+            "blm"
+          ]
+        }
+      ],
+      "q": "Las leyes con que se gobernaba Israel, con sus penas, ¿rigen hoy?",
+      "op": [
+        {
+          "b": "No: eran para el Estado de Israel; queda la justicia que enseñan",
+          "s": "Si es así, la ley se reparte en tres: lo moral sigue, lo ceremonial se cumplió en Cristo y lo civil terminó con aquel Estado. Te queda mostrar que esas tres clases están en el texto.",
+          "va": "tripartita"
+        },
+        {
+          "b": "Sí: son la justicia de Dios, y un gobierno justo las aplicaría hoy",
+          "s": "Si es así, la iglesia corrige con disciplina, pero el gobierno debería castigar como manda Moisés. Pablo en Corinto hablaba de la iglesia, no del juez de la ciudad.",
+          "va": "teonomia"
+        }
+      ]
+    }
+  },
+  "llegadas": {
+    "raices": {
+      "t": "Toda la ley, para todo el que cree",
+      "a": "El movimiento de las Raíces Hebreas, que creció a fines del siglo XX. Sus grupos guardan el sábado, las fiestas de Levítico 23 y las leyes de comida, sin seguir la ley de los rabinos.",
+      "x": "Jesús dijo que ni una jota pasa de la ley. El extranjero que se une a Israel guarda la misma ley que el natural, y el que cree en Jesús se une a Israel. Hechos 15 dio a los gentiles lo primero, y lo demás lo aprenderían leyendo a Moisés cada sábado. Marcos 7 trata de manos sin lavar, no de cerdo. No se guarda para salvarse, sino porque Dios lo mandó.",
+      "f": "Mateo 5:17-19. Éxodo 12:49. Hechos 15:21. Isaías 56:6-7, el extranjero que guarda el sábado. Juan 14:15, «guardad mis mandamientos». Apocalipsis 14:12.",
+      "c": "Les objetan que los apóstoles no impusieron la ley a los gentiles, que Pablo dice que el que cree ya no está bajo el ayo, y que sin templo nadie puede guardar la ley entera.",
+      "pend": [
+        {
+          "r": "GAL.3.24-25",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G3807"
+          ],
+          "x": "Pablo dice que la ley fue el ayo que llevaba a Cristo, y que venida la fe ya no estamos bajo ayo. Escribe a gentiles.",
+          "c": "Dicen que «bajo ayo» es estar bajo la condena de la ley, no tener que obedecerla, y que el que cree guarda la ley por amor y no bajo amenaza."
+        },
+        {
+          "r": "COL.2.16-17",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Pablo pide que nadie juzgue a los colosenses por comida, bebida, fiestas, luna nueva o sábados, y los llama sombra.",
+          "c": "Dicen que Pablo defiende a los que sí guardaban esas cosas de quienes los juzgaban, y que una sombra apunta a lo que viene, no se borra."
+        },
+        {
+          "r": "GAL.5.3-4",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "El que se circuncida queda obligado a toda la ley, y el que se justifica por la ley cae de la gracia.",
+          "c": "Dicen que Pablo ataca circuncidarse para ser salvo, y que ellos guardan la ley porque ya son salvos, no para serlo."
+        }
+      ]
+    },
+    "mesianica": {
+      "t": "El judío que cree la sigue guardando; el gentil, no",
+      "a": "Parte de los judíos mesiánicos. Mark Kinzer lo defendió en «Postmissionary Messianic Judaism», de 2005: el judío que cree en Jesús guarda la Torá por fidelidad al pacto.",
+      "x": "La ley es el pacto de Dios con Israel, y el pacto nuevo la pone en el corazón sin quitarla. Los apóstoles no la impusieron a los gentiles, pero los judíos que creyeron seguían siendo celosos de la ley, y Pablo se purificó en el templo. En la iglesia judío y gentil son uno, cada uno con su llamado.",
+      "f": "Jeremías 31:33. Hechos 15:28-29 y 21:20-24. Hechos 28:17, Pablo dice no haber hecho nada «contra los ritos de la patria». 1 Corintios 7:18-20.",
+      "c": "Unos les objetan que Pablo vivía sin la ley entre gentiles y que reclamó a Pedro vivir como judío. Otros, que dos maneras de vivir vuelven a levantar la pared que Cristo derribó.",
+      "pend": [
+        {
+          "r": "1CO.9.20",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Pablo dice que con los judíos se hacía como judío y como sujeto a la ley, «aunque yo no sea sujeto á la ley».",
+          "c": "Dicen que habla de no estar bajo la ley para salvarse, y que «como judío» describe cómo se acercaba, no que hubiera dejado de serlo."
+        },
+        {
+          "r": "HEB.8.13",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Hebreos, que por su título va a creyentes hebreos, dice que el primer pacto envejeció y está cerca de desaparecer.",
+          "c": "Dicen que lo que envejece es el sacerdocio de Leví y su templo, no la Torá, que Jeremías dice que se escribe en el corazón."
+        },
+        {
+          "r": "ROM.10.4",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G5056"
+          ],
+          "x": "Pablo dice que el fin de la ley es Cristo para todo el que cree, sin distinguir entre judío y gentil.",
+          "c": "Leen la palabra télos como meta y no como final: la ley apuntaba a Cristo, y llegar a él no la apaga."
+        }
+      ]
+    },
+    "judia": {
+      "t": "La ley es de Israel; las naciones tienen las leyes de Noé",
+      "a": "El judaísmo rabínico en sus ramas. Las siete leyes de Noé están en el Talmud de Babilonia, Sanedrín 56a; Maimónides, en el siglo XII, dice que eso es lo que obliga a los que no son judíos.",
+      "x": "Dios dio la Torá a Israel en el Sinaí y nadie la ha quitado. El que se hace judío la recibe entera. Las demás naciones no tienen que guardar sábado ni comidas: les bastan las leyes dadas a Noé, como no adorar ídolos, no matar y no robar. El pacto nuevo de Jeremías pone la misma Torá en el corazón.",
+      "f": "Éxodo 19:5-6 y 31:16-17. Deuteronomio 4:8 y 33:4, «Ley nos mandó Moisés, heredad á la congregación de Jacob». Jeremías 31:33. Génesis 9:4-6, lo que se manda a Noé.",
+      "c": "Los cristianos les objetan que Jeremías anuncia un pacto «no como el pacto» del Sinaí, y que sin templo la mayor parte de la ley ya no se puede cumplir.",
+      "pend": [
+        {
+          "r": "JER.31.31-32",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Dios promete un pacto nuevo, «no como el pacto» que hizo al sacar a Israel de Egipto.",
+          "c": "Leen el versículo 33: la ley se escribirá en el corazón. Es la misma ley, ahora por dentro, y ese pacto todavía se espera."
+        },
+        {
+          "r": "DEU.12.13-14",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Los holocaustos solo se ofrecen en el lugar que Dios escoja. Sin templo, todo lo que manda la ley sobre sacrificios no se puede cumplir.",
+          "c": "Citan a Oseas 14:2, «daremos becerros de nuestros labios»: la oración y el estudio ocupan el lugar del sacrificio hasta que el templo vuelva."
+        },
+        {
+          "r": "ISA.56.6-7",
+          "v": [
+            "rv1909"
+          ],
+          "x": "Isaías habla de extranjeros que guardan el sábado y abrazan el pacto, y de una casa de oración para todos los pueblos.",
+          "c": "Dicen que habla de extranjeros que se unen a Israel, y que la casa abierta a todos no obliga a todos a guardar la Torá."
+        }
+      ]
+    },
+    "tripartita": {
+      "t": "La ley moral sigue; la ceremonial y la civil, no",
+      "a": "Tomás de Aquino, en la Suma Teológica, distingue preceptos morales, ceremoniales y judiciales. La Confesión de Westminster, de 1646, en su capítulo 19. Muchos católicos, reformados y evangélicos.",
+      "x": "La ley de Moisés tiene tres clases de mandatos. Los ceremoniales, sacrificios, fiestas y comidas, eran figura de Cristo y se cumplieron en él. Los civiles gobernaban al Estado de Israel y terminaron con él, aunque su justicia enseña. Los morales, resumidos en los diez, valen para todos, y el corazón nuevo los cumple.",
+      "f": "Mateo 5:17-19. Romanos 3:31 y 7:12. Romanos 13:9, que repite los diez. Efesios 6:2. Hebreos 10:1, la ley como sombra. Jeremías 31:33.",
+      "c": "Les objetan que la ley nunca se parte a sí misma en tres, que el sábado está entre los diez y Pablo lo pone entre las sombras, y que lo que envejece en Hebreos es el pacto entero.",
+      "pend": [
+        {
+          "r": "JAS.2.10",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Santiago trata la ley como una sola: el que falla en un punto es culpable de todos. No separa unos mandatos de otros.",
+          "c": "Dicen que Santiago habla de culpa ante Dios, no de qué mandatos siguen vigentes, y que la misma ley distingue lo que es figura de lo que es de siempre."
+        },
+        {
+          "r": "2CO.3.7",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Pablo llama ministerio de muerte a lo «grabado en piedras», y dice que su gloria había de perecer. En piedras se grabaron los diez.",
+          "c": "Dicen que lo que perece es el ministerio que condena, no el contenido de los diez, que Pablo mismo repite en Romanos 13:9."
+        },
+        {
+          "r": "HEB.7.12",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Hebreos dice que al cambiar el sacerdocio cambia también la ley, sin decir que cambie solo una parte.",
+          "c": "Dicen que el contexto es la ley del sacerdocio de Leví, y que de esa parte habla el cambio."
+        }
+      ]
+    },
+    "teonomia": {
+      "t": "Toda la ley sigue, también la civil con sus penas",
+      "a": "La teonomía o reconstruccionismo cristiano. Rousas J. Rushdoony la expuso en «The Institutes of Biblical Law», de 1973, y Greg Bahnsen en «Theonomy in Christian Ethics», de 1977.",
+      "x": "Ni una jota pasa de la ley. Lo ceremonial se cumplió en Cristo y ya no se ofrece sacrificio. Pero las leyes civiles de Moisés son la justicia de Dios, no solo de Israel, y los gobiernos de hoy deberían juzgar con ellas, también en sus penas. La iglesia disciplina a los suyos; castigar el delito es oficio del gobierno.",
+      "f": "Mateo 5:17-19. Deuteronomio 4:6-8, las naciones ven la justicia de esa ley. Romanos 13:4, el gobierno es ministro de Dios. 1 Timoteo 1:8-10, la ley es buena para los injustos.",
+      "c": "Les objetan que la ley se dio a un pueblo en pacto, no a todas las naciones, que Jesús no aplicó esas penas, y que en las cartas nunca se pide al gobierno aplicar la ley de Moisés.",
+      "pend": [
+        {
+          "r": "1CO.5.12-13",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Pablo deja a Dios juzgar a los de afuera. A los de adentro no los apedrea: los quita de la iglesia.",
+          "c": "Dicen que Pablo habla del oficio de la iglesia, que no tiene la espada. El gobierno sí la tiene, según Romanos 13:4."
+        },
+        {
+          "r": "JHN.18.36",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Jesús dice ante Pilato que su reino no es de este mundo, y que por eso sus servidores no pelean.",
+          "c": "Dicen que habla del origen de su reino, no de que no tenga que ver con este mundo, y que Mateo 28:18 le da toda potestad en la tierra."
+        },
+        {
+          "r": "LUK.12.14",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Le piden a Jesús que haga partir una herencia, y él no quiere ser juez. No toma el oficio de aplicar la ley civil.",
+          "c": "Dicen que rechazó ese caso porque no le tocaba a él, no porque la ley no sirviera para juzgarlo."
+        }
+      ]
+    },
+    "cristo": {
+      "t": "Toda la ley se cumplió en Cristo; rige la ley de Cristo",
+      "a": "La teología del nuevo pacto, de Tom Wells y Fred Zaspel, «New Covenant Theology», 2002. Con otro marco, muchos dispensacionalistas.",
+      "x": "La ley de Moisés fue un solo pacto con Israel, y no se puede partir en tres. Llevaba a Cristo, como el ayo lleva al niño, y en él llegó a su fin. El que cree está bajo la ley de Cristo: lo que él y sus apóstoles mandan. Muchos mandatos de Moisés vuelven allí, como no matar, pero obligan por Cristo, no por el Sinaí.",
+      "f": "Romanos 10:4. Gálatas 3:24-25 y 6:2. 1 Corintios 9:20-21. Hebreos 8:13. Marcos 7:19. Juan 13:34, el mandamiento nuevo.",
+      "c": "Les objetan que Jesús amenaza al que deshace el menor de los mandamientos, que Pablo usa la ley de Moisés para mandar a gentiles, y que Jeremías habla de «mi ley», no de otra.",
+      "pend": [
+        {
+          "r": "MAT.5.19",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Jesús llama muy pequeño en el reino al que quebranta uno de estos mandamientos y así lo enseña.",
+          "c": "Dicen que «estos mandamientos» son los que Jesús enseña enseguida, en el mismo sermón, y que la ley duraba «hasta que todas las cosas sean hechas»."
+        },
+        {
+          "r": "EPH.6.2-3",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Pablo manda a los hijos de Éfeso honrar a padre y madre citando a Moisés, «el primer mandamiento con promesa».",
+          "c": "Dicen que Pablo lo repite y por eso obliga, y que la promesa de larga vida en la tierra no se cita tal como se dio a Israel."
+        },
+        {
+          "r": "ROM.3.31",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Pablo dice que la fe no deshace la ley sino que la establece.",
+          "c": "Dicen que la fe establece la ley porque cumple lo que ella anunciaba, y lo que ella pedía, amar al prójimo (Romanos 13:10)."
+        }
+      ]
+    }
+  }
+}

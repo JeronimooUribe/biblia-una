@@ -1,0 +1,177 @@
+{
+  "id": "obras",
+  "t": "¿Se salva uno solo por la fe, o también por las obras?",
+  "d": "Pablo dice que uno es justificado por fe, sin obras de la ley. Santiago dice que por las obras, y no solo por la fe. Los dos usan el mismo verbo.",
+  "inicio": "a",
+  "nodos": {
+    "a": {
+      "x": "Pablo escribe a los romanos, hacia el año 57. Viene de decir que todos pecaron, judíos y no judíos, y de ahí saca una conclusión.",
+      "p": [{ "r": "ROM.3.28", "v": ["rv1909", "bes"], "w": ["G1344", "G2041"] }],
+      "q": "¿Qué deja por fuera Pablo cuando dice «sin las obras de la ley»?",
+      "op": [
+        { "b": "Todo lo que uno haga para que Dios lo acepte", "s": "Entonces ninguna obra, ni la buena, te pone a bien con Dios: solo la fe. Te toca explicar a Santiago, que usa el mismo verbo, dikaióo, y dice que el hombre es justificado por las obras.", "va": "b" },
+        { "b": "La ley de Moisés: circuncisión, comidas, días. No toda obra buena", "s": "Entonces Romanos 3 no dice nada contra dar de comer al pobre. Te toca explicar los textos donde Pablo dice «no por obras» y no nombra la ley.", "va": "c" },
+        { "b": "Las obras que uno hace solo, sin la gracia. No las que Dios hace en uno", "s": "Entonces hay obras que sí cuentan: las que nacen de la gracia. Te toca explicar cómo algo puede ser regalo y contar a la vez.", "va": "d" }
+      ]
+    },
+    "b": {
+      "x": "Santiago escribe a creyentes. Usa a Abraham, el mismo ejemplo de Pablo en Romanos 4, y cita el mismo versículo, Génesis 15:6.",
+      "p": [{ "r": "JAS.2.21-24", "v": ["rv1909"], "w": ["G1344", "G3440"] }],
+      "q": "¿Qué quiere decir Santiago con «justificado por las obras»?",
+      "op": [
+        { "b": "Que las obras muestran ante la gente la fe que ya salvó", "s": "Entonces «justificar» aquí es «mostrar justo», como en Lucas 7:35, y Abraham ya estaba a salvo. Te toca explicar por qué Santiago pregunta si esa fe puede salvar, y no si se puede ver.", "va": "e" },
+        { "b": "Que la fe viva siempre da obras. La que no da ninguna está muerta", "s": "Entonces las obras no salvan, pero donde no hay ninguna tampoco hay fe que salve. Te toca explicar al que Pablo da por salvo con toda su obra quemada.", "va": "f" },
+        { "b": "Que las obras también cuentan para ser justo ante Dios", "s": "Entonces corriges tu primera respuesta: Pablo no saca toda obra, solo la que se hace sin la gracia o para cobrarle a Dios. Te toca explicar cómo cuenta una obra sin volverse paga.", "va": "d" }
+      ]
+    },
+    "c": {
+      "x": "Efesios les habla a los que no eran judíos (2:11). Dice «no por obras», y ahí no nombra la ley de Moisés. Enseguida habla de buenas obras que Dios preparó.",
+      "p": [{ "r": "EPH.2.8-10", "v": ["rv1909"], "w": ["G2041"] }, { "r": "TIT.3.5", "v": ["rv1909"] }],
+      "q": "¿Qué obras deja por fuera Efesios 2?",
+      "op": [
+        { "b": "Las que uno pone como precio de entrada. Se entra de balde", "s": "Entonces entrar es gratis, y las buenas obras vienen después, ya preparadas por Dios. Te toca explicar por qué, en el juicio, Jesús no nombra la fe sino lo que cada uno hizo.", "va": "i" },
+        { "b": "Las que uno hace por su cuenta. No las del versículo 10", "s": "Entonces el versículo 10 habla de otra clase de obras: las que Dios hace en uno. Te toca explicar cómo esas cuentan sin volverse paga.", "va": "d" },
+        { "b": "Las que sirven para presumir. Pero Dios juzga cómo vivió cada uno", "s": "Entonces «no por obras» frena al que se cree mejor, y el examen sigue siendo la vida. Te toca explicar los textos que ponen la diferencia en creer en el Hijo.", "va": "k" }
+      ]
+    },
+    "d": {
+      "x": "En Romanos, Pablo pone gracia y obras como cosas que no se mezclan. A los filipenses les dice que se ocupen de su salvación, porque Dios es el que obra en ellos.",
+      "p": [{ "r": "ROM.11.6", "v": ["rv1909"], "w": ["G5485", "G2041"] }, { "r": "PHP.2.12-13", "v": ["rv1909"], "w": ["G2716", "G1754"] }],
+      "q": "¿Cómo puede contar una obra sin volverse paga?",
+      "op": [
+        { "b": "Dios la hace en mí y después la premia: premia lo suyo", "s": "Entonces la obra cuenta, pero la gracia va primero y la sostiene. Te toca explicar por qué Jesús le manda llamarse siervo inútil al que hizo todo lo mandado.", "va": "m" },
+        { "b": "No es una cuenta: salvarse es vivir unido a Dios, y eso se hace obrando", "s": "Entonces la salvación es una vida que crece, más que una sentencia dada de una vez. Te toca explicar qué vale lo que uno pone, si hacerlo todo era apenas lo debido.", "va": "m" },
+        { "b": "No cuenta para entrar. Cuenta en el juicio, como fruto de la fe", "s": "Entonces hay dos momentos: entrar, que es por gracia, y el juicio, que mira la vida. Te toca explicar qué peso tienen las obras ese día.", "va": "i" }
+      ]
+    },
+    "e": {
+      "x": "Antes de nombrar a Abraham, Santiago pregunta por uno que dice tener fe y no tiene obras. El verbo es sódso: salvar.",
+      "p": [{ "r": "JAS.2.14", "v": ["rv1909", "bes"], "w": ["G4982"] }, { "r": "JAS.2.17-18", "v": ["rv1909"] }],
+      "q": "¿De qué no puede salvar esa fe sin obras?",
+      "op": [
+        { "b": "De la condenación: era fe de palabra, no fe de verdad", "s": "Entonces las obras hacen más que mostrar: si nunca aparecen, no había fe. Te toca explicar al que Pablo da por salvo con toda su obra quemada.", "va": "f" },
+        { "b": "Del daño en esta vida y de perder el premio. Del infierno ya está a salvo", "s": "Entonces la fe «muerta» de Santiago es una fe sin provecho, no una fe falsa. Te toca explicar quiénes son los que Jesús manda al fuego por lo que no hicieron.", "va": "h" }
+      ]
+    },
+    "f": {
+      "x": "Pablo habla de los que construyen sobre Cristo, que es el fundamento. El fuego prueba la obra de cada uno.",
+      "p": [{ "r": "1CO.3.14-15", "v": ["rv1909", "blm"], "w": ["G4982", "G2041"] }],
+      "q": "¿Quién es el que se salva aunque su obra se queme?",
+      "op": [
+        { "b": "Uno que sirvió a Cristo y construyó mal. No uno sin ningún fruto", "s": "Entonces se quema un trabajo mal hecho, no una vida vacía, y sigue en pie que la fe viva da fruto. Te toca explicar por qué Jesús, en el juicio, da las obras como motivo.", "va": "i" },
+        { "b": "Cualquier creyente, aunque no quede nada de lo que hizo", "s": "Entonces puede haber fe que salva sin obra que quede, y lo que se pierde es la recompensa. Te toca explicar quiénes son los que Jesús manda al fuego por lo que no hicieron.", "va": "h" }
+      ]
+    },
+    "h": {
+      "x": "Jesús cuenta el juicio. A los de la izquierda el Rey les reprocha lo que no hicieron por él. No les nombra la fe.",
+      "p": [{ "r": "MAT.25.41-43", "v": ["rv1909"] }, { "r": "MAT.25.46", "v": ["rv1909"] }],
+      "q": "¿Quiénes son los de la izquierda?",
+      "op": [
+        { "b": "Gente que nunca creyó. El creyente va a otro juicio, el de los premios", "s": "Entonces ningún creyente está en ese grupo, haya hecho lo que haya hecho. Quedas obligado a separar siempre los textos sobre la salvación de los textos sobre el premio.", "va": "L2" },
+        { "b": "También gente que decía creer y no vivió así", "s": "Entonces hay una fe de palabra que no salva, y las obras la descubren. Si antes dijiste que bastaba creer sin más, aquí lo corriges. Quedas obligado a sostener que el que cree de verdad da algún fruto, aunque el fruto no lo salve.", "va": "L1" }
+      ]
+    },
+    "i": {
+      "x": "Jesús cuenta el juicio. El Rey les dice «venid» a los de su derecha y da el motivo: lo que hicieron con él cuando tuvo hambre. No nombra la fe.",
+      "p": [{ "r": "MAT.25.34-36", "v": ["rv1909"] }],
+      "q": "¿Qué hacen ahí esas obras?",
+      "op": [
+        { "b": "Son la señal de que ya eran de él. No son la causa", "s": "Entonces ese «porque» da la prueba, no la razón de fondo: el reino ya estaba preparado para ellos. Quedas obligado a sostener que donde no hay ninguna obra tampoco hay fe viva.", "va": "L1" },
+        { "b": "Son lo que Dios juzga de verdad, y su Espíritu las hizo en ellos", "s": "Entonces hay un veredicto al creer y otro al final, y el segundo mira la vida entera. Quedas obligado a explicar cómo los dos dicen lo mismo.", "va": "L5" }
+      ]
+    },
+    "k": {
+      "x": "En Mateo 25 los justos sirvieron a Jesús sin saberlo. Juan pone la línea en otra parte: en creer en el Hijo.",
+      "p": [{ "r": "JHN.3.36", "v": ["rv1909", "blm"], "w": ["G4100"] }, { "r": "MAT.25.37-40", "v": ["rv1909"] }],
+      "q": "¿Hace falta creer en Jesús, o basta vivir como él pide?",
+      "op": [
+        { "b": "Basta vivir así: a él le sirve quien sirve al pequeño", "s": "Entonces «creer en el Hijo» es ponerse de su lado con la vida, aunque no se sepa su nombre. Quedas obligado a explicar para qué hace falta anunciarlo.", "va": "L6" },
+        { "b": "Hace falta creer, y esa fe tiene que volverse vida", "s": "Entonces la vida cuenta, pero no sola: nace de creer. Te toca explicar cómo cuenta una obra sin volverse paga.", "va": "d" }
+      ]
+    },
+    "m": {
+      "x": "Jesús manda decir «siervos inútiles somos». En 2 Timoteo, Pablo siente cerca el final y espera una corona que le dará el «juez justo».",
+      "p": [{ "r": "LUK.17.10", "v": ["rv1909"] }, { "r": "2TI.4.7-8", "v": ["rv1909"] }],
+      "q": "El que ya vive en la gracia de Dios, ¿puede merecer algo delante de él?",
+      "op": [
+        { "b": "Sí: Dios lo prometió, y esa obra nace de su gracia", "s": "Entonces la vida eterna es regalo y también recompensa. Quedas obligado a sostener que la fe sola no alcanza y que, aun así, nadie le compra nada a Dios.", "va": "L3" },
+        { "b": "No es mérito: Dios y la persona obran juntos, y ella va cambiando", "s": "Entonces no hay cuenta de méritos, pero Dios no te cambia a la fuerza. Quedas obligado a sostener que la salvación es un camino y no un hecho ya cerrado.", "va": "L4" },
+        { "b": "No. El juicio muestra que lo que Dios empezó en uno era de verdad", "s": "Entonces el juicio según las obras confirma lo que la fe ya recibió. Quedas obligado a explicar por qué Pablo llama ya justificado a quien todavía no ha sido juzgado.", "va": "L5" }
+      ]
+    }
+  },
+  "llegadas": {
+    "L1": {
+      "t": "Solo la fe, pero una fe que da fruto",
+      "a": "Luteranos, reformados, metodistas y la mayoría de los evangélicos. Es una idea central de la Reforma del siglo XVI.",
+      "x": "Aceptas que Dios declara justo al que cree, sin mirar ninguna obra. Aceptas también que esa fe no se queda sola: cambia la vida. Las obras son la señal, no la causa. Donde no hay ningún fruto, no hay esa fe viva.",
+      "f": "Se apoya en Romanos 3:28 y 4:5, Efesios 2:8-10, Gálatas 5:6 («la fe que obra por la caridad») y Santiago 2:17.",
+      "c": "Santiago 2:24 dice «no solamente por la fe», y no avisa que hable solo de la señal. Y si hay que mirar las obras para saber si hay fe, nadie puede decir cuántas hacen falta.",
+      "pend": [
+        { "r": "ROM.2.13", "v": ["rv1909"], "x": "Pablo mismo dice que «los hacedores de la ley serán justificados».", "c": "Unos dicen que Pablo pone la regla para mostrar que nadie la cumple: en 3:20 ninguna carne se justifica así. Otros, que habla del que ya cree y da fruto." },
+        { "r": "MAT.6.14-15", "v": ["rv1909"], "x": "Jesús pone una condición: si no perdonas, tu Padre no te perdona. Y perdonar es algo que se hace.", "c": "Dicen que quien de verdad recibió perdón, perdona. El que se niega muestra que no lo recibió. Otros dicen que habla del trato diario con el Padre, no de la entrada." },
+        { "r": "HEB.12.14", "v": ["rv1909", "blm"], "x": "Sin santidad, dice, nadie verá al Señor. La pone como necesaria.", "c": "Dicen que es necesaria como el fruto en un árbol vivo: acompaña siempre a la salvación, pero no la compra." }
+      ]
+    },
+    "L2": {
+      "t": "Solo la fe, sin pedirle obras como prueba",
+      "a": "La llamada «gracia libre»: parte de los bautistas y de las iglesias bíblicas independientes, sobre todo en Estados Unidos desde el siglo XX.",
+      "x": "Aceptas que quien cree en Jesús tiene la vida eterna en ese momento, y que nada de lo que haga después la agrega ni la quita. Las obras son lo que Dios pide y lo que premia. Faltar a ellas trae disciplina y pérdida del premio, no condenación.",
+      "f": "Se apoya en Juan 5:24, Romanos 4:5, Efesios 2:8-9, 1 Corintios 3:15 y Lucas 23:43, donde el ladrón muere sin tiempo para obras.",
+      "c": "Santiago llama muerta a la fe sin obras, y Pablo les avisa a creyentes que quien vive de cierta manera no hereda el reino. Cuesta leer todo eso como aviso sobre premios.",
+      "pend": [
+        { "r": "GAL.5.19-21", "v": ["rv1909"], "x": "Pablo le escribe a una iglesia: «los que hacen tales cosas no heredarán el reino de Dios».", "c": "Dicen que heredar es más que entrar: es reinar y recibir premio. El que vive así entra, pero pierde la herencia. Otros dicen que describe a los de afuera." },
+        { "r": "1JN.2.4", "v": ["rv1909"], "x": "Juan llama mentiroso al que dice conocer a Dios y no guarda sus mandamientos.", "c": "Dicen que «conocer» en Juan es andar cerca de Dios, no tener la salvación. Se puede ser hijo y andar lejos." },
+        { "r": "MAT.7.21-23", "v": ["rv1909"], "x": "Jesús deja por fuera a gente que lo llama Señor, y pide hacer la voluntad del Padre.", "c": "Dicen que esa gente alega sus milagros y no su fe, y que Jesús les dice «nunca os conocí»: no eran creyentes. La voluntad del Padre, en Juan 6:40, es que crean." }
+      ]
+    },
+    "L3": {
+      "t": "Gracia primero, y la justicia crece con las obras",
+      "a": "La Iglesia católica. Lo fijó el Concilio de Trento en 1547. Cita a Agustín, de comienzos del siglo V: al premiar, Dios corona sus propios dones.",
+      "x": "Aceptas que nadie se gana el primer paso: Dios lo da de balde. Esa gracia te hace justo por dentro, no solo te declara justo. Desde ahí, lo que haces con ella aumenta esa justicia y cuenta para la vida eterna. La fe sin caridad no alcanza.",
+      "f": "Se apoya en Santiago 2:24, Gálatas 5:6, 1 Corintios 13:2, Romanos 2:6-7, Filipenses 2:12-13 y Mateo 25:34-36.",
+      "c": "Pablo opone gracia y obras sin decir que hable solo de algunas (Romanos 11:6). Y si lo que hago aumenta mi justicia, cuesta ver cómo nadie tiene de qué gloriarse.",
+      "pend": [
+        { "r": "ROM.4.4-5", "v": ["rv1909"], "x": "Dios justifica «al que no obra, pero cree», y Pablo lo llama impío.", "c": "Dicen que habla del primer paso, y que ahí enseñan lo mismo: ninguna obra lo merece. Lo que hace después el que ya recibió la gracia es otra cosa." },
+        { "r": "PHP.3.8-9", "v": ["rv1909"], "x": "Pablo no quiere tener «mi justicia», sino la que viene de Dios por la fe.", "c": "Dicen que esa justicia entra de verdad en la persona y la cambia. Es de Dios porque él la da, no porque se quede afuera." },
+        { "r": "LUK.23.42-43", "v": ["rv1909"], "x": "El ladrón no alcanza a hacer casi nada, y ese mismo día va al paraíso.", "c": "Dicen que su fe ya tenía caridad: reconoció su culpa y se volvió a Jesús. Al que no tiene tiempo, Dios le recibe el deseo." }
+      ]
+    },
+    "L4": {
+      "t": "Un camino de unión con Dios, obrando con él",
+      "a": "Las iglesias ortodoxas: griega, rusa y otras. Las orientales, como la copta, piensan muy parecido.",
+      "x": "Aceptas que salvarse es ir siendo hecho parecido a Dios, y que eso dura toda la vida. Dios lo empieza y lo sostiene. Tú respondes con fe, oración, sacramentos y obras. No hay cuenta de méritos, ni una sentencia que cierre todo el primer día.",
+      "f": "Se apoya en Filipenses 2:12-13, 2 Pedro 1:4 («participantes de la naturaleza divina»), Santiago 2:22 y Mateo 25:34-36.",
+      "c": "Pablo usa palabras de tribunal y de cuentas: justificar, imputar. Y habla de la salvación como algo ya recibido. Aquí cuesta decir en qué momento está alguien a salvo.",
+      "pend": [
+        { "r": "ROM.5.1", "v": ["rv1909"], "x": "Pablo lo da por hecho: ya justificados por la fe, ya en paz con Dios.", "c": "Dicen que es verdad y que es el comienzo. Ocho versículos después Pablo dice «seremos salvos», y en 8:24 habla de una esperanza que todavía no se ve." },
+        { "r": "JHN.5.24", "v": ["rv1909"], "x": "El que cree ya pasó de muerte a vida. Lo cuenta como hecho, no como algo que viene.", "c": "Dicen que ese paso es real y que hay que seguir andando. En Juan 15:6 el pámpano que no permanece se seca." },
+        { "r": "GAL.2.16", "v": ["rv1909"], "w": ["G1344"], "x": "Tres veces en un versículo nombra las obras de la ley, y las tres para decir que por ellas no se es justificado. Lo contrasta con la fe.", "c": "Dicen que Pablo discute si a los no judíos hay que imponerles la ley de Moisés, no si hace falta vivir el evangelio." }
+      ]
+    },
+    "L5": {
+      "t": "Se entra por la fe; el juicio mira la vida entera",
+      "a": "Estudiosos protestantes de la «nueva perspectiva sobre Pablo», como James Dunn y N. T. Wright. Ya John Wesley, en el siglo XVIII, hablaba de una justificación final.",
+      "x": "Aceptas que Dios te recibe por la fe y te cuenta desde hoy entre los suyos. Aceptas que habrá un juicio según lo vivido. Las obras de ese día las hizo el Espíritu en ti, y el veredicto final confirma el primero.",
+      "f": "Se apoya en Romanos 2:6-7 y 2:13, Romanos 8:13, 2 Corintios 5:10, Gálatas 2:16 y Filipenses 1:6.",
+      "c": "Si el veredicto final depende de la vida, el primero queda en espera. Y otros estudiosos responden que en Romanos 4 Pablo habla de toda obra, no solo de la ley de Moisés.",
+      "pend": [
+        { "r": "ROM.4.4-5", "v": ["rv1909"], "x": "Pablo compara con un salario. Parece hablar de cualquier obra, no solo de circuncisión o comidas.", "c": "Dicen que esa frase explica cómo entró Abraham, que venía de afuera. No quita el juicio de Romanos 2." },
+        { "r": "JHN.5.24", "v": ["rv1909"], "x": "El que cree no vendrá a condenación. Parece cerrar el asunto antes del juicio.", "c": "Dicen que así es: en el que cree, el veredicto final ya se conoce. El juicio lo hace público, no lo cambia." },
+        { "r": "LUK.23.42-43", "v": ["rv1909"], "x": "El ladrón entra ese mismo día. No hay vida de creyente que juzgar.", "c": "Dicen que el juicio mira lo que hubo: se volvió a Jesús y lo reconoció como rey. En quien vive más, esa fe tiene más tiempo de verse." }
+      ]
+    },
+    "L6": {
+      "t": "Dios mira cómo viviste, creas lo que creas",
+      "a": "Parte del protestantismo liberal y muchos unitarios, desde el siglo XIX. También mucha gente que respeta a Jesús y no es de ninguna iglesia.",
+      "x": "Aceptas que lo que Dios pide es justicia y misericordia, y que eso no depende de un credo. Quien cuida al que sufre está del lado de Dios, sea de donde sea. Creer en Jesús puede ayudar a vivir así, pero no es la puerta.",
+      "f": "Se apoya en Mateo 25:37-40, donde los justos no sabían a quién servían, Hechos 10:34-35, Romanos 2:6-7 y Lucas 10:28.",
+      "c": "El Nuevo Testamento pone a Jesús en el centro: sin él no hay perdón ni camino al Padre. Y si la medida es la vida, queda la pregunta de quién da la talla.",
+      "pend": [
+        { "r": "ACT.4.12", "v": ["rv1909"], "x": "Pedro dice que no hay otro nombre en que podamos ser salvos.", "c": "Dicen que Pedro responde a un tribunal sobre quién sanó a un hombre, no sobre los que nunca oyeron. Otros dicen que Jesús salva también al que no sabe su nombre." },
+        { "r": "ROM.3.20-24", "v": ["rv1909"], "x": "Ninguna carne se justifica por las obras de la ley, y «todos pecaron». Con esa medida no pasa nadie.", "c": "Dicen que Pablo le quita la presunción al que se cree mejor por tener la ley. Dios no espera una vida sin faltas, sino que uno se vuelva al bien." },
+        { "r": "JHN.14.6", "v": ["rv1909"], "x": "Jesús dice: «nadie viene al Padre, sino por mí».", "c": "Dicen que ese camino es vivir como él, y que quien vive así va por ahí aunque no lo nombre." }
+      ]
+    }
+  }
+}

@@ -1,0 +1,310 @@
+[
+  {
+    "id": "bautismo-sin-pecado",
+    "t": "¿Por qué se bautiza Jesús si el bautismo de Juan era para el perdón de los pecados?",
+    "e": "Evangelios",
+    "r": "MAT.3.15",
+    "d": "Juan no quiere bautizarlo y le dice que él es quien necesita ser bautizado. Jesús insiste: «así nos conviene cumplir toda justicia». No dice más.",
+    "p": [
+      { "r": "MAT.3.13-15", "v": ["rv1909", "blm"], "w": ["G1343"] },
+      { "r": "MRK.1.4", "v": ["rv1909"], "w": ["G3341"] }
+    ],
+    "pistas": [
+      { "x": "La gente que iba donde Juan se bautizaba confesando sus pecados. Hebreos dice de Jesús que fue tentado en todo, «pero sin pecado».",
+        "p": [{ "r": "MAT.3.6", "v": ["rv1909"] }, { "r": "HEB.4.15", "v": ["rv1909"], "w": ["G0266"] }] },
+      { "x": "En el evangelio de Juan, el Bautista da otra razón de su bautismo: «para que fuese manifestado a Israel, por eso vine yo bautizando con agua».",
+        "p": [{ "r": "JHN.1.31", "v": ["rv1909"] }] },
+      { "x": "Lucas dice que Jesús tenía como treinta años. Treinta es la edad en que los levitas empiezan a servir en Números 4:3. Pero en la traducción griega antigua ese versículo dice veinticinco, y Números 8:24 también dice veinticinco.",
+        "p": [{ "r": "LUK.3.23", "v": ["rv1909"] }, { "r": "NUM.4.3", "v": ["rv1909", "lxx"] }] },
+      { "x": "A Aarón y a sus hijos se les lavaba con agua antes de ser sacerdotes. Hebreos recuerda que Jesús era de la tribu de Judá, de la que Moisés no dijo nada sobre sacerdocio.",
+        "p": [{ "r": "EXO.29.4", "v": ["rv1909"] }, { "r": "HEB.7.14", "v": ["rv1909"] }] }
+    ],
+    "no": "El texto no dice que Jesús confesara pecados al bautizarse. Tampoco explica qué es «cumplir toda justicia»: solo que Juan, al oírlo, lo dejó.",
+    "salidas": [
+      { "q": "Se bautizó para santificar el agua",
+        "a": "Ignacio de Antioquía hacia el año 110 (Carta a los Efesios 18) y luego la tradición católica y ortodoxa",
+        "x": "Jesús no entra al agua para quedar limpio, sino para limpiar el agua. Ignacio escribe que fue bautizado «para purificar el agua con su pasión». Desde entonces el bautismo de los cristianos tiene fuerza por él. Por eso la Iglesia celebra ese día como fiesta de su manifestación.",
+        "c": "Mateo da otra razón, «cumplir toda justicia», y no habla del agua. La idea de santificar el agua no está en ningún evangelio." },
+      { "q": "Se puso en el lugar de los pecadores",
+        "a": "Muchos comentaristas protestantes y también católicos",
+        "x": "Jesús no tenía pecado, pero se pone en la fila con los que sí. Hace todo lo que Dios pide a su pueblo, sin saltarse nada, y así empieza a cargar lo que no es suyo. Isaías ya había dicho que sería «contado con los perversos» (53:12).",
+        "c": "Mateo no cita Isaías aquí ni dice que el bautismo signifique cargar pecados. «Toda justicia» queda sin explicar y cada uno la llena con su teología." },
+      { "q": "Fue su presentación a Israel y su unción",
+        "a": "Lectura de varios comentaristas, apoyada en Juan 1:31 y Hechos 10:38",
+        "x": "El bautismo sirve para que Israel sepa quién es: baja el Espíritu y se oye la voz. Hechos dice que Dios lo ungió con Espíritu Santo. Algunos añaden que empieza a los treinta años, como los levitas, y que fue lavado como los sacerdotes.",
+        "c": "Jesús no era de Leví, y Números 4:3 habla de levitas, no de sacerdotes. La edad cambia entre textos (treinta o veinticinco). Lo de la unción explica el bautismo, no por qué lo pide." },
+      { "q": "Era un hecho que incomodaba y Mateo lo explica",
+        "a": "Buena parte de los estudiosos del Nuevo Testamento",
+        "x": "Que Jesús fuera bautizado por Juan es difícil de inventar, porque parece ponerlo por debajo. Mateo añade el diálogo para responder la duda. La duda siguió: un evangelio que no entró en la Biblia, citado por Jerónimo hacia el año 415 (Diálogo contra los pelagianos 3,2), pone a Jesús diciendo «¿qué pecado he cometido?».",
+        "c": "Supone lo que pensaba Mateo al escribir, y eso no se puede ver. El diálogo pudo pasar tal como se cuenta." }
+    ],
+    "pregunta": "Cuando un texto da una razón corta y oscura, ¿cómo sabes si la estás explicando o la estás llenando con lo que ya creías?"
+  },
+  {
+    "id": "higuera-sin-tiempo",
+    "t": "¿Por qué maldice Jesús una higuera si no era tiempo de higos?",
+    "e": "Evangelios",
+    "r": "MRK.11.13",
+    "d": "Jesús tiene hambre, busca fruto en una higuera con hojas y no encuentra. Marcos añade: «porque no era tiempo de higos». Aun así, Jesús la maldice y al día siguiente está seca.",
+    "p": [
+      { "r": "MRK.11.13-14", "v": ["rv1909", "blm"], "w": ["G2540"] },
+      { "r": "MRK.11.20-21", "v": ["rv1909"], "w": ["G2672"] }
+    ],
+    "pistas": [
+      { "x": "Entre la maldición y la mañana en que la ven seca, Marcos pone otra escena: Jesús entra al templo, echa a los que venden y dice que lo han hecho «cueva de ladrones».",
+        "p": [{ "r": "MRK.11.15", "v": ["rv1909"] }, { "r": "MRK.11.17", "v": ["rv1909"] }] },
+      { "x": "Mateo cuenta lo mismo con diferencias: no dice que no era tiempo de higos, la higuera se seca en el acto y la escena va después del templo, no alrededor.",
+        "p": [{ "r": "MAT.21.19", "v": ["rv1909"] }] },
+      { "x": "En el mismo Marcos, Jesús dice que cuando la higuera brota hojas, el verano está cerca. Jesús busca en un árbol que ya tiene hojas.",
+        "p": [{ "r": "MRK.13.28", "v": ["rv1909"], "w": ["G5444"] }] },
+      { "x": "Los profetas hablan de Israel con la imagen de la higuera sin fruto: «ni higos en la higuera, y caeráse la hoja». Lucas trae una parábola de una higuera que lleva tres años sin dar fruto.",
+        "p": [{ "r": "JER.8.13", "v": ["rv1909"] }, { "r": "LUK.13.7", "v": ["rv1909"] }] }
+    ],
+    "no": "El texto no dice que Jesús se enojara ni que esperara higos maduros: dice que fue «si quizá hallaría en ella algo». Tampoco explica qué significa el gesto.",
+    "salidas": [
+      { "q": "Fue una señal contra el templo",
+        "a": "Muchos estudiosos de Marcos, como William Telford (1980) y James Edwards (1989)",
+        "x": "Marcos mete el templo entre las dos partes de la higuera para que se lean juntas. Un árbol con hojas y sin fruto es como un templo lleno de actividad y sin oración. Los profetas hacían gestos así: Jeremías rompe una vasija para anunciar un castigo (Jer 19:10).",
+        "c": "Marcos no lo explica así. Cuando Pedro pregunta, Jesús saca otra lección: «Tened fe en Dios» (11:22). Y Mateo cuenta la escena sin ese orden." },
+      { "q": "Las hojas prometían fruto que no había",
+        "a": "Comentaristas católicos y protestantes conservadores",
+        "x": "En la higuera, dicen, los primeros frutos pequeños salen junto con las hojas. Un árbol con hojas y nada más promete lo que no da. Jesús no castiga al árbol por la estación: lo usa para mostrar lo que pasa con quien aparenta y no da fruto.",
+        "c": "Depende de un dato de botánica que Marcos no da. Y Marcos dice que no era tiempo de higos sin poner ninguna excepción." },
+      { "q": "Es una lección de fe y de oración",
+        "a": "Muchos predicadores, siguiendo lo que Jesús dice en 11:22-24",
+        "x": "Cuando Pedro le muestra el árbol seco, Jesús habla de tener fe en Dios, de mover un monte y de pedir creyendo. La higuera es el ejemplo del poder de la palabra dicha con fe. Así lo lee el propio Marcos al poner esa respuesta justo después.",
+        "c": "No explica por qué maldecir un árbol fuera de tiempo. Usa la respuesta de Jesús, pero deja sin mirar la escena del templo que está en medio." },
+      { "q": "Muestra a un Jesús que se enoja sin razón",
+        "a": "Críticos que no creen, como Bertrand Russell en su charla «Por qué no soy cristiano» (1927)",
+        "x": "Si no era tiempo de higos, el árbol no tenía culpa. Maldecirlo por no dar lo que no podía dar no parece justo ni sabio. Para Russell, este relato es una de las razones para no poner a Jesús por encima de otros sabios.",
+        "c": "Lee el gesto como un enojo, y el texto no dice enojo. Deja de lado que Marcos rodea la escena del templo con la higuera, y que los profetas hacían gestos con cosas para anunciar algo." }
+    ],
+    "pregunta": "Si un evangelio pone una escena en medio de otra, ¿basta ese orden para leerlas juntas, o hace falta que el autor lo diga?"
+  },
+  {
+    "id": "escribia-en-tierra",
+    "t": "¿Qué escribía Jesús en el suelo cuando le trajeron a la mujer adúltera?",
+    "e": "Evangelios",
+    "r": "JHN.8.6",
+    "d": "Le preguntan si deben apedrear a la mujer. Jesús no contesta: se inclina y escribe en la tierra con el dedo. Lo hace dos veces. El relato no dice qué escribió.",
+    "p": [
+      { "r": "JHN.8.6-8", "v": ["rv1909", "blm"], "w": ["G1147", "G1125"] }
+    ],
+    "pistas": [
+      { "x": "Jeremías dice que los que se apartan de Dios «serán escritos en el polvo», porque dejaron «la vena de aguas vivas». En el capítulo anterior, el último día de la fiesta, Jesús había gritado en el templo: «Si alguno tiene sed, venga a mí y beba».",
+        "p": [{ "r": "JER.17.13", "v": ["rv1909"], "w": ["H3789"] }, { "r": "JHN.7.37", "v": ["rv1909"] }] },
+      { "x": "Las tablas de la ley fueron «escritas con el dedo de Dios». Los que acusan a la mujer le citan esa ley de Moisés.",
+        "p": [{ "r": "EXO.31.18", "v": ["rv1909"], "w": ["H0676"] }] },
+      { "x": "La ley manda morir al adúltero y a la adúltera; aquí traen solo a la mujer. Y manda que la mano de los testigos sea la primera en tirar piedra.",
+        "p": [{ "r": "LEV.20.10", "v": ["rv1909"] }, { "r": "DEU.17.7", "v": ["rv1909"] }] },
+      { "x": "Este relato no está en los papiros más antiguos de Juan (hacia el año 200) ni en los códices Sinaítico y Vaticano (siglo IV). Algunos manuscritos griegos tardíos añaden en 8:8 lo que escribía: «los pecados de cada uno de ellos».",
+        "p": [{ "r": "JHN.8.8", "v": ["rv1909"] }] }
+    ],
+    "no": "El texto no dice qué escribió ni que los acusadores lo leyeran. Dice que se fueron después de oír lo que Jesús dijo, empezando por los más viejos (8:9).",
+    "salidas": [
+      { "q": "Escribió los pecados de los acusadores",
+        "a": "Lectura antigua y muy popular; algunos copistas la metieron en el texto de 8:8",
+        "x": "Por eso se van uno a uno, empezando por los más viejos: leen en el suelo lo que ellos mismos habían hecho. Así se explica que nadie tire la piedra. Ambrosio de Milán, a fines del siglo IV, propone una frase contra los que acusan: «miras la paja en el ojo de tu hermano y no ves la viga en el tuyo».",
+        "c": "El relato no lo dice. El añadido de 8:8 está en pocos manuscritos y tardíos. Y desde antiguo se proponen frases distintas, así que no había un dato fijo." },
+      { "q": "Hizo lo que dice Jeremías 17:13",
+        "a": "Ambrosio de Milán a fines del siglo IV, Jerónimo hacia el año 415 (Diálogo contra los pelagianos 2,17) y varios comentaristas modernos",
+        "x": "Jeremías dice que los que dejan a Dios, fuente de aguas vivas, serán escritos en el polvo. Jesús acababa de decir «si alguno tiene sed, venga a mí y beba». Escribe en la tierra con el mismo dedo que escribió la ley, y los que lo ponen a prueba quedan escritos ahí.",
+        "c": "El relato no cita a Jeremías. No se sabe si escribió nombres o cualquier otra cosa. La conexión la hace el lector." },
+      { "q": "Lo que importa es el gesto, no las letras",
+        "a": "Muchos estudiosos del Nuevo Testamento",
+        "x": "El relato avisa que la pregunta era una trampa «para poder acusarle». Jesús no entra en ella: baja la cabeza, calla y deja que la pregunta se quede en el aire. Si el contenido importara, el narrador lo habría dicho. Lo que cambia la escena es la frase que dice al levantarse.",
+        "c": "Si no importaba, ¿por qué el relato cuenta dos veces que escribía? El gesto repetido pide alguna explicación, y esta no la da." }
+    ],
+    "pregunta": "Cuando un texto calla algo, ¿llenar ese silencio es estudiar o es añadir?"
+  },
+  {
+    "id": "mujer-a-su-madre",
+    "t": "¿Por qué Jesús le dice «mujer» a su madre?",
+    "e": "Evangelios",
+    "r": "JHN.2.4",
+    "d": "En Caná falta el vino y su madre se lo cuenta. Jesús responde: «¿Qué tengo yo contigo, mujer? Aun no ha venido mi hora». Suena duro dicho a una madre.",
+    "p": [
+      { "r": "JHN.2.3-4", "v": ["rv1909", "blm"], "w": ["G1135", "G5610"] }
+    ],
+    "pistas": [
+      { "x": "Jesús llama «mujer» también a otras: a la samaritana, a María Magdalena y a la cananea, cuando alaba su fe.",
+        "p": [{ "r": "JHN.4.21", "v": ["rv1909"], "w": ["G1135"] }, { "r": "MAT.15.28", "v": ["rv1909"], "w": ["G1135"] }] },
+      { "x": "«¿Qué tengo yo contigo?» sale antes en la Biblia. Lo dice la viuda a Elías cuando muere su hijo; en la traducción griega antigua son las mismas palabras de Juan 2:4. En Marcos lo dice un endemoniado a Jesús.",
+        "p": [{ "r": "1KI.17.18", "v": ["rv1909", "lxx"] }, { "r": "MRK.5.7", "v": ["rv1909"] }] },
+      { "x": "En Juan, «su hora» es la de la cruz: nadie lo prende porque no ha llegado su hora, y antes de la pasión dice «la hora viene».",
+        "p": [{ "r": "JHN.7.30", "v": ["rv1909"], "w": ["G5610"] }, { "r": "JHN.12.23", "v": ["rv1909"] }] },
+      { "x": "Juan nunca dice el nombre de ella: es «la madre de Jesús». Jesús le habla solo dos veces en este evangelio: en Caná y en la cruz. En la cruz la llama otra vez «mujer», y el texto dice «desde aquella hora».",
+        "p": [{ "r": "JHN.19.26-27", "v": ["rv1909"], "w": ["G1135", "G5610"] }] }
+    ],
+    "no": "El texto no dice que ella se ofendiera ni que él se negara. Ella dice a los sirvientes «Haced todo lo que os dijere» (2:5), y Jesús hace la señal.",
+    "salidas": [
+      { "q": "Era una forma respetuosa de hablar",
+        "a": "Muchos comentaristas y traductores",
+        "x": "En el griego de entonces «mujer» no era un insulto: Jesús lo usa con la samaritana y con la cananea a la que alaba. En la cruz lo dice con ternura al dejarla en manos del discípulo. Decir «mujer» era como decir «señora».",
+        "c": "Lo raro no es solo «mujer», sino la frase que va con ella, «¿qué tengo yo contigo?», que en la Biblia suele marcar distancia o reproche." },
+      { "q": "Marcó distancia: su hora no la pone la familia",
+        "a": "Juan Crisóstomo a fines del siglo IV (Homilía 21 sobre Juan) y muchos comentaristas protestantes",
+        "x": "Jesús honra a su madre, pero no actúa por pedido de familia sino por la voluntad del Padre. Por eso la llama «mujer» y no «madre». Crisóstomo dice que el pedido debía venir de los necesitados y no de su madre, para que el milagro quedara libre de sospecha. Marcos tiene algo parecido: «¿Quién es mi madre?» (3:33).",
+        "c": "Después de decir eso, hace justo lo que ella insinuó. Si quería marcar distancia, el resultado se parece más a un sí." },
+      { "q": "La llama como a la mujer de Génesis 3:15",
+        "a": "Tradición católica; Juan Pablo II en «Redemptoris Mater» (1987)",
+        "x": "Juan cuenta solo dos escenas en que Jesús le habla: Caná, el principio de sus señales, y la cruz. Las dos veces le dice «mujer». Eso recuerda a «la mujer» de Génesis 3:15, cuya descendencia vence a la serpiente. Ella es la nueva Eva, madre de los discípulos desde la cruz.",
+        "c": "Juan no cita Génesis. Y Jesús llama «mujer» a otras mujeres, así que la palabra sola no prueba un título especial." }
+    ],
+    "pregunta": "¿Qué pesa más para entender una palabra: cómo se usaba en la calle o cómo la usa ese mismo autor en otras partes?"
+  },
+  {
+    "id": "llora-por-lazaro",
+    "t": "¿Por qué llora Jesús si va a resucitar a Lázaro?",
+    "e": "Evangelios",
+    "r": "JHN.11.35",
+    "d": "Jesús sabe desde antes lo que va a hacer: dice que va a despertar a Lázaro. Aun así, al llegar se turba y llora. Poco después lo saca del sepulcro.",
+    "p": [
+      { "r": "JHN.11.33-35", "v": ["rv1909", "blm"], "w": ["G1690", "G1145"] }
+    ],
+    "pistas": [
+      { "x": "Antes de ir, Jesús dice que Lázaro duerme y que va a despertarlo. Y dice que se alegra de no haber estado allí, «para que creáis».",
+        "p": [{ "r": "JHN.11.11", "v": ["rv1909"] }, { "r": "JHN.11.15", "v": ["rv1909"] }] },
+      { "x": "El verbo de 11:33 y 11:38 es embrimáomai. Sale cinco veces en el Nuevo Testamento: en Mateo 9:30 y Marcos 1:43 es advertir con dureza, y en Marcos 14:5 es reprender a alguien. En Juan 11:33, rv1909 traduce «se conmovió», blm «gimió» y sev «se embraveció».",
+        "p": [{ "r": "JHN.11.38", "v": ["rv1909"], "w": ["G1690"] }, { "r": "MRK.14.5", "v": ["rv1909"], "w": ["G1690"] }] },
+      { "x": "María y los judíos «lloran» con un verbo, kláio. Para Jesús, Juan usa otro, dakrío, que no sale en ninguna otra parte del Nuevo Testamento. Cuando Jesús llora sobre Jerusalén, Lucas usa kláio.",
+        "p": [{ "r": "LUK.19.41", "v": ["rv1909"], "w": ["G2799"] }] },
+      { "x": "La gente lo lee de dos maneras: unos dicen «Mirad cómo le amaba»; otros, «¿No podía éste hacer que no muriera?».",
+        "p": [{ "r": "JHN.11.36-37", "v": ["rv1909"], "w": ["G5368"] }] }
+    ],
+    "no": "El texto no dice que llorara por Lázaro. Dice que lloró después de ver llorar a María y a los judíos, y de preguntar dónde lo habían puesto (11:34).",
+    "salidas": [
+      { "q": "Llora por compasión con los que sufren",
+        "a": "Muchos predicadores y comentaristas de todas las iglesias",
+        "x": "Saber el final no quita el dolor de ver a otros sufrir. Jesús llora con María porque la quiere, aunque sabe que en unos minutos todo cambia. Es el ejemplo de «llorad con los que lloran» (Ro 12:15): llorar no es falta de fe.",
+        "c": "No explica el verbo duro de 11:33 y 11:38, que en sus otros usos es reprender o advertir con fuerza, no compadecerse." },
+      { "q": "Llora como hombre y resucita como Dios",
+        "a": "El papa León I en su carta a Flaviano (año 449); lectura católica, ortodoxa y de muchos protestantes",
+        "x": "En Jesús hay dos naturalezas sin mezcla. Llorar por un amigo es propio de su humanidad; llamar a un muerto a salir es propio de su divinidad. La escena muestra las dos en el mismo momento y en la misma persona.",
+        "c": "Juan no separa así lo que hace Jesús. Leerlo en dos partes puede dar la idea de dos personas, justo lo que esta lectura quiere evitar." },
+      { "q": "Se indigna ante la muerte",
+        "a": "B. B. Warfield, teólogo protestante, en 1912, y otros comentaristas",
+        "x": "El verbo de 11:33 es de enojo, no de tristeza. Jesús está frente a la muerte, el enemigo que destruye a los que ama, y eso le da rabia. Las lágrimas vienen con esa indignación. Por eso resucitar a Lázaro es un golpe contra ella.",
+        "c": "El texto no dice contra qué es el enojo; otros lo ponen en la falta de fe de los que lloran. Y muchas versiones traducen «se conmovió», no «se enojó»." }
+    ],
+    "pregunta": "Cuando una palabra cambia de sentido según la versión, ¿hasta dónde puedes apoyar una explicación en ella?"
+  },
+  {
+    "id": "pedro-tres-veces",
+    "t": "¿Por qué le pregunta Jesús a Pedro tres veces si lo ama?",
+    "e": "Evangelios",
+    "r": "JHN.21.17",
+    "d": "Después de resucitar, Jesús le pregunta a Pedro tres veces «¿me amas?». A la tercera, Pedro se pone triste. Cada vez, Jesús le encarga su rebaño: corderos u ovejas.",
+    "p": [
+      { "r": "JHN.21.15", "v": ["rv1909", "blm"], "w": ["G0025", "G5368"] },
+      { "r": "JHN.21.16", "v": ["rv1909"], "w": ["G4165"] },
+      { "r": "JHN.21.17", "v": ["rv1909", "blm"], "w": ["G5368"] }
+    ],
+    "pistas": [
+      { "x": "La noche en que negó a Jesús, Pedro se calentaba junto a un fuego de brasas (rv1909 dice «ascuas»). La palabra, anthrakiá, sale solo dos veces en el Nuevo Testamento: esa noche y en esta playa.",
+        "p": [{ "r": "JHN.18.18", "v": ["rv1909"], "w": ["G0439"] }, { "r": "JHN.21.9", "v": ["rv1909"], "w": ["G0439"] }] },
+      { "x": "Las dos primeras veces Jesús pregunta con agapáo y Pedro responde con filéo; la tercera, Jesús usa filéo. rv1909 dice siempre «amar»; blm marca la diferencia con «te tengo afecto». Pero Juan usa los dos para lo mismo: «el Padre ama al Hijo» sale con agapáo en 3:35 y con filéo en 5:20.",
+        "p": [{ "r": "JHN.3.35", "v": ["rv1909"], "w": ["G0025"] }, { "r": "JHN.5.20", "v": ["rv1909"], "w": ["G5368"] }] },
+      { "x": "En la cena, Pedro dijo que daría su vida por Jesús, y Jesús le anunció las tres negaciones. Aquí, después de las tres preguntas, Jesús le anuncia con qué muerte va a glorificar a Dios.",
+        "p": [{ "r": "JHN.13.38", "v": ["rv1909"] }, { "r": "JHN.21.19", "v": ["rv1909"] }] },
+      { "x": "En su carta, Pedro se llama «anciano también con ellos» y les pide a los ancianos lo mismo que Jesús le pidió a él: el verbo de apacentar es el de Juan 21:16, poimáino.",
+        "p": [{ "r": "1PE.5.1-2", "v": ["rv1909"], "w": ["G4165"] }] }
+    ],
+    "no": "Jesús no menciona las negaciones. Y Juan dice por qué se entristece Pedro: «de que le dijese la tercera vez», no por el cambio de palabra.",
+    "salidas": [
+      { "q": "Tres confesiones por tres negaciones",
+        "a": "Agustín de Hipona a comienzos del siglo V (Tratado 123 sobre Juan) y la mayoría de los lectores",
+        "x": "Pedro negó tres veces junto a unas brasas, y ahora confiesa tres veces junto a otras. Agustín dice que así su lengua sirvió al amor tanto como antes sirvió al miedo. Jesús no lo humilla: lo deja decir lo contrario de lo que dijo.",
+        "c": "Juan no hace la cuenta ni Jesús nombra la negación. Tres puede ser solo una forma de insistir, como en otros textos." },
+      { "q": "El cambio de verbo dice algo",
+        "a": "Muchos predicadores y algunos comentaristas",
+        "x": "Jesús pide agapáo, un amor entregado del todo; Pedro, después de caer, solo se atreve a decir filéo, cariño de amigo. A la tercera, Jesús baja a la palabra de Pedro y lo recibe con lo que tiene. El que se creía más fuerte que todos ya no promete de más.",
+        "c": "Juan alterna los dos verbos para lo mismo (3:35 y 5:20). El mismo Agustín, en su Tratado 123 sobre Juan, dice que amar y querer son una misma cosa. Y la tristeza de Pedro viene por la tercera vez." },
+      { "q": "Lo pone como pastor de toda la Iglesia",
+        "a": "Iglesia católica; Concilio Vaticano I, «Pastor aeternus» (1870), que cita Juan 21:15-17",
+        "x": "Jesús encarga a Pedro solo, delante de los otros, sus corderos y sus ovejas: todo el rebaño. Le pregunta si lo ama «más que éstos». Es el encargo de pastor principal que había prometido al llamarlo piedra.",
+        "c": "Pedro mismo se llama «anciano con ellos» y pide a otros apacentar igual. El texto no habla de que el encargo pase a sucesores." },
+      { "q": "Lo restaura como uno más de los pastores",
+        "a": "Muchas iglesias protestantes y ortodoxas",
+        "x": "Pedro había caído delante de todos y necesitaba volver al servicio. Jesús lo restaura y le da el mismo encargo que luego Pedro da a los ancianos. No es un cargo de mando sobre los demás, sino el perdón de un amigo que vuelve a trabajar.",
+        "c": "El encargo se lo da solo a Pedro, con nombre propio y delante de los otros, y le pregunta si lo ama «más que éstos». Algo distinto le pasa a él." }
+    ],
+    "pregunta": "Para decir que una palabra cambiada importa, ¿qué necesitas ver antes en el resto del libro?"
+  },
+  {
+    "id": "no-lo-digas",
+    "t": "¿Por qué Jesús manda que no cuenten sus milagros?",
+    "e": "Evangelios",
+    "r": "MRK.1.44",
+    "d": "Jesús sana a un leproso y le dice: «Mira, no digas a nadie nada». El hombre sale y lo cuenta por todas partes. En Marcos, Jesús pide silencio una y otra vez.",
+    "p": [
+      { "r": "MRK.1.44-45", "v": ["rv1909"] }
+    ],
+    "pistas": [
+      { "x": "No es solo al leproso. No deja hablar a los demonios «porque le conocían». Y cuando Pedro le dice «Tú eres el Cristo», les manda que no hablen de él a nadie.",
+        "p": [{ "r": "MRK.1.34", "v": ["rv1909"] }, { "r": "MRK.8.29-30", "v": ["rv1909"] }] },
+      { "x": "Pone un límite: que no cuenten lo que vieron «sino cuando el Hijo del hombre hubiese resucitado». Y justo después de 8:30 empieza a hablar de padecer, y Pedro lo reprende.",
+        "p": [{ "r": "MRK.9.9", "v": ["rv1909"] }, { "r": "MRK.8.31-32", "v": ["rv1909"] }] },
+      { "x": "Al endemoniado de Gadara, en una zona con piaras de cerdos, le manda lo contrario: «cuéntales cuán grandes cosas el Señor ha hecho contigo». Y él lo publica en Decápolis.",
+        "p": [{ "r": "MRK.5.19-20", "v": ["rv1909"] }] },
+      { "x": "Juan cuenta que, después de dar de comer a la multitud, querían llevárselo por la fuerza para hacerlo rey, y él se fue solo al monte.",
+        "p": [{ "r": "JHN.6.15", "v": ["rv1909"] }] }
+    ],
+    "no": "El texto no dice que Jesús quisiera esconder para siempre quién era. Y no siempre le obedecen: el leproso y otros lo divulgan igual (1:45, 7:36).",
+    "salidas": [
+      { "q": "Para que no lo tomaran por un rey de guerra",
+        "a": "Muchos comentaristas cristianos de varias iglesias",
+        "x": "La gente esperaba un Mesías que echara a los romanos. Si se corría la voz, lo harían rey a la fuerza, como cuenta Juan. Jesús calla hasta que se entienda que el Mesías tiene que padecer; por eso el límite es la resurrección.",
+        "c": "Al leproso no le pide callar que es el Mesías, sino una sanación. Y en Gadara manda contarlo. No todos los silencios son por lo mismo." },
+      { "q": "Para poder seguir trabajando",
+        "a": "Lectura práctica de varios comentaristas",
+        "x": "El mismo versículo 45 lo muestra: por la fama, Jesús ya no podía entrar a las ciudades y tenía que quedarse en el desierto. Pedir silencio era cuidar su camino. En Gadara no había ese riesgo, porque él se iba de allí.",
+        "c": "Explica los milagros, pero no por qué calla a los discípulos después de que Pedro lo llama Cristo, ni el límite «hasta que resucite»." },
+      { "q": "Antes de la cruz no se puede entender quién es",
+        "a": "Muchos estudiosos de Marcos",
+        "x": "En Marcos, el primero que lo llama Hijo de Dios sin ser demonio ni voz del cielo es el centurión, al verlo morir (15:39). Antes, contarlo es contar la mitad. Por eso el silencio dura hasta la resurrección: solo entonces la historia está completa.",
+        "c": "Pedro ya lo confiesa como Cristo en 8:29, y los demonios lo saben. Y el leproso que lo cuenta no está mal informado: cuenta lo que vivió." },
+      { "q": "Fue un recurso del autor del evangelio",
+        "a": "William Wrede en «El secreto mesiánico en los evangelios» (1901)",
+        "x": "Los primeros cristianos tenían que explicar por qué, en vida de Jesús, casi nadie lo reconoció como Mesías. Marcos responde con el secreto: Jesús mismo lo mandó guardar. Según Wrede, el silencio dice más de la Iglesia que lo escribió que de Jesús.",
+        "c": "Supone que los mandatos de silencio los puso el autor, y eso no se ve en el texto. Además, muchos silencios se rompen enseguida (1:45, 7:36): un secreto inventado para explicar que nadie lo supo no encaja con milagros que se cuentan por todas partes." }
+    ],
+    "pregunta": "Cuando un mismo gesto se repite, ¿basta una sola razón para todos los casos, o hay que mirar cada uno por separado?"
+  },
+  {
+    "id": "no-me-toques",
+    "t": "¿Por qué Jesús le dice a María «no me toques» y a Tomás «mete tu mano»?",
+    "e": "Evangelios",
+    "r": "JHN.20.17",
+    "d": "Resucitado, Jesús le dice a María Magdalena «No me toques: porque aún no he subido a mi Padre». Ocho días después invita a Tomás a meter la mano en su costado.",
+    "p": [
+      { "r": "JHN.20.16-17", "v": ["rv1909"], "w": ["G0680"] }
+    ],
+    "pistas": [
+      { "x": "Ocho días después, Jesús le dice a Tomás: «Mete tu dedo aquí… y alarga acá tu mano». En Lucas, a los discípulos: «palpad, y ved».",
+        "p": [{ "r": "JHN.20.27", "v": ["rv1909"] }, { "r": "LUK.24.39", "v": ["rv1909"], "w": ["G5584"] }] },
+      { "x": "En Mateo, esa misma mañana, las mujeres «abrazaron sus pies» y él no lo impide. El verbo es kratéo: agarrar, sujetar.",
+        "p": [{ "r": "MAT.28.9", "v": ["rv1909"], "w": ["G2902"] }] },
+      { "x": "El verbo de Juan es háptomai, y la orden está en una forma que muchas gramáticas leen como «deja de hacerlo» o «no sigas». Por eso blm y bes traducen «No me retengas»; rv1909 y sev dicen «No me toques».",
+        "p": [{ "r": "JHN.20.17", "v": ["blm", "bes"], "w": ["G0680"] }] },
+      { "x": "La razón que da Jesús es que aún no ha subido al Padre. Antes había dicho «os es necesario que yo vaya». Hebreos dice que entró con su propia sangre en el santuario.",
+        "p": [{ "r": "JHN.16.7", "v": ["rv1909"] }, { "r": "HEB.9.12", "v": ["rv1909"] }] }
+    ],
+    "no": "El texto no dice que María lo estuviera tocando ni que su cuerpo no se pudiera tocar. Tampoco dice que subiera al Padre entre la escena de María y la de Tomás.",
+    "salidas": [
+      { "q": "Tocar es creer, y ella aún no creía del todo",
+        "a": "Agustín de Hipona a comienzos del siglo V (Tratado 121 sobre Juan)",
+        "x": "Para Agustín, «tocar» aquí es creer. María todavía lo veía como el maestro que había perdido. «Aún no he subido» quiere decir: aún no he subido en tu fe, aún no me crees igual al Padre. Cuando lo crea así, lo tocará de verdad.",
+        "c": "Es una lectura del sentido, no de las palabras. Jesús da una razón de tiempo, no de fe, y a Tomás, que creía menos, sí lo deja tocar." },
+      { "q": "No le prohíbe tocarlo: le pide que no lo retenga",
+        "a": "Muchos comentaristas modernos y traducciones como blm y bes",
+        "x": "La forma del verbo pide dejar algo que ya se hace: ella lo tiene agarrado, como las mujeres de Mateo. Jesús le dice que lo suelte, que no se va a ir todavía, y que tiene una tarea: ir a contarlo a sus hermanos. Por eso sigue «mas ve».",
+        "c": "Juan no dice que ella lo tuviera agarrado; eso se toma de Mateo, que cuenta otra escena. Y la lectura de la forma del verbo es discutida." },
+      { "q": "Primero tenía que presentarse ante el Padre",
+        "a": "Una de las tres lecturas que recoge la Biblia anotada de Scofield (1917), muy usada entre evangélicos",
+        "x": "Como el sumo sacerdote el día de la expiación (Levítico 16), Jesús, hecho ya el sacrificio, iba a presentar su sangre ante el Padre antes de que nadie lo tocara. Subió y volvió entre la escena de María y la de Mateo, en que las mujeres le abrazan los pies. Por eso a ella le dice que no, y después deja que lo toquen.",
+        "c": "Ningún texto dice que subiera y volviera esa mañana: esa ida y vuelta la pone el lector para unir los relatos. Hebreos dice que entró con su sangre, pero no dice cuándo." }
+    ],
+    "pregunta": "Cuando dos escenas parecen chocar, ¿qué necesitas saber de cada una antes de unirlas en una sola explicación?"
+  }
+]

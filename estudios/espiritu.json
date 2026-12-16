@@ -1,0 +1,45 @@
+{
+  "id": "espiritu",
+  "t": "¿Viento, aliento o espíritu?",
+  "d": "En hebreo las tres cosas caben en una palabra, rúaj. En griego también: pnéuma. Quien traduce tiene que escoger.",
+  "pasos": [
+    {
+      "t": "Una palabra, tres cosas",
+      "x": ["Rúaj sale 378 veces. En Génesis 8:1 es el viento que baja las aguas del diluvio. En 6:17 es el aliento de lo que vive: la de 1909 pone «espíritu de vida» y la Sencilla «aliento de vida». En 1:2 es el Espíritu de Dios sobre las aguas.", "La Septuaginta usa pnéuma en 1:2 y en 8:1, y la Vulgata «spiritus» en los dos.", "En 3:8 Dios se pasea por el huerto «al aire del día». Ese aire también es rúaj."],
+      "p": [{ "r": "GEN.8.1", "v": ["rv1909", "blm", "vul", "lxx"], "w": ["H7307"] }, { "r": "GEN.6.17", "v": ["rv1909", "bes", "kjv"], "w": ["H7307"] }, { "r": "GEN.1.2", "v": ["rv1909", "blm", "vul", "lxx"], "w": ["H7307"] }, { "r": "GEN.3.8", "v": ["rv1909", "bes", "ylt"], "w": ["H7307"] }]
+    },
+    {
+      "t": "La mayúscula la pone quien traduce",
+      "x": ["El hebreo no tiene mayúsculas. En Génesis 1:2 la de 1909 pone «Espíritu»; la de 1996 y Torres Amat ponen «espíritu». Algunas Biblias modernas traducen «viento de Dios». Las de esta app no.", "El Salmo 104 usa rúaj en dos versículos seguidos. Dios les quita el suyo a los seres vivos y mueren. Dios envía el de él y son creados. La Biblia Libre pone «aliento» en el primero y «Espíritu» en el segundo. La de 1909, «espíritu» en los dos."],
+      "p": [{ "r": "GEN.1.2", "v": ["rv1909", "sev", "ta1884"], "w": ["H7307", "H7363"] }, { "r": "PSA.104.29", "v": ["rv1909", "blm", "kjv"], "w": ["H7307"] }, { "r": "PSA.104.30", "v": ["rv1909", "blm", "kjv"], "w": ["H7307"] }]
+    },
+    {
+      "t": "Los huesos de Ezequiel",
+      "x": ["En Ezequiel 37 la misma palabra hace todo el trabajo. Entra en los huesos, viene de los cuatro vientos, sopla sobre los muertos, y al final Dios dice «mi espíritu».", "La King James usa tres: «breath», aliento; «wind», viento; y «spirit», espíritu. La de 1909 pone «espíritu», menos en «los cuatro vientos». La Sencilla también usa tres: aliento, viento y Espíritu.", "En Eclesiastés 12:7 el polvo vuelve a la tierra, y la rúaj a Dios que la dio."],
+      "p": [{ "r": "EZK.37.5", "v": ["rv1909", "bes", "kjv"], "w": ["H7307"] }, { "r": "EZK.37.9", "v": ["rv1909", "bes", "kjv"], "w": ["H7307"] }, { "r": "EZK.37.10", "v": ["rv1909", "bes", "kjv"], "w": ["H7307"] }, { "r": "EZK.37.14", "v": ["rv1909", "bes", "kjv"], "w": ["H7307"] }, { "r": "ECC.12.7", "v": ["rv1909", "blm"], "w": ["H7307"] }]
+    },
+    {
+      "t": "En griego pasa lo mismo",
+      "x": ["En Juan 3:8 «viento» y «Espíritu» son la misma palabra, pnéuma. La Young pone «Spirit» en las dos. Scío empieza con «El espíritu».", "En Hechos 2:2 el ruido es como de viento, pero la palabra es pnoé, soplo, que solo sale dos veces en el Nuevo Testamento. El Espíritu de 2:4 es pnéuma.", "En Juan 20:22 Jesús sopla y dice «Tomad el Espíritu Santo». Ese verbo griego sale una sola vez en el Nuevo Testamento. La Septuaginta lo usa en Génesis 2:7, cuando Dios sopla en el hombre, y en Ezequiel 37:9, con los huesos."],
+      "p": [{ "r": "JHN.3.8", "v": ["rv1909", "scio1797", "ylt"], "w": ["G4151", "G4154"] }, { "r": "ACT.2.2", "v": ["rv1909", "blm", "ylt"], "w": ["G4157"] }, { "r": "ACT.2.4", "v": ["rv1909", "blm"], "w": ["G4151"] }, { "r": "JHN.20.22", "v": ["rv1909", "blm", "tr"], "w": ["G1720", "G4151"] }, { "r": "GEN.2.7", "v": ["rv1909", "lxx"], "w": ["H5301"] }, { "r": "EZK.37.9", "v": ["rv1909", "lxx"], "w": ["H5301"] }]
+    },
+    {
+      "t": "¿Él, ella o ello?",
+      "x": ["Rúaj suele ir en femenino: en Génesis 1:2 el verbo «se movía» es femenino. Pnéuma es neutro en griego, y «spiritus» es masculino en latín.", "En Juan 14:26 el Espíritu enseñará, y el griego dice ekéinos, «aquel», en masculino. Unos ven ahí a alguien. Otros dicen que concuerda con parákletos, consolador, que es masculino. En 14:17 los pronombres van en neutro.", "El género de una palabra no siempre dice qué es la cosa. En Romanos 8:16 la King James pone «itself», neutro, y la Berean «Himself», masculino."],
+      "p": [{ "r": "JHN.14.26", "v": ["rv1909", "sev", "vul"], "w": ["G3875", "G4151", "G1565"] }, { "r": "JHN.14.17", "v": ["rv1909", "blm"], "w": ["G4151", "G0846"] }, { "r": "JHN.16.13", "v": ["rv1909", "blm", "kjv"], "w": ["G1565", "G4151"] }, { "r": "ROM.8.16", "v": ["rv1909", "kjv", "bsb"], "w": ["G4151"] }]
+    },
+    {
+      "t": "Lo que hace",
+      "x": ["A veces se habla de él como de alguien. Habla y llama en Hechos 13:2. Reparte «como quiere» en 1 Corintios 12:11. Se le puede entristecer en Efesios 4:30.", "A veces, como de algo que Dios da. Se derrama en Hechos 2:17. Va en pareja con el poder en Lucas 1:35. Donde Mateo 12:28 dice «espíritu de Dios», Lucas 11:20 dice «dedo de Dios».", "Mateo 28:19 lo nombra con el Padre y el Hijo. Ahí no explica cómo se relacionan los tres."],
+      "p": [{ "r": "ACT.13.2", "v": ["rv1909", "blm"], "w": ["G4151"] }, { "r": "1CO.12.11", "v": ["rv1909", "blm"], "w": ["G4151"] }, { "r": "EPH.4.30", "v": ["rv1909", "blm"], "w": ["G4151"] }, { "r": "ACT.2.17", "v": ["rv1909", "blm"], "w": ["G4151"] }, { "r": "LUK.1.35", "v": ["rv1909", "blm"], "w": ["G4151", "G1411"] }, { "r": "MAT.12.28", "v": ["rv1909", "blm"], "w": ["G4151"] }, { "r": "LUK.11.20", "v": ["rv1909", "blm"], "w": ["G1147"] }, { "r": "MAT.28.19", "v": ["rv1909", "blm"], "w": ["G4151"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "Es una persona, y es Dios", "a": "Lectura trinitaria: católica, ortodoxa y de la mayoría de las iglesias protestantes", "x": "El Espíritu Santo no es una fuerza. Enseña, decide, se entristece, y se le puede mentir. Es Dios con el Padre y el Hijo, y distinto de ellos.", "f": "Se apoya en Juan 14:26, Hechos 13:2, 1 Corintios 12:11, Mateo 28:19 y Hechos 5:3-4. El credo que se une al concilio de Constantinopla, del 381, lo llama «Señor y dador de vida».", "c": "La Biblia también hace hablar a la Sabiduría, y no por eso se cuenta como persona. Hechos 2:17 habla de derramarlo. La doctrina tomó su forma en el siglo IV." },
+    { "q": "Es la fuerza activa de Dios", "a": "Testigos de Jehová", "x": "Es el poder que Dios envía para hacer lo que quiere, como el viento, que no se ve y mueve. Cuando la Biblia dice que habla o enseña, usa una figura: quien habla es Dios por medio de él.", "f": "Se apoya en el sentido de rúaj y pnéuma, en Génesis 1:2 y Hechos 2:17, y en que Lucas 11:20 dice «dedo de Dios».", "c": "Hechos 10:38 nombra el Espíritu y el poder como dos cosas. En 13:2 habla en primera persona: «los he llamado». Y reparte «como quiere», que es raro para una fuerza." },
+    { "q": "Es Dios mismo presente", "a": "Lectura judía; con otra base, la de muchos cristianos unitarios", "x": "El espíritu de Dios es a Dios lo que el aliento es a una persona: no es otro, es él obrando. En la tradición judía, rúaj hakódesh es sobre todo la inspiración que movió a los profetas.", "f": "Se apoya en Salmo 51:11 y 104:30, Isaías 63:10 y Ezequiel 37:14. Los unitarios añaden 1 Corintios 2:11, que lo compara con el espíritu del hombre.", "c": "En Juan 14:16 Jesús pide al Padre «otro Consolador», y en 16:13 el Espíritu «no hablará de sí mismo». Los trinitarios ven ahí a alguien distinto del Padre." },
+    { "q": "Es el único Dios, que se muestra como Espíritu", "a": "Pentecostales unicitarios, también llamados «del nombre de Jesús»", "x": "Dios es uno y es espíritu. Padre, Hijo y Espíritu Santo no son tres personas, sino el mismo Dios que se da a conocer de tres maneras. Recibir el Espíritu es recibir a Cristo.", "f": "Se apoya en Juan 4:24, en 2 Corintios 3:17, «el Señor es el Espíritu», y en Hechos 2:38, que manda bautizar en el nombre de Jesucristo.", "c": "En Juan 14:26 el Padre envía al Espíritu en nombre del Hijo: son tres en la misma frase. Los trinitarios preguntan cómo puede uno enviarse a sí mismo y hablar de sí como de otro." }
+  ],
+  "chocan": "Todas aceptan que rúaj y pnéuma son también viento y aliento, y que el Espíritu viene de Dios. Chocan en si es alguien o algo, y si es alguien, en si es distinto del Padre.",
+  "pregunta": "Lee Ezequiel 37:9-14 poniendo «aliento» cada vez que la palabra sea rúaj, y después «espíritu». ¿En qué versículo te cuesta más seguir con la misma palabra?"
+}

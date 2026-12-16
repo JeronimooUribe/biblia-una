@@ -1,0 +1,41 @@
+{
+  "id": "fe",
+  "t": "¿Fe o fidelidad?",
+  "d": "La palabra hebrea emuná y la griega pístis sirven para creer en alguien y para ser fiel. Al traducir hay que escoger, y a veces cambia el sentido de la frase.",
+  "pasos": [
+    {
+      "t": "Unas manos firmes",
+      "x": ["En Éxodo 17 Moisés sostiene las manos alzadas mientras Israel pelea. Se le cansan. Aarón y Hur se las sostienen, y sus manos fueron emuná hasta que se puso el sol. La de 1909 dice «firmeza».", "Emuná sale 49 veces. La Berean inglesa casi siempre la traduce fidelidad, verdad o firmeza. Solo una vez pone «faith»: en Habacuc 2:4.", "Es de la misma raíz que heemín, «creyó», de Génesis 15:6: Abram creyó a Dios, y le fue contado por justicia."],
+      "p": [{ "r": "EXO.17.12", "v": ["rv1909", "blm"], "w": ["H3027", "H0530"] }, { "r": "PSA.36.5", "v": ["rv1909", "blm"], "w": ["H0530"] }, { "r": "GEN.15.6", "v": ["rv1909", "lxx"], "w": ["H0539"] }]
+    },
+    {
+      "t": "Habacuc 2:4, de mano en mano",
+      "x": ["En hebreo dice: el justo por su emuná vivirá. La de 1909 pone «en su fe»; la Sencilla, «por su fidelidad».", "La Septuaginta, en griego, cambia el dueño: «por mi fe». El que habla es Dios, y la fe o fidelidad es la suya.", "Pablo lo cita dos veces sin «su» ni «mi»: «el justo vivirá por la fe». Hebreos 10:38 lo cita con «mi justo» en el griego de esta app y en la Vulgata. El Textus Receptus, la King James y la de 1909 no traen ese «mi»."],
+      "p": [{ "r": "HAB.2.4", "v": ["rv1909", "bes", "lxx"], "w": ["H6662", "H0530"] }, { "r": "ROM.1.17", "v": ["rv1909", "kjv"], "w": ["G1342", "G4102"] }, { "r": "GAL.3.11", "v": ["rv1909"], "w": ["G4102"] }, { "r": "HEB.10.38", "v": ["rv1909", "vul", "tr"], "w": ["G1342", "G1473", "G4102"] }]
+    },
+    {
+      "t": "Pístis también es ser fiel",
+      "x": ["Pístis sale 243 veces en el Nuevo Testamento. Casi siempre se traduce «fe».", "En Romanos 3:3 Pablo pregunta si la incredulidad de algunos anula «la pístis de Dios». Ahí no es Dios el que cree: es su fidelidad. La de 1865 dice «la fe de Dios», la de 1909 «la verdad de Dios» y la Libre «la fidelidad de Dios».", "En Mateo 23:23 Jesús nombra lo más grave de la ley: el juicio, la misericordia y la pístis. La de 1909 dice «la fe»; Torres Amat, «la buena fe». La Berean pone «faithfulness» aquí, en Romanos 3:3 y en Gálatas 5:22, y en ninguna otra."],
+      "p": [{ "r": "ROM.3.3", "v": ["rv1909", "rv1865", "blm"], "w": ["G0570", "G4102", "G2316"] }, { "r": "MAT.23.23", "v": ["rv1909", "ta1884"], "w": ["G2920", "G1656", "G4102"] }, { "r": "GAL.5.22", "v": ["rv1909", "kjv"], "w": ["G4102"] }]
+    },
+    {
+      "t": "¿Fe de Jesucristo o fe en Jesucristo?",
+      "x": ["Romanos 3:22 y Gálatas 2:16 dicen «pístis de Jesucristo», sin preposición. La de 1909, la King James y la de Stendal dejan «fe de», que sirve para las dos lecturas. La Sencilla pone «fe en». La Libre pone «fe en» en Romanos y «fe de» en Gálatas.", "Gálatas 2:16 también dice «hemos creído en Jesucristo», y ahí sí hay preposición: eis.", "Romanos 3:26 habla del que es «de la fe de Jesús», y Romanos 4:16 del que es «de la fe de Abraham». En la segunda frase el que cree es Abraham."],
+      "p": [{ "r": "ROM.3.22", "v": ["rv1909", "kjv", "blm", "bes", "sev"], "w": ["G4102", "G2424", "G5547", "G4100"] }, { "r": "GAL.2.16", "v": ["rv1909", "blm", "bes"], "w": ["G4102", "G5547", "G1519", "G4100"] }, { "r": "ROM.3.26", "v": ["rv1909", "blm"], "w": ["G4102", "G2424"] }, { "r": "ROM.4.16", "v": ["rv1909"], "w": ["G4102"] }]
+    },
+    {
+      "t": "Lo que se espera y lo que se hace",
+      "x": ["Hebreos 11:1 dice que la fe es hipóstasis de lo que se espera. La de 1909 pone «sustancia»; la Libre, «certeza». Es la palabra de lo que está debajo y sostiene.", "Luego el capítulo cuenta lo que hicieron Abel, Noé, Abraham y otros «por la fe».", "Santiago 2:17 dice que la fe sin obras está muerta. Gálatas 5:6 habla de «la fe que obra por la caridad». Cómo se juntan Pablo y Santiago está en el camino de fe y obras y en el choque sobre Abraham."],
+      "p": [{ "r": "HEB.11.1", "v": ["rv1909", "blm", "kjv"], "w": ["G4102", "G5287"] }, { "r": "HEB.11.4", "v": ["rv1909"], "w": ["G4102"] }, { "r": "JAS.2.17", "v": ["rv1909"], "w": ["G4102", "G2041"] }, { "r": "GAL.5.6", "v": ["rv1909", "blm"], "w": ["G4102"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "Fe es confiar en Cristo", "a": "Lectura de la Reforma protestante, de estudiosos como James Dunn y de muchas Biblias de hoy, como la Sencilla", "x": "Pístis de Jesucristo es la fe que la persona pone en Jesucristo. Dios justifica al que cree, no al que cumple. El que cree recibe; no aporta nada.", "f": "Se apoya en Gálatas 2:16, «hemos creído en Jesucristo», y en Romanos 4:5: al que no obra pero cree. Arland Hultgren, en un artículo de 1980, nota que en esas frases pístis va sin artículo, y dice que cuando Pablo habla de la fe que otro tiene, como en Romanos 3:3, pone el artículo.", "c": "Si es fe en Cristo, Romanos 3:22 diría dos veces lo mismo: por la fe en Jesucristo, para todos los que creen. Y en Romanos 4:16 el mismo giro es la fe que tuvo Abraham." },
+    { "q": "Es la fidelidad de Cristo", "a": "Lectura de Richard Hays, en un libro de 1983, y de otros estudiosos de Pablo", "x": "Pablo habla de lo que hizo Jesús: fue fiel a Dios hasta la cruz. Por esa fidelidad Dios justifica, y lo recibe todo el que cree. Así Romanos 3:22 no se repite.", "f": "Se apoya en Romanos 3:3, donde la pístis de Dios es su fidelidad; en Romanos 4:16, «la fe de Abraham»; y en Gálatas 2:20, el Hijo de Dios «se entregó á sí mismo por mí». La Septuaginta de Habacuc ya dice «mi fe», la de Dios.", "c": "El griego permite las dos, y la frase sale pocas veces. En Gálatas 2:16, al lado, Pablo pone a la persona creyendo en Cristo. Hays y Dunn lo debatieron en público en 1991, y sigue sin acuerdo." },
+    { "q": "Fe y fidelidad son una sola cosa", "a": "Lectura católica y ortodoxa", "x": "La fe que salva no es solo creer algo. Va con esperanza y caridad, y se nota en obras. Por eso pístis tiene los dos sentidos.", "f": "Se apoya en Gálatas 5:6, «la fe que obra por la caridad», y en Santiago 2:17. El Concilio de Trento, en 1547, dice que la fe sin esperanza y caridad no une del todo con Cristo.", "c": "Pablo pone fe frente a obras de la ley en Gálatas 2:16 y Romanos 3:28. Los protestantes objetan que así se mezcla lo que justifica con lo que viene después." },
+    { "q": "Fe es lealtad al rey", "a": "Lectura de Matthew Bates, en un libro de 2017 titulado «Salvación solo por lealtad», y de otros estudiosos", "x": "En el griego de la época pístis es también lealtad, la palabra de los pactos y de los súbditos. Creer el evangelio es ponerse del lado de Jesús como rey y serle leal.", "f": "Se apoya en Romanos 1:5, «la obediencia de la fe», y en los usos de pístis como fidelidad, como Mateo 23:23.", "c": "Sus críticos dicen que así la salvación pende de la conducta, y que Romanos 4:5 cuenta la fe al «que no obra»." },
+    { "q": "El justo vive siendo fiel", "a": "Lectura judía antigua y rabínica", "x": "Emuná es la constancia del justo con Dios en tiempo malo. No es una creencia aparte de obedecer: es seguir fiel.", "f": "El Talmud de Babilonia, en Makot 23b-24a, dice que Habacuc resumió los 613 mandamientos en uno: el justo por su emuná vivirá. Un comentario de Habacuc hallado en Qumrán, copiado en el siglo I antes de Cristo, aplica el versículo a los que cumplen la ley en la casa de Judá, por su esfuerzo y su fe en el Maestro de Justicia.", "c": "En Génesis 15:6 Abram cree antes de la circuncisión y de la ley de Moisés, y eso se le cuenta por justicia. Pablo arma Romanos 4 desde ahí." }
+  ],
+  "chocan": "Casi todas aceptan que emuná y pístis pueden ser creer y ser fiel. Chocan en cuál pesa en Pablo, en de quién es la fe en «fe de Jesucristo» y en si la fe que salva incluye las obras.",
+  "pregunta": "Lee Romanos 3:22 con «fe en Jesucristo» y después con «fidelidad de Jesucristo». ¿Quién hace qué en cada una?"
+}

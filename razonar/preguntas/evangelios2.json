@@ -1,0 +1,535 @@
+[
+  {
+    "id": "cuatro-mujeres",
+    "t": "¿Por qué Mateo nombra a cuatro mujeres en la genealogía de Jesús, y justo a esas cuatro?",
+    "e": "Evangelios",
+    "r": "MAT.1.3",
+    "d": "La lista va de padre a hijo. Cuatro veces Mateo mete a la madre: Tamar, Rahab, Rut y «la que fué mujer de Urías». No nombra a Sara, a Rebeca ni a Lea.",
+    "p": [
+      { "r": "MAT.1.2-3", "v": ["rv1909"] },
+      { "r": "MAT.1.5-6", "v": ["rv1909"], "w": ["G4477", "G4503", "G3774"] }
+    ],
+    "pistas": [
+      {
+        "x": "Judá tuvo a Tamar por ramera porque ella se cubrió la cara; de ahí nacieron Fares y Zara. Al final Judá dijo: «Más justa es que yo».",
+        "p": [
+          { "r": "GEN.38.15", "v": ["rv1909"] },
+          { "r": "GEN.38.26", "v": ["rv1909"], "w": ["H6663"] }
+        ]
+      },
+      {
+        "x": "Rut era moabita, y la ley dice que el moabita no entra en la congregación «ni aun en la décima generación». Betsabé era «mujer de Uría Hetheo».",
+        "p": [
+          { "r": "DEU.23.3", "v": ["rv1909"] },
+          { "r": "2SA.11.3", "v": ["rv1909"], "w": ["H2850"] }
+        ]
+      },
+      {
+        "x": "Ningún texto del Antiguo Testamento dice que Salmón se casara con Rahab. El Talmud de Babilonia (Meguilá 14b) la casa con Josué y dice que de ella salieron ocho profetas. Hebreos la llama «la ramera» y la pone entre los que vivieron por fe.",
+        "p": [
+          { "r": "RUT.4.21", "v": ["rv1909"] },
+          { "r": "HEB.11.31", "v": ["rv1909"], "w": ["G4460"] }
+        ]
+      },
+      {
+        "x": "Al llegar al final, Mateo cambia la forma de la lista: ya no dice «José engendró á Jesús», sino «José, marido de María, de la cual nació Jesús».",
+        "p": [
+          { "r": "MAT.1.16", "v": ["rv1909"], "w": ["G1080"] }
+        ]
+      }
+    ],
+    "no": "Mateo no dice por qué las nombra, ni llama pecadora a ninguna. A Betsabé ni siquiera la nombra. Y deja fuera a otras madres de reyes de la lista, como Naama, amonita, madre de Roboam (1 Reyes 14:21).",
+    "salidas": [
+      {
+        "q": "Eran pecadoras, y Jesús vino por los pecadores",
+        "a": "Jerónimo, Padre de la Iglesia del siglo IV, y muchos predicadores después",
+        "x": "Mateo deja fuera a las madres santas, como Sara y Rebeca, y pone a mujeres con historias de pecado: Tamar con su suegro, Rahab ramera, Betsabé con David. El que venía a salvar a los pecadores quiso tenerlos en su propia familia.",
+        "c": "El libro de Rut no le cuenta ningún pecado a Rut. A Tamar, Judá la declara «más justa» que él. Y Hebreos y Santiago llaman a Rahab «la ramera», pero la ponen de ejemplo de fe y de obras (Santiago 2:25)."
+      },
+      {
+        "q": "Eran de afuera: Jesús es también para los paganos",
+        "a": "Se extendió desde que Lutero la prefirió; hoy la sostienen muchos estudiosos",
+        "x": "Rahab era de Jericó, Rut de Moab y Betsabé estaba casada con un heteo. Mateo termina su libro con «doctrinad á todos los Gentiles» (28:19). Desde la primera página muestra que en la familia del Mesías ya habían entrado los de afuera.",
+        "c": "Génesis no dice de qué pueblo era Tamar, y el heteo era el marido de Betsabé, no ella. Y Mateo deja fuera a Naama, la madre amonita de Roboam, que también era extranjera."
+      },
+      {
+        "q": "Uniones raras que preparan lo de María",
+        "a": "Raymond Brown, en El nacimiento del Mesías (1977), y otros estudiosos",
+        "x": "Las cuatro tienen su hijo por una unión fuera de lo normal, y aun así Dios sigue por ellas la línea del Mesías. Así preparan al lector para María, que concibió antes de juntarse con José (1:18). Por eso al llegar a ella cambia la forma de la lista.",
+        "c": "Mateo no dice que sean anuncio de María. Y lo de María, según él, es obra del Espíritu Santo, no una unión con un hombre: el parecido es solo en parte."
+      },
+      {
+        "q": "Eran mujeres honradas en la memoria judía",
+        "a": "Estudiosos que leen a Mateo junto con la tradición judía antigua",
+        "x": "En la tradición judía, Tamar y Rahab eran admiradas: el Talmud dice que de Rahab salieron profetas. Rut es la bisabuela de David. Para un lector judío, la lista no avergonzaba a Jesús: le daba antepasadas con fama de valientes y fieles.",
+        "c": "El Talmud se escribió siglos después de Mateo. Y la cuarta, Betsabé, entra por el pecado de David, y Mateo la recuerda justo como la mujer de otro."
+      }
+    ],
+    "pregunta": "Si un autor pone datos sin explicarlos, ¿cuántos tiene que cubrir tu respuesta para que puedas decir que eso quiso él?"
+  },
+  {
+    "id": "llamado-nazareno",
+    "t": "«Será llamado nazareno»: ¿dónde lo dijeron los profetas?",
+    "e": "Evangelios",
+    "r": "MAT.2.23",
+    "d": "Mateo dice que Jesús vivió en Nazaret para que se cumpliera lo dicho por los profetas: «había de ser llamado Nazareno». Esa frase no está en ningún libro de los profetas, y Nazaret no se nombra en el Antiguo Testamento.",
+    "p": [
+      { "r": "MAT.2.23", "v": ["rv1909", "blm"], "w": ["G3480"] }
+    ],
+    "pistas": [
+      {
+        "x": "En las otras citas del capítulo, Mateo nombra «el profeta», en singular, pone «que dijo» y copia sus palabras. Aquí dice «por los profetas», en plural, y no pone «que dijo».",
+        "p": [
+          { "r": "MAT.2.15", "v": ["rv1909"], "w": ["G4396"] },
+          { "r": "MAT.2.17", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Isaías anuncia un vástago de las raíces de Isaí, el padre de David. La palabra hebrea es nétser y sale solo cuatro veces. En la Biblia siria antigua, Nazaret se dice Natsrat: tiene las mismas letras de base.",
+        "p": [
+          { "r": "ISA.11.1", "v": ["rv1909", "wlc"], "w": ["H5342"] },
+          { "r": "MAT.2.23", "v": ["etheridge"] }
+        ]
+      },
+      {
+        "x": "El ángel anuncia que Sansón será «Nazareo á Dios desde el vientre». El nazareo se abstiene de vino (Números 6:3). De Jesús, la gente dice que es «bebedor de vino».",
+        "p": [
+          { "r": "JDG.13.5", "v": ["rv1909"], "w": ["H5139"] },
+          { "r": "MAT.11.19", "v": ["rv1909"], "w": ["G3630"] }
+        ]
+      },
+      {
+        "x": "En el Nuevo Testamento, ser de Nazaret no suena bien: «¿De Nazaret puede haber algo de bueno?». A Pablo lo acusan de ser cabeza de «la secta de los Nazarenos».",
+        "p": [
+          { "r": "JHN.1.46", "v": ["rv1909"] },
+          { "r": "ACT.24.5", "v": ["rv1909"], "w": ["G3480"] }
+        ]
+      }
+    ],
+    "no": "Mateo no dice qué profeta ni copia palabras. Tampoco dice que Jesús fuera nazareo como Sansón: la palabra de Mateo es nadsoráios, y él la une al nombre del pueblo, Nazaret; la de Jueces es nezír.",
+    "salidas": [
+      {
+        "q": "Es un juego con nétser, el vástago de Isaías",
+        "a": "Jerónimo, a fines del siglo IV, la recoge, y muchos comentaristas después",
+        "x": "Para un oído hebreo, Nazaret suena a nétser. Isaías 11:1 llama así al retoño de Isaí que vendrá. Mateo dice «los profetas» porque recoge esa imagen del Mesías como retoño, y el nombre del pueblo donde creció Jesús la hace sonar.",
+        "c": "El juego solo se oye en hebreo o arameo; los lectores griegos de Mateo no lo notarían sin ayuda. Y de dónde viene el nombre de Nazaret es discutido."
+      },
+      {
+        "q": "Habla del nazareo, el consagrado como Sansón",
+        "a": "Algunos comentaristas, sobre todo los que dudan de un juego de palabras que solo se oye en hebreo",
+        "x": "Sansón fue apartado para Dios desde el vientre y comenzó a salvar a Israel. Jesús también es santo desde antes de nacer y viene a salvar a su pueblo (1:21). La palabra nazareo se parece a nazareno, y Mateo junta las dos.",
+        "c": "Jesús no vivió como nazareo: lo llaman bebedor de vino. Y Mateo une la palabra al pueblo donde vivió, no a los votos de Números 6."
+      },
+      {
+        "q": "Resume a los profetas: el Mesías sería despreciado",
+        "a": "Estudiosos como R. T. France (1985) y comentaristas como Albert Barnes",
+        "x": "Nazaret era un pueblo sin fama: «¿De Nazaret puede haber algo de bueno?». Llamar a alguien nazareno era rebajarlo. Varios profetas dicen que el Mesías sería despreciado (Isaías 53:3). Por eso Mateo habla en plural y no copia una frase.",
+        "c": "La frase de Natanael es de una sola persona; no prueba que todos despreciaran a Nazaret. Y Mateo dice «será llamado», no «será despreciado»."
+      },
+      {
+        "q": "No hay tal profecía: Mateo buscó un apoyo",
+        "a": "Estudiosos críticos como Michael Goulder (1974)",
+        "x": "Todos sabían que Jesús venía de Nazaret, y eso no encajaba con un Mesías de Belén. Mateo quiso que hasta ese dato tuviera respaldo en las Escrituras y tomó lo más cercano que encontró. Por eso no da cita ni nombre de profeta.",
+        "c": "Mateo muestra en todo su libro que conoce bien las Escrituras. Y si quería inventar un apoyo, no explica por qué no citó un texto concreto, como hace en el resto del capítulo."
+      }
+    ],
+    "pregunta": "Cuando un autor dice «para que se cumpliese», ¿hace falta una cita palabra por palabra o puede ser una idea? ¿Cómo lo sabes?"
+  },
+  {
+    "id": "abiatar-ahimelec",
+    "t": "¿Por qué Marcos dice que el sumo sacerdote era Abiatar, si en 1 Samuel era Ahimelec?",
+    "e": "Evangelios",
+    "r": "MRK.2.26",
+    "d": "Jesús recuerda cuando David comió los panes de la proposición «siendo Abiathar sumo pontífice». En 1 Samuel, el sacerdote que le da el pan es Ahimelec. Abiatar es su hijo.",
+    "p": [
+      { "r": "MRK.2.26", "v": ["rv1909", "blm"], "w": ["G0008"] },
+      { "r": "1SA.21.1", "v": ["rv1909"], "w": ["H0288"] },
+      { "r": "1SA.22.20", "v": ["rv1909"], "w": ["H0054"] }
+    ],
+    "pistas": [
+      {
+        "x": "Mateo y Lucas cuentan la misma respuesta de Jesús y no nombran a ningún sacerdote. Algunos manuscritos de Marcos, como el códice de Beza, tampoco traen la frase.",
+        "p": [
+          { "r": "MAT.12.4", "v": ["rv1909"] },
+          { "r": "LUK.6.4", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "En el mismo Marcos, «en la zarza» usa la misma palabra griega, epí, para señalar un pasaje del libro de Moisés. En Lucas, la rv1909 traduce esa forma como «en el pasaje de la zarza».",
+        "p": [
+          { "r": "MRK.12.26", "v": ["rv1909"], "w": ["G1909"] },
+          { "r": "LUK.20.37", "v": ["rv1909"], "w": ["G1909"] }
+        ]
+      },
+      {
+        "x": "Los nombres ya se cruzan en la Biblia hebrea: 2 Samuel y 1 Crónicas dicen «hijo de Abiathar», al revés de 1 Samuel 22:20, que hace a Abiatar hijo de Ahimelec.",
+        "p": [
+          { "r": "2SA.8.17", "v": ["rv1909"], "w": ["H0054"] },
+          { "r": "1CH.18.16", "v": ["rv1909"], "w": ["H0054"] }
+        ]
+      },
+      {
+        "x": "Abiatar llegó a David con el efod después de la matanza de Nob y siguió de sacerdote hasta que Salomón lo echó.",
+        "p": [
+          { "r": "1SA.23.6", "v": ["rv1909"] },
+          { "r": "1KI.2.27", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "Marcos no dice que Abiatar le diera el pan a David. Y 1 Samuel 21 no llama a Ahimelec sumo sacerdote: lo llama «sacerdote».",
+    "salidas": [
+      {
+        "q": "Marcos se equivocó de nombre",
+        "a": "Muchos estudiosos; Bart Ehrman cuenta en Misquoting Jesus (2005) que este versículo pesó en su cambio",
+        "x": "1 Samuel dice Ahimelec con todas las letras. Mateo y Lucas, que cuentan la misma escena, no ponen el nombre: puede ser que vieran el problema. Lo más simple es que Marcos, o quien se lo contó, confundió al padre con el hijo.",
+        "c": "Mateo y Lucas no dicen por qué no ponen el nombre. Y en la Biblia hebrea los dos nombres ya se cruzan (2 Samuel 8:17), así que la confusión podría venir de antes."
+      },
+      {
+        "q": "Señala el pasaje, no la fecha",
+        "a": "Propuesta de John Wenham en 1950; la recogen notas de algunas biblias de estudio",
+        "x": "Marcos usa epí con un nombre para señalar dónde está algo escrito: «en la zarza» (12:26). Aquí sería «en el pasaje de Abiatar», la parte de 1 Samuel donde él aparece. Así no dice quién era sacerdote ese día.",
+        "c": "La frase queda lejos de «¿Nunca leísteis?» (2:25). Y Abiatar no es el centro de ese relato: aparece solo cuando escapa, un capítulo después."
+      },
+      {
+        "q": "Usa el nombre del sacerdote más conocido",
+        "a": "Comentaristas conservadores católicos y protestantes",
+        "x": "Abiatar era de la familia de sacerdotes de Nob, fue el único que escapó y quedó como sacerdote de David por años. Decir «siendo Abiatar sumo sacerdote» sería nombrar la época por el más famoso, aunque en ese momento oficiara su padre.",
+        "c": "1 Samuel no dice que Abiatar estuviera en Nob cuando llegó David, ni que fuera sumo sacerdote entonces. Es una explicación posible, no algo que el texto diga."
+      },
+      {
+        "q": "Lo añadió un copista",
+        "a": "Algunos estudiosos lo ven posible",
+        "x": "El códice de Beza, el códice W y algunas traducciones antiguas al latín y al siríaco no traen la frase. Si no estaba al principio, el problema no sería de Marcos sino de alguien que copió el libro y agregó un nombre famoso de la época de David.",
+        "c": "La gran mayoría de los manuscritos tiene la frase. Los pocos que no la tienen pueden haberla quitado para que Marcos se pareciera a Mateo y Lucas."
+      }
+    ],
+    "pregunta": "Cuando un nombre no cuadra, ¿qué miras primero: los manuscritos, cómo usa el autor esas palabras en otras partes, o el otro relato?"
+  },
+  {
+    "id": "tres-dias-tres-noches",
+    "t": "Si Jesús murió la víspera del sábado y resucitó el domingo, ¿cómo fueron tres días y tres noches?",
+    "e": "Evangelios",
+    "r": "MAT.12.40",
+    "d": "Jesús compara lo que le va a pasar con Jonás en el pez: tres días y tres noches. Los evangelios lo ponen muerto la víspera del sábado y la tumba vacía el primer día de la semana.",
+    "p": [
+      { "r": "MAT.12.40", "v": ["rv1909"], "w": ["G3571"] },
+      { "r": "MRK.15.42", "v": ["rv1909"], "w": ["G4315"] }
+    ],
+    "pistas": [
+      {
+        "x": "Los enemigos recuerdan que dijo «después de tres días», pero piden guardia solo «hasta el día tercero». El domingo, dos discípulos dicen: «hoy es el tercer día que esto ha acontecido».",
+        "p": [
+          { "r": "MAT.27.63-64", "v": ["rv1909"], "w": ["G5154"] },
+          { "r": "LUK.24.21", "v": ["rv1909"], "w": ["G5154"] }
+        ]
+      },
+      {
+        "x": "Ester pide que ayunen «tres días, noche ni día», y entra al rey «al tercer día».",
+        "p": [
+          { "r": "EST.4.16", "v": ["rv1909"] },
+          { "r": "EST.5.1", "v": ["rv1909"], "w": ["H7992"] }
+        ]
+      },
+      {
+        "x": "Un esclavo lleva «tres días y tres noches» sin comer, y en la frase siguiente dice que su amo lo dejó «hoy ha tres días».",
+        "p": [
+          { "r": "1SA.30.12-13", "v": ["rv1909"], "w": ["H3915"] }
+        ]
+      },
+      {
+        "x": "Juan llama al día de la muerte «la víspera de la Pascua» y dice que el sábado siguiente «era el gran día». Marcos llama a ese mismo día prosábbaton, «la víspera del sábado» (15:42).",
+        "p": [
+          { "r": "JHN.19.14", "v": ["rv1909"] },
+          { "r": "JHN.19.31", "v": ["rv1909"], "w": ["G3173"] }
+        ]
+      }
+    ],
+    "no": "Ningún evangelio dice «viernes»: dicen «víspera del sábado». Tampoco dicen a qué hora salió Jesús de la tumba; las mujeres la encuentran ya vacía.",
+    "salidas": [
+      {
+        "q": "Una parte del día contaba como día entero",
+        "a": "La mayoría de los comentaristas católicos, ortodoxos y protestantes",
+        "x": "En la forma hebrea de contar, una parte del día cuenta como el día entero. Viernes, sábado y domingo son tres días. Por eso «al tercer día», «después de tres días» y «tres días y tres noches» se usan para lo mismo, como en Ester y en 1 Samuel 30.",
+        "c": "Esa cuenta da tres días, pero las noches entre la muerte y el domingo son dos. Hay que aceptar que «tres noches» era solo una manera de hablar."
+      },
+      {
+        "q": "Murió el miércoles: setenta y dos horas",
+        "a": "Herbert W. Armstrong y las iglesias que guardan el sábado salidas de su movimiento",
+        "x": "Jesús dio una señal con medida exacta. Si el «gran día» de Juan fue un sábado de fiesta el jueves, murió el miércoles en la tarde y salió el sábado en la tarde. Mateo 28:1 dice en griego «sábados», en plural. Las mujeres llegan el domingo y ya no está.",
+        "c": "En griego, «sábados» en plural es la forma común de decir sábado, y en el mismo versículo dice «semana». Ningún texto habla de dos sábados. Y en Emaús dicen el domingo «hoy es el tercer día», no el cuarto."
+      },
+      {
+        "q": "Murió el jueves",
+        "a": "Una minoría: B. F. Westcott en el siglo XIX y Roger Rusk en 1974, entre otros",
+        "x": "Con tres noches de verdad, jueves, viernes y sábado, y partes de días, el jueves cuadra mejor que el viernes. La Pascua habría caído el viernes como día de descanso especial, y después venía el sábado de cada semana.",
+        "c": "También necesita dos días de descanso seguidos, y los evangelios hablan de uno. Y para tener tres noches cuenta el jueves, pero para que el domingo sea «el tercer día» no lo cuenta: usa dos formas de contar."
+      },
+      {
+        "q": "La señal es Jonás, no la cuenta de horas",
+        "a": "Muchos estudiosos del Nuevo Testamento",
+        "x": "Mateo copia la frase de Jonás 1:17 tal como está. Lo que importa es el parecido: alguien tragado por la muerte y devuelto. Lucas, en el mismo dicho, no menciona días: solo dice que Jonás fue señal (11:30).",
+        "c": "Mateo pone la medida dos veces en el mismo versículo, y Jesús la presenta como la señal que dará. Decir que la cuenta no importa es dejar de lado algo que el texto dice."
+      }
+    ],
+    "pregunta": "Para medir un plazo en un texto antiguo, ¿basta con nuestra forma de contar, o hay que ver cómo contaban en otros textos de la época?"
+  },
+  {
+    "id": "perrillos-cananea",
+    "t": "¿Por qué Jesús compara con perros a la mujer cananea que le pide ayuda?",
+    "e": "Evangelios",
+    "r": "MAT.15.26",
+    "d": "Una madre le ruega por su hija. Jesús primero no le responde; luego dice que solo fue enviado a Israel, y al final: «No es bien tomar el pan de los hijos, y echarlo á los perrillos».",
+    "p": [
+      { "r": "MAT.15.23-26", "v": ["rv1909"], "w": ["G2952"] },
+      { "r": "MRK.7.27", "v": ["rv1909"], "w": ["G4412"] }
+    ],
+    "pistas": [
+      {
+        "x": "Marcos cuenta lo mismo con una palabra más: «Deja primero hartarse los hijos». Pablo usa el mismo orden: «al Judío primeramente y también al Griego».",
+        "p": [
+          { "r": "MRK.7.27", "v": ["rv1909"], "w": ["G4412"] },
+          { "r": "ROM.1.16", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Antes, Jesús manda a los doce: «Por el camino de los Gentiles no iréis», sino a las ovejas perdidas de Israel. Al final del libro los manda a todas las naciones.",
+        "p": [
+          { "r": "MAT.10.5-6", "v": ["rv1909"] },
+          { "r": "MAT.28.19", "v": ["rv1909"], "w": ["G1484"] }
+        ]
+      },
+      {
+        "x": "La palabra es kinárion, «perrito», y solo sale en esta escena, en Mateo y en Marcos. Para «perros», Mateo usa kíon, la palabra corriente: «No deis lo santo á los perros».",
+        "p": [
+          { "r": "MAT.15.27", "v": ["rv1909"], "w": ["G2952"] },
+          { "r": "MAT.7.6", "v": ["rv1909"], "w": ["G2965"] }
+        ]
+      },
+      {
+        "x": "Ella responde con la misma imagen: «los perrillos comen de las migajas». Jesús le dice «grande es tu fe». A un centurión ya le había dicho: «ni aun en Israel he hallado fe tanta».",
+        "p": [
+          { "r": "MAT.15.28", "v": ["rv1909"], "w": ["G4102"] },
+          { "r": "MAT.8.10", "v": ["rv1909"], "w": ["G4102"] }
+        ]
+      }
+    ],
+    "no": "El texto no dice que Jesús cambiara de opinión ni que la estuviera probando. Cuenta lo que dijo cada uno y que la hija sanó «desde aquella hora».",
+    "salidas": [
+      {
+        "q": "La estaba probando para que se viera su fe",
+        "a": "Juan Crisóstomo (siglo IV, homilía 52 sobre Mateo) y muchos comentaristas después",
+        "x": "Jesús ya sabía lo que iba a hacer. Calla y responde duro para que la fe de ella salga a la luz delante de los discípulos, que querían despacharla. El final lo confirma: «grande es tu fe». La dureza prepara el elogio.",
+        "c": "El texto no dice que fuera una prueba. Y «no soy enviado sino á las ovejas perdidas de la casa de Israel» suena a lo que Jesús pensaba de su misión, no a una actuación."
+      },
+      {
+        "q": "Israel primero, después las naciones",
+        "a": "Muchos estudiosos católicos y protestantes",
+        "x": "Jesús habla del orden de su misión: primero Israel, como dice Marcos y repite Pablo. La mujer no discute el orden; pide una migaja ahora. Jesús ve su fe y la atiende, y el libro termina mandando a todas las naciones.",
+        "c": "Explica el orden, no la palabra «perrillos», que sigue siendo dura para una madre que suplica. Y el «primero» lo pone Marcos, no Mateo."
+      },
+      {
+        "q": "Ella lo hizo cambiar",
+        "a": "Lecturas feministas actuales, como la de Sharon Ringe sobre el relato de Marcos (1985, revisada en 2004)",
+        "x": "Jesús, como hombre de su tiempo, compartía la idea de que los paganos eran perros. La mujer le contesta con ingenio, usando sus mismas palabras, y él cambia y la atiende. Es una escena donde alguien de afuera le enseña algo.",
+        "c": "El texto no dice que Jesús pensara mal de los paganos ni que cambiara de idea. Y Mateo ya había contado que sanó al criado de un centurión (8:13): no sería la primera vez que atiende a alguien de afuera."
+      },
+      {
+        "q": "Perrito: una imagen de casa, no de calle",
+        "a": "Algunos comentaristas, a partir de la palabra griega",
+        "x": "Jesús no usa la palabra de los perros de la calle, sino kinárion, el perrito que está en la casa y come debajo de la mesa. La imagen es de familia: los hijos comen primero, pero el perrito también está adentro. Ella lo entiende y lo usa.",
+        "c": "Es discutido si en el griego de entonces esa forma achicaba o era la palabra común. Y aun en pequeño, la comparación sigue siendo con un animal."
+      }
+    ],
+    "pregunta": "Cuando una frase suena dura, ¿qué pesa más para entenderla: el tono que tú le oyes, la palabra exacta o cómo termina la escena?"
+  },
+  {
+    "id": "viendo-no-vean",
+    "t": "¿Jesús hablaba en parábolas para que la gente no entendiera?",
+    "e": "Evangelios",
+    "r": "MRK.4.12",
+    "d": "Los discípulos preguntan por las parábolas. Jesús dice que a los de afuera todo se les dice en parábolas «para que viendo, vean y no echen de ver… porque no se conviertan».",
+    "p": [
+      { "r": "MRK.4.11-12", "v": ["rv1909", "blm"], "w": ["G2443"] }
+    ],
+    "pistas": [
+      {
+        "x": "Mateo cuenta la misma respuesta con otra palabra. Marcos dice hína, «para que»; Mateo dice hóti, «porque»: «por eso les hablo por parábolas; porque viendo no ven».",
+        "p": [
+          { "r": "MRK.4.12", "v": ["rv1909"], "w": ["G2443"] },
+          { "r": "MAT.13.13", "v": ["rv1909"], "w": ["G3754"] }
+        ]
+      },
+      {
+        "x": "Las palabras vienen de Isaías 6, donde Dios manda al profeta: «Engruesa el corazón de aqueste pueblo». El hebreo termina con «haya para él sanidad»; Marcos, con «les sean perdonados». La traducción aramea de Isaías, el Targum, de fecha discutida, también dice perdonar.",
+        "p": [
+          { "r": "ISA.6.9-10", "v": ["rv1909"], "w": ["H7495"] }
+        ]
+      },
+      {
+        "x": "En el mismo capítulo, Marcos dice que les hablaba «conforme á lo que podían oir», y que a solas a sus discípulos «declaraba todo».",
+        "p": [
+          { "r": "MRK.4.33-34", "v": ["rv1909"], "w": ["G1956"] }
+        ]
+      },
+      {
+        "x": "Juan cita el mismo texto de Isaías para explicar por qué muchos no creían. Pablo lo cita en Roma cuando unos judíos le creen y otros no.",
+        "p": [
+          { "r": "JHN.12.40", "v": ["rv1909"] },
+          { "r": "ACT.28.26", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "El texto no dice que los de afuera no puedan entender nunca, ni que la puerta quede cerrada para siempre. Tampoco dice quiénes son exactamente «los que están fuera».",
+    "salidas": [
+      {
+        "q": "Las parábolas esconden, como juicio",
+        "a": "Muchos comentaristas protestantes y católicos",
+        "x": "Marcos dice «para que», y la cita de Isaías es un juicio sobre un pueblo que ya había cerrado los ojos. Las parábolas abren el sentido a quien se acerca a preguntar y lo esconden a quien no quiere. Mateo dice «porque»: el juicio llega después de la dureza.",
+        "c": "Choca con 4:33, que dice que les hablaba según podían oír, como quien quiere que entiendan. Y deja abierta la pregunta de por qué Dios no querría que se conviertan."
+      },
+      {
+        "q": "Dice lo que pasa, no lo que Jesús busca",
+        "a": "Muchos estudiosos, apoyados en cómo lo cuenta Mateo",
+        "x": "Jesús ve que le pasa lo mismo que a Isaías: el profeta habla y el pueblo no oye. El «para que» señala que así se cumple la Escritura, como Mateo dice luego (13:14). Es la tristeza de un resultado, no un plan para cerrar puertas.",
+        "c": "La palabra griega de Marcos, hína, indica propósito. Leerla como resultado es posible pero discutido. Y Marcos no dice «para que se cumpla»."
+      },
+      {
+        "q": "La frase se endureció al pasar del arameo al griego",
+        "a": "Joachim Jeremias, en Las parábolas de Jesús, y otros estudiosos",
+        "x": "Jesús hablaba arameo, y Marcos cita Isaías como la traducción aramea: con «perdonar». En esa forma aramea, la palabra que Marcos pasó como «porque no» puede decir «a menos que». El sentido sería: no ven, a menos que se conviertan y se les perdone.",
+        "c": "Supone unas palabras de Jesús en arameo que no tenemos: es una reconstrucción. Y el texto que sí tenemos dice mépote, que en griego es «no sea que»."
+      }
+    ],
+    "pregunta": "Si dos evangelios cuentan la misma frase con una palabra distinta, ¿cuál usas para entenderla, y por qué esa y no la otra?"
+  },
+  {
+    "id": "mayordomo-alabado",
+    "t": "¿Por qué en la parábola se alaba a un mayordomo que hizo trampa?",
+    "e": "Evangelios",
+    "r": "LUK.16.8",
+    "d": "Un mayordomo acusado de malgastar bienes rebaja las deudas de los deudores de su señor antes de que lo echen. Y «alabó el señor al mayordomo malo por haber hecho discretamente».",
+    "p": [
+      { "r": "LUK.16.6-8", "v": ["rv1909"], "w": ["G1867"] },
+      { "r": "LUK.16.9", "v": ["rv1909"], "w": ["G3126"] }
+    ],
+    "pistas": [
+      {
+        "x": "En la parábola, «señor» es el amo: «mi señor me quita la mayordomía». En 16:8 la palabra es la misma, kírios. Y Lucas la usa para Jesús en otra parábola: «Y dijo el Señor: Oid lo que dice el juez injusto».",
+        "p": [
+          { "r": "LUK.16.3", "v": ["rv1909"], "w": ["G2962"] },
+          { "r": "LUK.18.6", "v": ["rv1909"], "w": ["G2962"] }
+        ]
+      },
+      {
+        "x": "Lo que se alaba es que obró «discretamente»: en griego fronímos, de la misma familia que frónimos, la palabra de «prudentes como serpientes» en Mateo.",
+        "p": [
+          { "r": "LUK.16.8", "v": ["rv1909"], "w": ["G5430"] },
+          { "r": "MAT.10.16", "v": ["rv1909"], "w": ["G5429"] }
+        ]
+      },
+      {
+        "x": "La ley prohíbe cobrarle interés al hermano israelita, sea de dinero o de comida. Las deudas de la parábola se cuentan en aceite y en trigo.",
+        "p": [
+          { "r": "DEU.23.19", "v": ["rv1909"] },
+          { "r": "LUK.16.6", "v": ["rv1909"], "w": ["G1637"] }
+        ]
+      },
+      {
+        "x": "Justo después, Jesús saca varias lecciones: ser fiel en lo poco, y «No podéis servir á Dios y á las riquezas». La palabra es mamoná, la misma del v. 9.",
+        "p": [
+          { "r": "LUK.16.10", "v": ["rv1909"] },
+          { "r": "LUK.16.13", "v": ["rv1909"], "w": ["G3126"] }
+        ]
+      }
+    ],
+    "no": "La parábola no dice que el mayordomo se arrepintiera ni que devolviera nada. Tampoco dice que lo que rebajó fuera su comisión o un interés: eso es una teoría.",
+    "salidas": [
+      {
+        "q": "Se alaba la astucia, no la trampa",
+        "a": "La lectura más común entre comentaristas católicos, ortodoxos y protestantes",
+        "x": "El amo, aun perdiendo, reconoce que el hombre pensó en su futuro y actuó rápido. Jesús saca la lección: los de este mundo planean mejor lo suyo que los hijos de luz lo eterno. Se imita la previsión, no el robo.",
+        "c": "Deja raro que el ejemplo sea un tramposo, y que el v. 9 mande ganar amigos con las «riquezas de maldad», como hizo él."
+      },
+      {
+        "q": "Rebajó lo que era suyo, no del amo",
+        "a": "J. D. M. Derrett (1961) y Joseph Fitzmyer (1964)",
+        "x": "Los mayordomos metían su parte o un interés en las cuentas, aunque la ley prohibía el interés. Al rebajar, quitó su ganancia o el interés escondido. El amo no perdió lo que era justo y quedó como hombre que cumple la ley; por eso alaba.",
+        "c": "El texto no dice nada de comisiones ni intereses. Y el mayordomo pregunta «¿Cuánto debes á mi señor?», como si toda la deuda fuera del amo."
+      },
+      {
+        "q": "El que alaba es Jesús, no el amo",
+        "a": "Joachim Jeremias y otros estudiosos",
+        "x": "La historia termina en el v. 7. En el 8, «el Señor» es Jesús, como en 18:6 con el juez injusto. Jesús no aprueba la trampa: toma a un pícaro que actúa con decisión cuando ve venir su fin, y lo pone de ejemplo.",
+        "c": "En los vv. 3 y 5, «señor» es el amo, y nada avisa del cambio. Y en el v. 9 Jesús dice «Y yo os digo», como si antes no hubiera hablado él."
+      }
+    ],
+    "pregunta": "Cuando una parábola pone de ejemplo a alguien malo, ¿cómo decides qué parte del ejemplo se imita y cuál no?"
+  },
+  {
+    "id": "asna-y-pollino",
+    "t": "¿Jesús entró a Jerusalén en un animal o en dos?",
+    "e": "Evangelios",
+    "r": "MAT.21.7",
+    "d": "Marcos, Lucas y Juan hablan de un pollino. Mateo dice que trajeron «el asna y el pollino», pusieron sus mantos «sobre ellos» y Jesús «se sentó sobre ellos».",
+    "p": [
+      { "r": "MAT.21.7", "v": ["rv1909", "blm"], "w": ["G3688", "G4454"] },
+      { "r": "MRK.11.7", "v": ["rv1909"], "w": ["G4454"] }
+    ],
+    "pistas": [
+      {
+        "x": "Zacarías 9:9 nombra al animal dos veces, como suele hacer la poesía hebrea: «sobre un asno, así sobre un pollino hijo de asna». La palabra que la rv1909 traduce «así» es ve, que de ordinario quiere decir «y».",
+        "p": [
+          { "r": "ZEC.9.9", "v": ["rv1909", "wlc"], "w": ["H5895"] }
+        ]
+      },
+      {
+        "x": "Mateo cita a Zacarías y deja fuera «justo y salvador». Escribe «sobre una asna, y sobre un pollino». La traducción griega antigua de Zacarías también une los dos con «y».",
+        "p": [
+          { "r": "MAT.21.5", "v": ["rv1909"], "w": ["G4454"] },
+          { "r": "ZEC.9.9", "v": ["lxx"] }
+        ]
+      },
+      {
+        "x": "Jacob bendice a Judá, la tribu de los reyes, con la misma pareja: «Atando á la vid su pollino, y á la cepa el hijo de su asna».",
+        "p": [
+          { "r": "GEN.49.11", "v": ["rv1909"], "w": ["H5895"] }
+        ]
+      },
+      {
+        "x": "Marcos y Lucas dicen que en ese pollino nadie se había sentado nunca. Mateo es el único que habla de la madre.",
+        "p": [
+          { "r": "MRK.11.2", "v": ["rv1909"] },
+          { "r": "LUK.19.30", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "Mateo no dice que Jesús montara los dos a la vez. El «sobre ellos» del griego puede referirse a los mantos o a los animales.",
+    "salidas": [
+      {
+        "q": "Mateo leyó como dos lo que era uno",
+        "a": "Muchos estudiosos críticos, desde Reimarus en el siglo XVIII",
+        "x": "En el hebreo hay un solo animal dicho dos veces. Mateo lo tomó como dos y contó la escena para que la profecía se cumpliera al pie de la letra, hasta sentar a Jesús «sobre ellos». Los otros tres evangelios tienen un solo animal.",
+        "c": "Mateo muestra en su libro que conoce bien las Escrituras y su forma de hablar. Y su «sobre ellos» puede referirse a los mantos, no a los dos animales."
+      },
+      {
+        "q": "Eran dos, y los otros nombran solo el que montó",
+        "a": "Comentaristas que armonizan los evangelios, antiguos y actuales",
+        "x": "Un pollino que nadie había montado iba mejor con su madre al lado, sobre todo entre la multitud. Marcos, Lucas y Juan nombran el que importaba; Mateo, atento a la profecía, nombra los dos. Contar menos no es contar otra cosa.",
+        "c": "Ningún evangelio dice que la madre fuera para calmar al pollino. Y no explica por qué Mateo cita la profecía con dos animales, cuando el hebreo habla de uno."
+      },
+      {
+        "q": "Mateo lee la profecía junto con la bendición de Judá",
+        "a": "Tucker S. Ferda, en la revista Journal of Theological Studies (2020); Justino ya juntaba los dos textos en el siglo II",
+        "x": "Mateo junta Zacarías 9:9 con Génesis 49:11, donde el rey de Judá ata «su pollino» y «el hijo de su asna». Lee cada palabra como un dato y pone los dos animales a propósito, para mostrar a Jesús como el rey que sale de Judá.",
+        "c": "Mateo no cita Génesis 49 en esta escena. La unión de los dos textos la hace el lector, no el evangelio."
+      },
+      {
+        "q": "Dos animales, dos pueblos",
+        "a": "Justino Mártir, escritor cristiano del siglo II (Diálogo con Trifón 53)",
+        "x": "El asna que ya llevaba yugo es Israel, que cargaba la ley; Mateo llama al pollino «hijo de animal de yugo». El pollino que nadie había montado son los pueblos paganos. Jesús viene a los dos, y por eso la Escritura nombra dos animales.",
+        "c": "Es una lectura de símbolos que el texto no da. Sirve para predicar, pero no explica por qué Marcos, Lucas y Juan hablan de uno solo."
+      }
+    ],
+    "pregunta": "Si un evangelio trae un detalle que los otros no, ¿cómo decides si él lo añadió, si los otros lo quitaron o si cada uno escogió?"
+  }
+]

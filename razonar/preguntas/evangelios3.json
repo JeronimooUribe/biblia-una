@@ -1,0 +1,461 @@
+[
+  {
+    "id": "censo-cirenio",
+    "t": "¿Cómo pudo nacer Jesús en días del rey Herodes y en el censo de Cirenio?",
+    "e": "Evangelios",
+    "r": "LUK.2.2",
+    "d": "Lucas dice que ese primer empadronamiento se hizo cuando Cirenio gobernaba Siria. Pero Mateo, y Lucas mismo un capítulo antes, ponen el nacimiento en días del rey Herodes.",
+    "p": [
+      { "r": "LUK.2.1-2", "v": ["rv1909", "bes"], "w": ["G0583", "G4413", "G2958"] },
+      { "r": "MAT.2.1", "v": ["rv1909"] },
+      { "r": "LUK.1.5", "v": ["rv1909"], "w": ["G2264"] }
+    ],
+    "pistas": [
+      {
+        "x": "Josefo, historiador judío del siglo I, cuenta que Cirenio vino a Judea, ya unida a la provincia de Siria, a hacer el censo de los bienes, después de que Roma quitó a Arquelao, el hijo de Herodes. Eso cae en el año 6 después de Cristo (Antigüedades 18.1-2 y 18.26).",
+        "p": [{ "r": "MAT.2.22", "v": ["rv1909"] }]
+      },
+      {
+        "x": "Lucas conoce un censo con revuelta. En Hechos, Gamaliel nombra a Judas el Galileo «en los días del empadronamiento». Josefo cuenta esa revuelta de Judas junto con el censo de Cirenio.",
+        "p": [{ "r": "ACT.5.37", "v": ["rv1909"] }]
+      },
+      {
+        "x": "La palabra de Lucas es próte: primero. Casi todas las versiones de la app traducen «primero» o «primer». Torres Amat traduce otra cosa: «hecho por Cyrino que despues fué gobernador». El verbo «gobernar» es el mismo que Lucas usa para Pilato.",
+        "p": [
+          { "r": "LUK.2.2", "v": ["rv1909", "ta1884"], "w": ["G4413", "G2230"] },
+          { "r": "LUK.3.1", "v": ["rv1909"], "w": ["G2230"] }
+        ]
+      },
+      {
+        "x": "Tertuliano, a comienzos del siglo III, escribe que el censo en que pudo constar la familia de Jesús lo hizo Sencio Saturnino, gobernador de Siria entre el 9 y el 7 antes de Cristo, más o menos (Contra Marción 4.19). No nombra a Cirenio.",
+        "p": [{ "r": "LUK.2.3", "v": ["rv1909"] }]
+      }
+    ],
+    "no": "Lucas no da el año. Contar los años «después de Cristo» lo empezó Dionisio el Exiguo hacia el año 525. La muerte de Herodes se pone casi siempre hacia el año 4 antes de Cristo; algunos la ponen hacia el 1 antes.",
+    "salidas": [
+      {
+        "q": "Lucas se equivocó de fecha",
+        "a": "Muchos estudiosos críticos, como Géza Vermes y E. P. Sanders; Joseph Fitzmyer lo ve como un recurso del relato",
+        "x": "Josefo pone el censo de Cirenio en el año 6, unos diez años después de la muerte de Herodes. Lucas lo usa para llevar a José y a María a Belén. Sanders lo llama un error pequeño para un autor antiguo. Vermes dice que los arreglos para salvarlo son acrobacias.",
+        "c": "Todo se apoya en Josefo, que también se equivoca en fechas; hay estudiosos que piensan que el que mezcló los hechos fue él. Y Lucas conoce el censo de la revuelta (Hechos 5:37) y aun así llama a este «primero»."
+      },
+      {
+        "q": "«Primero» quiere decir «antes»",
+        "a": "Algunos estudiosos evangélicos, como I. Howard Marshall (1978)",
+        "x": "Próte también puede leerse «antes de»: este censo se hizo antes del que hizo Cirenio. Así Lucas distinguiría un censo en días de Herodes del famoso del año 6, el de la revuelta. Torres Amat ya traduce en una línea parecida: Cirenio fue gobernador después.",
+        "c": "No es la lectura más natural de la frase, y casi todas las versiones traducen «primero». Fuera de Lucas y de Tertuliano no hay noticia de un censo romano en Judea en vida de Herodes."
+      },
+      {
+        "q": "Cirenio tuvo un cargo en Siria antes del año 6",
+        "a": "Estudiosos conservadores como Wayne Brindle (1984) y James Nollet (2012)",
+        "x": "Cirenio pudo mandar en Siria dos veces, o tener allí un mando junto al gobernador en tiempos de Herodes. Lucas usa un verbo amplio, el mismo que usa para Pilato, que no era gobernador de Siria. Tertuliano nombra a Saturnino: pudieron estar los dos.",
+        "c": "Ninguna inscripción ni historiador de la época dice que Cirenio gobernara Siria antes del año 6. Josefo nombra como gobernadores de esos años a Saturnino y a Varo."
+      }
+    ],
+    "pregunta": "Si un historiador antiguo y un evangelio no coinciden en una fecha, ¿qué te hace darle más peso a uno que al otro?"
+  },
+  {
+    "id": "matanza-belen",
+    "t": "¿Por qué ningún otro texto cuenta la matanza de los niños de Belén?",
+    "e": "Evangelios",
+    "r": "MAT.2.16",
+    "d": "Herodes manda matar a todos los niños de Belén y sus alrededores, de dos años abajo. Ningún otro evangelio lo cuenta, y Mateo dice que así se cumplió lo dicho por Jeremías.",
+    "p": [
+      { "r": "MAT.2.16-18", "v": ["rv1909"], "w": ["G3816", "G1332", "G4478"] }
+    ],
+    "pistas": [
+      {
+        "x": "Josefo cuenta muchas crueldades de Herodes: mató a tres de sus hijos y, ya enfermo, mandó encerrar en el hipódromo a los principales de los judíos para que los mataran cuando él muriera (Antigüedades 17.174-178). No nombra Belén ni niños.",
+        "p": [{ "r": "MAT.2.13", "v": ["rv1909"] }]
+      },
+      {
+        "x": "Lucas cuenta otro camino: cumplidos los días de la purificación, presentan al niño en el templo de Jerusalén y luego vuelven a Nazaret. No nombra a los magos, ni Egipto, ni la matanza.",
+        "p": [
+          { "r": "LUK.2.22", "v": ["rv1909"] },
+          { "r": "LUK.2.39", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "En Jeremías, Raquel llora por sus hijos, y el versículo siguiente le dice que reprima el llanto, porque volverán de la tierra del enemigo. Ahí se habla de los llevados al destierro.",
+        "p": [
+          { "r": "JER.31.15", "v": ["rv1909"], "w": ["H7354"] },
+          { "r": "JER.31.16", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Faraón mandó echar al río a los niños hebreos (Éxodo 1:22). Cuando Moisés vuelve, Dios le dice «han muerto todos los que procuraban tu muerte». A José el ángel le dice «muertos son los que procuraban la muerte del niño».",
+        "p": [
+          { "r": "EXO.4.19", "v": ["rv1909"], "w": ["H4191", "H1245"] },
+          { "r": "MAT.2.20", "v": ["rv1909"], "w": ["G2348", "G2212"] }
+        ]
+      }
+    ],
+    "no": "Mateo no dice cuántos niños murieron. Las cifras de 14.000 o 144.000 vienen de liturgias y tradiciones posteriores. Quienes lo tienen por histórico, contando la gente de Belén, hablan de unos 6 a 20 niños.",
+    "salidas": [
+      {
+        "q": "Pasó, y fue poca cosa para los historiadores",
+        "a": "Estudiosos como R. T. France y Paul L. Maier; es la lectura tradicional de las iglesias, que la recuerdan el 28 o el 29 de diciembre",
+        "x": "Belén era una aldea: quizá unos 20 niños como mucho. Para Josefo, que cuenta muertes de cientos, no era noticia. Encaja con un rey que mató a sus hijos. Macrobio, escritor romano de comienzos del siglo V, ya cuenta que Herodes mandó matar niños de dos años abajo.",
+        "c": "No hay otro testigo antiguo, y Lucas tampoco lo cuenta. Macrobio escribe cuatro siglos después, lo sitúa en Siria y pudo tomarlo de los cristianos. Que Herodes fuera capaz no prueba que lo hiciera."
+      },
+      {
+        "q": "Mateo cuenta a Jesús con el molde de Moisés",
+        "a": "La mayoría de los estudiosos críticos; Warren Carter lo llama el consenso, y Jodi Magness lo tiene por relato popular",
+        "x": "Un rey que mata niños, un niño que se salva y huye, y el aviso de que «han muerto los que procuraban» su vida: todo eso repite el Éxodo, a veces palabra por palabra. Mateo escribe para mostrar a Jesús como un nuevo Moisés, no para dar una crónica de Belén.",
+        "c": "Que un relato se parezca a otro no prueba que sea inventado. Mateo da el lugar, las edades y el nombre del rey como hechos, y nada en el texto avisa que sea solo una figura."
+      },
+      {
+        "q": "Un hecho real contado con los colores de Moisés",
+        "a": "Estudiosos que lo tienen por creíble, como James Dunn, que lo ve propio del carácter de Herodes; Joan Taylor piensa que Jesús pudo ser de niño un refugiado",
+        "x": "Una violencia de Herodes en la zona es creíble, y muchos judíos huían a Egipto. Mateo cuenta lo que pasó usando a Moisés y a Jeremías para decir qué significa. Lo de fondo sería historia; la forma de contarlo, enseñanza.",
+        "c": "No da manera de saber qué parte es hecho y qué parte es color. Al final, cada uno separa según lo que ya pensaba del texto."
+      }
+    ],
+    "pregunta": "Que un solo texto cuente algo, ¿basta para decir que pasó, o que no pasó? ¿Qué más te haría falta?"
+  },
+  {
+    "id": "angel-del-estanque",
+    "t": "¿Quién movía el agua del estanque de Betesda, y por qué unas Biblias no lo dicen?",
+    "e": "Evangelios",
+    "r": "JHN.5.4",
+    "d": "Juan 5:4 explica que un ángel bajaba a agitar el agua y que sanaba el primero que entraba. La Berean de esta app no lo trae: su versículo 3 termina antes y pasa del 3 al 5.",
+    "p": [
+      { "r": "JHN.5.3-4", "v": ["rv1909", "blm"] },
+      { "r": "JHN.5.3", "v": ["bsb"] }
+    ],
+    "pistas": [
+      {
+        "x": "Los papiros más antiguos de Juan que se conocen, de alrededor del año 200 (los llamados 66 y 75), y los códices Sinaítico y Vaticano, del siglo IV, no traen el versículo 4 ni el final del 3. La mayoría de las copias posteriores sí.",
+        "p": [{ "r": "JHN.5.3", "v": ["rv1909", "bsb"] }]
+      },
+      {
+        "x": "Aun sin el versículo 4, el enfermo dice en el 7 que no tiene quien lo meta en el estanque cuando el agua es agitada. El verbo es tarásso, el mismo que el texto recibido usa en el 4.",
+        "p": [{ "r": "JHN.5.7", "v": ["rv1909", "bsb"], "w": ["G5015"] }]
+      },
+      {
+        "x": "Tertuliano, hacia el año 200, ya escribe que un ángel solía mover el estanque (Sobre el bautismo 5). Las traducciones antiguas siguen copias que no lo dicen igual: la 1909 dice que el ángel «revolvía» el agua; la Vulgata y Scío, «un ángel del Señor», y que el agua «se movía».",
+        "p": [{ "r": "JHN.5.4", "v": ["rv1909", "scio1797", "vul"] }]
+      },
+      {
+        "x": "Jesús no usa el agua: dice «levántate, toma tu lecho, y anda». Donde estaba el estanque se hallaron dos piletas y, al lado, baños pequeños de uso religioso o de sanación. En el siglo II, con Jerusalén ya hecha ciudad romana por Adriano, allí hubo un santuario de Asclepio, dios griego de la sanación.",
+        "p": [
+          { "r": "JHN.5.8", "v": ["rv1909"] },
+          { "r": "JHN.5.2", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "Jesús no dice que hubiera un ángel ni que el agua sanara. Lo del ángel lo dice el narrador en el versículo 4, el que falta en unas copias; en el resto del relato, el enfermo solo habla del agua agitada.",
+    "salidas": [
+      {
+        "q": "Lo escribió Juan, y otros lo quitaron",
+        "a": "Defensores del texto recibido y del texto mayoritario, como Zane Hodges (1979); la Biblia Libre y la Sencilla de esta app lo traen",
+        "x": "El versículo 7 no se entiende sin el 4: ¿por qué esperar a que el agua se mueva? Tertuliano ya lo leía hacia el año 200, y lo trae la mayoría de las copias griegas. Pudo quitarse por incomodidad con un ángel que sana al primero que llega.",
+        "c": "Los testigos más antiguos que se tienen no lo traen, y las copias que lo traen no coinciden en las palabras. Lo que el 7 deja sin explicar se explica también con una nota añadida."
+      },
+      {
+        "q": "Era una nota que explicaba el versículo 7",
+        "a": "La mayoría de los estudiosos de los manuscritos, como Gordon Fee (1982)",
+        "x": "Un copista explicó al margen lo que se creía del estanque, y la nota pasó al texto. Por eso falta en lo más antiguo y aparece con palabras distintas. Fee revisó las copias y las palabras raras del pasaje, y concluyó que ni el final del 3 ni el 4 son de Juan.",
+        "c": "Tertuliano ya lo conoce hacia el año 200, más o menos cuando se copiaron los papiros que no lo tienen. Y sin el 4, el lector que no conoce la costumbre no entiende la queja del enfermo."
+      },
+      {
+        "q": "Juan cuenta lo que se creía, no lo que pasaba",
+        "a": "Parte de los comentaristas, lo tengan por original o no",
+        "x": "Sea del texto o no, el relato pone frente a frente una sanación que depende de llegar primero y a Jesús, que sana con una palabra al que nadie metía al agua. El ángel sería la creencia del lugar, que el relato recoge sin hacerla suya.",
+        "c": "Si el versículo 4 es de Juan, lo dice el narrador, no un personaje: afirma que un ángel bajaba. Leerlo como creencia de otros es una decisión del lector, no algo que el texto marque."
+      }
+    ],
+    "pregunta": "Si un versículo falta en las copias más antiguas, ¿qué tendría que pasar para que lo tuvieras por parte del texto?"
+  },
+  {
+    "id": "enojo-sin-causa",
+    "t": "¿Todo el que se enoja con su hermano queda expuesto al juicio, o solo el que se enoja «sin causa»?",
+    "e": "Evangelios",
+    "r": "MAT.5.22",
+    "d": "La Biblia Libre dice que será culpado el que se enoja con su hermano «sin causa». La 1909 dice «locamente». La Sencilla dice solo «cualquiera que se enoje contra su hermano». Una palabra cambia la frase.",
+    "p": [
+      { "r": "MAT.5.22", "v": ["rv1909", "blm", "bes"], "w": ["G3710", "G0080"] }
+    ],
+    "pistas": [
+      {
+        "x": "Lo que unas copias traen y otras no es una sola palabra, eiké. La Reina-Valera de 1865 la traduce «sin razón»; la Sagradas Escrituras, «descontroladamente»; la Vulgata no la trae. Pablo usa esa palabra 6 veces, casi siempre por «en vano».",
+        "p": [
+          { "r": "MAT.5.22", "v": ["rv1865", "sev", "vul"] },
+          { "r": "GAL.4.11", "v": ["rv1909"], "w": ["G1500"] }
+        ]
+      },
+      {
+        "x": "No está en los códices Sinaítico y Vaticano, del siglo IV; en el Sinaítico la añadió después un corrector. Sí está en la mayoría de las copias, y ya la citan Ireneo y Cipriano. La King James la trae y la Berean no.",
+        "p": [{ "r": "MAT.5.22", "v": ["kjv", "bsb"] }]
+      },
+      {
+        "x": "Jesús mismo mira a sus oyentes «con enojo» en la sinagoga. Y llama «insensatos» a escribas y fariseos con la palabra morós, la misma de «fatuo» en 5:22.",
+        "p": [
+          { "r": "MRK.3.5", "v": ["rv1909"], "w": ["G3709"] },
+          { "r": "MAT.23.17", "v": ["rv1909"], "w": ["G3474"] }
+        ]
+      },
+      {
+        "x": "Pablo manda «airaos, y no pequéis», con las palabras del Salmo 4:4 en la traducción griega antigua. Santiago dice que la ira del hombre no obra la justicia de Dios.",
+        "p": [
+          { "r": "EPH.4.26", "v": ["rv1909"], "w": ["G3710"] },
+          { "r": "JAS.1.20", "v": ["rv1909"], "w": ["G3709"] }
+        ]
+      }
+    ],
+    "no": "El texto no dice que enojarse sea lo mismo que decir «Raca» o «fatuo»: pone tres casos con tres tribunales. Tampoco habla del enojo contra el mal o contra una injusticia: habla del enojo con el hermano.",
+    "salidas": [
+      {
+        "q": "Todo enojo con el hermano queda bajo juicio",
+        "a": "Jerónimo, en su comentario a Mateo (año 398), y Juan Casiano (hacia el 420); hoy, la mayoría de los estudiosos de los manuscritos",
+        "x": "«Sin causa» lo agregó un copista para suavizar. Jesús lleva el «no matarás» a la raíz, sin excepciones, como hace después con la mirada y el adulterio. Jerónimo decía que el mandato de orar por los que persiguen quita toda ocasión de enojo.",
+        "c": "Jesús mismo se enoja (Marcos 3:5) y llama «insensatos» a otros (Mateo 23:17). Si todo enojo condena, hay que explicar esos textos y el «airaos, y no pequéis» de Pablo."
+      },
+      {
+        "q": "Hay un enojo justo, y «sin causa» lo dice bien",
+        "a": "Agustín de Hipona en su comentario al Sermón del monte, hacia el 394; hoy, quienes siguen el texto recibido o el mayoritario",
+        "x": "Agustín leía «sin causa» y decía que Pablo llamó «insensatos» a los gálatas, pero no sin causa. La palabra está en la mayoría de las copias y la citan Ireneo y Cipriano. Así encajan Marcos 3:5 y Efesios 4:26.",
+        "c": "Falta en los códices más antiguos de este pasaje, y el mismo Agustín anotó después, en sus Retractaciones, que las copias griegas no la traen. Y casi todo el que se enoja cree tener una causa."
+      },
+      {
+        "q": "Habla del enojo contra la persona, no contra lo malo",
+        "a": "Muchos comentaristas; Agustín ya distinguía entre enojarse con el hermano y enojarse con su pecado",
+        "x": "Lo que se juzga es enojarse con el hermano: el rencor y el desprecio que termina en insulto. En Marcos 3:5 Jesús se enoja por la dureza del corazón, y a la vez se entristece. El enojo que no se vuelve desprecio no sería el de este versículo.",
+        "c": "El versículo no hace esa diferencia, y en Marcos Jesús mira con enojo a personas. La línea entre enojarse con alguien y enojarse con lo que hace la pone el lector."
+      }
+    ],
+    "pregunta": "Cuando dos copias de un versículo dicen cosas distintas, ¿te basta con escoger la que suena mejor, o qué necesitas mirar?"
+  },
+  {
+    "id": "final-padrenuestro",
+    "t": "¿Terminaba el Padrenuestro de Mateo con «porque tuyo es el reino, y el poder, y la gloria»?",
+    "e": "Evangelios",
+    "r": "MAT.6.13",
+    "d": "La Reina-Valera de 1909 cierra la oración con «porque tuyo es el reino, y el poder, y la gloria». La Vulgata y la Berean terminan en «líbranos del mal». En Lucas no la trae ninguna versión de la app.",
+    "p": [
+      { "r": "MAT.6.13", "v": ["rv1909", "vul", "bsb"] }
+    ],
+    "pistas": [
+      {
+        "x": "La Didajé, un manual cristiano de finales del siglo I o comienzos del II, trae el Padrenuestro y lo cierra con «porque tuyo es el poder y la gloria por los siglos», sin «el reino». Manda rezarlo tres veces al día.",
+        "p": [
+          { "r": "DID.8.2", "v": ["una"] },
+          { "r": "DID.8.3", "v": ["una"] }
+        ]
+      },
+      {
+        "x": "No está en los códices Sinaítico y Vaticano, del siglo IV. Tertuliano, Orígenes y Cipriano escribieron sobre el Padrenuestro y no la comentan; Juan Crisóstomo, a fines del siglo IV, sí. La trae la mayoría de las copias griegas, y también la Peshitta siríaca.",
+        "p": [{ "r": "MAT.6.13", "v": ["murdock", "scio1797"] }]
+      },
+      {
+        "x": "Lucas da la misma oración, más corta. En la 1909 termina en «líbranos del malo»; en la Berean y la Vulgata, en la tentación. Mateo dice «oraréis así»; Lucas, «cuando orareis, decid».",
+        "p": [
+          { "r": "LUK.11.4", "v": ["rv1909", "bsb"] },
+          { "r": "LUK.11.2", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "La alabanza se parece a la de David cuando junta ofrendas para el templo: «Tuya es, oh Jehová, la magnificencia, y el poder, y la gloria... Tuyo, oh Jehová, es el reino».",
+        "p": [{ "r": "1CH.29.11", "v": ["rv1909"] }]
+      }
+    ],
+    "no": "El texto no dice que la oración se tenga que decir siempre con las mismas palabras exactas. Las dos formas que traen Mateo y Lucas ya son distintas entre sí.",
+    "salidas": [
+      {
+        "q": "Es de Mateo, y algunos copistas la quitaron",
+        "a": "Defensores del texto recibido y del texto mayoritario; así la reza buena parte del protestantismo",
+        "x": "La traen cientos de copias griegas de muchas regiones y la Peshitta, y la Didajé muestra una forma muy temprana. Pudo saltarse al copiar, o quitarse para que Mateo quedara igual a Lucas, que no la tiene.",
+        "c": "Falta en los códices más antiguos de Mateo, y los escritores que comentaron la oración antes del siglo IV no la tocan. La Didajé la trae, pero con otras palabras y sin «el reino»."
+      },
+      {
+        "q": "La puso el culto y pasó a la copia",
+        "a": "La mayoría de los estudiosos de los manuscritos; por eso muchas Biblias modernas la dejan fuera",
+        "x": "Las iglesias cerraban la oración con una alabanza, al estilo de la de David. La Didajé muestra esa costumbre muy temprano, y en las copias aparece en varias formas antes de quedar fija. De la oración rezada pasó al margen y de ahí al texto.",
+        "c": "Que se usara en el culto no prueba que no la dijera Jesús. Y la Didajé la pone dentro de la oración que manda rezar «como mandó el Señor en su evangelio»."
+      },
+      {
+        "q": "Se dice, pero como respuesta de la Iglesia",
+        "a": "Práctica católica y ortodoxa",
+        "x": "En la misa católica, desde la reforma de 1969, la alabanza se dice después de otra oración del sacerdote, no pegada al Padrenuestro. En la liturgia bizantina la dice el sacerdote y nombra al Padre, al Hijo y al Espíritu Santo. Es oración de la Iglesia, esté o no en Mateo.",
+        "c": "Responde cómo rezarla, no si Mateo la escribió. Y no resuelve qué hacer con las Biblias que la ponen dentro del evangelio y las que la dejan fuera."
+      }
+    ],
+    "pregunta": "Si una frase es antigua y buena, ¿basta eso para saber que la escribió el autor? ¿Qué separa una cosa de la otra?"
+  },
+  {
+    "id": "gadarenos-dos",
+    "t": "¿Eran dos endemoniados, como dice Mateo, o uno, como dicen Marcos y Lucas?",
+    "e": "Evangelios",
+    "r": "MAT.8.28",
+    "d": "Mateo cuenta que a Jesús le salieron al encuentro dos endemoniados. Marcos y Lucas cuentan lo mismo con un solo hombre, que dice llamarse Legión. Tampoco coinciden en el nombre de la tierra.",
+    "p": [
+      { "r": "MAT.8.28", "v": ["rv1909", "bes"], "w": ["G1417", "G1139", "G1046"] },
+      { "r": "MRK.5.2", "v": ["rv1909"], "w": ["G0444"] }
+    ],
+    "pistas": [
+      {
+        "x": "Marcos y Lucas cuentan todo en singular. Lucas añade que era un hombre de la ciudad que andaba sin ropa. Marcos termina con él contando en Decápolis lo que Jesús hizo con él.",
+        "p": [
+          { "r": "LUK.8.27", "v": ["rv1909"] },
+          { "r": "MRK.5.20", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Mateo pone dos también en otro relato donde Marcos tiene uno: dos ciegos al salir de Jericó, donde Marcos nombra solo a Bartimeo. Y en Mateo 9:27 hay otros dos ciegos.",
+        "p": [
+          { "r": "MAT.20.30", "v": ["rv1909"] },
+          { "r": "MRK.10.46", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "El lugar cambia según la copia. En Mateo la 1909 dice gergesenos, la Sencilla gadarenos y la Vulgata gerasenos. El griego palabra por palabra de la app dice gadarenos en Mateo y gerasenos en Marcos. Gerasa queda a más de 50 km del lago; Gadara, a unos 10.",
+        "p": [
+          { "r": "MAT.8.28", "v": ["rv1909", "bes", "vul"], "w": ["G1046"] },
+          { "r": "MRK.5.1", "v": ["rv1909", "bsb"], "w": ["G1086"] }
+        ]
+      },
+      {
+        "x": "Los cerdos se lanzan por un despeñadero al mar. Orígenes, en el siglo III, descartó Gerasa y Gadara por estar lejos del agua y se quedó con Gergesa, un pueblo que, según se decía, estaba junto al lago. En Kursi, en esa orilla, hay un monasterio bizantino del siglo V que recuerda el hecho.",
+        "p": [{ "r": "MRK.5.13", "v": ["rv1909"] }]
+      }
+    ],
+    "no": "Marcos y Lucas no dicen «uno de ellos», y Mateo no trae el nombre Legión. Ningún evangelio da a entender que conozca la otra cifra.",
+    "salidas": [
+      {
+        "q": "Eran dos, y Marcos y Lucas hablan del más conocido",
+        "a": "Agustín de Hipona, en la Concordancia de los evangelios, hacia el año 400; muchos comentaristas que armonizan",
+        "x": "Decir uno no niega que hubiera dos. Uno de ellos sería el famoso en la región, el que fue a contarlo en Decápolis, y por eso Marcos y Lucas solo hablan de él. Mateo no cuenta lo que el hombre hizo después, y nombra a los dos.",
+        "c": "Marcos y Lucas cuentan todo en singular, sin dejar sitio a otro. Y Mateo hace lo mismo con los ciegos de Jericó: eso pide explicar una costumbre de Mateo, no un caso suelto."
+      },
+      {
+        "q": "Mateo suele doblar las figuras",
+        "a": "Parte de los estudiosos del Nuevo Testamento",
+        "x": "Mateo dobla en varios relatos: dos endemoniados, dos ciegos en Jericó, otros dos en 9:27. Es más fácil explicar que Mateo aumentara el número que que Marcos lo redujera. Sería una manera de contar de Mateo, no un dato nuevo.",
+        "c": "Es una explicación por costumbre, no por algo que Mateo diga. Y no explica por qué dobla justo en estos relatos y no en otros."
+      },
+      {
+        "q": "Mateo junta aquí un relato que dejó por fuera",
+        "a": "Comentaristas como Robert Gundry y A. H. McNeile",
+        "x": "Mateo no cuenta el primer exorcismo de Marcos, el del hombre en la sinagoga de Capernaum. Al poner dos endemoniados en Gadara, recogería ese caso en este. Igual con los ciegos de Jericó y el ciego de Betsaida, que Mateo tampoco cuenta.",
+        "c": "Es una suposición sobre cómo trabajó Mateo, y el texto no la insinúa. Además, Mateo deja fuera otros relatos de Marcos sin juntarlos con nada."
+      }
+    ],
+    "pregunta": "Cuando dos relatos dan cifras distintas, ¿qué te hace falta para decir si se contradicen o se completan?"
+  },
+  {
+    "id": "camello-aguja",
+    "t": "¿De qué camello y de qué aguja habla Jesús cuando dice que el rico no entra al reino?",
+    "e": "Evangelios",
+    "r": "MAT.19.24",
+    "d": "Jesús dice que es más fácil que un camello pase por el ojo de una aguja que un rico entre en el reino de Dios. Una versión de la app no dice camello: dice «cable».",
+    "p": [
+      { "r": "MAT.19.24", "v": ["rv1909", "sev"], "w": ["G2574", "G4476", "G4145"] }
+    ],
+    "pistas": [
+      {
+        "x": "Los discípulos se espantan y preguntan quién podrá ser salvo. Jesús responde que para los hombres es imposible, y que para Dios todo es posible.",
+        "p": [{ "r": "MAT.19.25-26", "v": ["rv1909"] }]
+      },
+      {
+        "x": "El Talmud de Babilonia, escrito siglos después, dice que a nadie se le muestra en sueños un elefante que pasa por el ojo de una aguja: algo que no se ve nunca (Berajot 55b). Jesús también dice que los fariseos cuelan el mosquito y se tragan el camello.",
+        "p": [{ "r": "MAT.23.24", "v": ["rv1909"], "w": ["G2574"] }]
+      },
+      {
+        "x": "En griego camello es kámelos, y una soga gruesa, kámilos. Cirilo de Alejandría, en el siglo V, pensó que un copista confundió las dos. La Sagradas Escrituras de la app dice «cable» en los tres evangelios; el texto griego de la app dice camello en los tres.",
+        "p": [
+          { "r": "MRK.10.25", "v": ["rv1909", "sev"], "w": ["G2574"] },
+          { "r": "LUK.18.25", "v": ["sev"], "w": ["G2574"] }
+        ]
+      },
+      {
+        "x": "Lo de una puerta pequeña de Jerusalén llamada «ojo de la aguja», por la que el camello pasaba agachado, aparece por primera vez en una nota que se atribuye a Anselmo de Canterbury, del siglo XI. No se ha encontrado esa puerta.",
+        "p": [{ "r": "MAT.19.23", "v": ["rv1909"] }]
+      }
+    ],
+    "no": "El texto no habla de una puerta ni de una soga, y no dice que ningún rico entre. Mateo llama a José de Arimatea «un hombre rico» que era discípulo de Jesús (Mateo 27:57).",
+    "salidas": [
+      {
+        "q": "Es imposible a propósito, y solo Dios lo hace posible",
+        "a": "La mayoría de los estudiosos, como Manlio Simonetti y el diccionario de Kittel, que rechazan lo de la soga",
+        "x": "Jesús toma el animal más grande que se veía y el agujero más chico. Es una exageración que se entiende, como el camello y el mosquito. Los discípulos lo oyen como imposible, y Jesús lo confirma: lo que el hombre no puede, Dios lo hace.",
+        "c": "Leído así, cuesta ver por qué lo dice de los ricos y no de todos. Y deja abierta la pregunta por los ricos que sí aparecen como discípulos, como José de Arimatea."
+      },
+      {
+        "q": "Decía soga, no camello",
+        "a": "Cirilo de Alejandría; George Lamsa, que tradujo desde el siríaco en 1933",
+        "x": "Kámilos, soga gruesa, se parece mucho a kámelos. Lamsa sostenía que en arameo la misma palabra servía para camello y para soga. Una soga por una aguja sigue siendo imposible, pero la imagen queda de una pieza: hilo grueso y aguja.",
+        "c": "Las copias griegas de los tres evangelios dicen camello, y Mateo 23:24 vuelve a usar el camello con el mosquito. Los dichos judíos de lo imposible usan un elefante, un animal grande, no una soga."
+      },
+      {
+        "q": "Era una puerta pequeña de Jerusalén",
+        "a": "Lectura popular en predicaciones; viene de una nota medieval atribuida a Anselmo de Canterbury",
+        "x": "De noche se cerraban las puertas grandes y quedaba abierta una pequeña. El camello pasaba solo si le quitaban la carga y se arrodillaba. Así entra el rico: si deja lo que carga y se humilla. Es difícil, no imposible.",
+        "c": "No se ha hallado esa puerta, ni hay noticia de ella antes de la Edad Media. Y Jesús no dice que sea difícil: dice que para los hombres es imposible."
+      }
+    ],
+    "pregunta": "Una explicación que suena bien, ¿qué tiene que mostrarte para que la aceptes: el texto, la historia o las dos cosas?"
+  },
+  {
+    "id": "no-subo-fiesta",
+    "t": "Si Jesús dijo que no subía a esta fiesta, ¿por qué subió después?",
+    "e": "Evangelios",
+    "r": "JHN.7.8",
+    "d": "Jesús les dice a sus hermanos que suban ellos a la fiesta y que él no sube. Dos versículos después sube, «no manifiestamente, sino como en secreto». Unas versiones dicen «aún no» y otras solo «no».",
+    "p": [
+      { "r": "JHN.7.8", "v": ["rv1909", "vul", "bsb"], "w": ["G0305", "G3756"] },
+      { "r": "JHN.7.10", "v": ["rv1909"], "w": ["G0305", "G2927"] }
+    ],
+    "pistas": [
+      {
+        "x": "El texto griego de la app dice «no subo», uk; el texto recibido, «aún no subo», úpo. Con «aún» están dos papiros de alrededor del año 200 y el Vaticano; sin él, el Sinaítico. La Vulgata y la Berean dicen solo «no»; la King James, «aún no».",
+        "p": [{ "r": "JHN.7.8", "v": ["kjv", "bsb"], "w": ["G3756"] }]
+      },
+      {
+        "x": "Porfirio, filósofo pagano del siglo III, usaba este versículo para acusar a Jesús de cambiar de parecer. Lo cuenta Jerónimo en su Diálogo contra los pelagianos (2.17).",
+        "p": [{ "r": "JHN.7.10", "v": ["rv1909", "bsb"] }]
+      },
+      {
+        "x": "Los hermanos le piden «manifiéstate al mundo», y Juan dice que ni ellos creían en él. Jesús sube «no manifiestamente», y aparece enseñando en el templo a la mitad de la fiesta.",
+        "p": [
+          { "r": "JHN.7.4", "v": ["rv1909"] },
+          { "r": "JHN.7.14", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Juan usa el mismo verbo, anabáino, para la subida de Jesús al Padre: «aun no he subido á mi Padre». Y en Caná Jesús dice «aun no ha venido mi hora» y después actúa.",
+        "p": [
+          { "r": "JHN.20.17", "v": ["rv1909"], "w": ["G3768", "G0305"] },
+          { "r": "JHN.2.4", "v": ["rv1909"], "w": ["G3768"] }
+        ]
+      }
+    ],
+    "no": "El texto no dice que Jesús cambiara de plan ni que alguien le reclamara por haber subido. Tampoco dice que sus hermanos supieran que él estaba en la fiesta.",
+    "salidas": [
+      {
+        "q": "Dijo «aún no»: no subía todavía",
+        "a": "Quienes siguen el texto recibido, el que traducen la Reina-Valera y la King James; lo apoyan papiros antiguos y el Vaticano",
+        "x": "«Aún no subo» es lo que dicen algunas de las copias más antiguas de este versículo. Jesús no sube con sus hermanos; sube después y a su manera. Así no hay contradicción que explicar.",
+        "c": "Muchos estudiosos piensan que «aún» lo puso un copista para quitar el choque con el versículo 10, el mismo que después usó Porfirio. Es más fácil que un copista agregara «aún» a que lo quitara."
+      },
+      {
+        "q": "No subía como ellos pedían: a mostrarse",
+        "a": "Lectura de muchos comentaristas de Juan",
+        "x": "Los hermanos quieren que suba para manifestarse al mundo. Jesús dice que a eso no sube, porque su tiempo no ha llegado. Después sube, pero en secreto: no hace lo que le pedían. El «no» va por la manera, no por pisar Jerusalén.",
+        "c": "El versículo 8 no dice «así no subo»: dice «no subo a esta fiesta». La diferencia entre ir y mostrarse la pone el lector a partir del versículo 4."
+      },
+      {
+        "q": "Habla de otra subida: la de su hora",
+        "a": "Comentaristas de Juan que leen dobles sentidos, como Edwyn Hoskyns",
+        "x": "Juan usa «subir» para ir al templo y para volver al Padre. «No subo a esta fiesta, porque mi tiempo aun no es cumplido» diría que su subida no sería en esa fiesta de los tabernáculos, sino en una Pascua. En Juan, muchos entienden a medias lo que Jesús dice.",
+        "c": "Los hermanos no podían oír ese sentido, y Jesús de hecho sube a la fiesta. Si había doble sentido, el que ellos entendían, ir a la fiesta, queda igual: dijo que no y fue."
+      },
+      {
+        "q": "Dijo una cosa e hizo otra",
+        "a": "Porfirio en el siglo III; hoy, algunos lectores escépticos",
+        "x": "Según la mayoría de los estudiosos, el texto dice «no subo», y luego sube. No hace falta suavizarlo: muestra a un Jesús que cambia de plan, o un relato que no cuidó el detalle. Que los copistas quisieran arreglarlo indica que el problema se notaba.",
+        "c": "El mismo versículo da una razón de tiempo, «mi tiempo aun no es cumplido», y en Caná Jesús dice «aún no» y luego actúa. Puede leerse como «ahora no»."
+      }
+    ],
+    "pregunta": "Cuando alguien dice algo y luego hace otra cosa, ¿qué necesitas del texto para decir si mintió, cambió o hablaba de otra cosa?"
+  }
+]

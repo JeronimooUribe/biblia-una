@@ -1,0 +1,45 @@
+{
+  "id": "hoy",
+  "t": "Lucas 23:43: ¿«hoy estarás conmigo» o «te digo hoy»?",
+  "d": "Jesús le responde a uno de los crucificados. Según dónde vaya la pausa, cambia lo que le promete para ese día.",
+  "pasos": [
+    {
+      "t": "Una coma que alguien puso",
+      "x": ["El crucificado pide que Jesús se acuerde de él cuando venga en su reino. La respuesta, palabra por palabra, es: «amén a ti digo hoy conmigo estarás en el paraíso».", "Los manuscritos griegos más antiguos casi no llevan signos ni separan las palabras. La coma la pone quien edita o traduce. Todas las versiones de esta app en español, inglés y latín hacen la pausa antes de «hoy».", "La otra pausa también es antigua. Una traducción siríaca que se conserva en una copia del siglo V, la Curetoniana, une «hoy» con «te digo». La Peshitta, también siríaca, pone «que hoy»."],
+      "p": [{ "r": "LUK.23.42", "v": ["rv1909", "bes"] }, { "r": "LUK.23.43", "v": ["rv1909", "bes", "kjv", "vul", "tr", "etheridge"], "w": ["G0281", "G4594", "G3857"] }]
+    },
+    {
+      "t": "Las otras veces que dice «de cierto te digo»",
+      "x": ["En los evangelios Jesús dice 75 veces «amén, te digo» o «amén, os digo». En las otras 74, lo que anuncia empieza justo después de esas palabras.", "Solo otra vez va con la palabra «hoy», cuando avisa a Pedro que lo negará. Ahí el griego pone hóti, «que», y por eso «hoy» va con lo que pasará.", "Muchas de esas frases llevan hóti, pero no todas. En Lucas 23:43 no está. Si estuviera justo antes de «hoy», no habría duda."],
+      "p": [{ "r": "MRK.14.30", "v": ["rv1909", "bes"], "w": ["G0281", "G3754", "G4594"] }, { "r": "LUK.4.24", "v": ["rv1909", "bes"], "w": ["G0281", "G3754"] }, { "r": "LUK.18.17", "v": ["rv1909", "bes"], "w": ["G0281"] }, { "r": "LUK.22.34", "v": ["rv1909", "bes"], "w": ["G4594"] }]
+    },
+    {
+      "t": "«Te digo hoy» en otros textos",
+      "x": ["Unir «hoy» con el verbo de decir también tiene ejemplos. Moisés lo hace varias veces en Deuteronomio: «Protéstoos hoy que de cierto pereceréis». Es una manera solemne de hablar.", "En Hechos, que suele atribuirse al mismo autor de Lucas, Pablo dice: «yo os protesto el día de hoy, que yo soy limpio».", "En estos tres pasajes hay un «que» después de «hoy», tanto en el griego como en la Reina-Valera."],
+      "p": [{ "r": "DEU.30.18", "v": ["rv1909", "bes", "lxx"], "w": ["H3117"] }, { "r": "DEU.8.19", "v": ["rv1909", "lxx"], "w": ["H3117"] }, { "r": "ACT.20.26", "v": ["rv1909", "bes", "tr"], "w": ["G4594", "G3754"] }]
+    },
+    {
+      "t": "«Hoy» en Lucas",
+      "x": ["La palabra griega es sémeron. Sale 11 veces en Lucas, más que en cualquier otro evangelio.", "A los pastores: «os ha nacido hoy un Salvador». En Nazaret: «Hoy se ha cumplido esta Escritura». En casa de Zaqueo: «Hoy ha venido la salvación». En las dos últimas «hoy» abre la frase. En las tres, la cosa pasa ese mismo día."],
+      "p": [{ "r": "LUK.2.11", "v": ["rv1909", "bes"], "w": ["G4594"] }, { "r": "LUK.4.21", "v": ["rv1909", "bes"], "w": ["G4594"] }, { "r": "LUK.19.9", "v": ["rv1909", "bes"], "w": ["G4594"] }]
+    },
+    {
+      "t": "Qué es el paraíso",
+      "x": ["Parádeisos sale tres veces en el Nuevo Testamento. Pablo cuenta de uno que fue llevado allá. Apocalipsis pone ahí el árbol de la vida. En la Septuaginta es el huerto de Edén.", "Dos textos aprietan. El domingo Jesús dice: «aun no he subido á mi Padre». Y Hechos 2:31 dice que no fue dejado en el Hades, el lugar de los muertos. Unas copias ponen «su alma» y otras no.", "En Lucas 16, en el relato del rico y Lázaro, el pobre muere y los ángeles lo llevan al seno de Abraham."],
+      "p": [{ "r": "2CO.12.4", "v": ["rv1909", "bes"], "w": ["G3857"] }, { "r": "REV.2.7", "v": ["rv1909", "bes"], "w": ["G3857"] }, { "r": "GEN.2.8", "v": ["rv1909", "lxx"] }, { "r": "JHN.20.17", "v": ["rv1909", "bes"], "w": ["G0305"] }, { "r": "ACT.2.31", "v": ["rv1909", "blm"], "w": ["G0086"] }, { "r": "LUK.16.22", "v": ["rv1909", "bes"] }]
+    },
+    {
+      "t": "Qué pasa con los muertos",
+      "x": ["Eclesiastés dice que los muertos nada saben. Pablo les dice a los de Tesalónica que los muertos en Cristo resucitarán cuando el Señor baje del cielo.", "El mismo Pablo habla de partir del cuerpo y estar presente con el Señor, y de partir y estar con Cristo.", "Según cuáles de estos textos se pongan primero, se oye de una forma o de otra la frase de Lucas."],
+      "p": [{ "r": "ECC.9.5", "v": ["rv1909", "bes"] }, { "r": "1TH.4.16", "v": ["rv1909", "bes"] }, { "r": "2CO.5.8", "v": ["rv1909", "bes"] }, { "r": "PHP.1.23", "v": ["rv1909", "bes"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "Ese mismo día, con Jesús", "a": "Lectura católica, ortodoxa y de la mayoría de protestantes", "x": "El hombre pide algo para el futuro y Jesús le da más: hoy. Al morir, los dos estarán juntos en el paraíso. Que se lo decía ese día no hacía falta decirlo.", "f": "Se apoya en las otras 74 veces de «amén, te digo», en Lucas 16:22, 2 Corintios 5:8 y Filipenses 1:23, y en Esteban, que en Hechos 7:59 le pide a Jesús que reciba su espíritu.", "c": "Hay que explicar Juan 20:17, donde el domingo Jesús aún no ha subido al Padre. Unos responden que ahí habla de subir con su cuerpo." },
+    { "q": "«Te digo hoy»: la promesa es para después", "a": "Lectura de los testigos de Jehová, de los adventistas y de otros que creen que los muertos esperan dormidos", "x": "Jesús le da su palabra ese día, cuando parece que todo se acabó. Él estará en el paraíso cuando Jesús venga en su reino, que es lo que había pedido.", "f": "Se apoya en Lucas 23:42, Deuteronomio 30:18, Hechos 20:26, Juan 20:17 y Eclesiastés 9:5. La siríaca Curetoniana ya junta «te digo» con «hoy».", "c": "En ninguna de las otras 74 veces «hoy» va unido a «te digo». Y en Deuteronomio y en Hechos hay un «que» que marca la pausa; aquí no." },
+    { "q": "Ese día, en el lugar donde esperan los justos", "a": "Lectura de varios autores cristianos antiguos y de una parte de católicos, ortodoxos y evangélicos", "x": "El paraíso de ese día no es todavía el cielo final. Es donde están los justos que murieron, como el seno de Abraham. Jesús estuvo allá entre su muerte y su resurrección.", "f": "Se apoya en Lucas 16:22-23, en Hechos 2:31 y en 1 Pedro 3:19, que muchos leen como una visita a los muertos. Así también encaja con Juan 20:17.", "c": "Lucas no explica que haya dos lugares. Y en 2 Corintios 12 el paraíso va junto al tercer cielo, no abajo. Además Lucas 16 puede ser una parábola, no un mapa." },
+    { "q": "El «hoy» de la salvación", "a": "Lectura de una parte de los estudiosos", "x": "En Lucas «hoy» marca que la salvación ya llegó, más que una hora del reloj. Al que pide un lugar en el reino que vendrá, Jesús le dice que ya lo tiene.", "f": "Se apoya en Lucas 2:11, 4:21 y 19:9, y en Lucas 17:20-21: preguntan cuándo vendrá el reino y Jesús dice que está entre ellos.", "c": "En esos tres textos la cosa pasa de verdad ese día. Y esta lectura deja sin responder dónde estuvieron los dos al morir." }
+  ],
+  "chocan": "Todas aceptan que la coma no es del texto antiguo y que Jesús le promete estar con él. Chocan en cuándo se cumple y en qué pasa entre la muerte y la resurrección.",
+  "pregunta": "Lee Lucas 23:42-43 en voz alta con la pausa antes de «hoy» y después con la pausa detrás. ¿A qué parte de la petición responde Jesús en cada una?"
+}

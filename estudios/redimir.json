@@ -1,0 +1,40 @@
+{
+  "id": "redimir",
+  "t": "Redimir: ¿comprar a quién y a quién se paga?",
+  "d": "Redimir es rescatar a alguien o algo que se perdió, a veces pagando. El Nuevo Testamento dice que Jesús dio su vida «en rescate». No dice a quién se pagó, y esa pregunta tiene varias respuestas.",
+  "pasos": [
+    {
+      "t": "El goél, el pariente que rescata",
+      "x": ["En la ley de Moisés, si un israelita pobre vendía su tierra o se vendía a sí mismo, su pariente más cercano tenía que rescatarlo. Ese pariente es el goél, y el verbo es gaál, que sale 104 veces.", "Puede rescatarlo un hermano, un tío o un primo. Y si el mismo vendido consigue con qué, se redime él solo.", "La misma palabra goél sirve para el vengador de la sangre: el pariente que persigue al que mató a uno de los suyos. El goél defiende a la familia."],
+      "p": [{ "r": "LEV.25.25", "v": ["rv1909", "blm"], "w": ["H1350"] }, { "r": "LEV.25.48", "v": ["rv1909"], "w": ["H1350", "H1353"] }, { "r": "LEV.25.49", "v": ["rv1909", "blm"], "w": ["H1350"] }, { "r": "NUM.35.19", "v": ["rv1909", "blm"], "w": ["H1350"] }]
+    },
+    {
+      "t": "Booz y el otro pariente",
+      "x": ["Rut le pide a Booz que extienda su capa sobre ella, «por cuanto eres pariente cercano». En hebreo dice goél.", "Booz avisa que hay otro más cercano. Ese otro quiere el campo, pero cuando sabe que con el campo va Rut, se echa atrás: no quiere echar a perder su propia herencia.", "En Rut, redimir cuesta: el que redime pone de lo suyo. Booz toma el campo «de mano de Noemí»; la King James pone «he comprado»."],
+      "p": [{ "r": "RUT.3.9", "v": ["rv1909", "blm"], "w": ["H1350", "H3671"] }, { "r": "RUT.3.12", "v": ["rv1909"], "w": ["H1350"] }, { "r": "RUT.4.4", "v": ["rv1909", "blm"], "w": ["H7069", "H1350"] }, { "r": "RUT.4.6", "v": ["rv1909", "blm"], "w": ["H1350", "H5159"] }, { "r": "RUT.4.9", "v": ["rv1909", "kjv"], "w": ["H7069"] }]
+    },
+    {
+      "t": "Dios como goél",
+      "x": ["En Éxodo 6:6 Dios promete: «os redimiré con brazo extendido». No le paga nada a faraón. Isaías dice: «de balde fuisteis vendidos; por tanto, sin dinero seréis rescatados».", "Pero en Isaías 43:3 Dios da a Egipto «por tu rescate». Esa palabra es kófer, de la misma familia que kipér, «expiar». El versículo no dice a quién se entrega.", "Job dice: «yo sé que mi Redentor vive». Se discute si su goél es Dios o un defensor que pondrá la cara por él ante Dios, como el testigo «en los cielos» de 16:19."],
+      "p": [{ "r": "EXO.6.6", "v": ["rv1909", "blm"], "w": ["H1350", "H2220"] }, { "r": "ISA.52.3", "v": ["rv1909"], "w": ["H2600", "H3701", "H1350"] }, { "r": "ISA.43.1", "v": ["rv1909"], "w": ["H1350"] }, { "r": "ISA.43.3", "v": ["rv1909", "blm"], "w": ["H3724"] }, { "r": "ISA.43.14", "v": ["rv1909"], "w": ["H1350"] }, { "r": "JOB.19.25", "v": ["rv1909", "blm"], "w": ["H1350"] }, { "r": "JOB.16.19", "v": ["rv1909"], "w": ["H5707"] }]
+    },
+    {
+      "t": "Lítron: un precio en lugar de muchos",
+      "x": ["Jesús dice que vino a dar su vida en lítron, «rescate», antí pollón, «en lugar de muchos». Lítron sale solo 2 veces, aquí y en Mateo 20:28. Es el precio que se pagaba para soltar a un preso o un esclavo.", "Pablo dice «comprados sois por precio», con agorádso, el verbo de comprar en el mercado. 1 Pedro dice que el rescate no fue con oro ni plata sino con la sangre de Cristo.", "Apocalipsis canta que el Cordero compró gente «para Dios» con su sangre. Ninguno de estos textos dice quién recibe el precio."],
+      "p": [{ "r": "MRK.10.45", "v": ["rv1909", "blm"], "w": ["G3083", "G0473"] }, { "r": "1CO.6.20", "v": ["rv1909"], "w": ["G0059", "G5092"] }, { "r": "1PE.1.18", "v": ["rv1909", "blm"], "w": ["G3084", "G0694"] }, { "r": "1PE.1.19", "v": ["rv1909"], "w": ["G0129"] }, { "r": "REV.5.9", "v": ["rv1909", "blm"], "w": ["G0059", "G0129"] }]
+    },
+    {
+      "t": "Redimidos de qué",
+      "x": ["Cada texto nombra algo distinto. Gálatas: de la maldición de la ley, y Cristo fue «hecho maldición», con una cita de Deuteronomio sobre el colgado en un madero.", "Tito: de toda iniquidad. 1 Pedro: de la vida vacía heredada de los padres. 2 Timoteo habla de gente cautiva en el lazo del diablo.", "El Salmo 130 ya decía que Dios redimirá a Israel de todos sus pecados. Ahí el verbo es padá, el que se usa para rescatar a los primogénitos."],
+      "p": [{ "r": "GAL.3.13", "v": ["rv1909", "blm"], "w": ["G1805", "G2671", "G3586"] }, { "r": "TIT.2.14", "v": ["rv1909"], "w": ["G3084", "G0458"] }, { "r": "2TI.2.26", "v": ["rv1909"], "w": ["G1228", "G2221"] }, { "r": "PSA.130.8", "v": ["rv1909"], "w": ["H6299", "H5771"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "El precio se paga a la justicia de Dios", "a": "Lectura de Anselmo y, con otra forma, de la Reforma", "x": "El pecado es una deuda con Dios, o una pena que su justicia exige. Solo uno que sea Dios y hombre puede pagarla. Cristo la paga con su vida, y por eso Dios perdona sin dejar de ser justo.", "f": "Se apoya en Gálatas 3:13, Marcos 10:45, Romanos 3:24-26 y Apocalipsis 5:9. Anselmo lo explicó en «¿Por qué Dios se hizo hombre?», hacia 1098.", "c": "Apocalipsis 5:9 dice comprados «para Dios», no pagados «a Dios». En Éxodo 6:6 e Isaías 52:3 Dios redime sin pagarle a nadie. Y si el Hijo le paga al Padre, se pregunta cómo eso es perdonar." },
+    { "q": "El rescate se pagó al diablo", "a": "Lectura de algunos Padres de la Iglesia, como Orígenes en el siglo III y Gregorio de Nisa en el siglo IV", "x": "Por el pecado, la gente quedó cautiva del diablo. Cristo se entrega como rescate a ese captor. El diablo lo acepta, pero no puede retenerlo, porque es Dios. Gregorio de Nisa lo compara con un pez que muerde la carnada y queda preso del anzuelo.", "f": "Se apoya en Marcos 10:45, Hebreos 2:14-15 y 2 Timoteo 2:26, que hablan de rescate y de cautivos del diablo. Lo del anzuelo está en la Gran Catequesis de Gregorio de Nisa, capítulo 24.", "c": "Ningún texto dice que el diablo cobre. Gregorio de Nacianceno, en el mismo siglo IV, lo rechazó: sería un ultraje que el ladrón recibiera a Dios como pago. Y hace que Dios engañe." },
+    { "q": "Una imagen sin cobrador", "a": "Lectura de Gregorio de Nacianceno y de muchos estudiosos de hoy", "x": "«Rescate» dice lo que costó librar a los cautivos, no una cuenta con alguien que cobra. Dios redimió de Egipto sin pagarle a faraón. Preguntar a quién se pagó es estirar la imagen más allá de lo que dice.", "f": "Se apoya en Éxodo 6:6, Isaías 52:3 y en que el Nuevo Testamento no nombra al que recibe. Gregorio de Nacianceno, en su Oración 45, dice que el Padre recibió la sangre sin pedirla.", "c": "Marcos 10:45 usa lítron y antí, palabras de precio y de cambio, y 1 Pedro 1:18-19 compara la sangre con oro y plata. Si nadie recibe nada, queda por explicar por qué el precio tenía que ser una muerte." },
+    { "q": "Dios es el goél de Israel", "a": "Lectura judía", "x": "El goél es el pariente que tiene el deber de rescatar. Dios se presenta como pariente de Israel: lo saca de Egipto y lo trae del destierro. No hace falta que alguien muera para pagar. En la Pascua, una de las opiniones del Talmud de Jerusalén une las cuatro copas con los cuatro verbos de Éxodo 6:6-7: sacar, librar, redimir y tomar.", "f": "Se apoya en Éxodo 6:6-7, Isaías 43:1 y 43:14, Isaías 52:3 y en el libro de Rut.", "c": "Isaías 43:3 sí usa una palabra de precio, kófer, dado «por tu rescate». Y el Salmo 130:8 habla de redimir de los pecados, no solo de los enemigos." }
+  ],
+  "chocan": "Todas aceptan que redimir es rescatar a alguien que estaba perdido o vendido, y que en el Nuevo Testamento el precio es la vida de Jesús. Chocan en si ese precio lo recibe alguien, y quién: la justicia de Dios, el diablo, o nadie.",
+  "pregunta": "Lee Rut 4:6 y Marcos 10:45. En Rut, ¿a quién le cuesta la redención y quién recibe algo? ¿Te sirve esa respuesta para Marcos?"
+}

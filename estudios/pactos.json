@@ -1,0 +1,40 @@
+{
+  "id": "pactos",
+  "t": "¿Dónde empiezan el Antiguo y el Nuevo Testamento?",
+  "d": "El libro los separa en Génesis y en Mateo. El texto habla de dos pactos, y cada uno se sella en otro momento.",
+  "pasos": [
+    {
+      "t": "Testamento y pacto son la misma palabra",
+      "x": ["En hebreo es berít y en griego diathéke. Las dos quieren decir pacto, y la griega también sirve para un testamento de herencia. Por eso unas Biblias dicen «Nuevo Testamento» y otras «nuevo pacto» en el mismo versículo.", "Los nombres «Antiguo» y «Nuevo Testamento» para las dos partes del libro los pusieron lectores cristianos después, hacia el siglo II. El texto habla de pactos, no de secciones."],
+      "p": [{ "r": "LUK.22.20", "v": ["rv1909", "blm", "kjv", "bsb"], "w": ["G1242"] }, { "r": "2CO.3.14", "v": ["rv1909", "blm", "kjv", "bsb"], "w": ["G1242"] }]
+    },
+    {
+      "t": "Antes de Moisés ya hay pactos",
+      "x": ["Génesis cuenta pactos con Noé y con Abraham. Ninguno es el que la Biblia llama después «el primer pacto»."],
+      "p": [{ "r": "GEN.9.9", "v": ["rv1909", "blm"], "w": ["H1285"] }, { "r": "GEN.15.18", "v": ["rv1909", "blm"], "w": ["H1285"] }, { "r": "GAL.3.17", "v": ["rv1909", "blm"], "w": ["G1242"] }]
+    },
+    {
+      "t": "El antiguo pacto: al salir de Egipto",
+      "x": ["Jeremías pone la fecha: el día que Dios los tomó de la mano para sacarlos de Egipto. En el Sinaí se sella con sangre: Moisés la rocía sobre el pueblo.", "Con este criterio, todo Génesis y la primera parte de Éxodo ocurren antes del antiguo pacto."],
+      "p": [{ "r": "JER.31.32", "v": ["rv1909", "blm", "kjv"], "w": ["H1285"] }, { "r": "EXO.19.5", "v": ["rv1909", "blm"], "w": ["H1285"] }, { "r": "EXO.24.8", "v": ["rv1909", "blm", "kjv"], "w": ["H1285", "H1818"] }]
+    },
+    {
+      "t": "Jesús nace y vive bajo la ley",
+      "x": ["Mateo, Marcos, Lucas y Juan están en el Nuevo Testamento, pero casi todo lo que cuentan pasa con el antiguo pacto todavía en pie. Por eso Jesús manda al leproso sano a presentar la ofrenda de Moisés."],
+      "p": [{ "r": "GAL.4.4", "v": ["rv1909", "blm"] }, { "r": "MAT.8.4", "v": ["rv1909", "blm"] }, { "r": "MAT.5.17", "v": ["rv1909", "blm"] }]
+    },
+    {
+      "t": "El nuevo: con la sangre de Jesús",
+      "x": ["Hebreos lo dice como una regla: donde hay testamento tiene que haber muerte. Y compara las dos sangres, la del Sinaí y la de Cristo.", "Cuando Jesús muere, el velo del templo se rasga."],
+      "p": [{ "r": "JER.31.31", "v": ["rv1909", "blm"], "w": ["H1285"] }, { "r": "HEB.9.16", "v": ["rv1909", "ylt", "kjv"], "w": ["G1242"] }, { "r": "HEB.9.17", "v": ["rv1909", "ylt", "kjv"] }, { "r": "HEB.9.18", "v": ["rv1909", "blm"] }, { "r": "MAT.27.50", "v": ["rv1909", "blm"] }, { "r": "MAT.27.51", "v": ["rv1909", "blm"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "El nuevo empieza en la cruz", "a": "Lectura de buena parte del cristianismo", "x": "El antiguo se sella con sangre en el Sinaí y el nuevo con la sangre derramada en la cruz.", "f": "Se apoya en Hebreos 9:15-18, Éxodo 24:8 y Jeremías 31:32.", "c": "Hay que separar dos cosas: cuándo empieza el pacto y cómo se llaman las partes del libro." },
+    { "q": "Cena, cruz, resurrección y Pentecostés son un solo comienzo", "a": "Lectura católica y ortodoxa, y de varios protestantes", "x": "Jesús instituye el nuevo pacto en la cena, lo sella en la cruz y el Espíritu lo pone en marcha.", "f": "Se apoya en Lucas 22:20 y Hechos 2.", "c": "No escoge un solo instante." },
+    { "q": "Un solo pacto de gracia", "a": "Lectura reformada", "x": "Desde Génesis 3 Dios salva de una misma manera. El Sinaí y la cruz son etapas de ese pacto, no dos caminos distintos.", "f": "Se apoya en Gálatas 3:17 y Romanos 4.", "c": "La expresión «pacto de gracia» es de teólogos; no aparece así en el texto." },
+    { "q": "El pacto del Sinaí sigue en pie", "a": "Lectura judía", "x": "Jeremías 31 promete renovar el pacto con Israel y escribir la misma ley en el corazón. No anuncia otra religión.", "f": "Se apoya en Jeremías 31:33-36.", "c": "No reconoce Hebreos como Escritura." }
+  ],
+  "chocan": "Casi todas coinciden en que el antiguo pacto no empieza en Génesis 1 sino con Moisés. Chocan en si el nuevo reemplaza, cumple o renueva al antiguo, y en el momento exacto en que arranca.",
+  "pregunta": "Si lees Mateo 5 como palabras dichas todavía bajo la ley, ¿qué entiendes distinto?"
+}

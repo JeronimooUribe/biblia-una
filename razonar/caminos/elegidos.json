@@ -1,0 +1,163 @@
+{
+  "id": "elegidos",
+  "t": "¿Dios escoge quién se salva, o escoge la persona?",
+  "d": "Pablo habla de escogidos antes de nacer. 1 Timoteo dice que Dios quiere que todos se salven. Cada respuesta tiene que hacer caber las dos cosas.",
+  "inicio": "a",
+  "nodos": {
+    "a": {
+      "x": "Pablo habla de Jacob y Esaú. Cita Génesis 25:23, donde a Rebeca le dicen que en su vientre hay dos pueblos, y Malaquías 1.",
+      "p": [{ "r": "ROM.9.10-13", "v": ["rv1909"], "w": ["G1589"] }],
+      "q": "¿Qué escoge Dios antes de que nazcan?",
+      "op": [
+        { "b": "A personas, para darles la salvación o no", "s": "Entonces Dios decide antes de que uno haga nada. Te toca explicar los textos que dicen que quiere que todos se salven.", "va": "b" },
+        { "b": "Qué pueblo llevará la promesa. No quién se salva", "s": "Entonces Romanos 9 trata de la historia de Israel, no del destino de cada uno. Te toca explicar otro texto, donde dice que Dios «nos escogió» para ser hijos.", "va": "c" },
+        { "b": "A quien él ya sabía que iba a creer", "s": "Entonces Dios escoge mirando una respuesta que conoce de antemano. Te toca explicar cómo sigue Pablo: que no es del que quiere ni del que corre.", "va": "d" }
+      ]
+    },
+    "b": {
+      "x": "Los dos textos dicen lo que Dios quiere. En 2 Pedro unas versiones ponen «paciente para con nosotros» y otras «con ustedes», y eso cambia a quién le habla.",
+      "p": [{ "r": "1TI.2.4", "v": ["rv1909"], "w": ["G2309", "G3956"] }, { "r": "2PE.3.9", "v": ["rv1909", "bes"], "w": ["G1014", "G3956"] }],
+      "q": "Si Dios quiere que todos se salven, ¿cómo es que escoge?",
+      "op": [
+        { "b": "«Todos» es gente de toda clase y nación, no cada persona", "s": "Entonces Dios no decidió salvar a cada uno. Te toca explicar a Jesús, que quiso juntar a unos que no quisieron.", "va": "e" },
+        { "b": "Quiere a cada uno de verdad, y también escoge. Van las dos cosas", "s": "Entonces hay en Dios dos cosas que cuesta juntar. Te toca decir por qué, si quiere a cada uno, unos se quedan por fuera.", "va": "e" },
+        { "b": "Quiere a todos y los salvará a todos. Los escogidos van primero", "s": "Entonces escoger a unos es el comienzo, y al final no falta nadie. Te toca explicar el castigo eterno del que habla Jesús.", "va": "f" },
+        { "b": "Quiere a todos, pero no obliga: cada uno responde", "s": "Entonces la respuesta de cada uno pesa en su salvación. Te toca explicar a Pablo, que dice que no es del que quiere ni del que corre.", "va": "d" }
+      ]
+    },
+    "c": {
+      "x": "Efesios dice «nos escogió» y pone la fecha: antes de la fundación del mundo. Aquí no hay dos pueblos. Se habla de ser santos y de ser adoptados como hijos.",
+      "p": [{ "r": "EPH.1.4-5", "v": ["rv1909"], "w": ["G1586", "G4309"] }],
+      "q": "¿A quién escogió antes de la fundación del mundo?",
+      "op": [
+        { "b": "A Cristo, y en él a todo el que se une a él creyendo", "s": "Entonces Dios fijó el grupo y no la lista de nombres: se entra por la fe. Te toca decir de dónde sale esa fe, si nadie puede venir cuando el Padre no lo trae.", "va": "d" },
+        { "b": "A cada uno de los que iban a ser sus hijos", "s": "Entonces la lista es de personas, y estaba hecha antes de que existieran. Te toca explicar a Jesús, que quiso juntar a unos que no quisieron.", "va": "e" }
+      ]
+    },
+    "d": {
+      "x": "Pablo dice que no es del que quiere. Jesús dice que nadie puede venir si el Padre no lo trae. Ese verbo, hélko, sale también en Juan 12:32: «á todos traeré á mí mismo».",
+      "p": [{ "r": "ROM.9.14-16", "v": ["rv1909"] }, { "r": "JHN.6.44", "v": ["rv1909", "blm"], "w": ["G1670"] }],
+      "q": "¿De dónde sale, entonces, la fe del que cree?",
+      "op": [
+        { "b": "Dios se la da a los que trae, y esos vienen", "s": "Entonces Dios decide quién va a creer: escoger va antes que la fe. Te toca explicar por qué no los trae a todos, si Jesús quiso juntar a unos que no quisieron.", "va": "e" },
+        { "b": "Dios se acerca primero y le devuelve a cada uno poder decir sí o no", "s": "Entonces nadie empieza solo, pero la diferencia final está en lo que cada uno responde. Te toca explicar un texto que dice que creyeron los que estaban ordenados.", "va": "h" },
+        { "b": "De la persona: el Padre la llama con su palabra, y ella la recibe o no", "s": "Entonces «traer» es enseñar y llamar, como en Juan 6:45, y creer es cosa tuya. Te toca explicar un texto que dice que creyeron los que estaban ordenados.", "va": "h" }
+      ]
+    },
+    "e": {
+      "x": "Jesús usa el mismo verbo dos veces: yo quise, tú no quisiste. Mucho antes, Moisés puso a Israel a escoger entre la vida y la muerte.",
+      "p": [{ "r": "MAT.23.37", "v": ["rv1909"], "w": ["G2309"] }, { "r": "DEU.30.19", "v": ["rv1909"], "w": ["H0977"] }],
+      "q": "¿Por qué se queda por fuera el que se queda?",
+      "op": [
+        { "b": "Porque no quiso, y Dios no le cambió el corazón como a los escogidos", "s": "Entonces la invitación va a todos, y el corazón nuevo solo a algunos. Te toca decir qué hace Dios con los otros.", "va": "k" },
+        { "b": "Por su culpa, aunque Dios quería salvarlo. El que entra, entra solo por Dios", "s": "Entonces perderse es todo de la persona y salvarse es todo de Dios. Quedas obligado a sostener las dos cosas aunque no se vea cómo encajan.", "va": "E5" },
+        { "b": "Porque no quiso, y pudo haber querido", "s": "Entonces a Dios se le puede decir que no. Si antes dijiste que él decide quién va a creer, aquí lo corriges. Te toca explicar un texto que dice que creyeron los que estaban ordenados.", "va": "h" }
+      ]
+    },
+    "f": {
+      "x": "Jesús cierra así el relato del juicio. El mismo adjetivo, aiónios, va con el castigo y con la vida.",
+      "p": [{ "r": "MAT.25.46", "v": ["rv1909", "ylt"], "w": ["G0166"] }],
+      "q": "¿Cuánto dura ese castigo?",
+      "op": [
+        { "b": "No termina, y hay gente que va a él", "s": "Entonces corriges lo anterior: no todos se salvan, aunque Dios lo quiera. Te toca decir por qué. Jesús quiso juntar a unos que no quisieron.", "va": "e" },
+        { "b": "Lo que haga falta: es de la edad que viene, y corrige", "s": "Entonces aiónios no quiere decir siempre «sin fin». Quedas obligado a explicar por qué en la misma frase la vida sí es sin fin.", "va": "E6" },
+        { "b": "No termina, pero se puede esperar que al final nadie quede ahí", "s": "Entonces el aviso es serio, y que se salven todos es esperanza y no dato. Quedas obligado a explicar los textos que hablan de muchos que se pierden.", "va": "E6" }
+      ]
+    },
+    "h": {
+      "x": "En Antioquía de Pisidia unos rechazan la palabra y otros creen. El verbo tásso es ordenar o designar. De las dos traducciones de la Biblia siríaca al inglés que hay en la app, una pone «appointed», designados, y otra «disposed», dispuestos.",
+      "p": [{ "r": "ACT.13.46", "v": ["rv1909"] }, { "r": "ACT.13.48", "v": ["rv1909", "etheridge"], "w": ["G5021"] }],
+      "q": "¿Qué quiere decir que estaban «ordenados para vida eterna»?",
+      "op": [
+        { "b": "Que Dios vio de antemano quiénes iban a creer, y los destinó a la vida", "s": "Entonces Dios escoge por lo que sabe, y lo que sabe es tu respuesta. Quedas obligado a decir que en eso tu fe va primero, aunque él escoja antes del mundo.", "va": "E2" },
+        { "b": "Que Dios sabe qué haría cada uno, y los puso donde iban a creer", "s": "Entonces Dios gobierna todo y nadie cree a la fuerza. Quedas obligado a sostener que hay una respuesta cierta sobre lo que cada uno haría en cada caso.", "va": "E4" },
+        { "b": "Que eran de los destinados a la vida: los que reciben a Cristo", "s": "Entonces lo fijo es el destino del grupo, y el que cree entra en él. Quedas obligado a explicar los textos donde Dios obra en una persona con nombre.", "va": "E3" },
+        { "b": "Que estaban dispuestos: se abrieron a la palabra que otros desecharon", "s": "Entonces el texto cuenta cómo estaban ellos, no una lista hecha de antes. Lo fijo es que quien cree tiene vida. Quedas obligado a explicar los textos donde Dios obra en una persona con nombre.", "va": "E3" }
+      ]
+    },
+    "k": {
+      "x": "Pablo habla de vasos de ira «preparados para muerte» y de vasos de misericordia «que él ha preparado para gloria». De los primeros no dice quién los preparó.",
+      "p": [{ "r": "ROM.9.22-24", "v": ["rv1909"], "w": ["G2675", "G4282"] }],
+      "q": "¿Qué hace Dios con los que no escogió?",
+      "op": [
+        { "b": "Los deja en su pecado. No los empuja: los juzga por lo suyo", "s": "Entonces unos reciben misericordia y otros justicia, y ninguno injusticia. Quedas obligado a explicar por qué no les da misericordia a todos, si puede.", "va": "E1" },
+        { "b": "También decidió eso, para mostrar su justicia y su poder", "s": "Entonces las dos suertes salen del plan de Dios. Quedas obligado a explicar cómo es culpable el que no podía otra cosa. Pablo oye esa misma pregunta en 9:19.", "va": "E1" },
+        { "b": "No los descartó: también quería salvarlos, y la culpa es solo de ellos", "s": "Entonces hay una elección para vida y ninguna para muerte. Quedas obligado a dejar sin respuesta por qué unos sí y otros no.", "va": "E5" }
+      ]
+    }
+  },
+  "llegadas": {
+    "E1": {
+      "t": "Dios escoge, sin mirar nada en la persona",
+      "a": "Reformados, presbiterianos y muchos bautistas. En el siglo V lo defendió Agustín. En la Iglesia católica, la escuela de Tomás de Aquino está cerca.",
+      "x": "Aceptas que antes del mundo Dios escogió a quién salvar, por puro amor y no por algo que viera en ellos. A esos les da la fe. A los demás los juzga por su pecado. Unos dicen que solo los deja ahí; otros, que también eso lo decidió. El llamado va a todos, pero solo a algunos les abre el corazón.",
+      "f": "Se apoya en Romanos 9:11-18, Efesios 1:4-5, Juan 6:37 y 6:44, Hechos 13:48 y 16:14.",
+      "c": "Si Dios puede dar la fe a todos y no lo hace, cuesta decir que quiere que todos se salven. Y cuesta ver la culpa de quien no podía creer.",
+      "pend": [
+        { "r": "EZK.33.11", "v": ["rv1909"], "x": "Dios jura que no quiere la muerte del impío, y le ruega que se vuelva.", "c": "Dicen que hay dos maneras de querer: lo que a Dios le agrada y manda, y lo que decide que pase. Aquí habla de la primera." },
+        { "r": "ACT.7.51", "v": ["rv1909"], "x": "Esteban les dice que resisten siempre al Espíritu Santo. Parece que se le puede decir que no.", "c": "Dicen que el llamado de afuera sí se resiste. El que Dios hace por dentro, en los escogidos, les cambia las ganas de resistir." },
+        { "r": "1JN.2.2", "v": ["rv1909"], "x": "Cristo es propiciación por los pecados nuestros y «por los de todo el mundo».", "c": "Dicen que «todo el mundo» son los creyentes de todos los pueblos. Otros de este grupo dicen que alcanza para todos y se aplica a los escogidos." }
+      ]
+    },
+    "E2": {
+      "t": "Dios escoge a los que sabía que iban a creer",
+      "a": "Arminianos: metodistas, pentecostales y muchos evangélicos. También varios escritores griegos antiguos, como Juan Crisóstomo, hacia el año 390.",
+      "x": "Aceptas que Dios ve toda la historia. Vio quién iba a recibir a Cristo y a esos los destinó a la gloria. Dio el primer paso con todos y no obligó a ninguno. El que se pierde se pierde porque dijo que no.",
+      "f": "Se apoya en Romanos 8:29, 1 Pedro 1:1-2, 1 Timoteo 2:4, Deuteronomio 30:19, Juan 3:16 y Apocalipsis 22:17.",
+      "c": "Si Dios escoge al que ya iba a creer, «escoger» agrega poco. Y Romanos 8:29 no dice que conoció la fe de ellos: dice que los conoció a ellos.",
+      "pend": [
+        { "r": "PHP.1.29", "v": ["rv1909"], "x": "A los filipenses les fue concedido creer. Suena a regalo, no a respuesta propia.", "c": "Dicen que Dios concede la ocasión y la ayuda para creer, y que un regalo se puede recibir o dejar." },
+        { "r": "ROM.11.5-6", "v": ["rv1909"], "w": ["G1589"], "x": "El resto de Israel quedó «por la elección de gracia», y Pablo insiste en que no es por obras.", "c": "Dicen que creer no es una obra: en Romanos 4:5 Pablo opone las dos cosas. Escoger al que cree sigue siendo gracia." },
+        { "r": "MAT.11.21", "v": ["rv1909"], "x": "Jesús dice que Tiro y Sidón se habrían arrepentido con esos milagros. Allá no se hicieron.", "c": "Dicen que Jesús reprende a las ciudades que sí los vieron. En 11:22 cada una responde según lo que tuvo." }
+      ]
+    },
+    "E3": {
+      "t": "Dios escoge un pueblo en Cristo, y se entra creyendo",
+      "a": "Una parte de los arminianos y de los estudiosos de hoy, de varias iglesias. Se llama elección corporativa.",
+      "x": "Aceptas que el escogido es Cristo, y que Dios destinó a la gloria a los que están en él. Eso estaba fijo antes del mundo. Lo que no estaba fijo es el nombre de cada uno: se entra por la fe, y se es escogido por estar adentro.",
+      "f": "Se apoya en Efesios 1:4 («en él»), Romanos 9:30-32, Deuteronomio 7:6-8, 1 Pedro 2:9 y 1 Timoteo 2:4.",
+      "c": "Un grupo se compone de personas. Si Dios no escogió a ninguna, el grupo pudo quedar vacío. Y en Romanos 9 Pablo pasa a hablar en singular.",
+      "pend": [
+        { "r": "ROM.9.17-18", "v": ["rv1909"], "x": "Pablo habla en singular: de Faraón, del que Dios quiere y tiene misericordia, del que endurece.", "c": "Dicen que Faraón es ejemplo de cómo Dios lleva la historia. El capítulo empieza y termina hablando de Israel y de los gentiles." },
+        { "r": "ACT.16.14", "v": ["rv1909"], "x": "El Señor le abrió el corazón a Lidia, una persona con nombre, para que atendiera.", "c": "Dicen que Lidia ya temía a Dios y que él la ayudó a entender. El texto no dice que fuera escogida antes del mundo ni que no pudiera negarse." },
+        { "r": "JHN.6.37", "v": ["rv1909"], "x": "Todo lo que el Padre le da viene a Jesús. Primero los da y después vienen.", "c": "Dicen que el Padre le da a Jesús los que ya lo escuchaban a él, al Padre, como explica 6:45. Esos son los que vienen." }
+      ]
+    },
+    "E4": {
+      "t": "Dios escoge sabiendo qué haría cada uno",
+      "a": "Los seguidores de Luis de Molina, jesuita español del siglo XVI. Hoy hay molinistas católicos y evangélicos.",
+      "x": "Aceptas que Dios conoce lo que pasará, y también lo que cada persona haría en cualquier situación. Con ese saber hizo este mundo y puso a cada uno donde está. Así el plan entero es suyo, y el que cree lo hace sin que lo obliguen.",
+      "f": "Se apoya en Mateo 11:21, 1 Samuel 23:11-12 (qué harían Saúl y los de Keila), Hechos 13:48 y 1 Pedro 1:1-2.",
+      "c": "Esos textos muestran que Dios sabe qué habría pasado. Ninguno dice que escoja con ese saber. Y se discute si hay algo cierto que saber sobre una decisión libre que nadie tomó.",
+      "pend": [
+        { "r": "ROM.9.18-21", "v": ["rv1909"], "x": "El alfarero hace de la misma masa un vaso para honra y otro para vergüenza. No mira qué haría cada uno.", "c": "Dicen que el alfarero manda, y que él escogió qué mundo hacer. En Jeremías 18, con la misma imagen, lo que Dios hace depende de cómo responda el pueblo." },
+        { "r": "EPH.1.11", "v": ["rv1909"], "x": "Dios hace todo «según el consejo de su voluntad». No nombra lo que otros harían.", "c": "Dicen que están de acuerdo: nada se le sale de las manos. Solo agregan que su consejo tiene en cuenta todo lo que sabe." },
+        { "r": "1CO.4.7", "v": ["rv1909"], "x": "¿Quién te distingue? Si todo lo recibiste, también haber nacido donde ibas a creer.", "c": "Dicen que sí, que eso también es regalo y no hay de qué gloriarse. Lo que queda de uno es no haber dicho que no." }
+      ]
+    },
+    "E5": {
+      "t": "El que se salva, por Dios; el que se pierde, por su culpa",
+      "a": "Los luteranos. Lo fijó la Fórmula de Concordia, en 1577.",
+      "x": "Aceptas que Dios escogió para vida y que la fe es regalo suyo. Aceptas también que quiere salvar a todos, y que el que se pierde lo hace por su culpa. No hay un plan de Dios para perder a nadie. Cómo encaja todo, se deja sin decir.",
+      "f": "Se apoya en Efesios 1:4-5 y 2:8-9, 1 Timoteo 2:4, Mateo 23:37, Juan 6:44 y Ezequiel 33:11.",
+      "c": "Los demás dicen que es parar la cuenta antes de sumar. Si la fe la da solo Dios y no todos la reciben, la diferencia está en Dios y no en la persona.",
+      "pend": [
+        { "r": "ROM.9.17-18", "v": ["rv1909"], "x": "Pablo dice de Dios: «al que quiere, endurece». Parece que también decide sobre el que se pierde.", "c": "Dicen que Faraón ya había agravado su corazón (Éxodo 8:15 y 8:32), y que Dios lo entregó a eso. Endurecer es un castigo, no el comienzo." },
+        { "r": "1PE.2.8", "v": ["rv1909", "vul", "sev"], "w": ["G5087"], "x": "Los desobedientes tropiezan, «para lo cual fueron también ordenados».", "c": "Dicen que lo ordenado es que tropiece el que desobedece, no que desobedezca. La Vulgata lo lee distinto: no creen en aquello para lo que fueron puestos." },
+        { "r": "JHN.12.39-40", "v": ["rv1909"], "x": "Juan dice que «no podían creer», y cita a Isaías: les cegó los ojos.", "c": "Dicen que eso viene después de ver muchas señales y no creer (12:37). Primero se cerraron ellos." }
+      ]
+    },
+    "E6": {
+      "t": "Dios termina salvando a todos",
+      "a": "Gregorio de Nisa, en el siglo IV. De Orígenes, en el III, se discute hasta dónde llegó. Hoy lo afirman cristianos de varias iglesias, y otros solo lo esperan.",
+      "x": "Aceptas que Dios quiere salvar a todos y que puede. Escoger a unos es la manera de llegar a los demás. El juicio existe y es serio, pero no es la última palabra. Unos lo dan por seguro. Otros lo dejan en esperanza.",
+      "f": "Se apoya en Romanos 5:18 y 11:32, 1 Corintios 15:22, Colosenses 1:19-20, 1 Timoteo 2:4 y Juan 12:32.",
+      "c": "Jesús habla muchas veces de gente que queda por fuera, y no cuenta que vuelva. La mayoría de las iglesias no lo ha aceptado como enseñanza.",
+      "pend": [
+        { "r": "MAT.7.13-14", "v": ["rv1909"], "x": "Muchos entran por el camino que lleva a perdición, y pocos hallan el de la vida.", "c": "Dicen que Jesús describe lo que la gente hace ahora y apura a entrar. No dice cómo queda todo al final." },
+        { "r": "REV.20.15", "v": ["rv1909"], "x": "El que no está en el libro de la vida es lanzado en el lago de fuego. Es casi la última escena.", "c": "Dicen que después, en 21:24-25, los reyes de la tierra entran en la ciudad y sus puertas no se cierran." },
+        { "r": "2TH.1.9", "v": ["rv1909"], "w": ["G0166"], "x": "Pablo habla de «eterna perdición». La palabra es otra vez aiónios.", "c": "Dicen que se destruye lo malo que hay en la persona, y que Pablo espera que al final Dios sea todo en todos (1 Corintios 15:28)." }
+      ]
+    }
+  }
+}

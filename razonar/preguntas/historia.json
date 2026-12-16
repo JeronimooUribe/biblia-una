@@ -1,0 +1,496 @@
+[
+  {
+    "id": "rahab-miente",
+    "t": "¿Por qué la Biblia elogia a Rahab si mintió para salvar a los espías?",
+    "e": "Historia de Israel",
+    "r": "JOS.2.5",
+    "d": "Rahab esconde a los espías en el terrado y les dice a los hombres del rey que ya se fueron y que no sabe a dónde. Siglos después, Hebreos y Santiago la ponen como ejemplo.",
+    "p": [
+      { "r": "JOS.2.4-6", "v": ["rv1909"], "w": ["H6845"] }
+    ],
+    "pistas": [
+      {
+        "x": "Hebreos la alaba por su fe, «habiendo recibido á los espías con paz». Santiago, por sus obras: los recibió «y los echó fuera por otro camino». Ninguno de los dos nombra lo que les dijo a los del rey.",
+        "p": [
+          { "r": "HEB.11.31", "v": ["rv1909"], "w": ["G4102"] },
+          { "r": "JAS.2.25", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Las parteras de Egipto no matan a los niños y le dan al faraón una excusa. El versículo siguiente dice: «Y Dios hizo bien á las parteras».",
+        "p": [
+          { "r": "EXO.1.19-20", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Dios le da a Samuel una razón para tapar el fin de su viaje: «A sacrificar á Jehová he venido». En el Talmud (Yevamot 65b), el rabino Natán cita este versículo para decir que cambiar las palabras por la paz es hasta un mandamiento.",
+        "p": [
+          { "r": "1SA.16.2", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "La ley dice: «ni mentiréis ninguno á su prójimo». El mandamiento de las tablas habla del falso testimonio «contra tu prójimo».",
+        "p": [
+          { "r": "LEV.19.11", "v": ["rv1909"] },
+          { "r": "EXO.20.16", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "Ningún texto dice que Dios aprobara la mentira de Rahab, ni que la condenara. Josué 6:25 da la razón de salvarla: «por cuanto escondió los mensajeros».",
+    "salidas": [
+      {
+        "q": "Se premia su fe, no su mentira",
+        "a": "Agustín, en «Contra la mentira» (hacia el año 420), y muchos católicos y protestantes",
+        "x": "La ley prohíbe mentir y no trae excepciones. Hebreos y Santiago alaban la fe de Rahab y el riesgo de esconder a los espías, no la frase que dijo. Agustín escribe que se premió su bondad con el pueblo de Dios, no su engaño, y que Dios pudo salvar a los espías sin una mentira.",
+        "c": "El texto no separa una cosa de la otra: esconderlos y despistar a los guardias fueron un mismo acto. Y en Éxodo 1:20 Dios hace bien a las parteras justo después de su respuesta al faraón."
+      },
+      {
+        "q": "Engañar al que viene a matar no es la mentira prohibida",
+        "a": "Parte de la tradición judía (Talmud, Yevamot 65b) y teólogos protestantes como John Frame",
+        "x": "La ley habla de mentir al prójimo y del falso testimonio contra él. Los hombres del rey buscaban matar a los espías. Las parteras engañan al faraón y Dios les hace bien; Samuel tapa su viaje por orden de Dios. Cuando hay una vida en juego, protegerla pesa más que decir todo.",
+        "c": "Levítico 19:11 no trae esa excepción escrita. Y si se acepta, queda abierta la pregunta de quién decide cuándo el otro ya no es prójimo y se le puede engañar."
+      },
+      {
+        "q": "La Biblia cuenta lo que hizo, no aprueba cada paso",
+        "a": "Muchos estudiosos de la narración bíblica",
+        "x": "Los relatos de la Biblia cuentan lo que hicieron sus personajes sin juzgar cada acto: David también miente al sacerdote de Nob (1 Samuel 21:2). Hebreos escoge qué recordar de Rahab: su fe. De ese elogio no se saca ni un permiso para mentir ni una condena.",
+        "c": "Santiago sí elogia una obra concreta, «los echó fuera por otro camino», que fue parte del plan para burlar a los guardias. Y deja sin respuesta qué debe hacer el lector en un caso parecido."
+      }
+    ],
+    "pregunta": "Cuando un texto elogia a una persona, ¿cómo se sabe qué parte de lo que hizo está elogiando?"
+  },
+  {
+    "id": "rut-moabita",
+    "t": "¿Cómo entra Rut en el pueblo si la ley dice que el moabita no entrará nunca?",
+    "e": "Historia de Israel",
+    "r": "RUT.4.10",
+    "d": "Booz se casa en la puerta de la ciudad, ante testigos, con «Ruth Moabita». Deuteronomio 23:3 dice que el moabita no entrará en la congregación de Jehová ni en la décima generación.",
+    "p": [
+      { "r": "RUT.4.10", "v": ["rv1909"], "w": ["H4125"] },
+      { "r": "RUT.4.17", "v": ["rv1909"] }
+    ],
+    "pistas": [
+      {
+        "x": "En hebreo la ley dice moaví, la forma de varón. A Rut el libro la llama moaviyá, la forma de mujer. La Misná, hacia el año 200, dice que el moabita no entra nunca, pero sus mujeres sí (Yevamot 8:3). El Talmud lo saca de la forma: «moabita y no moabita mujer» (Yevamot 76b-77a).",
+        "p": [
+          { "r": "DEU.23.3", "v": ["rv1909"], "w": ["H4125"] },
+          { "r": "DEU.23.4", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Siglos después, en tiempos de Nehemías, se lee la misma ley ante el pueblo y apartan de Israel «toda mistura». Luego Nehemías riñe a los judíos que se habían casado con mujeres de Asdod, de Amón y de Moab.",
+        "p": [
+          { "r": "NEH.13.1-3", "v": ["rv1909"] },
+          { "r": "NEH.13.23", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "El libro la llama «Rut la moabita» cinco veces (1:22; 2:2; 2:21; 4:5; 4:10). No lo esconde: lo repite.",
+        "p": [
+          { "r": "RUT.1.22", "v": ["rv1909"] },
+          { "r": "RUT.2.2", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Rut dice «tu pueblo será mi pueblo, y tu Dios mi Dios». Booz la bendice porque vino a cubrirse «debajo de sus alas».",
+        "p": [
+          { "r": "RUT.1.16", "v": ["rv1909"] },
+          { "r": "RUT.2.12", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "Ningún personaje del libro nombra Deuteronomio 23 ni discute si Rut puede casarse. Tampoco cuenta un rito para hacerla israelita.",
+    "salidas": [
+      {
+        "q": "La ley habla del varón moabita",
+        "a": "La Misná (Yevamot 8:3), el Talmud (Yevamot 76b-77a) y la tradición judía rabínica",
+        "x": "Deuteronomio dice moaví, en forma de varón, y da la razón: no salieron a recibir a Israel con pan y agua. El Talmud razona que salir al camino lo hacían los hombres. La mujer moabita podía entrar desde el principio. Por eso Booz se casa con Rut ante testigos y sin romper la ley.",
+        "c": "En Nehemías 13 se lee la misma ley y luego se riñe por casarse con mujeres moabitas. Y el hebreo usa muchas veces la forma de varón para hablar de todo un pueblo."
+      },
+      {
+        "q": "Entra la que se une a Dios",
+        "a": "Muchos lectores cristianos y judíos, que ven en Rut a la que se une al pueblo de Dios",
+        "x": "Rut deja su tierra y dice «tu Dios mi Dios». Booz la bendice porque vino bajo las alas de Jehová. Lo que la ley cierra por el origen se abre por la lealtad. Mateo 1:5 la pone en la lista de los antepasados de Jesús.",
+        "c": "Deuteronomio 23 no trae esa excepción: dice «para siempre». Y en Nehemías 13 apartan «toda mistura» sin preguntar por la fe de cada uno."
+      },
+      {
+        "q": "El libro le responde a Esdras y a Nehemías",
+        "a": "Parte de los estudiosos modernos",
+        "x": "Esdras y Nehemías leen la ley y apartan a las mujeres extranjeras. Rut repite «la moabita» y termina con David. Para estos estudiosos, el libro recuerda en ese tiempo que el rey más grande de Israel tuvo una bisabuela moabita.",
+        "c": "Cuándo se escribió Rut se discute: otros estudiosos lo ponen antes del destierro. El libro no nombra a Esdras ni a Nehemías. Es una lectura del propósito, no un dato."
+      }
+    ],
+    "pregunta": "Para saber a quién alcanza una ley, ¿basta con su letra, o hace falta ver cómo la usaron otros textos?"
+  },
+  {
+    "id": "saul-espiritu-malo",
+    "t": "¿Cómo puede venir de Jehová un espíritu malo?",
+    "e": "Historia de Israel",
+    "r": "1SA.16.14",
+    "d": "El espíritu de Jehová viene sobre David y se aparta de Saúl. Y a Saúl lo atormenta «el espíritu malo de parte de Jehová». El texto no lo dice una vez: lo repite.",
+    "p": [
+      { "r": "1SA.16.13-14", "v": ["rv1909"], "w": ["H7451"] },
+      { "r": "1SA.16.14", "v": ["lxx"] }
+    ],
+    "pistas": [
+      {
+        "x": "No es el único caso. Dios envía un espíritu malo entre Abimelec y los de Siquem. En 1 Reyes 22 un espíritu se ofrece a ser «espíritu de mentira» en boca de los profetas, y Jehová le dice: «sal pues, y hazlo así».",
+        "p": [
+          { "r": "JDG.9.23", "v": ["rv1909"] },
+          { "r": "1KI.22.22", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "La palabra hebrea es raá. Es la misma que sale, como ra, en Isaías 45:7: «hago la paz y crío el mal». La blm traduce ahí «adversidad». La palabra sirve para lo malvado y también para la desgracia.",
+        "p": [
+          { "r": "ISA.45.7", "v": ["rv1909", "blm"], "w": ["H7451"] }
+        ]
+      },
+      {
+        "x": "Con ese espíritu Saúl «profetiza» en su casa con la lanza en la mano (en hebreo, vayitnabé). La Septuaginta dice en 16:14 que lo «ahogaba». Josefo, hacia el año 93, habla de demonios y dice que los médicos solo hallaron el remedio de la música (Antigüedades 6.166).",
+        "p": [
+          { "r": "1SA.18.10", "v": ["rv1909", "bes"], "w": ["H5012"] },
+          { "r": "1SA.16.16", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Un mismo hecho contado dos veces: 2 Samuel dice que Jehová incitó a David a contar al pueblo. 1 Crónicas, escrito después, dice que fue Satanás.",
+        "p": [
+          { "r": "2SA.24.1", "v": ["rv1909"] },
+          { "r": "1CH.21.1", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "El texto no dice que fuera un demonio ni que fuera una enfermedad. Tampoco dice que Saúl dejara de ser rey ese día: reina hasta su muerte en 1 Samuel 31.",
+    "salidas": [
+      {
+        "q": "Dios lo envía como castigo",
+        "a": "Lectores judíos y cristianos que toman el «de parte de» al pie de la letra",
+        "x": "En la rv1909, seis veces dice «de parte de» Jehová o de Dios. Saúl desechó la palabra de Jehová (1 Samuel 15:23) y Dios lo juzga. Así obra también en Jueces 9 y en 1 Reyes 22: usa aun espíritus malos para su juicio. Isaías 45:7 lo dice sin rodeos: «crío el mal».",
+        "c": "Santiago 1:13 dice que Dios no tienta a nadie. Y si Dios manda el mal sobre Saúl, cuesta decir de quién es la culpa de lo que Saúl hace después, como tirarle la lanza a David."
+      },
+      {
+        "q": "Un espíritu malo al que Dios le dio permiso",
+        "a": "Josefo y muchos lectores cristianos, católicos, ortodoxos y protestantes",
+        "x": "Es un ser malo; Josefo habla de demonios. «De parte de Jehová» quiere decir que actúa porque Dios lo deja, como en Job 1:12, donde Jehová le dice a Satán: «todo lo que tiene está en tu mano». Dios no hace el mal, pero nada pasa fuera de su permiso.",
+        "c": "El texto no dice «permitió»: dice «de parte de». Y en 1 Reyes 22 es Jehová quien manda al espíritu de mentira: «sal pues, y hazlo así»."
+      },
+      {
+        "q": "Una angustia que cae sobre él",
+        "a": "Parte de los comentaristas modernos",
+        "x": "Raá sirve también para desgracia o aflicción. Sin el espíritu de Jehová, a Saúl le quedan el miedo, la envidia y los ataques; la música lo alivia. La Biblia llama «espíritu» también al ánimo: en Josué 2:11 «ni ha quedado más espíritu en alguno».",
+        "c": "Saúl «profetiza» con ese espíritu (18:10): no parece solo tristeza. Y leerlo como enfermedad es poner una idea de hoy en un texto antiguo, que lo cuenta como algo que viene de Dios."
+      }
+    ],
+    "pregunta": "Cuando un texto dice que algo viene «de parte de» Dios, ¿cómo se sabe si habla de quién lo manda o de quién lo permite?"
+  },
+  {
+    "id": "david-panes",
+    "t": "¿Por qué el sacerdote le dio a David el pan que solo podían comer los sacerdotes?",
+    "e": "Historia de Israel",
+    "r": "1SA.21.6",
+    "d": "Ahimelec no tiene otro pan que el de la proposición, el pan santo, y se lo da a David para él y sus criados. Levítico 24:9 dice que ese pan es de Aarón y de sus hijos.",
+    "p": [
+      { "r": "1SA.21.6", "v": ["rv1909"] }
+    ],
+    "pistas": [
+      {
+        "x": "La ley: el pan se ponía ante Jehová cada sábado y luego era de Aarón y sus hijos, para comerlo en el lugar santo. En 1 Samuel 21:6 son panes recién quitados.",
+        "p": [
+          { "r": "LEV.24.8-9", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Ahimelec pone una condición: que los criados se hayan guardado de mujeres. Es lo mismo que se pidió al pueblo antes de acercarse al Sinaí.",
+        "p": [
+          { "r": "1SA.21.4-5", "v": ["rv1909"] },
+          { "r": "EXO.19.15", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Jesús cuenta este caso y dice que el pan «no le era lícito comer». Lo junta con una frase de Oseas 6:6: «Misericordia quiero y no sacrificio».",
+        "p": [
+          { "r": "MAT.12.4", "v": ["rv1909"] },
+          { "r": "MAT.12.7", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "La historia sigue. Doeg el idumeo estaba allí, avisó a Saúl y mató a ochenta y cinco sacerdotes. David le dice a Abiatar, el único que escapó: «Yo he dado ocasión».",
+        "p": [
+          { "r": "1SA.22.18", "v": ["rv1909"] },
+          { "r": "1SA.22.22", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "El texto no dice que David se estuviera muriendo de hambre: pide cinco panes «ó lo que se hallare». Tampoco nombra el sábado. Y David le miente al sacerdote sobre su viaje (21:2).",
+    "salidas": [
+      {
+        "q": "La necesidad va antes que la regla del culto",
+        "a": "Muchos lectores cristianos, siguiendo a Jesús en Mateo 12, y el Talmud (Menajot 95b-96a)",
+        "x": "El pan era santo, pero David y los suyos tenían hambre. El Talmud lee que David estaba en peligro por el hambre, y en peligro de muerte se puede comer lo santo. Jesús usa el caso para decir que Dios quiere misericordia antes que sacrificio: «El sábado por causa del hombre es hecho» (Marcos 2:27).",
+        "c": "El texto no muestra a nadie a punto de morir de hambre. Y Jesús mismo dice que «no le era lícito»: no dice que la ley permitiera el caso."
+      },
+      {
+        "q": "El sacerdote cumplió la ley en lo que pudo",
+        "a": "Comentaristas que leen 1 Samuel por su cuenta, judíos y cristianos",
+        "x": "Eran panes ya quitados, que de todos modos se iban a comer. Ahimelec pide que los hombres estén puros, como se pidió en el Sinaí. No hay robo ni burla: hay un sacerdote que busca cómo ayudar sin profanar lo santo.",
+        "c": "Levítico 24:9 no dice «a quien esté puro»: dice «de Aarón y de sus hijos». Y Jesús dice que no le era lícito."
+      },
+      {
+        "q": "Lo que cuenta es quién lo pide",
+        "a": "Lectura cristiana que se fija en Mateo 12:6",
+        "x": "David ya es el ungido de Jehová (1 Samuel 16:13). Jesús pone el caso junto a otra frase: «uno mayor que el templo está aquí». Lo que se le dio al ungido que huía apunta a otro Ungido, que es señor del sábado.",
+        "c": "1 Samuel no dice que se lo dieran por ser ungido: Ahimelec dice después que no sabía nada de la huida (22:15). Y el relato termina en la matanza de los sacerdotes, que David se echa encima."
+      }
+    ],
+    "pregunta": "Cuando un texto cuenta algo sin juzgarlo, ¿de dónde se saca si estuvo bien: de él, de lo que pasa después o de otro texto?"
+  },
+  {
+    "id": "uza-arca",
+    "t": "¿Por qué murió Uza por sostener el arca para que no cayera?",
+    "e": "Historia de Israel",
+    "r": "2SA.6.7",
+    "d": "Los bueyes dan sacudidas, Uza extiende la mano y sostiene el arca. Dios lo hiere allí mismo. El gesto parece de ayuda. David se enoja: la rv1909 dice «entristecióse», pero el hebreo usa el verbo del furor de Jehová.",
+    "p": [
+      { "r": "2SA.6.3", "v": ["rv1909"] },
+      { "r": "2SA.6.6-7", "v": ["rv1909"], "w": ["H7944"] },
+      { "r": "2SA.6.8", "v": ["rv1909"], "w": ["H2734"] }
+    ],
+    "pistas": [
+      {
+        "x": "La ley: los hijos de Coat llevan las cosas santas, pero «no tocarán cosa santa, que morirán». Y las llevan en los hombros, no en carros.",
+        "p": [
+          { "r": "NUM.4.15", "v": ["rv1909"] },
+          { "r": "NUM.7.9", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "El carro nuevo lo usaron antes los filisteos para devolver el arca. Cuando 1 Crónicas cuenta el segundo intento, los levitas la llevan en hombros y David dice que la primera vez «no le buscamos según la ordenanza».",
+        "p": [
+          { "r": "1SA.6.7", "v": ["rv1909"] },
+          { "r": "1CH.15.13", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "La palabra que la rv1909 traduce «temeridad», shal, sale una sola vez en toda la Biblia; no se sabe bien qué significa. La Septuaginta de 2 Samuel, en el Códice Vaticano, no da causa. 1 Crónicas, al contar lo mismo, dice: «porque había extendido su mano al arca».",
+        "p": [
+          { "r": "1CH.13.10", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "El arca estuvo en la casa de Abinadab, padre de Uza (2 Samuel 6:3); 1 Samuel cuenta veinte años desde que llegó allí. Antes, en Bet-semes, Dios hirió a muchos «porque habían mirado en el arca».",
+        "p": [
+          { "r": "1SA.7.1-2", "v": ["rv1909"] },
+          { "r": "1SA.6.19", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "El texto no dice que Uza fuera malo ni que quisiera faltar. No castiga a David ni a los demás que iban con el carro. Y no dice nada de la suerte de Uza después de morir.",
+    "salidas": [
+      {
+        "q": "Lo santo no se toca, y la ley lo había dicho",
+        "a": "Muchos lectores judíos y cristianos",
+        "x": "Números 4:15 lo había dicho: «no tocarán cosa santa, que morirán». El arca estuvo años en la casa del padre de Uza, y él la trató como una carga más. La buena intención no cambia lo que es santo, y el castigo muestra que con Dios no se juega.",
+        "c": "Uza no fue quien decidió el carro, y su gesto fue para proteger. El castigo cae sobre uno solo, cuando el error de llevarla así era de todos los que iban."
+      },
+      {
+        "q": "La falta empezó en David",
+        "a": "El Talmud (Sotá 35a) y lectores que siguen a 1 Crónicas 15",
+        "x": "El arca se llevaba en hombros. David la puso en un carro, como los filisteos. Crónicas lo reconoce: «no le buscamos según la ordenanza». El Talmud dice que David olvidó esa ley por llamar «cánticos» a los estatutos de Dios (Salmo 119:54). Uza muere en un error que empezó arriba.",
+        "c": "Si la falta era de David, queda sin explicar por qué muere Uza y no él. Y la razón que da el Talmud para el olvido no está en el texto."
+      },
+      {
+        "q": "Un relato antiguo de lo santo como algo peligroso",
+        "a": "Parte de los estudiosos modernos",
+        "x": "En estos capítulos el arca hiere: en Bet-semes mueren por mirarla. La palabra shal no se entiende y la Septuaginta del Códice Vaticano no da causa. Crónicas, escrito después, pone una razón clara: «extendió su mano». El relato viejo no explica; el nuevo sí.",
+        "c": "Es una reconstrucción de cómo se formó el texto, no un dato de él. Y 2 Samuel no habla de una fuerza ciega: dice «el furor de Jehová»."
+      }
+    ],
+    "pregunta": "Cuando un texto no da la razón de algo, ¿se puede tomar la que da otro libro que cuenta lo mismo después?"
+  },
+  {
+    "id": "profeta-enganado",
+    "t": "¿Por qué muere el profeta que fue engañado y no el que lo engañó?",
+    "e": "Historia de Israel",
+    "r": "1KI.13.18",
+    "d": "Un viejo profeta de Betel dice que un ángel le habló, y el texto añade: «Empero mintióle». El varón de Dios le cree, come en su casa y un león lo mata en el camino.",
+    "p": [
+      { "r": "1KI.13.18", "v": ["rv1909"] },
+      { "r": "1KI.13.24", "v": ["rv1909"] }
+    ],
+    "pistas": [
+      {
+        "x": "La orden que tenía era clara: no comer pan ni beber agua allí, ni volver por el mismo camino. Él mismo la repite dos veces.",
+        "p": [
+          { "r": "1KI.13.9", "v": ["rv1909"] },
+          { "r": "1KI.13.17", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Deuteronomio 13 avisa que puede venir un profeta, aun con señales, a sacar al pueblo «del camino» que Dios mandó, y que eso es una prueba de Dios. Pablo escribe: aunque «un ángel del cielo» anuncie otro evangelio, «sea anatema».",
+        "p": [
+          { "r": "DEU.13.5", "v": ["rv1909"], "f": "de echarte del camino por el que Jehová tu Dios te mandó que anduvieses" },
+          { "r": "GAL.1.8", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Estando a la mesa, la palabra de Jehová llega al que mintió, y es él quien anuncia el castigo. Después pide que lo entierren junto al muerto.",
+        "p": [
+          { "r": "1KI.13.20-21", "v": ["rv1909"] },
+          { "r": "1KI.13.31", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Siglos después, Josías quema huesos sobre el altar de Betel, como anunció el varón de Dios, pero deja los de los dos profetas. Josefo, hacia el año 93, llama al viejo falso profeta y dice que mintió por miedo a que el rey estimara más al otro (Antigüedades 8.236-237).",
+        "p": [
+          { "r": "2KI.23.17-18", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "El texto no dice por qué mintió el viejo ni que recibiera castigo. Tampoco dice que el varón de Dios fuera un falso profeta: lo que anunció contra el altar se cumple.",
+    "salidas": [
+      {
+        "q": "Lo que Dios te dijo a ti no lo cambia lo que diga otro",
+        "a": "Comentaristas cristianos como Matthew Henry (inglés, comienzos del siglo XVIII) y muchos predicadores",
+        "x": "Él oyó la orden de Dios y la repitió. Eso bastaba para no volver, dijera lo que dijera el otro, con ángel o sin él. Deuteronomio 13 llama prueba al profeta que saca del camino mandado, y Gálatas 1:8 no acepta otro mensaje ni de un ángel. Por eso el texto lo llama «rebelde al dicho de Jehová».",
+        "c": "El castigo parece desigual: muere el engañado, y el que mintió sigue vivo y termina enterrado con honra junto a él. Y la palabra que lo condena llega por boca del mentiroso."
+      },
+      {
+        "q": "El viejo era un falso profeta, y Dios lo usó igual",
+        "a": "Josefo, historiador judío del siglo I, y muchos lectores después",
+        "x": "Josefo lo llama malvado y falso profeta, y dice que mintió por envidia. Que Dios le hablara en la mesa no lo hace bueno: Dios también habló por Balaam. La mentira queda en él; el relato se fija en el que tenía el encargo y no lo cumplió.",
+        "c": "El texto no lo llama falso profeta: lo llama «profeta» y le llega palabra de Jehová. Y él mismo confirma lo que dijo el otro y pide ser enterrado a su lado."
+      },
+      {
+        "q": "El relato habla de la palabra contra Betel",
+        "a": "Parte de los estudiosos del Antiguo Testamento",
+        "x": "El capítulo empieza y termina con el altar de Betel. El león mata pero no come el cuerpo ni toca al asno: señal de que fue Dios. El que mintió acaba diciendo «sin duda vendrá lo que él dijo». La palabra se cumple aunque el mensajero falle.",
+        "c": "Explica el sentido del relato, pero no la pregunta de fondo: por qué Dios castiga con la muerte a quien fue engañado. Y es una lectura del propósito, no algo que el texto diga."
+      }
+    ],
+    "pregunta": "Cuando dos mensajes dicen venir de Dios y se contradicen, ¿con qué se decide cuál seguir?"
+  },
+  {
+    "id": "elias-torbellino",
+    "t": "¿Subió Elías al cielo, si Juan 3:13 dice que nadie subió al cielo?",
+    "e": "Historia de Israel",
+    "r": "2KI.2.11",
+    "d": "Elías sube al cielo en un torbellino delante de Eliseo. Siglos después, Jesús le dice a Nicodemo: «nadie subió al cielo, sino el que descendió del cielo».",
+    "p": [
+      { "r": "2KI.2.11", "v": ["rv1909"], "w": ["H8064"] },
+      { "r": "JHN.3.13", "v": ["rv1909"], "w": ["G0305"] }
+    ],
+    "pistas": [
+      {
+        "x": "Los hijos de los profetas no creen que se haya ido del todo: piensan que el espíritu de Jehová lo dejó en algún monte o valle. Lo buscan tres días y no lo encuentran.",
+        "p": [
+          { "r": "2KI.2.16-17", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Shamáyim, la palabra hebrea, sirve para el cielo de Dios y el de las aves. La Septuaginta dice que fue llevado «como al cielo». El Talmud (Sucá 5a) cita el Salmo 115:16 y dice que ni Moisés ni Elías subieron a lo alto: quedaron diez palmos abajo, la medida que allí separa lo de Dios y lo del hombre.",
+        "p": [
+          { "r": "GEN.1.20", "v": ["rv1909"], "w": ["H8064"] },
+          { "r": "PSA.115.16", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "2 Reyes cuenta la subida de Elías en el capítulo 2. En el capítulo 8 empieza a reinar Joram hijo de Josafat. 2 Crónicas dice que a ese Joram le llegó una carta del profeta Elías.",
+        "p": [
+          { "r": "2KI.8.16", "v": ["rv1909"] },
+          { "r": "2CH.21.12", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Juan 3:13 viene justo después de hablar de «las celestiales», las cosas del cielo que Nicodemo no cree. Pedro, en Hechos 2:34, dice de David: «no subió á los cielos».",
+        "p": [
+          { "r": "JHN.3.12", "v": ["rv1909"] },
+          { "r": "ACT.2.34", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "2 Reyes no dice a dónde llegó Elías ni que no muriera nunca. Juan 3:13 no nombra a Elías ni a Enoc.",
+    "salidas": [
+      {
+        "q": "Subió vivo a donde está Dios",
+        "a": "Tradición judía y cristiana antigua; Ireneo, hacia el año 180 (Contra las herejías 5.5.1)",
+        "x": "El texto dice cielo y torbellino, y lo buscan y no está. Es como Enoc, a quien Dios llevó «para no ver muerte» (Hebreos 11:5). Malaquías 4:5 anuncia que Elías volverá, y en Mateo 17:3 aparece hablando con Jesús. Ireneo dice que los llevados esperan en el paraíso hasta el fin.",
+        "c": "Juan 3:13 dice «nadie», sin excepción. Y la carta de 2 Crónicas 21:12 muestra a Elías hablando cuando ya reinaba otro rey."
+      },
+      {
+        "q": "Subió al cielo de las nubes, no al de Dios",
+        "a": "El Talmud (Sucá 5a) y los Testigos de Jehová",
+        "x": "Shamáyim es también el cielo de las aves. El Talmud dice que ni Moisés ni Elías subieron a lo alto, porque «Los cielos son los cielos de Jehová». Los Testigos de Jehová, con Juan 3:13, enseñan que Elías pasó a otra tarea de profeta y años después escribió a Joram. Juan 3:13 queda en pie.",
+        "c": "2 Reyes 2:1 dice que fue Jehová quien quiso alzarlo al cielo, y el relato lo cuenta como un final: lo buscan y no lo hallan. Nada dice dónde vivió después."
+      },
+      {
+        "q": "Juan habla de otra cosa",
+        "a": "Muchos comentaristas cristianos",
+        "x": "Jesús habla de quién puede contar las cosas del cielo porque viene de allá. Nadie subió para volver y enseñarlas; solo el que bajó. Juan no discute a dónde fue Elías: habla de quién revela. Pedro usa algo parecido sobre David en Hechos 2:34.",
+        "c": "«Nadie subió al cielo» es una frase sin límites, y esta lectura le añade un «para volver a contarlo» que no está escrito."
+      }
+    ],
+    "pregunta": "Cuando dos textos usan la misma palabra, como «cielo», ¿cómo se sabe si hablan de lo mismo?"
+  },
+  {
+    "id": "ester-sin-dios",
+    "t": "¿Por qué el libro de Ester no nombra a Dios ni una vez?",
+    "e": "Historia de Israel",
+    "r": "EST.4.14",
+    "d": "El pueblo está a punto de ser exterminado. Mardoqueo dice que la liberación vendrá «de otra parte», y Ester pide tres días de ayuno. Nadie nombra a Dios ni se dice que alguien ore.",
+    "p": [
+      { "r": "EST.4.14", "v": ["rv1909"], "w": ["H4725"] },
+      { "r": "EST.4.16", "v": ["rv1909", "vul"] }
+    ],
+    "pistas": [
+      {
+        "x": "En el hebreo de Ester no sale ni una vez la palabra Dios ni el nombre Jehová, en ninguno de sus 167 versículos. Lo de «otra parte» es makóm, lugar. Más tarde los rabinos usan «el Lugar» como nombre de Dios, y algunos leen así esta frase. Si ese uso ya existía cuando se escribió Ester, se discute.",
+        "p": [
+          { "r": "EST.4.14", "v": ["rv1909"], "w": ["H4725"] }
+        ]
+      },
+      {
+        "x": "La Biblia griega trae seis partes que el hebreo no tiene. En ellas Mardoqueo y Ester oran al Señor, y al final Mardoqueo dice: «Estas cosas han venido de Dios». La Vulgata, en 4:16, añade «orad por mí». Y entre los rollos del mar Muerto no se ha hallado ningún pedazo de Ester.",
+        "p": [
+          { "r": "ESG.4.18", "v": ["blm"] },
+          { "r": "ESG.10.4", "v": ["blm"] }
+        ]
+      },
+      {
+        "x": "El Talmud (Julín 139b) busca a Ester en la Ley y la encuentra en Deuteronomio 31:18: «yo esconderé ciertamente mi rostro». En hebreo, «esconderé», astír, suena como el nombre de Ester.",
+        "p": [
+          { "r": "DEU.31.18", "v": ["rv1909"], "w": ["H5641"] }
+        ]
+      },
+      {
+        "x": "La historia gira en coincidencias: esa noche al rey se le va el sueño y le leen justo el libro donde consta lo que hizo Mardoqueo. Y el libro termina fundando la fiesta de Purim.",
+        "p": [
+          { "r": "EST.6.1", "v": ["rv1909"] },
+          { "r": "EST.9.26", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "El texto no dice que Ester y Mardoqueo no creyeran en Dios, ni que Dios estuviera ausente. Solo no lo nombra.",
+    "salidas": [
+      {
+        "q": "Dios está escondido a propósito",
+        "a": "La tradición judía (Talmud, Julín 139b) y muchos lectores cristianos",
+        "x": "El libro calla el nombre, pero todo sale al revés de lo que planeó Amán: el rey no duerme, la horca es para Amán. Es lo que anunciaba Deuteronomio 31:18: un Dios que esconde el rostro y sigue obrando. Leer Ester es aprender a ver a Dios donde no se nombra.",
+        "c": "Eso lo pone el lector; el texto no lo dice. Con el mismo método se puede ver la mano de Dios en cualquier relato con buena suerte."
+      },
+      {
+        "q": "Las partes griegas lo dicen",
+        "a": "Católicos y ortodoxos, que reciben Ester con las partes griegas",
+        "x": "La Biblia griega trae las oraciones de Mardoqueo y de Ester y un sueño que se cumple, y en ese texto Dios está en el centro. «Estas cosas han venido de Dios», dice Mardoqueo al final. El silencio del hebreo es solo una parte de la historia del libro.",
+        "c": "Esas partes no están en el hebreo, y la mayoría de los estudiosos las tiene por añadidas después. Y no explican por qué el texto hebreo calla."
+      },
+      {
+        "q": "El libro deja la pregunta abierta a propósito",
+        "a": "Parte de los estudiosos, como Michael V. Fox (1991)",
+        "x": "El autor no niega a Dios ni lo afirma. Mardoqueo dice «¿quién sabe?». Un rescate no prueba que Dios lo hizo, ni un desastre que no está. El libro pone al lector en la duda de un judío lejos de su tierra, que tiene que actuar sin una señal clara.",
+        "c": "Es una lectura de la intención del autor, que el texto no declara. Y no explica el ayuno de tres días, que en Israel se hacía ante Dios."
+      }
+    ],
+    "pregunta": "¿Se puede sacar una enseñanza de lo que un texto calla, o solo de lo que dice?"
+  }
+]

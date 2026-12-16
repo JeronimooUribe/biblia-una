@@ -1,0 +1,380 @@
+{
+  "id": "dones",
+  "t": "¿Siguen hoy las lenguas y la profecía?",
+  "d": "Pablo dice que las lenguas cesarán y también que no se impidan. Unos creen que ya cesaron, otros que siguen como en Hechos. Cada respuesta deja textos por explicar.",
+  "inicio": "perfecto",
+  "nodos": {
+    "perfecto": {
+      "x": "Pablo dice que el amor nunca deja de ser. Las profecías se acabarán, las lenguas cesarán y la ciencia será quitada, porque ahora todo es «en parte». Eso pasará «cuando venga lo que es perfecto».",
+      "p": [
+        {
+          "r": "1CO.13.8-10",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G5046",
+            "G3973"
+          ]
+        }
+      ],
+      "q": "¿Qué es «lo perfecto»?",
+      "op": [
+        {
+          "b": "La Escritura completa: cerrado el Nuevo Testamento, cesó lo que era «en parte»",
+          "s": "Si es así, profecía y lenguas terminaron cuando se acabó de escribir el Nuevo Testamento. Te toca explicar lo que Pablo dice enseguida: «entonces veremos cara á cara».",
+          "va": "cara"
+        },
+        {
+          "b": "La venida de Cristo: hasta entonces lenguas y profecía siguen",
+          "s": "Si es así, este texto no da por terminados los dones antes del fin. Te toca decir si son para todo el que tiene el Espíritu, o solo para algunos.",
+          "va": "todos"
+        },
+        {
+          "b": "La venida de Cristo; pero eso dice cuándo acaban del todo, no si siguen hasta entonces",
+          "s": "Si es así, este texto no prueba ni que cesaron ni que siguen. La respuesta hay que buscarla en otro lado: en para qué se dieron.",
+          "va": "fundamento"
+        }
+      ]
+    },
+    "cara": {
+      "x": "Dices que lo perfecto es la Escritura completa. Pablo sigue: ahora vemos por espejo, en oscuridad, «mas entonces veremos cara á cara». Y añade: entonces conoceré como soy conocido.",
+      "p": [
+        {
+          "r": "1CO.13.12",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G4383"
+          ]
+        }
+      ],
+      "q": "¿Ya vemos cara a cara?",
+      "op": [
+        {
+          "b": "En claridad sí: con la revelación completa ya no vemos como en enigma",
+          "s": "Si es así, «cara a cara» es conocer con claridad por la Escritura completa, no ver al Señor. Lo que era en parte, profecía y lenguas, terminó con ella.",
+          "va": "cesacion"
+        },
+        {
+          "b": "No: eso es al final. Si cesaron, tiene que mostrarlo otro texto",
+          "s": "Si es así, corriges: lo perfecto es el fin, y este texto no prueba que ya cesaron. La respuesta hay que buscarla en para qué se dieron.",
+          "va": "fundamento"
+        }
+      ]
+    },
+    "fundamento": {
+      "x": "Pablo dice que la iglesia está edificada sobre el fundamento de los apóstoles y profetas. Hebreos dice que la salvación fue confirmada por los que oyeron al Señor, y que Dios dio testimonio con señales, milagros y repartos del Espíritu.",
+      "p": [
+        {
+          "r": "EPH.2.20",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G4396"
+          ]
+        },
+        {
+          "r": "HEB.2.3-4",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G4592"
+          ]
+        }
+      ],
+      "q": "¿Para qué se dieron esas señales?",
+      "op": [
+        {
+          "b": "Para confirmar a los apóstoles y su mensaje; puesto el fundamento, no se repite",
+          "s": "Si es así, las señales eran sellos de la revelación y acabaron con los apóstoles. Te toca explicar la promesa de Pentecostés, que mira a los que vendrían después.",
+          "va": "joel"
+        },
+        {
+          "b": "Para confirmar el mensaje; pero el texto no dice que Dios dejara de darlas",
+          "s": "Si es así, ningún texto las da por terminadas, pero tampoco promete que sigan iguales. Te toca decir qué hacer con lo que hoy se llama profecía.",
+          "va": "probad"
+        },
+        {
+          "b": "Para edificar a la iglesia, y la iglesia se sigue edificando",
+          "s": "Si es así, los dones siguen mientras haya iglesia. Te toca decir si son para todos los creyentes o para algunos.",
+          "va": "todos"
+        }
+      ]
+    },
+    "joel": {
+      "x": "Dices que las señales acabaron con los apóstoles. En Pentecostés Pedro cita a Joel: en los postreros días Dios derramará su Espíritu, y profetizarán hijos e hijas. Luego dice que la promesa es para ellos, para sus hijos y para «todos los que están lejos».",
+      "p": [
+        {
+          "r": "ACT.2.17-18",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G4395"
+          ]
+        },
+        {
+          "r": "ACT.2.39",
+          "v": [
+            "rv1909",
+            "blm"
+          ]
+        }
+      ],
+      "q": "¿Qué parte de esa promesa llega a los que vienen después?",
+      "op": [
+        {
+          "b": "El Espíritu y el perdón; profecías y lenguas marcaron el comienzo",
+          "s": "Si es así, la promesa sigue en lo que salva, y lo que se vio en Pentecostés fue para abrir la puerta. Hoy se recibe el Espíritu, no las mismas señales.",
+          "va": "cesacion"
+        },
+        {
+          "b": "El Espíritu con sus dones: los postreros días todavía corren",
+          "s": "Si es así, corriges: las señales no acabaron con los apóstoles. Te toca decir qué peso tiene hoy una profecía.",
+          "va": "probad"
+        },
+        {
+          "b": "No se sabe: la promesa sigue, pero no dice que con las mismas señales",
+          "s": "Si es así, no se puede afirmar que cesaron ni esperar que se repitan iguales. Lo que hoy aparezca se recibe con cuidado y se prueba.",
+          "va": "cautela"
+        }
+      ]
+    },
+    "todos": {
+      "x": "Dices que lenguas y profecía siguen. En Hechos, cuando llega el Espíritu, hablan en lenguas: en Pentecostés, en casa de Cornelio y en Éfeso. Pero Pablo pregunta «¿hablan todos lenguas?», y la forma griega de la pregunta espera un no.",
+      "p": [
+        {
+          "r": "ACT.19.6",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G1100"
+          ]
+        },
+        {
+          "r": "1CO.12.29-30",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G1100"
+          ]
+        }
+      ],
+      "q": "¿Todo el que recibe el Espíritu habla en lenguas?",
+      "op": [
+        {
+          "b": "Sí, como primera señal; Pablo habla de las lenguas en la reunión, no de esa vez",
+          "s": "Si es así, hay dos cosas: la señal que acompaña al Espíritu en cada creyente, y el don para la iglesia, que no todos ejercen. Quien no ha hablado en lenguas aún no recibe ese bautismo.",
+          "va": "pentecostal"
+        },
+        {
+          "b": "No: el Espíritu reparte como quiere, y a cada uno da un don distinto",
+          "s": "Si es así, las lenguas siguen, pero no son la prueba de tener el Espíritu. Te toca decir qué peso tiene hoy una profecía.",
+          "va": "probad"
+        }
+      ]
+    },
+    "probad": {
+      "x": "Pablo manda no apagar el Espíritu, no menospreciar las profecías, examinarlo todo y retener lo bueno. En Corinto, cuando hablan dos o tres profetas, «los demás juzguen».",
+      "p": [
+        {
+          "r": "1TH.5.19-21",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G4394"
+          ]
+        },
+        {
+          "r": "1CO.14.29",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G4396"
+          ]
+        }
+      ],
+      "q": "¿Qué peso tiene una profecía de hoy?",
+      "op": [
+        {
+          "b": "Viene de Dios, pero por gente que puede errar: se juzga y se retiene lo bueno",
+          "s": "Si es así, la profecía de hoy no tiene la autoridad de la Escritura. Puede fallar en parte sin que el que la dijo sea un falso profeta.",
+          "va": "carismatica"
+        },
+        {
+          "b": "Lo que es de Dios no falla; por eso se va con cuidado y no se espera a cada paso",
+          "s": "Si es así, no se niega que Dios hable hoy, pero lo que se dice en su nombre se pesa mucho antes de recibirlo. No se busca ni se pone en el centro.",
+          "va": "cautela"
+        },
+        {
+          "b": "Ninguno nuevo: lo que hoy se llama profecía es predicar y aplicar la Escritura",
+          "s": "Si es así, corriges lo que venías diciendo: el don de Corinto, que traía revelación, ya no se da, y las lenguas tampoco. Lo que queda con ese nombre es exhortar con la Biblia en la mano.",
+          "va": "cesacion"
+        }
+      ]
+    }
+  },
+  "llegadas": {
+    "pentecostal": {
+      "t": "Siguen, y las lenguas son la primera señal del Espíritu",
+      "a": "Las Asambleas de Dios, que lo pusieron en su declaración de fe en 1916, y muchas iglesias pentecostales. El movimiento nació en Topeka en 1901 y creció desde la calle Azusa, en Los Ángeles, en 1906.",
+      "x": "En Hechos, cuando el Espíritu llega, hablan en lenguas: en Pentecostés, en casa de Cornelio y en Éfeso. Ese bautismo en el Espíritu es distinto de creer, y su primera señal visible son las lenguas. Joel dijo que el Espíritu se derramaría en los postreros días, y aún corren. Pablo ordena el uso en la reunión, no lo quita.",
+      "f": "Hechos 2:4, 10:46 y 19:6. Hechos 2:17-18 y 2:39. 1 Corintios 14:5, «quisiera que todos vosotros hablaseis lenguas», y 14:39. Marcos 16:17.",
+      "c": "Les objetan que Pablo pregunta «¿hablan todos lenguas?» esperando un no, que en otros textos de Hechos llega el Espíritu sin que se cuenten lenguas, y que Marcos 16:17 está en el final que falta en los manuscritos más antiguos.",
+      "pend": [
+        {
+          "r": "1CO.12.29-30",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Pablo pregunta si todos hablan lenguas, y la forma griega espera un no.",
+          "c": "Dicen que habla de las lenguas como servicio en la reunión, que no todos ejercen, y no de la señal que acompaña al Espíritu en cada creyente."
+        },
+        {
+          "r": "ACT.8.17-18",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Los samaritanos reciben el Espíritu cuando los apóstoles les imponen las manos, y no se dice que hablaran en lenguas.",
+          "c": "Dicen que Simón «vió» algo que le hizo querer comprar ese poder, y que lo más probable es que fueran lenguas, como en las otras escenas."
+        },
+        {
+          "r": "ACT.2.6",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "En Pentecostés cada oyente entiende su propio idioma. Muchas lenguas de hoy no las entiende nadie.",
+          "c": "Dicen que Pablo habla también de lenguas que nadie entiende, dirigidas a Dios (1 Corintios 14:2), y de lenguas «angélicas» (13:1)."
+        }
+      ]
+    },
+    "carismatica": {
+      "t": "Siguen todos los dones, pero no todos hablan lenguas",
+      "a": "El movimiento carismático en iglesias protestantes desde los años sesenta, y la llamada «tercera ola». En la Iglesia católica, la Renovación Carismática nació en 1967.",
+      "x": "Nada en el Nuevo Testamento dice que los dones cesen antes de que vuelva Cristo. El Espíritu los reparte como quiere: unos hablan lenguas y otros no. La profecía de hoy es real, pero no tiene el peso de la Escritura: viene por gente que puede equivocarse, y por eso se juzga y se retiene lo bueno.",
+      "f": "1 Corintios 12:7-11 y 13:10. 1 Corintios 14:1 y 14:39. 1 Tesalonicenses 5:19-21. Hechos 2:17-18. Hechos 21:9, las cuatro hijas de Felipe que profetizaban.",
+      "c": "Unos les objetan que una profecía que puede fallar no es la de los profetas de Israel, que si fallaba se tenía por falsa. Los pentecostales, que separan las lenguas del bautismo en el Espíritu.",
+      "pend": [
+        {
+          "r": "DEU.18.22",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Si lo que dice el profeta no se cumple, Dios no lo habló. No hay profecía a medias.",
+          "c": "Dicen que en la iglesia a los profetas se les juzga (1 Corintios 14:29), no se les condena como en Israel. Su palabra es de otra clase."
+        },
+        {
+          "r": "EPH.2.20",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Los profetas están en el fundamento, junto a los apóstoles, y un fundamento se pone una sola vez.",
+          "c": "Dicen que ahí habla de los profetas que pusieron la base, y que Efesios 4:11-13 da profetas a la iglesia «hasta que todos lleguemos» a la unidad."
+        },
+        {
+          "r": "JUD.1.3",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "La fe fue dada a los santos «una vez». Si hay revelación nueva, parece que algo se añade.",
+          "c": "Dicen que la profecía de hoy no añade a la fe: edifica, exhorta y consuela (1 Corintios 14:3), y se juzga por lo ya dado."
+        }
+      ]
+    },
+    "cautela": {
+      "t": "Pueden seguir, pero no se esperan ni se buscan",
+      "a": "Robert Saucy le dio nombre, «abierta pero cauta», en un libro de cuatro posturas de 1996. La Iglesia católica pide no buscar a la ligera los dones extraordinarios (Lumen gentium 12, 1964).",
+      "x": "Ningún texto dice con claridad que los dones cesaron, y Dios es libre de darlos. Pero el Nuevo Testamento no promete que sigan como en Hechos: fuera de Hechos y 1 Corintios, las lenguas solo salen en el final discutido de Marcos. Por eso no se niega lo que pase hoy ni se pone en el centro: se prueba con la Escritura.",
+      "f": "1 Corintios 13:8-10, que no pone fecha. Hebreos 2:3-4. 1 Tesalonicenses 5:21. 1 Juan 4:1, «probad los espíritus». 2 Timoteo 4:20, Pablo deja enfermo a Trófimo.",
+      "c": "Los pentecostales le objetan que Pablo manda procurar los dones y no impedir las lenguas, y que tanta cautela acaba apagando el Espíritu. Los que creen que cesaron, que no decidir deja la puerta abierta a lo falso.",
+      "pend": [
+        {
+          "r": "1CO.14.39",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Pablo no pide esperar con cuidado: manda procurar profetizar y no impedir las lenguas.",
+          "c": "Dicen que lo manda a una iglesia donde los dones estaban presentes, y que no se puede procurar del mismo modo lo que no se sabe si Dios da hoy."
+        },
+        {
+          "r": "1TH.5.19-20",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Pablo avisa contra apagar el Espíritu y menospreciar las profecías, no contra el exceso de entusiasmo.",
+          "c": "Dicen que en el versículo siguiente manda examinarlo todo, y que examinar no es apagar."
+        },
+        {
+          "r": "JOL.2.28-29",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Joel promete profecía, sueños y visiones a hijos, hijas, siervos y siervas. No dice que sea por poco tiempo.",
+          "c": "Dicen que Pedro vio el cumplimiento en Pentecostés, y que lo central de la promesa es el Espíritu mismo, no cada señal."
+        }
+      ]
+    },
+    "cesacion": {
+      "t": "Cesaron: eran señales que confirmaron a los apóstoles",
+      "a": "Muchas iglesias reformadas y presbiterianas, y muchos bautistas. Benjamin Warfield la defendió en 1918. Juan Crisóstomo, a fines del siglo IV, ya decía que esas cosas no pasaban en su tiempo.",
+      "x": "Lenguas y profecía fueron señales que confirmaron a los apóstoles y su mensaje. La iglesia se edificó sobre ese fundamento, y un fundamento no se repite. Cuando la revelación quedó completa, cesaron. Lo que hoy se llama lenguas o profecía es otra cosa, o un don distinto, como predicar o exhortar.",
+      "f": "Efesios 2:20. Hebreos 2:3-4, «confirmada hasta nosotros por los que oyeron». 2 Corintios 12:12, «las señales de apóstol». 1 Corintios 13:8-10. Judas 3, la fe «una vez dada».",
+      "c": "Les objetan que ningún texto dice que los dones acabaran con los apóstoles, que Pablo manda no impedir las lenguas, y que Ireneo, hacia el año 180, cuenta que había hermanos que profetizaban y hablaban en lenguas.",
+      "pend": [
+        {
+          "r": "1CO.14.39",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Pablo manda procurar profetizar y no impedir el hablar lenguas. No pone fecha al mandato.",
+          "c": "Dicen que la orden era para una iglesia que tenía esos dones, como tantas instrucciones de la carta son para Corinto, y que no dice que durarían."
+        },
+        {
+          "r": "1CO.1.7",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "A los corintios no les falta ningún don «esperando la manifestación» del Señor. Parece que los dones acompañan a la iglesia hasta que él vuelva.",
+          "c": "Dicen que Pablo describe a los corintios de entonces, que esperaban al Señor con los dones que tenían, no a las iglesias de todos los siglos."
+        },
+        {
+          "r": "ACT.2.39",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Pedro acaba de citar a Joel sobre hijos que profetizan, y dice que la promesa es para los hijos y para todos los que están lejos.",
+          "c": "Dicen que la promesa de Hechos 2:38 es el perdón y el don del Espíritu, y que el Espíritu sigue dándose aunque las señales del comienzo no."
+        }
+      ]
+    }
+  }
+}

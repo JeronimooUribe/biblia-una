@@ -1,0 +1,40 @@
+{
+  "id": "angel",
+  "t": "El ángel del Señor: ¿quién es?",
+  "d": "En varios relatos aparece «el ángel de Jehová». Habla como si fuera Dios, y quienes lo ven dicen que vieron a Dios.",
+  "pasos": [
+    {
+      "t": "Maláj quiere decir enviado",
+      "x": ["La palabra hebrea es maláj. Sale 214 veces y no siempre es un ser del cielo. Ageo, un profeta, es «maláj de Jehová»: la Reina-Valera de 1909 pone «enviado de Jehová».", "En griego es ánguelos, que también es mensajero. «Ángel del Señor» puede leerse «enviado del Señor». La palabra no dice qué es ese enviado; dice quién lo manda."],
+      "p": [{ "r": "GEN.16.7", "v": ["rv1909", "ylt"], "w": ["H4397", "H3068"] }, { "r": "HAG.1.13", "v": ["rv1909", "blm"], "w": ["H4397", "H3068"] }]
+    },
+    {
+      "t": "Agar: el ángel promete en primera persona",
+      "x": ["El ángel encuentra a Agar en el desierto y le dice: «Multiplicaré tanto tu linaje». No dice «Dios multiplicará». Habla en primera persona.", "Después el narrador dice que era Jehová quien hablaba con ella. Agar le pone nombre: El roí, «Dios que ve» o «Dios de la vista». Y se pregunta si vio al que la ve. Ahí el hebreo dice ajaréi, «detrás»: la Vulgata y la Reina-Valera de 1865 ponen «las espaldas»."],
+      "p": [{ "r": "GEN.16.10", "v": ["rv1909", "blm"], "w": ["H4397", "H7235"] }, { "r": "GEN.16.13", "v": ["rv1909", "rv1865", "vul"], "w": ["H3068", "H0410", "H7210", "H0310"] }]
+    },
+    {
+      "t": "Abraham y Moisés",
+      "x": ["En el monte Moria el ángel llama desde el cielo y dice: «no me rehusaste tu hijo». Abraham iba a ofrecerlo a Dios, y el ángel dice «me». Luego añade: «Por mí mismo he jurado, dice Jehová». Ese «dice Jehová», neúm en hebreo, es la fórmula con que hablan los profetas en nombre de Dios.","En la zarza se aparece el ángel de Jehová. Dos versículos después es Dios quien llama desde la zarza y dice: «Yo soy el Dios de tu padre». Moisés se cubre la cara porque tiene miedo de mirar a Dios. La Vulgata, en 3:2, no pone ángel: pone Dominus, el Señor."],
+      "p": [{ "r": "GEN.22.12", "v": ["rv1909", "blm"], "w": ["H2820"] }, { "r": "GEN.22.16", "v": ["rv1909"], "w": ["H7650", "H5002", "H3068"] }, { "r": "EXO.3.2", "v": ["rv1909", "vul"], "w": ["H4397", "H5572"] }, { "r": "EXO.3.4", "v": ["rv1909"], "w": ["H3068", "H0430"] }, { "r": "EXO.3.6", "v": ["rv1909"], "w": ["H0430"] }]
+    },
+    {
+      "t": "Gedeón y Manoa temen morir",
+      "x": ["Con Gedeón el texto alterna. Se le aparece el ángel de Jehová, y luego «mirándole Jehová» le habla. En ese versículo 14 el hebreo dice Jehová y la Septuaginta griega pone «el ángel del Señor». Gedeón se asusta por haber visto al ángel cara a cara.", "Manoa, el padre de Sansón, le pregunta el nombre. El ángel responde que es féli: la Reina-Valera de 1909 pone «oculto» y la Vulgata «admirable». Cuando el ángel se va, Manoa dice: «moriremos, porque a Dios hemos visto»."],
+      "p": [{ "r": "JDG.6.14", "v": ["rv1909", "lxx"], "w": ["H3068"] }, { "r": "JDG.6.22", "v": ["rv1909"], "w": ["H4397", "H6440"] }, { "r": "JDG.13.18", "v": ["rv1909", "vul"], "w": ["H6383"] }, { "r": "JDG.13.22", "v": ["rv1909"], "w": ["H0430"] }]
+    },
+    {
+      "t": "Malaquías y Esteban",
+      "x": ["Malaquías anuncia «mi mensajero», que prepara el camino, y luego al Señor que viene a su templo y al «ángel del pacto». Las dos palabras son maláj.", "En Hechos 7, Esteban cuenta la zarza: se le apareció a Moisés un ángel, y en el Sinaí Moisés estuvo con el ángel que le hablaba. No dice quién es. En 7:30 el Texto Recibido y la King James dicen «ángel del Señor»; el griego palabra por palabra de esta app dice solo «un ángel»."],
+      "p": [{ "r": "MAL.3.1", "v": ["rv1909", "blm"], "w": ["H4397", "H1285"] }, { "r": "ACT.7.30", "v": ["rv1909", "tr", "kjv"], "w": ["G0032"] }, { "r": "ACT.7.38", "v": ["rv1909", "blm"], "w": ["G0032"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "Es Cristo antes de nacer", "a": "Lectura de varios Padres de la Iglesia antiguos y de muchos cristianos de hoy, católicos, ortodoxos y protestantes", "x": "El ángel habla como Dios y lo tratan como a Dios, pero es enviado por Dios. Eso encaja con el Hijo: es Dios y lo envía el Padre. Malaquías lo llama ángel del pacto. Mateo, Marcos y Lucas aplican el comienzo de ese texto a Juan, que prepara el camino a Jesús; esta lectura ve a Jesús en el que viene después.", "f": "Se apoya en Génesis 16:13, Éxodo 3:6, Éxodo 23:21 («mi nombre está en él») y Malaquías 3:1. Justino, en su Diálogo con Trifón, hacia el año 160, dice que el que habló con Moisés en la zarza es llamado Ángel y es Dios, y que el nombre de Éxodo 23:21 era Jesús.", "c": "El Antiguo Testamento nunca dice que ese ángel sea el Mesías. Y Hebreos 1:5 pone al Hijo aparte de los ángeles." },
+    { "q": "Un ángel que habla en nombre de Dios", "a": "Lectura de Agustín y de muchos cristianos que lo siguen", "x": "Es un ángel creado. Habla en primera persona como un embajador que lleva la voz del rey. Quien lo ve, ve la señal de Dios, no a Dios mismo.", "f": "Se apoya en Hechos 7:30 y 7:38, Gálatas 3:19 y Hebreos 2:2, que dicen que la ley vino por medio de ángeles. Agustín, en su obra sobre la Trinidad, de comienzos del siglo V, sostiene que esas apariciones se hicieron por medio de ángeles, y admite que no ve claro a cuál de las personas divinas representaba el de la zarza.", "c": "Un enviado suele decir «así dice Jehová». En Jueces 2:1 el ángel dice «yo os saqué de Egipto» sin esa fórmula en el hebreo; la Septuaginta sí la pone. Y Agar, Gedeón y Manoa temen haber visto a Dios." },
+    { "q": "Dios mismo que se deja ver", "a": "Lectura de muchos estudiosos del Antiguo Testamento", "x": "«Ángel de Jehová» es una manera de decir que Dios se hizo visible un momento. No son dos: es Dios en cuanto se deja ver. Por eso el relato pasa de «ángel» a «Jehová» sin avisar.", "f": "Se apoya en Éxodo 3:2-4, Jueces 6:12-14, y en Génesis 32:30 junto con Oseas 12:3-4: en hebreo, Jacob lucha con Dios y, en el versículo siguiente, con el ángel. La Vulgata pone «el Señor» en Éxodo 3:2. Algunos piensan que la palabra «ángel» se añadió después para no decir que alguien vio a Dios; eso se discute.", "c": "Hay textos donde el ángel le habla a Jehová como a otro, por ejemplo Zacarías 1:12, «¿hasta cuándo no tendrás piedad?»." },
+    { "q": "Un ángel, no Dios", "a": "Lectura judía rabínica", "x": "Es un ángel, un enviado. Dios es uno y no se reparte. El ángel habla con la autoridad de quien lo manda, y el relato a veces nombra directamente a quien está detrás. En la zarza son dos: primero se ve el ángel y después habla Dios.", "f": "Se apoya en Deuteronomio 6:4 y en Jueces 13:16, donde el ángel manda ofrecer el holocausto a Jehová, no a él. Éxodo Rabá, una colección judía de comentarios reunida en la Edad Media, dice que el de la zarza era Miguel, según Rabí Yojanán, o Gabriel, según Rabí Janina. Y explica que primero bajó el ángel y después la presencia de Dios, que habló desde la zarza.", "c": "No explica bien por qué el narrador llama Jehová al que habla con Agar, ni por qué en Jueces 6:14 el hebreo dice que es Jehová quien mira a Gedeón y le habla." }
+  ],
+  "chocan": "Todas aceptan que en estos relatos el texto pasa de «ángel» a «Jehová» o «Dios» sin avisar. Chocan en qué es ese ángel: una persona divina enviada, un ángel que representa a Dios, o Dios mismo visto por un momento.",
+  "pregunta": "Lee Éxodo 3:2-6 cambiando «ángel» por «enviado». ¿Quién habla en el versículo 6? ¿Puede un enviado ser distinto del que lo envía y aun así decir «yo soy»?"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "hijosdios",
+  "t": "Génesis 6: ¿quiénes son los «hijos de Dios»?",
+  "d": "Antes del diluvio, los hijos de Dios toman mujeres entre las hijas de los hombres. El texto no explica quiénes son.",
+  "pasos": [
+    {
+      "t": "Cuatro versículos sin explicación",
+      "x": ["Los hombres se multiplican y les nacen hijas. Los hijos de Dios las ven hermosas y toman mujeres. Dios dice que su espíritu no seguirá para siempre con el hombre. Tienen hijos, los valientes de la antigüedad. Luego viene el diluvio.", "En ese tiempo había nefilím en la tierra. La palabra sale solo aquí y en Números 13:33. La Septuaginta y la Reina-Valera ponen «gigantes». La de Young, «the fallen ones», los caídos.", "El texto no dice si los nefilím son hijos de esas uniones o si ya estaban."],
+      "p": [{ "r": "GEN.6.1", "v": ["rv1909", "bes"], "w": ["H0120"] }, { "r": "GEN.6.2", "v": ["rv1909", "blm", "kjv"], "w": ["H1121", "H0430"] }, { "r": "GEN.6.3", "v": ["rv1909", "bes"] }, { "r": "GEN.6.4", "v": ["rv1909", "blm", "ylt", "lxx"], "w": ["H5303"] }, { "r": "NUM.13.33", "v": ["rv1909", "bes"], "w": ["H5303"] }]
+    },
+    {
+      "t": "La misma expresión en Job",
+      "x": ["«Hijos de Dios», benéi haelohím, sale en hebreo dos veces aquí y dos en Job: se presentan delante de Dios, y Satán entre ellos. En Job 38:7 sale sin artículo: gritan de alegría cuando se funda la tierra. En los tres casos de Job la Septuaginta pone «ángeles».", "En Deuteronomio 32:8 el texto hebreo tradicional dice «hijos de Israel». La Septuaginta dice «ángeles de Dios». Un manuscrito del mar Muerto dice «hijos de Dios», y así traduce la Berean."],
+      "p": [{ "r": "JOB.1.6", "v": ["rv1909", "bes", "lxx"], "w": ["H1121", "H0430"] }, { "r": "JOB.2.1", "v": ["rv1909", "bes"], "w": ["H1121", "H0430"] }, { "r": "JOB.38.7", "v": ["rv1909", "bes", "lxx"], "w": ["H1121", "H0430"] }, { "r": "DEU.32.8", "v": ["rv1909", "bsb", "lxx", "wlc"] }]
+    },
+    {
+      "t": "Personas llamadas hijos de Dios",
+      "x": ["A Israel se le dice «hijos sois de Jehová vuestro Dios», y en Oseas «hijos del Dios viviente». No es la misma frase de Génesis 6, pero la idea está.", "Justo antes, en Génesis 4:26, nace el hijo de Set y la gente empieza a invocar el nombre del Señor, según la BES. De Enoc y de Noé, que vienen de Set, se dice que caminaron con Dios.", "Elohím también se ha leído como «jueces». La Reina-Valera lo hace en Éxodo 21:6 y la BES pone «Dios». En el Salmo 82 se dice «vosotros sois dioses» a unos que juzgan mal y que morirán."],
+      "p": [{ "r": "DEU.14.1", "v": ["rv1909", "bes"], "w": ["H1121"] }, { "r": "HOS.1.10", "v": ["rv1909", "bes"] }, { "r": "GEN.4.26", "v": ["rv1909", "bes"] }, { "r": "GEN.6.9", "v": ["rv1909", "bes"] }, { "r": "EXO.21.6", "v": ["rv1909", "bes", "kjv"], "w": ["H0430"] }, { "r": "PSA.82.6", "v": ["rv1909", "bes"], "w": ["H0430"] }, { "r": "PSA.82.7", "v": ["rv1909", "bes"] }]
+    },
+    {
+      "t": "Cómo lo contaron después",
+      "x": ["Enoc cuenta la historia larga. Doscientos ángeles bajan al monte Hermón, toman mujeres y nacen gigantes. Dios manda atarlos hasta el día del juicio. Jubileos también dice ángeles. Esta parte de Enoc y Jubileos son de antes de Jesús. La Iglesia etíope los tiene en su Biblia.", "El Libro de Jaser, un relato judío impreso en 1625, lo cuenta de otro modo: jueces y gobernantes que tomaban por la fuerza a las mujeres."],
+      "p": [{ "r": "ENO.6.2", "v": ["una"] }, { "r": "ENO.7.2", "v": ["una"] }, { "r": "ENO.10.12", "v": ["una"] }, { "r": "JUB.5.1", "v": ["una"] }, { "r": "JSR.4.18", "v": ["una"], "f": "Y sus jueces y gobernantes fueron a las hijas de los hombres y por la fuerza les quitaron las mujeres a sus maridos" }]
+    },
+    {
+      "t": "Los ángeles que pecaron",
+      "x": ["Judas habla de ángeles que dejaron su habitación y están en prisiones hasta el juicio. Luego compara a Sodoma, que había fornicado «de la misma manera que ellos». Unos entienden que «ellos» son los ángeles; otros, que son los falsos maestros de la carta.", "2 Pedro habla de ángeles que pecaron, y enseguida nombra a Noé y el diluvio. Ninguna de las dos cartas nombra a los «hijos de Dios». Más adelante, Judas cita una frase del libro de Enoc."],
+      "p": [{ "r": "JUD.1.6", "v": ["rv1909", "bes"], "w": ["G0032"] }, { "r": "JUD.1.7", "v": ["rv1909", "bes", "kjv"] }, { "r": "2PE.2.4", "v": ["rv1909", "bes"], "w": ["G0032", "G5020"] }, { "r": "2PE.2.5", "v": ["rv1909", "bes"] }, { "r": "JUD.1.14", "v": ["rv1909", "bes"] }]
+    },
+    {
+      "t": "¿Los ángeles se casan?",
+      "x": ["Jesús dice que en la resurrección nadie se casa, y que serán «como los ángeles de Dios en el cielo». Para unos, esto cierra la pregunta. Otros ven que habla de los que están en el cielo, no de los que lo dejaron.", "En Génesis 18 y 19, los visitantes que llegan a Abraham y a Lot parecen hombres y comen."],
+      "p": [{ "r": "MAT.22.30", "v": ["rv1909", "bes"], "w": ["G0032", "G1060"] }, { "r": "LUK.20.36", "v": ["rv1909", "bes"] }, { "r": "GEN.18.8", "v": ["rv1909", "bes"] }, { "r": "GEN.19.1", "v": ["rv1909", "bes"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "Son ángeles o seres del cielo", "a": "Lectura judía de los siglos antes de Jesús, de autores cristianos como Justino, hacia el año 150, y de la mayoría de estudiosos hoy", "x": "Seres del cielo cruzaron un límite: tomaron mujeres humanas. Por eso el texto opone «hijos de Dios» e «hijas de los hombres», y por eso lo cuenta antes del diluvio.", "f": "Se apoya en Job 1:6 y 38:7, donde la misma expresión es de seres del cielo, en Enoc 6 y en Judas 6-7.", "c": "Mateo 22:30 dice que los ángeles no se casan. Y en Génesis 6:3 el castigo cae sobre el hombre: del castigo de los ángeles no se dice nada." },
+    { "q": "Son los descendientes de Set", "a": "Lectura de Agustín, de buena parte de la tradición católica y ortodoxa, y de muchos protestantes reformados", "x": "La familia que invocaba a Dios se mezcló con la que no, la de Caín. Escogieron solo por hermosura. El problema es el mismo que la ley señala después: casarse con quien aparta de Dios.", "f": "Se apoya en Génesis 4:26, en los capítulos 4 y 5, que separan las dos familias, en Deuteronomio 14:1 y en Deuteronomio 7:3-4.", "c": "Génesis no llama «hijos de Dios» a los de Set. En 6:1 «los hombres» son todos, y habría que leer otra cosa en 6:2. Tampoco se explica por qué salen valientes de esos matrimonios." },
+    { "q": "Son jueces o reyes", "a": "Lectura rabínica: el targum de Onquelos traduce «hijos de los grandes». También de algunos estudiosos", "x": "Eran poderosos que tomaban a las mujeres que querían. «Escogiendo entre todas» suena a abuso. En los pueblos vecinos a los reyes se les llamaba hijos de un dios.", "f": "Se apoya en Éxodo 21:6 y 22:8-9 como los lee la Reina-Valera, en el Salmo 82:6 y en que los hijos son «varones de nombre».", "c": "En la Biblia hebrea «hijos de Dios», con estas palabras, no se usa en otro lugar para jueces ni reyes. El Salmo 82 también se discute: muchos creen que habla de seres del cielo." }
+  ],
+  "chocan": "Las tres leen aquí una mezcla o un abuso que no debía ser, y ven que el relato va justo antes del diluvio. Chocan en si los que la hicieron eran del cielo o de la tierra.",
+  "pregunta": "Lee Génesis 4:25 a 6:8 de corrido, y después Job 1:6. ¿Cuál de los dos pesa más para ti al decidir quiénes son?"
+}

@@ -1,0 +1,275 @@
+{
+  "id": "escritura",
+  "t": "¿Puede equivocarse la Biblia en algo?",
+  "d": "Pablo dice que toda Escritura es inspirada por Dios. Hay casos donde un nombre o un dato no cuadra. Cada respuesta dice hasta dónde llega la garantía.",
+  "inicio": "a",
+  "nodos": {
+    "a": {
+      "x": "Pablo llama a toda Escritura theópneustos, «inspirada por Dios». Pedro dice que los profetas hablaron llevados por el Espíritu Santo; el verbo es féro, llevar. La Vulgata y la rv1858 permiten leer en Timoteo «toda escritura inspirada es útil».",
+      "p": [
+        { "r": "2TI.3.16", "v": ["rv1909", "rv1858", "vul"], "w": ["G2315"] },
+        { "r": "2PE.1.20-21", "v": ["rv1909", "blm"], "w": ["G5342"] }
+      ],
+      "q": "Si la Escritura es inspirada, ¿hasta dónde llega la garantía de que no se equivoca?",
+      "op": [
+        {
+          "b": "A todo lo que afirma, también historia y ciencia: Dios no dice nada falso",
+          "s": "Si es así, un solo error comprobado en lo que el texto afirma tumba la garantía. Te toca mostrar que lo que parece error no lo es, empezando por un nombre en Marcos.",
+          "va": "abiatar"
+        },
+        {
+          "b": "A lo que enseña para salvar; en historia y ciencia habla como su época",
+          "s": "Si es así, la Biblia puede fallar en un dato sin fallar en lo que enseña. Te toca explicar por qué Jesús discute a partir de una sola palabra del texto.",
+          "va": "jota"
+        },
+        {
+          "b": "A su mensaje: Dios habla, pero por hombres que se equivocaban en detalles",
+          "s": "Si es así, el error de detalle no toca la palabra de Dios, porque Dios no la dictó letra por letra. Te toca explicar el texto que llama limpias a esas palabras.",
+          "va": "limpias"
+        },
+        {
+          "b": "A nada: es un libro de hombres, y lo de «inspirada» lo dice el libro de sí mismo",
+          "s": "Si es así, la Biblia se lee como cualquier libro antiguo, y lo que dice de sí misma no prueba nada. Te toca explicar a autores que dicen haber averiguado con cuidado.",
+          "va": "lucas"
+        }
+      ]
+    },
+    "abiatar": {
+      "x": "Jesús dice que David comió los panes «siendo Abiathar sumo pontífice». En 1 Samuel el sacerdote es Ahimelec, y Abiatar es su hijo (22:20). Mateo 12:4 y Lucas 6:4 lo cuentan sin nombre. El caso tiene su propia pregunta en la lectura; aquí importa qué hace con él cada respuesta.",
+      "p": [
+        { "r": "MRK.2.26", "v": ["rv1909", "blm"], "w": ["G0008", "G1909"] },
+        { "r": "1SA.21.1", "v": ["rv1909"], "w": ["H0288"] }
+      ],
+      "q": "Si la Biblia dice lo cierto en todo lo que afirma, ¿qué pasa con Abiatar?",
+      "op": [
+        {
+          "b": "No hay error: «en tiempos de Abiatar» ubica la época, como «en la zarza» en 12:26",
+          "s": "Si es así, epí no dice que Abiatar fuera ya sumo sacerdote, sino en qué parte de la historia pasó, como en 12:26 marca el pasaje de la zarza. Te toca hacer lo mismo con otro nombre, en Mateo.",
+          "va": "treinta"
+        },
+        {
+          "b": "Puede ser error, y no importa: Marcos no enseña quién era sacerdote, sino lo del sábado",
+          "s": "Si es así, separas lo que el texto enseña de los datos con que lo cuenta. Te toca explicar por qué Jesús hace pesar una sola palabra de la Escritura.",
+          "va": "jota"
+        },
+        {
+          "b": "Es un error, y muestra que los evangelios los escribieron hombres que fallaban",
+          "s": "Si es así, la pregunta pasa a ser qué clase de libro es: uno donde Dios habla por hombres, o uno solo de hombres. Te toca ver cómo se presentan los autores.",
+          "va": "lucas"
+        }
+      ]
+    },
+    "jota": {
+      "x": "Jesús se defiende citando el Salmo 82: «Yo dije, Dioses sois» (10:34). Todo el argumento cuelga de una palabra, y añade que la Escritura no puede ser quebrantada; el verbo es lithénai, de soltar o desatar. En el monte dice que ni una jota ni un tilde perecerá de la ley.",
+      "p": [
+        { "r": "JHN.10.35", "v": ["rv1909", "blm"], "w": ["G3089"] },
+        { "r": "MAT.5.18", "v": ["rv1909"], "w": ["G2503"] }
+      ],
+      "q": "Si Jesús hace pesar una sola palabra, ¿se puede limitar la garantía a la fe y las costumbres?",
+      "op": [
+        {
+          "b": "Sí: Jesús defiende la autoridad de lo que Dios dice, no cada dato de historia",
+          "s": "Si es así, «no puede ser quebrantada» habla de autoridad y no de exactitud en cada dato. Lo que se discute en Juan 10 es quién es Dios y quién su Hijo, y eso es fe.",
+          "va": "limitada"
+        },
+        {
+          "b": "No: si pesa cada palabra, pesa también lo que afirma de historia",
+          "s": "Si es así, la garantía alcanza todo lo que el texto afirma, y cada caso difícil se tiene que explicar. Te toca uno que la app ya muestra: Jeremías y las treinta piezas.",
+          "va": "treinta"
+        },
+        {
+          "b": "Jesús discute como se discutía en su tiempo; eso no fija qué es la Biblia",
+          "s": "Si es así, el modo de citar de Jesús no responde la pregunta, y la palabra de Dios llega en palabras humanas. Te queda decir cómo se reconoce cuál es la de Dios.",
+          "va": "humana"
+        }
+      ]
+    },
+    "limpias": {
+      "x": "El salmo llama a las palabras de Jehová «palabras limpias», plata purificada siete veces; la palabra hebrea es tehorót, puras. Pablo, en cambio, separa: a los casados les manda «no yo, sino el Señor» (7:10); a los demás les dice «yo digo, no el Señor».",
+      "p": [
+        { "r": "PSA.12.6", "v": ["rv1909"], "w": ["H2889"] },
+        { "r": "1CO.7.12", "v": ["rv1909", "blm"] }
+      ],
+      "q": "Si las palabras de Dios son plata limpia, ¿cómo pueden llevar errores?",
+      "op": [
+        {
+          "b": "El salmo habla de lo que Dios promete, no de cada dato de historia o ciencia",
+          "s": "Si es así, la pureza va con lo que Dios dice y promete, y un dato de época puede fallar sin mancharla. Lo que no falla es lo que la Escritura enseña.",
+          "va": "limitada"
+        },
+        {
+          "b": "No pueden: lo que parece error se aclara mirando bien cada caso",
+          "s": "Si es así, cambias de respuesta: la garantía cubre todo lo que el texto afirma. Te toca empezar por un caso conocido, un nombre en Marcos.",
+          "va": "abiatar"
+        },
+        {
+          "b": "Lo limpio es lo que Dios dice; la Biblia lo trae en palabras de hombres, y Pablo lo marca",
+          "s": "Si es así, la Escritura es testimonio humano de la palabra de Dios, y el error de detalle es parte de lo humano. Te queda decir cómo se reconoce en ella la voz de Dios.",
+          "va": "humana"
+        }
+      ]
+    },
+    "lucas": {
+      "x": "Lucas no dice que se le dictara nada. Cuenta que muchos ya habían escrito, que lo enseñaron los testigos, y que él lo averiguó todo con cuidado, akribós, para escribirlo por orden. Pablo da su parecer sin mandamiento del Señor (1 Co 7:25).",
+      "p": [
+        { "r": "LUK.1.1-3", "v": ["rv1909", "blm"], "w": ["G0199"] },
+        { "r": "1CO.7.25", "v": ["rv1909"] }
+      ],
+      "q": "Si los autores se presentan como quien averigua y opina, ¿qué clase de libro es?",
+      "op": [
+        {
+          "b": "Uno de hombres: unos cuidadosos, otros no, y todos pueden equivocarse",
+          "s": "Si es así, cada afirmación se pesa como la de cualquier historiador antiguo, y lo que cuentan de Dios no se puede comprobar. Lo que dicen de sí mismos es parte de lo que se examina.",
+          "va": "increyente"
+        },
+        {
+          "b": "Uno donde Dios habla por hombres de verdad, con su método y sus límites",
+          "s": "Si es así, que Lucas averigüe no le quita nada a la inspiración, y que se equivoque en un detalle tampoco. Te queda decir dónde está lo que Dios dice.",
+          "va": "humana"
+        },
+        {
+          "b": "Uno donde Dios guía también la averiguación, y por eso el resultado no falla",
+          "s": "Si es así, el método humano y la garantía de Dios van juntos. Te toca explicar los casos donde el dato no cuadra, como Jeremías y las treinta piezas.",
+          "va": "treinta"
+        }
+      ]
+    },
+    "treinta": {
+      "x": "Mateo dice que se cumplió lo dicho «por el profeta Jeremías», y cita las treinta piezas, que están en Zacarías. Allí el hebreo dice yotsér, alfarero (la rv1909 pone «tesorero»), y Mateo habla del campo del alfarero. Jeremías va a casa del alfarero (18:2) y compra un campo (32:9). El caso tiene su propia pregunta en la lectura.",
+      "p": [
+        { "r": "MAT.27.9", "v": ["rv1909"], "w": ["G2408"] },
+        { "r": "ZEC.11.13", "v": ["rv1909", "blm"], "w": ["H3335"] }
+      ],
+      "q": "¿Se equivocó Mateo al nombrar a Jeremías?",
+      "op": [
+        {
+          "b": "No: junta a Zacarías con Jeremías, el del alfarero y el campo, y nombra al mayor",
+          "s": "Si es así, Mateo cita libre y combina, y eso no es error. La garantía queda entera, y cada caso se resuelve leyendo cómo citaban los autores de entonces.",
+          "va": "inerrante"
+        },
+        {
+          "b": "Puede que sí, y no toca lo que Mateo enseña: que Jesús fue vendido como estaba dicho",
+          "s": "Si es así, la garantía cubre lo que el texto enseña y no el nombre del profeta citado. El error de detalle cabe en una Biblia que no falla en lo suyo.",
+          "va": "limitada"
+        },
+        {
+          "b": "Sí: fue un fallo de memoria, y Dios habla por hombres que fallan así",
+          "s": "Si es así, Mateo escribió como hombre y se equivocó como hombre, y eso no apaga lo que Dios dice por él. Te queda decir cómo se distingue lo uno de lo otro.",
+          "va": "humana"
+        }
+      ]
+    }
+  },
+  "llegadas": {
+    "inerrante": {
+      "t": "La Biblia no se equivoca en nada de lo que afirma",
+      "a": "La Declaración de Chicago sobre la inerrancia bíblica, firmada en 1978 por más de doscientos líderes evangélicos (artículos 10, 12 y 13). Muchos evangélicos y reformados.",
+      "x": "Toda la Escritura es inspirada, y Dios no dice nada falso. Por eso no falla en lo que afirma, tampoco en historia y ciencia. Lo que parece error se explica: Marcos ubica la época de Abiatar; Mateo combina dos profetas. La garantía es para el texto que salió de los autores, no para cada copia, y no exige precisión moderna en números o citas.",
+      "f": "2 Timoteo 3:16. 2 Pedro 1:21. Juan 10:35. Mateo 5:18. Salmo 12:6. Números 23:19, «Dios no es hombre, para que mienta». Juan 17:17, «tu palabra es verdad».",
+      "c": "Les objetan que los escritos originales no existen y que una garantía para lo que nadie tiene no se puede comprobar. También, que algunas salidas a los casos difíciles parecen hechas a la medida.",
+      "pend": [
+        {
+          "r": "2CH.4.2",
+          "v": ["rv1909", "blm"],
+          "x": "El mar de fundición mide diez codos de borde a borde y treinta alrededor. Un círculo de diez de ancho mide algo más de treinta y uno alrededor.",
+          "c": "Dicen que el texto da números redondos, o que el ancho se mide por fuera del borde y la vuelta por dentro, y que eso no es afirmar algo falso."
+        },
+        {
+          "r": "LEV.11.6",
+          "v": ["rv1909", "blm"],
+          "w": ["H1625"],
+          "x": "La ley dice que la liebre rumia. La liebre no tiene el estómago de los que rumian, como la vaca.",
+          "c": "Dicen que la ley describe lo que se ve, sin la clasificación de hoy: la liebre mueve la boca como rumiando y vuelve a comer lo que ya pasó por su cuerpo."
+        },
+        {
+          "r": "1CO.7.12",
+          "v": ["rv1909", "blm"],
+          "x": "Pablo dice «yo digo, no el Señor». Si él mismo separa su palabra de la del Señor, no todo parece venir igual de Dios.",
+          "c": "Dicen que Pablo separa lo que Jesús enseñó en vida de lo que él enseña como apóstol, y que eso también es inspirado: «pienso que también yo tengo Espíritu de Dios» (7:40)."
+        }
+      ]
+    },
+    "limitada": {
+      "t": "No se equivoca en lo que enseña para salvar",
+      "a": "Jack Rogers y Donald McKim, en «The Authority and Interpretation of the Bible», de 1979. El Seminario Fuller, que en 1972 quitó «libre de todo error» y dejó «única regla infalible de fe y práctica».",
+      "x": "La Escritura es inspirada para enseñar, redargüir, corregir e instituir en justicia, y en eso no falla. Sus autores hablaban del mundo como se hablaba en su época, y en un dato de historia o de ciencia pueden fallar. Cuando Jesús dice que la Escritura no puede ser quebrantada, defiende lo que Dios enseña, no la exactitud de cada nombre.",
+      "f": "2 Timoteo 3:15-17, sabio «para la salud». Juan 20:31, escrito «para que creáis». Salmo 12:6. Dei Verbum 11, del Concilio Vaticano II (1965): la verdad que Dios quiso consignar «para nuestra salvación», en una lectura que otros católicos rechazan.",
+      "c": "Les objetan que la Biblia no separa lo que enseña de lo que cuenta, que la fe se apoya en hechos como la resurrección, y que nadie da una regla clara para saber qué parte cubre la garantía.",
+      "pend": [
+        {
+          "r": "1CO.15.14",
+          "v": ["rv1909", "blm"],
+          "x": "Pablo ata la fe a un hecho de historia: si Cristo no resucitó, la fe es vana. Lo que enseña para salvar depende de lo que pasó.",
+          "c": "Dicen que la resurrección es parte de lo que se enseña para salvar, y que eso no es lo mismo que el nombre de un sacerdote o la medida de una pila."
+        },
+        {
+          "r": "MAT.19.4-5",
+          "v": ["rv1909", "blm"],
+          "x": "Jesús funda lo que enseña del matrimonio en lo que el Génesis cuenta del principio. Usa el relato como algo que pasó.",
+          "c": "Dicen que Jesús usa el relato para enseñar qué es el matrimonio, y que eso no fija cómo leer el Génesis como historia o ciencia."
+        },
+        {
+          "r": "2TI.3.16",
+          "v": ["rv1909", "blm"],
+          "x": "Pablo dice «toda Escritura», sin separar partes que enseñan de partes que solo cuentan.",
+          "c": "Dicen que «toda» va unida a «útil para enseñar, para redargüir, para corregir», y que esa lista nombra justo lo que cubre la garantía."
+        }
+      ]
+    },
+    "humana": {
+      "t": "Palabra de Dios en palabras humanas, con errores de detalle",
+      "a": "Karl Barth, en la Dogmática eclesial (tomo I/2, de 1938): los profetas y apóstoles pudieron errar en lo que dijeron y escribieron. Con matices, otros teólogos protestantes del siglo XX.",
+      "x": "Dios no dictó la Biblia: habló por hombres que averiguaban, opinaban y a veces recordaban mal. La palabra de Dios es Cristo, y la Escritura da testimonio de él. Que Marcos nombre a Abiatar o Mateo a Jeremías no apaga ese testimonio, igual que un testigo no deja de valer por un detalle confuso.",
+      "f": "Lucas 1:1-4. 1 Corintios 7:10-12 y 7:25. Juan 5:39, las Escrituras «dan testimonio de mí». Juan 1:1 y 1:14, el Verbo hecho carne. 2 Corintios 4:7, el tesoro en vasos de barro.",
+      "c": "Les objetan que separar la palabra de Dios del texto deja a cada lector decidir qué es de Dios, y que Jesús trata lo escrito por Moisés como lo que Dios dijo.",
+      "pend": [
+        {
+          "r": "MRK.7.13",
+          "v": ["rv1909", "blm"],
+          "x": "Jesús llama «palabra de Dios» al mandamiento escrito por Moisés de honrar padre y madre (7:10). No distingue entre el texto y lo que Dios dice.",
+          "c": "Dicen que Jesús habla de lo que Dios manda por medio de ese texto, y que eso no obliga a que cada dato del libro sea exacto."
+        },
+        {
+          "r": "2PE.1.21",
+          "v": ["rv1909", "blm"],
+          "w": ["G5342"],
+          "x": "Pedro dice que la profecía no vino por voluntad humana: los hombres hablaron llevados por el Espíritu Santo.",
+          "c": "Dicen que el Espíritu llevó a hombres, no los volvió máquinas de escribir, y que lo que dijeron llevados sigue siendo palabra humana."
+        },
+        {
+          "r": "JHN.10.35",
+          "v": ["rv1909", "blm"],
+          "x": "Jesús dice que la Escritura no puede ser quebrantada, y lo dice del texto de un salmo, no de un mensaje detrás del texto.",
+          "c": "Dicen que Jesús habla de la autoridad del salmo para sus oyentes, que lo tenían por ley, y no de la exactitud de cada dato."
+        }
+      ]
+    },
+    "increyente": {
+      "t": "Un libro de hombres, sin garantía de Dios",
+      "a": "Baruch Spinoza, en el «Tratado teológico-político», de 1670. Hoy, Bart Ehrman, en «Misquoting Jesus» (2005), cuenta que el caso de Abiatar fue lo primero que lo llevó a aceptar errores en la Biblia.",
+      "x": "La Biblia se lee como cualquier libro antiguo. Sus autores contaron con cuidado o sin él, copiaron fuentes y a veces se equivocaron, como en Abiatar o en Jeremías. Que un libro diga que viene de Dios no lo prueba. Puede tener valor moral e histórico, pero lo que dice de Dios queda fuera de lo que se puede comprobar.",
+      "f": "Lucas 1:1-4, fuentes y testigos. Marcos 2:26 con 1 Samuel 21:1. Mateo 27:9 con Zacarías 11:13. Los relatos que no cuadran entre sí, que la app muestra en «¿Se contradicen?».",
+      "c": "Les objetan que muchos datos de la Biblia se han comprobado, que los casos difíciles tienen salidas que no son absurdas, y que dar por imposible que Dios hable decide la pregunta antes de mirarla.",
+      "pend": [
+        {
+          "r": "ACT.18.12",
+          "v": ["rv1909", "blm"],
+          "x": "Lucas pone a Galión de procónsul de Acaya. Una carta del emperador Claudio hallada en Delfos, de hacia el año 52, lo nombra en ese cargo.",
+          "c": "Dicen que acertar en nombres y cargos muestra a un historiador cuidadoso, no que lo que cuenta de milagros sea cierto."
+        },
+        {
+          "r": "1CO.15.6",
+          "v": ["rv1909", "blm"],
+          "x": "Pablo dice que Jesús se apareció a más de quinientos, y que muchos vivían aún cuando escribía: se les podía preguntar.",
+          "c": "Dicen que Pablo da una cifra sin nombres, y que nadie dejó escrito haber preguntado a esos testigos."
+        },
+        {
+          "r": "JHN.19.35",
+          "v": ["rv1909", "blm"],
+          "x": "El evangelio se presenta como testimonio de alguien que vio lo que cuenta, no como un relato de oídas.",
+          "c": "Dicen que el versículo afirma eso, pero no lo prueba, y que muchos fechan el evangelio de Juan a fines del siglo I."
+        }
+      ]
+    }
+  }
+}

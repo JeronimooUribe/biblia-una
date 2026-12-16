@@ -1,0 +1,40 @@
+{
+  "id": "pecado",
+  "t": "¿Qué es pecado?",
+  "d": "La Biblia usa varias palabras para lo que en español es «pecado», y cada una lo mira por un lado. Las iglesias y el judaísmo no se ponen de acuerdo en si se nace con él.",
+  "pasos": [
+    {
+      "t": "Jatá: errar el blanco",
+      "x": ["El verbo hebreo más común para pecar es jatá. Sale 238 veces. En Jueces 20:16 se usa para setecientos honderos que tiraban una piedra a un cabello «y no erraban»: no fallaban el tiro.", "La traducción griega antigua pone ahí un verbo de la familia de hamartía, la palabra griega para pecado.", "El sustantivo, jatát, sirve para el pecado y también para la ofrenda por el pecado. La primera vez que sale es con Caín. En Génesis 3, con Adán y Eva, no salen jatá, jatát, avón ni pésha."],
+      "p": [{ "r": "JDG.20.16", "v": ["rv1909", "blm", "lxx"], "w": ["H2398"] }, { "r": "GEN.4.7", "v": ["rv1909", "bes"], "w": ["H2403", "H7257", "H8669"] }, { "r": "LEV.16.9", "v": ["rv1909", "blm"], "w": ["H2403"] }]
+    },
+    {
+      "t": "Tres palabras juntas",
+      "x": ["Cuando Dios pasa delante de Moisés dice que perdona «la iniquidad, la rebelión, y el pecado». En hebreo: avón, pésha y jataá.", "Pésha es rebelión; el verbo se usa cuando Moab se rebela contra Israel. Avón es lo torcido, y abarca la culpa y el castigo que trae: cuando Caín dice «grande es mi iniquidad», la King James y la BES ponen «castigo».", "El Salmo 32 usa las tres. En hebreo dice que es feliz aquel cuyo pecado está kesúi, «cubierto»; la 1909 pone «borrados»."],
+      "p": [{ "r": "EXO.34.7", "v": ["rv1909", "blm"], "w": ["H5771", "H6588", "H2403"] }, { "r": "2KI.1.1", "v": ["rv1909"], "w": ["H6586"] }, { "r": "GEN.4.13", "v": ["rv1909", "bes", "kjv"], "w": ["H5771"] }, { "r": "PSA.32.1", "v": ["rv1909", "blm"], "w": ["H6588", "H3680", "H2401"] }, { "r": "PSA.32.5", "v": ["rv1909"], "w": ["H2403", "H5771", "H6588"] }]
+    },
+    {
+      "t": "Cuatro frases del Nuevo Testamento",
+      "x": ["La palabra griega es hamartía. Sale 173 veces. Pero no hay una sola definición; hay frases que miran lados distintos.", "Romanos 3:23: todos pecaron y no alcanzan la gloria de Dios. 1 Juan 3:4: el pecado es anomía, estar sin ley. Santiago 4:17: es pecado saber hacer lo bueno y no hacerlo. Romanos 14:23: todo lo que no es de fe es pecado.", "La primera mira la meta, la segunda la ley, la tercera lo que se deja de hacer, la cuarta la conciencia."],
+      "p": [{ "r": "ROM.3.23", "v": ["rv1909"], "w": ["G0264", "G5302"] }, { "r": "1JN.3.4", "v": ["rv1909", "blm"], "w": ["G0266", "G0458"] }, { "r": "JAS.4.17", "v": ["rv1909", "blm"], "w": ["G0266"] }, { "r": "ROM.14.23", "v": ["rv1909"], "w": ["G0266", "G4102"] }]
+    },
+    {
+      "t": "Por yerro, a la puerta, en el corazón",
+      "x": ["Levítico da ofrendas para quien peca «por yerro», sin saberlo. El Salmo 19 pide: «líbrame de los que me son ocultos».", "Dios le dice a Caín que el pecado está a la puerta, acechando, «y tú te enseñorearás de él». Ahí el pecado es casi alguien que espera.", "Génesis dice dos veces que lo que forma el corazón humano es malo, antes y después del diluvio. La palabra es yétser. De ahí sale el nombre judío del impulso al mal."],
+      "p": [{ "r": "LEV.4.2", "v": ["rv1909", "blm"], "w": ["H2398", "H7684"] }, { "r": "PSA.19.12", "v": ["rv1909"], "w": ["H7691", "H5641"] }, { "r": "GEN.6.5", "v": ["rv1909"], "w": ["H3336", "H7451"] }, { "r": "GEN.8.21", "v": ["rv1909", "blm"], "w": ["H3336", "H7451"] }]
+    },
+    {
+      "t": "¿Se nace con él?",
+      "x": ["El Salmo 51:5 dice: «en maldad he sido formado, y en pecado me concibió mi madre». Se discute si habla de todos o de David.", "Romanos 5:12 dice que la muerte pasó a todos ef ho todos pecaron. Muchas traducciones ponen «porque». La Vulgata puso «in quo», «en el cual», y Torres Amat lo explica: «por aquel solo Adam en quien todos pecaron».", "Pablo dice además que el pecado «mora en mí». Ezequiel dice que el hijo no llevará el pecado del padre. Ese choque tiene su ficha en Razonar."],
+      "p": [{ "r": "PSA.51.5", "v": ["rv1909", "blm"], "w": ["H5771", "H2399"] }, { "r": "ROM.5.12", "v": ["blm", "vul", "ta1884", "rv1865"], "w": ["G0266", "G2288", "G0264"] }, { "r": "ROM.7.17", "v": ["rv1909"], "w": ["G0266", "G3611"] }, { "r": "EZK.18.20", "v": ["rv1909"], "w": ["H2398", "H5771"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "Pecado original: culpa heredada", "a": "Lectura de Agustín, de la Iglesia católica y de la Reforma", "x": "Todos pecaron en Adán. Se nace con una culpa y con una naturaleza inclinada al mal, no solo con la muerte. Por eso todos necesitan la gracia, incluso los niños. La Reforma añade que esa corrupción toca todo el ser.", "f": "Se apoya en Romanos 5:12-19, Salmo 51:5 y Efesios 2:3, «por naturaleza hijos de ira». Agustín usó Romanos 5:12 contra Pelagio, leyendo el latín «in quo».", "c": "El griego ef ho suele leerse «porque», y entonces todos mueren porque todos pecan, no porque pecaron en Adán. Ezequiel 18:20 dice que el hijo no carga la culpa del padre." },
+    { "q": "Se hereda la muerte, no la culpa", "a": "Lectura ortodoxa", "x": "De Adán se hereda la muerte y la debilidad, y de ahí viene que todos pequen. Cada uno es culpable de sus propios pecados. El pecado es sobre todo una enfermedad que hay que sanar, más que una deuda.", "f": "Se apoya en Romanos 5:12 leído como «porque todos pecaron» y en Ezequiel 18:20. Juan Crisóstomo, en su homilía 10 sobre Romanos, explicó que en Romanos 5:19 «pecadores» quiere decir sujetos al castigo y condenados a muerte.", "c": "El Salmo 51:5 pone el pecado desde la concepción, y Efesios 2:3 dice «por naturaleza hijos de ira». Romanos 5:19 dice que muchos fueron «constituídos pecadores», no solo mortales." },
+    { "q": "El impulso al mal, que se puede dominar", "a": "Lectura judía", "x": "Todos tienen un yétser hará, un impulso al mal, y un impulso al bien. Pecar es dejar que el impulso malo mande. No se nace culpable. Una tradición dice que sin ese impulso nadie construiría una casa, se casaría ni haría negocios: hay que gobernarlo, no arrancarlo.", "f": "Se apoya en Génesis 4:7, «tú te enseñorearás de él», y 8:21. La Misná, tratado Berajot 9:5, manda amar a Dios con los dos impulsos. Lo de la casa está en Génesis Rabá 9:7.", "c": "Jeremías 17:9 llama al corazón engañoso y perverso, y el Salmo 51:5 habla de pecado desde la concepción. Pablo, que era fariseo, dice en Romanos 7 que no logra dominarlo." },
+    { "q": "Pecado, en sentido estricto, es lo que se hace a sabiendas", "a": "Lectura de Juan Wesley y de las iglesias de santidad", "x": "Hay faltas por ignorancia o debilidad, pero pecado propiamente es romper a propósito una ley de Dios que uno conoce. Así se puede hablar de vencer el pecado en esta vida sin decir que uno ya no falla.", "f": "Se apoya en Santiago 4:17, 1 Juan 3:4 y 3:9. Wesley lo escribió en 1772: nada es pecado, en sentido estricto, sino una transgresión voluntaria de una ley conocida.", "c": "Levítico 4 pide ofrenda por el pecado hecho «por yerro», y el Salmo 19:12 pide perdón por faltas ocultas. Para la ley, también eso es pecado." }
+  ],
+  "chocan": "Todas aceptan que todos pecan y que el pecado se mide frente a Dios. Chocan en si se nace culpable, si se nace solo mortal o con un impulso que se puede dominar, y en si cuenta como pecado lo que se hace sin saber.",
+  "pregunta": "Lee Jueces 20:16 y Romanos 3:23. Si pecar es fallar un blanco, ¿cuál es el blanco según Pablo?"
+}

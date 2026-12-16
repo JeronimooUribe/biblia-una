@@ -1,0 +1,46 @@
+{
+  "id": "piedra",
+  "t": "Mateo 16:18, ¿sobre qué piedra?",
+  "d": "«Tú eres Pedro, y sobre esta piedra edificaré mi iglesia». Cómo se lee «esta piedra» es uno de los puntos que separan a católicos, ortodoxos y protestantes.",
+  "pasos": [
+    {
+      "t": "Pétros y pétra",
+      "x": ["En griego hay un juego: tú eres Pétros, y sobre esta pétra. Las dos palabras vienen de lo mismo. En español se pierde un poco; en latín queda: Petrus y petram.", "Pétra es femenina y es la roca o la peña. Sale 15 veces en el Nuevo Testamento. Pétros es masculino, y ahí solo sale como nombre de Pedro. En 2 Macabeos es una piedra que se tira.", "Se discute si la diferencia importa. Unos ven dos cosas: una piedra y la roca. Otros, que a un hombre no se le pone nombre femenino."],
+      "p": [{ "r": "MAT.16.18", "v": ["rv1909", "blm", "kjv", "ylt", "vul"], "w": ["G4074", "G4073"] }, { "r": "MAT.27.60", "v": ["rv1909", "bes"], "w": ["G4073"] }, { "r": "2MA.4.41", "v": ["blm", "lxx"] }]
+    },
+    {
+      "t": "Cefas",
+      "x": ["Juan guarda el nombre en arameo: Cefas, y explica que en griego es Pétros. Pablo, en las copias más antiguas, lo llama Cefas ocho veces y Pedro dos.", "La Peshitta, en siríaco, que es un tipo de arameo, usa la misma palabra las dos veces en Mateo 16:18: kefá. Las traducciones inglesas de Etheridge y Murdock dejan ver el nombre.", "Muchos piensan que Jesús lo dijo en arameo, y que ahí no había dos palabras. Pero Mateo nos llegó en griego, y casi todos los estudiosos ven la Peshitta como traducción del griego."],
+      "p": [{ "r": "JHN.1.42", "v": ["rv1909", "kjv", "vul"], "w": ["G2786", "G4074"] }, { "r": "MAT.16.18", "v": ["peshitta", "etheridge", "murdock"] }, { "r": "GAL.2.9", "v": ["rv1909", "bes"], "w": ["G2786"] }]
+    },
+    {
+      "t": "Lo que va antes y lo que va después",
+      "x": ["Jesús pregunta quién dicen que es. Pedro contesta: «Tú eres el Cristo, el Hijo del Dios viviente». Jesús le dice que eso se lo reveló el Padre, y sigue con «tú eres Pedro».", "Así, «esta piedra» tiene cerca dos cosas: el hombre al que le habla y lo que ese hombre acaba de confesar.", "Cinco versículos después, al mismo Pedro le dice «Satanás» y «me eres escándalo». La palabra es skándalon, tropiezo."],
+      "p": [{ "r": "MAT.16.16", "v": ["rv1909", "bes"] }, { "r": "MAT.16.17", "v": ["rv1909", "bes"], "w": ["G0601"] }, { "r": "MAT.16.23", "v": ["rv1909", "bes"], "w": ["G4567", "G4625"] }]
+    },
+    {
+      "t": "Quién es la piedra en otros textos",
+      "x": ["En Mateo 7 la casa firme está sobre la pétra, y eso es oír las palabras de Jesús y hacerlas. En 1 Corintios 10 la pétra es Cristo.", "En 1 Corintios 3 el fundamento es Jesucristo y no hay otro. En Efesios el fundamento son los apóstoles y profetas, y Cristo es la piedra del ángulo.", "La primera carta de Pedro llama a Cristo «piedra viva», y a los creyentes, piedras vivas. Ahí la palabra es líthos. En 2:8 dice de Cristo las dos: líthos y pétra. La misma imagen no siempre señala a la misma persona."],
+      "p": [{ "r": "MAT.7.24", "v": ["rv1909", "bes"], "w": ["G4073"] }, { "r": "1CO.10.4", "v": ["rv1909", "bes"], "w": ["G4073"] }, { "r": "1CO.3.11", "v": ["rv1909", "bes"], "w": ["G2310"] }, { "r": "EPH.2.20", "v": ["rv1909", "bes"], "w": ["G2310", "G0204"] }, { "r": "1PE.2.4", "v": ["rv1909", "bes"], "w": ["G3037"] }, { "r": "1PE.2.5", "v": ["rv1909", "bes"], "w": ["G3037"] }, { "r": "1PE.2.8", "v": ["rv1909", "bes"], "w": ["G3037", "G4073"] }]
+    },
+    {
+      "t": "Las llaves, atar y desatar",
+      "x": ["Enseguida Jesús le dice a Pedro, en singular: «á ti daré las llaves». En Isaías 22 la llave de la casa de David se le da a un encargado del palacio.", "También le dice que lo que ate en la tierra será atado en los cielos. En Mateo 18:18 dice casi lo mismo en plural, a los discípulos. Ahí no nombra las llaves: en Mateo solo salen en 16:19.", "En Apocalipsis 3:7 quien tiene la llave de David es Jesús."],
+      "p": [{ "r": "MAT.16.19", "v": ["rv1909", "bes"], "w": ["G2807", "G1210"] }, { "r": "MAT.18.18", "v": ["rv1909", "bes"], "w": ["G1210", "G3089"] }, { "r": "ISA.22.22", "v": ["rv1909", "bes"], "w": ["H4668"] }, { "r": "REV.3.7", "v": ["rv1909", "bes"], "w": ["G2807"] }]
+    },
+    {
+      "t": "Pedro entre los demás",
+      "x": ["Mateo lo pone «el primero» en la lista de los doce. Jesús le pide que confirme a sus hermanos y, en Juan, que apaciente sus ovejas.", "En Gálatas es una de tres columnas, con Jacobo y Juan. Pablo cuenta que en Antioquía le resistió en la cara. En la reunión de Hechos 15 habla Pedro y, al final, habla Jacobo.", "Ningún versículo dice quién viene después de Pedro."],
+      "p": [{ "r": "MAT.10.2", "v": ["rv1909", "bes"] }, { "r": "LUK.22.32", "v": ["rv1909", "bes"] }, { "r": "JHN.21.17", "v": ["rv1909", "bes"] }, { "r": "GAL.2.11", "v": ["rv1909", "bes"], "w": ["G2786"] }, { "r": "ACT.15.7", "v": ["rv1909", "bes"] }, { "r": "ACT.15.13", "v": ["rv1909", "bes"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "Pedro, y después sus sucesores", "a": "Lectura católica", "x": "Jesús le cambia el nombre y explica por qué: él será la roca. Una iglesia que dura necesita que ese encargo siga, y sigue en el obispo de Roma. Cristo es el fundamento primero, y Pedro lo es porque Cristo lo puso.", "f": "Se apoya en Mateo 16:18-19, Juan 1:42, Isaías 22:22, Lucas 22:32, Juan 21:15-17 y Hechos 1:20-26, donde el puesto de Judas pasa a otro.", "c": "El pasaje no habla de sucesores ni de Roma. Las llaves de atar y desatar se parecen a lo que reciben todos en Mateo 18:18." },
+    { "q": "Pedro por su fe, y todo obispo que la guarda", "a": "Lectura ortodoxa", "x": "Pedro es piedra porque confiesa a Cristo. Esa fe la guardan todos los obispos juntos, no uno por encima. A Roma se le reconoció un primer puesto de honor, no un mando sobre las demás iglesias.", "f": "Se apoya en Mateo 16:16, Mateo 18:18, Efesios 2:20 y en que en Hechos 15 se decide en reunión.", "c": "Jesús le habla a Pedro en singular y le cambia el nombre a él solo. Hay que explicar qué recibió que los otros no." },
+    { "q": "Lo que Pedro confesó", "a": "Lectura de muchos protestantes", "x": "La roca es la verdad que Pedro acaba de decir: Jesús es el Cristo. Sobre eso se levanta la iglesia. Juan Crisóstomo, hacia el año 390, ya explica «esta piedra» como la fe de esa confesión.", "f": "Se apoya en Mateo 16:16-17 y en que pétros y pétra son dos palabras. En Mateo 7:24 la pétra es oír y hacer lo que Jesús dice.", "c": "La frase une «tú eres Pedro» con «sobre esta piedra». Si el tema fuera solo la confesión, no se ve para qué el juego con el nombre." },
+    { "q": "Cristo mismo", "a": "Lectura de Agustín en su vejez y de una parte de los protestantes", "x": "Pedro es una piedra; la roca es Cristo, a quien Pedro confesó. Agustín cuenta, hacia el año 427, que antes lo explicaba de Pedro y después de Cristo, y deja que el lector escoja.", "f": "Se apoya en 1 Corintios 3:11, 1 Corintios 10:4 y 1 Pedro 2:4-8, donde Cristo es la piedra y también la pétra.", "c": "En la frase Jesús es quien edifica. Para que sea también la roca hay que suponer que se señaló a sí mismo, y el texto no lo dice." },
+    { "q": "Pedro, pero solo él", "a": "Lectura de muchos estudiosos protestantes de hoy", "x": "La roca es Pedro. Él fue el primero en confesar a Jesús y en anunciarlo en Jerusalén, y sobre ese comienzo se levantó la iglesia. Un fundamento se pone una vez, así que no pasa a otros.", "f": "Se apoya en Mateo 16:18, Hechos 2:14 y 2:41, y Efesios 2:20, donde los apóstoles son fundamento.", "c": "Las llaves y el atar son una tarea que sigue. Los católicos preguntan quién la hace cuando Pedro muere; los ortodoxos, también." }
+  ],
+  "chocan": "Todas aceptan que Jesús juega con el nombre de Pedro y que la iglesia es de Cristo. Chocan en si la roca es el hombre, su fe o Cristo, y en si lo que recibió Pedro pasa a otros.",
+  "pregunta": "Lee Mateo 16:13-23 de corrido. ¿«Esta piedra» señala a quien habla, a quien escucha o a lo que se acaba de decir?"
+}

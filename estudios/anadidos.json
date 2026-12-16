@@ -1,0 +1,40 @@
+{
+  "id": "anadidos",
+  "t": "¿Por qué hay versículos que están en unas Biblias y en otras no?",
+  "d": "Cinco pasajes que cambian de una versión a otra, y qué dice cada lado.",
+  "pasos": [
+    {
+      "t": "Los tres testigos en el cielo",
+      "x": ["La Reina-Valera 1909, la King James y la Vulgata de esta app dicen que tres dan testimonio en el cielo: «el Padre, el Verbo, y el Espíritu Santo». La Biblia Libre, la Berean y Etheridge van directo al Espíritu, el agua y la sangre. Murdock pone la frase entre corchetes.", "Los manuscritos griegos antiguos de esta carta no la traen. Aparece en escritos en latín hacia finales del siglo IV. Erasmo, que imprimió el Nuevo Testamento en griego, la dejó fuera en 1516 y 1519, y la puso en 1522."],
+      "p": [{ "r": "1JN.5.7", "v": ["rv1909", "vul", "blm", "murdock"] }, { "r": "1JN.5.8", "v": ["rv1909", "vul", "blm", "bsb"] }]
+    },
+    {
+      "t": "El final de Marcos",
+      "x": ["Todas las versiones del Nuevo Testamento de esta app traen Marcos 16:9-20. Pero muchas Biblias impresas hoy lo ponen entre corchetes o con una nota. Aquí no se muestran notas.", "La razón: los dos manuscritos griegos más antiguos de este capítulo, el Sinaítico y el Vaticano, del siglo IV, terminan en el versículo 8, con las mujeres asustadas.", "Del otro lado, la gran mayoría de los manuscritos griegos sí lo trae. E Ireneo ya citaba el versículo 19 hacia el año 180, antes de que se copiaran esos dos."],
+      "p": [{ "r": "MRK.16.8", "v": ["rv1909", "blm", "kjv", "bsb"] }, { "r": "MRK.16.9", "v": ["rv1909", "blm", "kjv", "bsb"] }, { "r": "MRK.16.19", "v": ["rv1909", "blm", "kjv", "bsb"] }]
+    },
+    {
+      "t": "La mujer sorprendida en adulterio",
+      "x": ["Va de Juan 7:53 a 8:11. Etheridge, que traduce del siríaco, pasa de 7:52 a 8:12. Murdock, también del siríaco, sí la trae: las copias antiguas en esa lengua no la tenían y después se agregó.", "Tampoco está en el Sinaítico ni en el Vaticano. Sí está en el Códice de Beza, hacia el siglo V, y en la mayoría de los griegos posteriores.", "A comienzos del siglo V, Jerónimo decía que estaba en muchos manuscritos griegos y latinos. Y Agustín pensaba que algunos la habían quitado por miedo a que pareciera un permiso."],
+      "p": [{ "r": "JHN.7.52", "v": ["rv1909", "etheridge", "murdock"] }, { "r": "JHN.7.53", "v": ["rv1909", "murdock", "bsb"] }, { "r": "JHN.8.7", "v": ["rv1909", "murdock", "bsb"] }, { "r": "JHN.8.12", "v": ["rv1909", "etheridge", "murdock"] }]
+    },
+    {
+      "t": "Dos números que se saltan",
+      "x": ["En la Berean, Hechos 8 pasa del 36 al 38, y Mateo 17 del 20 al 22. El número quedó vacío porque la numeración se hizo en el siglo XVI sobre un texto que sí los traía.", "La Biblia Libre no trae Hechos 8:37, pero sí Mateo 17:21. Murdock pone el de Hechos entre corchetes.", "El de Mateo es casi igual a Marcos 9:29. Unos piensan que se copió de ahí. Y en Marcos también hay diferencia: la de 1909 dice «oración y ayuno»; la Sencilla y la Berean, solo oración."],
+      "p": [{ "r": "ACT.8.36", "v": ["rv1909", "blm", "bsb"] }, { "r": "ACT.8.37", "v": ["rv1909", "kjv", "murdock"] }, { "r": "MAT.17.21", "v": ["rv1909", "blm", "kjv", "murdock"] }, { "r": "MRK.9.29", "v": ["rv1909", "blm", "bes", "bsb"] }]
+    },
+    {
+      "t": "De dónde sale la diferencia",
+      "x": ["Antes de la imprenta se copiaba a mano, y las copias no son idénticas. La Reina-Valera antigua y la King James siguen el «texto recibido», las ediciones griegas impresas desde el siglo XVI. La Biblia Libre sigue el «texto mayoritario», lo que trae la mayoría de las copias. La Berean da más peso a las más antiguas.", "Algunas ideas de estos pasajes están también en versículos que todas estas versiones traen: Jesús se aparece a las mujeres, y el Padre, el Hijo y el Espíritu se nombran juntos. Otras solo están ahí: la historia de la adúltera, o que los tres del cielo «son uno»."],
+      "p": [{ "r": "MAT.28.9", "v": ["rv1909", "blm", "bsb", "kjv"] }, { "r": "MAT.28.19", "v": ["rv1909", "blm", "bsb", "kjv"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "Los versículos son originales y otros los perdieron", "a": "Lectura de los defensores del texto recibido: parte del protestantismo conservador, como la Trinitarian Bible Society", "x": "Dios cuidó su palabra en el texto que las iglesias leyeron por siglos. Unos pocos manuscritos antiguos no bastan para quitar versículos.", "f": "Se apoya en Ireneo, que ya conocía Marcos 16:19 y la confesión de Hechos 8:37, en una frase parecida a 1 Juan 5:7 de Cipriano, hacia el 250, y en promesas como Mateo 5:18.", "c": "No todos los pasajes tienen el mismo respaldo. 1 Juan 5:7 falta en casi todos los manuscritos griegos, y se discute si Cipriano lo estaba citando o explicando el versículo 8." },
+    { "q": "Se agregaron al copiar", "a": "Lectura de la mayoría de la academia, usada en muchas Biblias modernas protestantes y católicas", "x": "Una nota al margen o una frase de otro evangelio podía terminar dentro del texto. Por eso se prefieren los testigos más antiguos y de lugares distintos.", "f": "Se apoya en el Sinaítico, el Vaticano, las copias en papiro y las traducciones antiguas. En Marcos 16 y Juan 8 también señala un vocabulario distinto al del resto del libro.", "c": "Un manuscrito más antiguo no siempre es mejor copia, y los copistas también se saltaban líneas. Quedan pocos de los primeros siglos, y casi todas las copias en papiro vienen de Egipto." },
+    { "q": "Hay que mirar lo que trae la mayoría", "a": "Lectura de los defensores del texto mayoritario o bizantino, un grupo de estudiosos", "x": "Si cientos de copias de muchas regiones coinciden, ese es el texto más seguro. Así se quedan el final de Marcos, la adúltera y Mateo 17:21. Quedan por fuera 1 Juan 5:7 y Hechos 8:37, que faltan en la mayoría de los griegos.", "f": "Se apoya en la cantidad de manuscritos griegos que coinciden entre sí. Es el texto que sigue la Biblia Libre de esta app.", "c": "La mayoría de esas copias son del siglo IX en adelante. Muchas pueden venir de una misma, y entonces cuentan casi como una sola." },
+    { "q": "Son Escritura, los haya escrito quien los haya escrito", "a": "Lectura católica; la ortodoxa llega a algo parecido por la lectura en el culto", "x": "La Iglesia recibió y leyó estos pasajes. El concilio de Trento, en 1546, aceptó los libros enteros con todas sus partes, como estaban en la Vulgata. Los ortodoxos leen Marcos 16:9-20 entre los evangelios de la resurrección.", "f": "Se apoya en el uso continuo de la Iglesia.", "c": "No responde quién los escribió. Y no cubre igual a todos: Roma aclaró en 1927 que los estudiosos católicos podían dudar de 1 Juan 5:7, y la Vulgata oficial de hoy, de 1979, ya no trae la parte del cielo." }
+  ],
+  "chocan": "Todos ven los mismos manuscritos y aceptan que las copias difieren. Chocan en qué pesa más: la antigüedad, la cantidad o el uso de la Iglesia. Y discuten pasaje por pasaje, porque no todos tienen las mismas pruebas.",
+  "pregunta": "¿Qué preferirías en tu Biblia: el versículo sin aviso, entre corchetes o solo en una nota?"
+}

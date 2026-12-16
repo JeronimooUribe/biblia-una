@@ -1,0 +1,40 @@
+{
+  "id": "virgen",
+  "t": "Isaías 7:14, ¿joven o virgen?",
+  "d": "El hebreo dice almá, el griego parthénos. Qué quiere decir cada una y qué niño anuncia el pasaje.",
+  "pasos": [
+    {
+      "t": "Una palabra, dos traducciones",
+      "x": ["El rey Acaz tiene miedo: dos reyes vienen contra Jerusalén. Dios le ofrece una señal, él no la pide, e Isaías anuncia una de todos modos: un niño llamado Emanuel, «Dios con nosotros».", "La Reina-Valera y la King James dicen «virgen». La Biblia en Español Sencillo (BES) dice «una joven». La palabra hebrea es almá, y lleva artículo: «la almá».", "También cambia el tiempo. La Reina-Valera dice «concebirá». La BES, «está embarazada». La Young, «is conceiving», está concibiendo. El hebreo trae hará, embarazada, sin marcar el tiempo."],
+      "p": [{ "r": "ISA.7.1", "v": ["rv1909", "bes"] }, { "r": "ISA.7.12", "v": ["rv1909", "bes"] }, { "r": "ISA.7.14", "v": ["rv1909", "bes", "kjv", "ylt"], "w": ["H5959", "H2030"] }]
+    },
+    {
+      "t": "Almá y betulá",
+      "x": ["Almá sale 7 veces en la Biblia hebrea. La Reina-Valera de 1909 pone doncella o moza en las otras seis, y virgen solo en Isaías. La King James pone «virgin» también en Génesis 24:43. En ninguna se dice que la mujer esté casada. Se discute si la palabra incluye que es virgen.", "Betulá sale 50 veces y es la palabra más usada para virgen. A Rebeca le dicen las dos en el mismo capítulo: betulá, «a la que varón no había conocido», y almá.", "Pero betulá tampoco es clara siempre: en Joel 1:8 llora «por el marido de su juventud». Puede ser una prometida o una viuda joven."],
+      "p": [{ "r": "GEN.24.16", "v": ["rv1909", "bes", "kjv"], "w": ["H1330"] }, { "r": "GEN.24.43", "v": ["rv1909", "bes", "kjv"], "w": ["H5959"] }, { "r": "EXO.2.8", "v": ["rv1909", "bes", "ylt"], "w": ["H5959"] }, { "r": "PRO.30.19", "v": ["rv1909", "bes", "kjv"], "w": ["H5959"] }, { "r": "JOL.1.8", "v": ["rv1909", "bes", "kjv"], "w": ["H1330"] }]
+    },
+    {
+      "t": "El griego puso parthénos",
+      "x": ["La Septuaginta, traducción griega hecha por judíos antes de Jesús, pone parthénos en Isaías 7:14. Lo normal es que esa palabra signifique virgen.", "También traduce así almá cuando habla de Rebeca. En Éxodo 2:8, en cambio, pone neánis, que es joven. Y en Génesis 34:3 llama parthénos a Dina después de que Siquem la forzó.", "En el siglo II otros traductores al griego, Áquila y Teodoción, pusieron «la joven» en Isaías. Lo cuenta Ireneo, un autor cristiano que defiende «la virgen»."],
+      "p": [{ "r": "ISA.7.14", "v": ["lxx", "vul", "rv1909"], "w": ["H5959"] }, { "r": "GEN.24.43", "v": ["lxx", "vul", "rv1909"], "w": ["H5959"] }, { "r": "EXO.2.8", "v": ["lxx", "rv1909"], "w": ["H5959"] }, { "r": "GEN.34.3", "v": ["lxx", "rv1909"], "w": ["H5291"] }]
+    },
+    {
+      "t": "El niño y los dos reyes",
+      "x": ["El pasaje sigue: el niño comerá manteca y miel, y antes de que sepa escoger lo bueno, la tierra de los dos reyes quedará abandonada.", "En el capítulo siguiente la profetisa tiene un hijo, y se dice algo parecido: antes de que diga papá y mamá, el rey de Asiria se llevará las riquezas de Damasco y de Samaria, las capitales de esos reyes. Pero ese niño lleva otro nombre.", "Emanuel vuelve a salir en 8:8, donde a Judá le dicen «tu tierra, oh Emmanuel»."],
+      "p": [{ "r": "ISA.7.15", "v": ["rv1909", "bes"] }, { "r": "ISA.7.16", "v": ["rv1909", "bes", "kjv"], "w": ["H5288"] }, { "r": "ISA.8.3", "v": ["rv1909", "bes"], "w": ["H5031"] }, { "r": "ISA.8.4", "v": ["rv1909", "bes"], "w": ["H5288"] }, { "r": "ISA.8.8", "v": ["rv1909", "bes"] }]
+    },
+    {
+      "t": "Mateo lo lee de Jesús",
+      "x": ["Mateo cuenta que María quedó embarazada del Espíritu Santo antes de juntarse con José. Luego cita a Isaías con parthénos, igual que la Septuaginta, y lo aplica a ella. La BES pone «joven» en Isaías y «virgen» en Mateo. La Reina-Valera, virgen en los dos.", "Lucas también la llama parthénos, y ella dice que no conoce varón. Lucas no cita este versículo.", "Se pueden hacer dos preguntas: qué quería decir almá en tiempos de Acaz, y qué cuentan Mateo y Lucas sobre María."],
+      "p": [{ "r": "MAT.1.18", "v": ["rv1909", "bes"] }, { "r": "MAT.1.22", "v": ["rv1909", "bes"] }, { "r": "MAT.1.23", "v": ["rv1909", "bes", "kjv"], "w": ["G3933"] }, { "r": "LUK.1.27", "v": ["rv1909", "bes"], "w": ["G3933"] }, { "r": "LUK.1.34", "v": ["rv1909", "blm", "kjv"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "Una joven de ese tiempo", "a": "Lectura judía", "x": "La señal es para Acaz. Rashi entiende que la joven es la esposa de Isaías. Otros pensaron en el nacimiento del rey Ezequías, y así lo defiende el judío Trifón en un diálogo que escribió Justino, un cristiano del siglo II.", "f": "Se apoya en el plazo de Isaías 7:16, en el hijo de Isaías 8:3 y en que almá no es la palabra usual para virgen. Cuando la ley habla de vírgenes usa betulá, como en Deuteronomio 22:23.", "c": "El texto no dice quién es ella. El hijo de 8:3 se llama de otra forma, y el propio Rashi nota que por la edad no puede ser Ezequías." },
+    { "q": "Anuncia directamente a la virgen María", "a": "Lectura cristiana tradicional: católica, ortodoxa y protestante conservadora", "x": "Una señal de Dios tiene que ser algo fuera de lo común, y que una joven tenga un hijo no lo es. Traductores judíos ya habían puesto parthénos antes de Jesús.", "f": "Se apoya en Isaías 7:11, donde la señal se ofrece de lo profundo o de lo alto, en que 7:13 le habla a toda la casa de David, en la Septuaginta y en Mateo 1:22-23.", "c": "El versículo 16 ata al niño con dos reyes de hacia el 730 a. C. Hay que explicar cómo le servía a Acaz una señal de siete siglos después. Algunos responden que ese niño es otro: el hijo que Isaías llevaba al lado (7:3)." },
+    { "q": "Se cumple dos veces", "a": "Varios autores católicos y evangélicos", "x": "Hubo un niño en tiempos de Acaz, y ese niño apuntaba a otro mayor. En Jesús las palabras alcanzan todo su sentido.", "f": "Se apoya en Isaías 7:16 para lo cercano, y en Isaías 8:8, 9:6 y Mateo 1:23 para lo lejano.", "c": "Isaías no dice que habrá dos cumplimientos. Se llega a eso leyendo los dos Testamentos juntos." },
+    { "q": "Almá es «joven», y Mateo relee el texto", "a": "Lectura académica mayoritaria", "x": "Isaías habla de un nacimiento de su época, quizá en la casa del rey. Mateo, que ya cree en Jesús, encuentra en el griego un sentido nuevo.", "f": "Se apoya en el uso de almá, en el contexto de la guerra y en que la Septuaginta llama parthénos a Dina en Génesis 34:3.", "c": "No hay acuerdo sobre quién era la joven. Y en casi todos los casos parthénos sí quiere decir virgen: falta explicar por qué el traductor griego la escogió aquí." }
+  ],
+  "chocan": "Todas aceptan que almá nombra a una mujer joven y que Isaías habla delante de Acaz. Chocan en si la palabra quiere decir también virgen, y en si Isaías miraba a su tiempo, a Jesús o a los dos.",
+  "pregunta": "Lee Isaías 7:10-16 de corrido y después Mateo 1:18-25. ¿Qué ves en cada uno que no está en el otro?"
+}

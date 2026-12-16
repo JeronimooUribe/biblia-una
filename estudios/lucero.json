@@ -1,0 +1,40 @@
+{
+  "id": "lucero",
+  "t": "¿«Lucifer» está en la Biblia?",
+  "d": "El nombre sale en algunas Biblias, en Isaías 14:12. Qué palabra hay detrás, a quién se le dice y cómo llegó a ser nombre del diablo.",
+  "pasos": [
+    {
+      "t": "Una palabra que sale una vez",
+      "x": ["En Isaías 14:12 el hebreo dice heilél, hijo del alba. Es la única vez que sale en la Biblia hebrea. Casi todos la entienden como algo que brilla: el lucero, la estrella que se ve antes del sol.", "La Septuaginta puso heosfóros, «el que trae el alba». La Vulgata puso «Lucifer», que en latín es «el que trae la luz» y era el nombre común del lucero.", "La King James dejó la palabra latina. En español, entre las versiones de esta app, solo la de Stendal dice «Lucifer». Las demás dicen «lucero»."],
+      "p": [{ "r": "ISA.14.12", "v": ["rv1909", "sev", "bes", "kjv", "ylt", "vul", "lxx"], "w": ["H1966", "H7837"] }]
+    },
+    {
+      "t": "A quién se le dice",
+      "x": ["El capítulo avisa al comienzo: es un canto contra el rey de Babilonia. El canto se burla de él porque cayó.", "Los otros reyes muertos lo reciben abajo y le dicen que ahora es como ellos. Los gusanos lo cubren. La gente lo mira y pregunta: «¿Es este aquel varón que hacía temblar la tierra?».", "En medio están las frases más altas: quería subir al cielo, poner su trono por encima de las estrellas de Dios y ser semejante al Altísimo. El pasaje no nombra a Satanás ni a un ángel."],
+      "p": [{ "r": "ISA.14.4", "v": ["rv1909", "bes", "kjv"], "w": ["H4428", "H0894"] }, { "r": "ISA.14.10", "v": ["rv1909", "bes"] }, { "r": "ISA.14.11", "v": ["rv1909", "bes"] }, { "r": "ISA.14.13", "v": ["rv1909", "bes"] }, { "r": "ISA.14.14", "v": ["rv1909", "bes"], "w": ["H5945"] }, { "r": "ISA.14.16", "v": ["rv1909", "bes"], "w": ["H0376"] }]
+    },
+    {
+      "t": "Lucifer en el resto de la Vulgata",
+      "x": ["En la Vulgata de esta app la palabra sale cinco veces: Job 11:17, Job 38:32, Salmo 110:3, Isaías 14:12 y 2 Pedro 1:19. En las otras cuatro no habla de alguien malo. Es el lucero o la luz de la mañana.", "En 2 Pedro el lucero sale en el corazón de los creyentes. El griego dice fosfóros, «el que trae la luz», y solo sale ahí.", "En Apocalipsis Jesús dice de sí mismo que es la estrella de la mañana. Son otras palabras, astér y proinós. En el siglo IV hubo un obispo cristiano que se llamaba Lucifer."],
+      "p": [{ "r": "JOB.11.17", "v": ["rv1909", "bes", "vul"] }, { "r": "PSA.110.3", "v": ["rv1909", "vul"] }, { "r": "2PE.1.19", "v": ["rv1909", "kjv", "vul"], "w": ["G5459"] }, { "r": "REV.22.16", "v": ["rv1909", "bes", "vul"], "w": ["G0792", "G4407"] }]
+    },
+    {
+      "t": "El rey de Tiro",
+      "x": ["Ezequiel 28 se suele leer al lado. Primero habla al príncipe de Tiro: dijo «yo soy un dios», y se le responde que es hombre.", "Luego hay un canto por el rey de Tiro. Estuvo en Edén, en el huerto de Dios, y era perfecto hasta que se halló maldad en él. También habla de su mucho comercio.", "La Reina-Valera lo llama querubín. La BES dice que estaba «junto al querubín». La Septuaginta también los separa: «con el querubín». Tampoco aquí salen las palabras Satanás o diablo."],
+      "p": [{ "r": "EZK.28.2", "v": ["rv1909", "bes"] }, { "r": "EZK.28.12", "v": ["rv1909", "bes"] }, { "r": "EZK.28.13", "v": ["rv1909", "bes"] }, { "r": "EZK.28.14", "v": ["rv1909", "bes", "vul"] }, { "r": "EZK.28.16", "v": ["rv1909", "bes"] }]
+    },
+    {
+      "t": "Satanás cae del cielo",
+      "x": ["Hay textos que sí hablan de Satanás y de una caída. Jesús dice que lo veía caer del cielo como un rayo. Lo dice cuando los setenta vuelven de echar demonios.", "En Apocalipsis el dragón, «que se llama Diablo y Satanás», es lanzado a la tierra. Ninguno de los dos cita a Isaías.", "La Vida de Adán y Eva, que no está en ninguna Biblia usual, pone en boca del diablo casi las palabras de Isaías 14. La fecha de ese libro se discute. Entre los autores cristianos, Orígenes ya une los dos textos hacia el año 230."],
+      "p": [{ "r": "LUK.10.17", "v": ["rv1909", "bes"] }, { "r": "LUK.10.18", "v": ["rv1909", "bes", "kjv"], "w": ["G4567"] }, { "r": "REV.12.9", "v": ["rv1909", "bes"], "w": ["G1228", "G4567"] }, { "r": "ADE.15.3", "v": ["una"] }, { "r": "ADE.16.1", "v": ["una"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "Es el rey de Babilonia", "a": "Lectura judía, de reformadores como Calvino y de la mayoría de estudiosos", "x": "El canto dice a quién va dirigido. El lucero es una imagen: un rey que brilló más que todos y cayó. Lucifer no es un nombre propio, es una palabra latina.", "f": "Se apoya en Isaías 14:4, 14:16 y 14:22. En Lucas 10:15 se habla igual de una ciudad: Capernaum, levantada hasta el cielo, será abajada.", "c": "Las frases de 14:13-14 van más allá de lo que se sabe que dijera un rey. Los que no aceptan esta lectura preguntan por qué un hombre caería «del cielo»." },
+    { "q": "Es la caída del diablo", "a": "Lectura de autores cristianos antiguos como Orígenes, de buena parte de la tradición medieval y de muchos evangélicos", "x": "El rey es la ocasión, pero ningún hombre cabe en esas palabras. Quien quiso ser como el Altísimo y cayó del cielo es un ángel que se llenó de orgullo. De ahí viene el nombre de Lucifer.", "f": "Se apoya en Isaías 14:12-14, Ezequiel 28:13-16, Lucas 10:18 y Apocalipsis 12:9. 1 Timoteo 3:6 también junta el inflarse de orgullo con el diablo.", "c": "Isaías lo llama varón, y habla de gusanos, de sepultura y de presos. Ningún texto del Nuevo Testamento cita Isaías 14 para hablar de Satanás." },
+    { "q": "Habla del rey y, detrás, de Satanás", "a": "Varios autores católicos y evangélicos", "x": "El primer sentido es el rey. Pero el orgullo del rey repite otro anterior, y el texto deja ver a quien lo movía. Los profetas a veces hablan de algo cercano y de algo mayor.", "f": "Se apoya en que Ezequiel 28 pone al rey de Tiro en Edén, y en que en Apocalipsis 13:2 el dragón le da su poder y su trono a la bestia.", "c": "El pasaje no avisa que cambie de personaje. Queda por decir con qué regla se sabe qué frase es de cada uno." },
+    { "q": "Usa un relato antiguo sobre el lucero", "a": "Propuesta de una parte de los estudiosos", "x": "El lucero sube antes del sol y el sol lo borra. Los pueblos vecinos contaban historias de dioses que querían el trono más alto. Isaías toma esa imagen para burlarse del rey.", "f": "Se apoya en «hijo de la mañana» y en el monte de la reunión, al norte, de Isaías 14:13. En textos de Ugarit, más antiguos, el dios Baal vive en un monte del norte.", "c": "No se ha encontrado un relato igual, con un lucero que se rebela y cae. Lo que hay son parecidos." }
+  ],
+  "chocan": "Todas aceptan que «Lucifer» es la palabra latina para el lucero y que el canto nombra al rey de Babilonia. Chocan en si además habla del diablo.",
+  "pregunta": "Lee Isaías 14:4-20 de corrido. ¿Qué frases te suenan a un rey y cuáles te suenan a otra cosa?"
+}

@@ -1,0 +1,294 @@
+[
+  {
+    "id": "anas-suegro",
+    "t": "¿Por qué llevan a Jesús primero a Anás, si el sumo sacerdote de ese año era Caifás?",
+    "e": "Juicio y cruz",
+    "r": "JHN.18.13",
+    "d": "Juan dice que lo llevaron primero a Anás, «suegro de Caifás», y que Caifás era el pontífice «de aquel año». Mateo y Marcos no nombran a Anás.",
+    "p": [
+      { "r": "JHN.18.13", "v": ["rv1909", "blm"], "w": ["G0452", "G3995", "G0749"] }
+    ],
+    "pistas": [
+      { "x": "Lucas fecha la predicación del Bautista con «Anás y Caifás». En las ediciones críticas del griego, sumo sacerdote está en singular, arjieréos: un cargo para dos nombres; el griego que sigue la rv1909 lo trae en plural. En Hechos, Lucas llama a Anás arjieréus y nombra a Caifás después.",
+        "p": [{ "r": "LUK.3.2", "v": ["rv1909", "blm"], "w": ["G0749", "G0452"] }, { "r": "ACT.4.6", "v": ["rv1909", "blm"], "w": ["G0452", "G0749"] }] },
+      { "x": "En la ley, el sumo sacerdote no cambia por años. El homicida se queda en la ciudad de refugio «hasta que muera el gran sacerdote». Hebreos dice que los sacerdotes fueron muchos porque la muerte no los dejaba seguir.",
+        "p": [{ "r": "NUM.35.25", "v": ["rv1909"] }, { "r": "HEB.7.23", "v": ["rv1909"] }] },
+      { "x": "El historiador Josefo, hacia el año 93, cuenta que el romano Quirinio puso a Anás, hijo de Set, como sumo sacerdote, que el gobernador Valerio Grato se lo quitó y que después llegó Caifás. Dice también que cinco hijos de Anás fueron sumos sacerdotes (Antigüedades 18.26, 18.34-35 y 20.198).",
+        "p": [{ "r": "JHN.11.49", "v": ["rv1909"], "w": ["G2533", "G0749"] }] },
+      { "x": "Ante Anás, el texto llama «pontífice» al que interroga a Jesús. Después dice que Anás lo envió atado a Caifás. La rv1909 traduce «le había enviado», como algo que ya pasó antes; blm traduce «lo envió», después. El verbo griego es apésteilen.",
+        "p": [{ "r": "JHN.18.19", "v": ["rv1909"], "w": ["G0749"] }, { "r": "JHN.18.24", "v": ["rv1909", "blm"], "w": ["G0649", "G2533"] }] }
+    ],
+    "no": "Juan no dice por qué lo llevaron primero a Anás: solo da el dato de que era suegro de Caifás. Tampoco dice que Anás mandara sobre Caifás. Mateo y Marcos no cuentan esa parada.",
+    "salidas": [
+      { "q": "Para muchos judíos, Anás seguía siendo sumo sacerdote",
+        "a": "Comentaristas que leen el relato con la ley de Moisés y la Misná",
+        "x": "La ley pone al sumo sacerdote hasta su muerte. Roma lo quitaba y lo ponía, pero eso no cambiaba la ley. La Misná dice que el que dejó el cargo es igual al que lo tiene, salvo en dos ofrendas (Horayot 3:4). Por eso Lucas nombra a los dos y Juan lleva a Jesús primero ante Anás.",
+        "c": "La Misná es de hacia el año 200. Y Juan mismo llama a Caifás el sumo sacerdote «de aquel año» y en 18:24 le da el título a él, no a Anás." },
+      { "q": "Anás era el que mandaba en la familia",
+        "a": "Historiadores de la época de Jesús y muchos comentaristas que se apoyan en Josefo",
+        "x": "Josefo muestra a una sola familia en el cargo por décadas: Anás, cinco hijos y su yerno Caifás. Caifás tenía el puesto; Anás tenía el peso. Llevar a Jesús primero donde él era ir donde se decidían las cosas, antes del trámite oficial.",
+        "c": "Ningún evangelio dice que Anás mandara a Caifás. Mateo y Marcos cuentan todo el juicio sin nombrarlo, y lo que pasa ante él en Juan es corto." },
+      { "q": "Lucas y Juan confunden el cargo",
+        "a": "Algunos críticos que ven errores de historia en los evangelios",
+        "x": "Lucas habla de dos sumos sacerdotes a la vez y en Hechos le da el título a Anás cuando ya no lo tenía. Juan dice «de aquel año», como si el cargo cambiara cada año. Para ellos, los autores escriben de lejos y mezclan los títulos.",
+        "c": "«De aquel año» también puede querer decir «en aquel año» en que pasó todo. Y si la Misná trata como sumo sacerdote al que dejó el cargo, el título de Anás no sería un error." }
+    ],
+    "pregunta": "¿Qué pesa más para entender un título: cómo lo usa la ley, cómo lo usa Roma o cómo lo usa el que escribe?"
+  },
+  {
+    "id": "juicio-de-noche",
+    "t": "¿Por qué el concilio juzga a Jesús de noche, si la Misná manda juzgar de día los casos de muerte?",
+    "e": "Juicio y cruz",
+    "r": "MAT.26.59",
+    "d": "Prenden a Jesús de noche y lo llevan donde Caifás, donde ya están reunidos escribas y ancianos. Buscan testigos y lo declaran culpado de muerte. Afuera, Pedro lo niega antes de que cante el gallo.",
+    "p": [
+      { "r": "MAT.26.57-59", "v": ["rv1909"], "w": ["G4892", "G2289"] },
+      { "r": "MAT.26.66", "v": ["rv1909"] }
+    ],
+    "pistas": [
+      { "x": "Marcos y Mateo cuentan otra reunión «por la mañana» antes de llevarlo a Pilato. Lucas no cuenta preguntas del concilio de noche: dice que lo llevaron al concilio «cuando fue de día».",
+        "p": [{ "r": "MRK.15.1", "v": ["rv1909"] }, { "r": "LUK.22.66", "v": ["rv1909"], "w": ["G2250", "G4892"] }] },
+      { "x": "En Hechos, los sacerdotes prenden a Pedro y a Juan y los dejan en la cárcel «hasta el día siguiente; porque era ya tarde». Al otro día se reúnen, y Anás y Caifás están ahí.",
+        "p": [{ "r": "ACT.4.3", "v": ["rv1909", "blm"] }, { "r": "ACT.4.5-6", "v": ["rv1909"] }] },
+      { "x": "La Misná, escrita hacia el año 200, dice que en los casos de muerte el juicio y la sentencia se dan de día, que la condena no se da el mismo día sino al siguiente, y que por eso no se juzga en víspera de sábado ni de fiesta (Sanedrín 4:1). Jeremías ya dice «juzgad de mañana juicio».",
+        "p": [{ "r": "JER.21.12", "v": ["rv1909"] }] },
+      { "x": "Marcos dice que esa noche «todos le condenaron». Lucas dice que José de Arimatea era «senador» y que «no había consentido en el consejo ni en los hechos de ellos».",
+        "p": [{ "r": "MRK.14.64", "v": ["rv1909"], "w": ["G2632"] }, { "r": "LUK.23.50-51", "v": ["rv1909"] }] }
+    ],
+    "no": "Los evangelios no dicen que alguien protestara por la hora, ni citan una ley que lo prohibiera. La ley de Moisés no dice nada de juicios de noche: la regla está en la Misná.",
+    "salidas": [
+      { "q": "Fue un juicio contra sus propias reglas",
+        "a": "Walter M. Chandler, abogado, en 1908, y muchos autores cristianos después",
+        "x": "La Misná pide juicio de día, condena al día siguiente y nada en víspera de fiesta. Aquí todo pasa en una noche, en víspera de Pascua, con testigos que no concuerdan. Los jueces rompieron sus propias leyes para llegar a una muerte ya decidida.",
+        "c": "La Misná se escribió unos 170 años después y recoge reglas de los rabinos. No se sabe si el concilio de los sacerdotes, antes del año 70, las seguía." },
+      { "q": "La Misná no describe aquel concilio",
+        "a": "Herbert Danby, traductor de la Misná, en un artículo de hacia 1920, y otros estudiosos",
+        "x": "Hasta el año 70 el concilio lo presidían los sumos sacerdotes, y Hechos dice que los del sumo sacerdote eran de la secta de los saduceos (5:17). La Misná pone por escrito, hacia el 200, lo que enseñaban los rabinos. Medir el juicio de Jesús con esa regla es medirlo con una ley que quizá aún no se usaba.",
+        "c": "Hechos 4 muestra a los sacerdotes esperando el día siguiente para juzgar a Pedro y a Juan, y Jeremías ya pide juzgar de mañana. La costumbre de juzgar de día parece más vieja que la Misná." },
+      { "q": "De noche se preparó el caso; de día se juzgó",
+        "a": "Comentaristas que leen juntos los cuatro evangelios",
+        "x": "La reunión de noche fue para buscar testigos y una acusación. La decisión formal vino «por la mañana», como dicen Marcos y Mateo, y Lucas solo cuenta esa. Así la sentencia sí se dio de día, antes de llevarlo a Pilato.",
+        "c": "Marcos dice que esa noche «todos le condenaron ser culpado de muerte», y Mateo cuenta lo mismo. Eso suena ya a sentencia, no a preparación." }
+    ],
+    "pregunta": "Para medir un hecho con una ley, ¿qué hace falta saber primero: qué decía la ley, o si esa ley ya se usaba ese día?"
+  },
+  {
+    "id": "dos-copas",
+    "t": "¿Por qué Lucas cuenta dos copas en la última cena?",
+    "e": "Juicio y cruz",
+    "r": "LUK.22.17",
+    "d": "Jesús toma una copa, da gracias y dice «partidlo entre vosotros». Después toma el pan. Y «después que hubo cenado» toma otra copa. Mateo y Marcos cuentan una sola.",
+    "p": [
+      { "r": "LUK.22.17-18", "v": ["rv1909", "blm"], "w": ["G4221"] },
+      { "r": "LUK.22.19-20", "v": ["rv1909"], "w": ["G4221", "G1172"] }
+    ],
+    "pistas": [
+      { "x": "Pablo, en una carta de hacia el año 55, cuenta la copa «después de haber cenado», como el segundo vaso de Lucas, y con casi las mismas palabras: «el nuevo pacto en mi sangre». Pablo no nombra una copa antes del pan.",
+        "p": [{ "r": "1CO.11.25", "v": ["rv1909"], "w": ["G4221"] }] },
+      { "x": "Lucas dice que Jesús deseaba comer «esta pascua». La Misná, escrita hacia el año 200, manda que en la cena de Pascua aun el más pobre tenga cuatro copas de vino. La tercera va con la bendición después de comer (Pesajim 10:1 y 10:7).",
+        "p": [{ "r": "LUK.22.15", "v": ["rv1909"] }] },
+      { "x": "Pablo habla de «la copa de bendición» y la nombra antes que el pan. La Didajé, un escrito cristiano que muchos fechan entre los años 70 y 110, también da gracias primero por la copa y después por el pan partido (Didajé 9).",
+        "p": [{ "r": "1CO.10.16", "v": ["rv1909"], "w": ["G4221", "G2129"] }] },
+      { "x": "Un manuscrito griego, el códice de Beza, y algunos manuscritos latinos antiguos no traen el final del versículo 19 ni el 20. En ellos queda una sola copa, antes del pan. Otros, latinos y siríacos, cambian el orden. Todos los demás manuscritos griegos traen el texto largo.",
+        "p": [{ "r": "LUK.22.20", "v": ["rv1909", "vul"] }] }
+    ],
+    "no": "Lucas no numera las copas ni dice que la primera fuera de Pascua y la segunda no. Tampoco dice que bebieran dos veces lo mismo.",
+    "salidas": [
+      { "q": "Son dos copas de la cena de Pascua",
+        "a": "Comentaristas que leen la cena como una Pascua judía",
+        "x": "Lucas dice que era «esta pascua», y en la Pascua había varias copas. La primera abre la cena; la de «después que hubo cenado» es la copa de bendición, la que Pablo llama así. Lucas guarda el orden de la mesa; Mateo y Marcos solo cuentan la copa que Jesús explicó.",
+        "c": "Las cuatro copas se conocen por la Misná, de hacia el año 200. No se sabe si en tiempos de Jesús la cena ya tenía ese orden. Y Juan abre el relato de esa cena con «antes de la fiesta de la Pascua» (13:1)." },
+      { "q": "Lucas escribió una sola copa; la segunda se añadió",
+        "a": "Westcott y Hort, en su edición griega de 1881, y una minoría de estudiosos",
+        "x": "Es más fácil que un copista añadiera las palabras conocidas de Pablo a que alguien quitara las palabras de la sangre. El texto corto tiene un orden raro, copa y pan, y por eso parece el original. Así se lee en el códice de Beza y en algunos manuscritos latinos antiguos.",
+        "c": "Todos los manuscritos griegos menos uno traen el texto largo. Según Metzger, el comité de la edición griega de las Sociedades Bíblicas se dividió, y la mayoría dejó el texto largo por su apoyo tan amplio." },
+      { "q": "Lucas junta dos recuerdos de la cena",
+        "a": "Heinz Schürmann, en un estudio de 1953, y otros estudiosos del Nuevo Testamento",
+        "x": "En 15 a 18 Jesús dice que no comerá ni beberá más hasta el reino: es una despedida. En 19 y 20 están las palabras que las iglesias repetían, muy cerca de Pablo. Lucas pone las dos cosas juntas sin borrar ninguna, y por eso salen dos copas.",
+        "c": "Lucas no dice que tenga dos fuentes. Es una explicación de cómo se escribió el texto, y ningún manuscrito la muestra." }
+    ],
+    "pregunta": "Cuando un texto trae un detalle que los otros no traen, ¿qué preguntas antes: qué significa, o de dónde viene?"
+  },
+  {
+    "id": "lavatorio-sin-pan",
+    "t": "¿Por qué Juan cuenta que Jesús lavó los pies y no cuenta el pan y el vino?",
+    "e": "Juicio y cruz",
+    "r": "JHN.13.5",
+    "d": "En Mateo, Marcos y Lucas, en la última cena Jesús toma pan y copa. Juan dedica cinco capítulos a esa noche y no lo nombra. Cuenta otra cosa: Jesús se quita la ropa, se ciñe una toalla y lava los pies.",
+    "p": [
+      { "r": "JHN.13.4-5", "v": ["rv1909", "blm"], "w": ["G3538"] }
+    ],
+    "pistas": [
+      { "x": "Pablo, hacia el año 55, ya escribe lo del pan como algo que recibió y enseñó: «la noche que fue entregado, tomó pan». En Juan, las palabras de comer su carne y beber su sangre están en el capítulo 6, en la sinagoga de Capernaum.",
+        "p": [{ "r": "1CO.11.23-24", "v": ["rv1909"] }, { "r": "JHN.6.54", "v": ["rv1909"] }] },
+      { "x": "En la ley, Aarón y sus hijos se lavan manos y pies antes de entrar al tabernáculo o de acercarse al altar, «y no morirán». El día en que los consagran como sacerdotes, es Moisés quien los lava.",
+        "p": [{ "r": "EXO.30.19-21", "v": ["rv1909"] }, { "r": "LEV.8.6", "v": ["rv1909"] }] },
+      { "x": "La traducción griega antigua usa dos verbos: lúo para el baño entero de la consagración, y nípto para lavar manos y pies. Jesús le dice a Pedro que el que está bañado, leluménos, solo necesita lavarse, nípsasthai, los pies.",
+        "p": [{ "r": "JHN.13.10", "v": ["rv1909", "blm"], "w": ["G3068", "G3538"] }, { "r": "EXO.29.4", "v": ["rv1909", "lxx"] }] },
+      { "x": "Lavar los pies de otro era tarea de siervos: Abigail se ofrece como sierva «que lave los pies de los siervos de mi señor». Jesús dice: «vosotros también debéis lavar los pies los unos a los otros».",
+        "p": [{ "r": "1SA.25.41", "v": ["rv1909"] }, { "r": "JHN.13.14", "v": ["rv1909"], "w": ["G3538"] }] }
+    ],
+    "no": "Juan no dice que esa noche no hubiera pan y vino. Habla de una cena y del pan mojado que Jesús le da a Judas, y no dice más. Tampoco llama sacerdotes a los discípulos.",
+    "salidas": [
+      { "q": "Juan escribió cuando ya se conocían los otros",
+        "a": "Clemente de Alejandría, hacia el año 200, según cuenta Eusebio, y muchos comentaristas",
+        "x": "Clemente decía que Juan, viendo que los hechos ya estaban contados en los otros evangelios, escribió un evangelio «espiritual». No repite el pan y el vino porque todos los conocían. Cuenta lo que faltaba: el Señor que sirve.",
+        "c": "Juan no dice que conociera los otros evangelios, y muchos estudiosos piensan que escribió aparte. Además repite hechos que ya estaban contados, como la multiplicación de los panes." },
+      { "q": "Juan ya habló del pan en el capítulo 6",
+        "a": "Muchos comentaristas católicos, ortodoxos y protestantes",
+        "x": "En Capernaum Jesús dice «el que come mi carne y bebe mi sangre tiene vida eterna». Juan pone ahí el sentido del pan y el vino. En la cena pone lo que eso significa en la vida: el Señor que se abaja y manda hacer lo mismo.",
+        "c": "El capítulo 6 pasa cerca de otra Pascua (6:4) y en otro lugar, y no habla de copa ni de cena. Otros leen esas palabras como creer en Jesús, no como el pan de la cena." },
+      { "q": "El lavado es un rito que se manda hacer",
+        "a": "Ambrosio de Milán, hacia el año 390, y grupos cristianos que lo practican hasta hoy",
+        "x": "Jesús dice «debéis» y «ejemplo os he dado». En Milán se lavaban los pies a los recién bautizados, y Ambrosio lo defendía aunque en Roma no se hacía. Para ellos Juan no cambia el pan por otra cosa: añade un mandato más de esa noche.",
+        "c": "Ningún otro texto del Nuevo Testamento muestra el lavado como rito de la iglesia. 1 Timoteo 5:10 lo pone entre las obras de una viuda, junto a la hospitalidad." }
+    ],
+    "pregunta": "Si un autor calla algo que otros cuentan, ¿qué hace falta para decir por qué lo calló?"
+  },
+  {
+    "id": "himno-al-salir",
+    "t": "¿Qué himno cantaron antes de salir al monte de las Olivas?",
+    "e": "Juicio y cruz",
+    "r": "MAT.26.30",
+    "d": "Mateo y Marcos cierran la cena con una frase: «habiendo cantado el himno», salieron. No dicen cuál. Lucas y Juan no cuentan ningún canto.",
+    "p": [
+      { "r": "MAT.26.30", "v": ["rv1909", "blm"], "w": ["G5214"] },
+      { "r": "MRK.14.26", "v": ["rv1909"], "w": ["G5214"] }
+    ],
+    "pistas": [
+      { "x": "En griego no hay sustantivo «himno»: es el verbo himnéo, cantar alabanzas, en plural. La rv1909 pone «el himno», con artículo; blm pone «un himno». El verbo sale cuatro veces en el Nuevo Testamento; en Hebreos cita el Salmo 22.",
+        "p": [{ "r": "HEB.2.12", "v": ["rv1909"], "w": ["G5214"] }] },
+      { "x": "La Misná, escrita hacia el año 200, manda cantar en la noche de Pascua el Hallel, los Salmos 113 a 118: una parte antes de la comida y el resto al final, con la cuarta copa (Pesajim 10:6-7).",
+        "p": [{ "r": "PSA.113.1", "v": ["rv1909"] }, { "r": "PSA.114.1", "v": ["rv1909"] }] },
+      { "x": "El último salmo del Hallel dice «la piedra que desecharon los edificadores» y «bendito el que viene en nombre de Jehová». Días antes, Jesús citó la piedra en el templo, y la gente le gritó «bendito el que viene» al entrar en Jerusalén.",
+        "p": [{ "r": "PSA.118.22", "v": ["rv1909"] }, { "r": "MAT.21.42", "v": ["rv1909"] }] },
+      { "x": "Juan abre el relato de esa cena con «antes de la fiesta de la Pascua». No cuenta un canto: cuenta una larga oración de Jesús, y después dice que salió con sus discípulos al otro lado del arroyo de Cedrón.",
+        "p": [{ "r": "JHN.13.1", "v": ["rv1909"] }, { "r": "JHN.18.1", "v": ["rv1909"] }] }
+    ],
+    "no": "Ningún evangelio dice que fuera el Hallel, ni que fuera un salmo. Tampoco dice que Jesús cantara solo: el verbo está en plural.",
+    "salidas": [
+      { "q": "Fue el Hallel de la Pascua",
+        "a": "Joachim Jeremias, en Las palabras eucarísticas de Jesús, y muchos comentaristas",
+        "x": "Mateo, Marcos y Lucas dicen que era la cena de Pascua. La Pascua se cerraba con el Hallel, y el canto viene justo al final de la cena, antes de salir. Jeremias lo cuenta entre las señales de que fue una Pascua judía.",
+        "c": "La regla se conoce por la Misná, de hacia el año 200, y no se sabe si antes ya era igual. Y Juan abre el relato de la cena con «antes de la fiesta de la Pascua», y no cuenta canto." },
+      { "q": "No se sabe qué cantaron",
+        "a": "Estudiosos que dudan que la cena fuera como la Pascua de la Misná, como Jonathan Klawans, en 2001",
+        "x": "El verbo solo dice que alabaron cantando. La cena de Pascua con su orden fijo se describe después del año 70, cuando ya no había templo. Klawans dice que reclinarse, el pan, el vino y el canto se daban en casi cualquier comida judía. Pudo ser un salmo u otro canto. Ponerle nombre es decir más de lo que dice el texto.",
+        "c": "Si tres evangelios llaman Pascua a esa cena, el Hallel es lo más probable que se cantara ahí. Que el texto no lo nombre no prueba que fuera otro canto." },
+      { "q": "Cantaron lo que estaba por pasar",
+        "a": "Lectura de predicadores y de muchos comentaristas cristianos",
+        "x": "Si era el Hallel, salieron cantando «la piedra que desecharon», «tomaré la copa de la salud» y «atad víctimas con cuerdas a los cuernos del altar». Horas después a Jesús lo rechazan, pide que pase de él «este vaso» y lo llevan atado.",
+        "c": "Depende de que fuera el Hallel, y eso no lo dice el texto. Y el salmo habla de una fiesta en el templo; no dice que hable del Mesías." }
+    ],
+    "pregunta": "Si el texto no nombra algo, ¿cuándo basta la costumbre de la época para llenar el hueco?"
+  },
+  {
+    "id": "vino-con-mirra",
+    "t": "¿Qué le dieron a beber a Jesús antes de crucificarlo, y por qué no lo quiso?",
+    "e": "Juicio y cruz",
+    "r": "MRK.15.23",
+    "d": "Al llegar al Gólgota le dan de beber. Marcos dice vino mezclado con mirra; Mateo, en la rv1909, vinagre mezclado con hiel. Jesús no lo toma. Más tarde, en la cruz, sí toma el vinagre (Juan 19:30).",
+    "p": [
+      { "r": "MRK.15.23", "v": ["rv1909", "blm"], "w": ["G4669", "G3631"] },
+      { "r": "MAT.27.34", "v": ["rv1909", "bes"], "w": ["G5521"] }
+    ],
+    "pistas": [
+      { "x": "Los manuscritos de Mateo no dicen lo mismo. Los que sigue la rv1909 dicen «vinagre»; otros dicen «vino», y así traducen bes y la Vulgata. Todos traen hiel, jolé.",
+        "p": [{ "r": "MAT.27.34", "v": ["rv1909", "bes", "vul"], "w": ["G5521"] }] },
+      { "x": "El Salmo 69 dice «pusiéronme además hiel por comida, y en mi sed me dieron a beber vinagre». En la traducción griega antigua, hiel es jolé, la palabra de Mateo. En el Nuevo Testamento sale solo ahí y en Hechos 8:23.",
+        "p": [{ "r": "PSA.69.21", "v": ["rv1909", "lxx"] }] },
+      { "x": "Proverbios dice «dad la cerveza al desfallecido, y el vino a los de amargo ánimo». El Talmud de Babilonia, terminado hacia el año 500, cita ese versículo y dice que al que llevaban a ejecutar le daban vino con incienso para aturdirlo, y que lo traían mujeres nobles de Jerusalén (Sanedrín 43a).",
+        "p": [{ "r": "PRO.31.6", "v": ["rv1909"] }] },
+      { "x": "La noche antes, Jesús dijo «no beberé más de este fruto de la vid» hasta beberlo nuevo en el reino. Marcos usa un verbo, smirnídso, mezclar con mirra. La palabra mirra, smírna, sale solo dos veces: con los magos y en la sepultura (Juan 19:39).",
+        "p": [{ "r": "MAT.26.29", "v": ["rv1909"] }, { "r": "MAT.2.11", "v": ["rv1909"], "w": ["G4666"] }] }
+    ],
+    "no": "Ningún evangelio dice quién preparó la bebida, ni que fuera para quitar el dolor, ni por qué Jesús no la quiso.",
+    "salidas": [
+      { "q": "Era un calmante y no lo quiso",
+        "a": "Muchos comentaristas, que leen la escena con Proverbios y el Talmud",
+        "x": "El vino con mirra aturdía. Era una piedad que se tenía con el condenado. Jesús lo prueba, sabe qué es y no lo toma: quiere estar despierto en lo que le toca sufrir. Marcos da el dato de la bebida; Mateo cuenta lo mismo con otra palabra.",
+        "c": "El Talmud es siglos posterior y habla de incienso, no de mirra. Ningún texto dice que la mirra aturda ni que Jesús lo rechazara por eso." },
+      { "q": "Mateo lo cuenta con las palabras del Salmo 69",
+        "a": "Parte de los estudiosos del Nuevo Testamento y comentaristas cristianos",
+        "x": "Mateo cambia la mirra por hiel, la palabra del salmo, para que el lector vea al justo que sufre. Lo que en Marcos parece un gesto de piedad, en Mateo es una burla más: le dan algo amargo. Por eso Jesús lo prueba y no lo quiere.",
+        "c": "Mateo no dice aquí «para que se cumpliese», como hace otras veces. Y no se sabe si Mateo escribió vino o vinagre: los manuscritos no se ponen de acuerdo." },
+      { "q": "Es la misma bebida dicha de dos maneras",
+        "a": "Agustín de Hipona, en Concordancia de los evangelistas, hacia el año 400, y quienes armonizan los relatos",
+        "x": "La mirra es muy amarga. Agustín dice que Mateo pone hiel para decir lo amargo de la bebida. Marcos dice de qué era la mezcla; Mateo dice a qué sabía. Mateo dice que la probó, Marcos que no la tomó: no hay dos bebidas.",
+        "c": "Explica la palabra, pero no por qué Mateo escogió justo la del salmo. Y si la mirra calmaba, no explica por qué Mateo lo cuenta como algo amargo." }
+    ],
+    "pregunta": "Cuando dos relatos usan palabras distintas, ¿cómo sabes si cambia el hecho o solo la manera de contarlo?"
+  },
+  {
+    "id": "cien-libras",
+    "t": "¿Para qué trae Nicodemo cien libras de mirra y áloes para un solo cuerpo?",
+    "e": "Juicio y cruz",
+    "r": "JHN.19.39",
+    "d": "Juan dice que Nicodemo, el que antes vino de noche, trae una mezcla de mirra y áloes, «como cien libras». Una libra romana pesaba unos 327 gramos: son unos 33 kilos.",
+    "p": [
+      { "r": "JHN.19.39-40", "v": ["rv1909", "blm"], "w": ["G4666", "G0250", "G3046"] }
+    ],
+    "pistas": [
+      { "x": "Al rey Asa lo pusieron en una litera llena de aromas y le hicieron «una quema muy grande». El historiador Josefo cuenta que en el entierro del rey Herodes iban quinientos sirvientes llevando especias (Antigüedades 17.199).",
+        "p": [{ "r": "2CH.16.14", "v": ["rv1909"] }] },
+      { "x": "Días antes, María unge a Jesús con una libra de nardo, y él dice «para el día de mi sepultura ha guardado esto». La palabra libra, lítra, sale solo dos veces en el Nuevo Testamento: ahí y en las cien libras.",
+        "p": [{ "r": "JHN.12.3", "v": ["rv1909"], "w": ["G3046"] }, { "r": "JHN.12.7", "v": ["rv1909"] }] },
+      { "x": "La mirra, smírna, sale solo dos veces en el Nuevo Testamento: en los regalos de los magos que adoran al niño, y aquí. Juan es el único que nombra el áloe.",
+        "p": [{ "r": "MAT.2.11", "v": ["rv1909"], "w": ["G4666"] }] },
+      { "x": "Mateo, Marcos y Lucas no nombran a Nicodemo. Lucas dice que las mujeres vieron cómo fue puesto el cuerpo y que después prepararon especias; Marcos, que pasado el sábado las compraron «para venir á ungirle».",
+        "p": [{ "r": "LUK.23.55-56", "v": ["rv1909"] }, { "r": "MRK.16.1", "v": ["rv1909"] }] }
+    ],
+    "no": "Juan no dice para qué era tanta cantidad, ni que se la pusieran toda encima. Dice que lo sepultaron «como es costumbre de los Judíos»; no habla de embalsamar.",
+    "salidas": [
+      { "q": "Lo enterraron como a un rey",
+        "a": "Raymond Brown, en su comentario de Juan de 1970, y otros comentaristas",
+        "x": "Juan llama rey a Jesús en todo el juicio y en el letrero de la cruz. Al final le dan entierro de rey: una cantidad de especias como en los funerales de Asa o de Herodes, y un sepulcro nuevo en un huerto, donde no se había puesto a nadie.",
+        "c": "Juan no dice que fuera entierro de rey. Nicodemo podía ser solo generoso, y «como cien libras» puede ser un cálculo a ojo." },
+      { "q": "Lo trataron como a un muerto que se iba a deshacer",
+        "a": "Juan Crisóstomo, en sus homilías sobre el evangelio de Juan, hacia el año 390",
+        "x": "Para Crisóstomo, José y Nicodemo todavía veían a Jesús como a un simple hombre. Trajeron especias de las que más conservan un cuerpo, para que no se corrompiera pronto. Hicieron mucho, pero sin esperar que se levantara.",
+        "c": "Juan no dice qué pensaban. Dice que era la costumbre de sepultar, no que quisieran conservarlo. Y las especias también se usaban para honrar, no solo para conservar." },
+      { "q": "El que vino de noche ahora se deja ver",
+        "a": "Lectura de predicadores y de muchos comentaristas cristianos",
+        "x": "Juan recuerda que Nicodemo es el que vino «de noche», y que José era discípulo «secreto por miedo de los Judíos». Ahora los dos piden el cuerpo y gastan a la vista de todos. La cantidad dice cuánto cambió el que antes se escondía.",
+        "c": "Juan no dice que Nicodemo se hiciera discípulo. Sale en tres escenas, y en 3:2 solo llama a Jesús maestro venido de Dios." }
+    ],
+    "pregunta": "Cuando un número parece exagerado, ¿qué te dice más: la cantidad misma, o lo que el autor contó antes de esa persona?"
+  },
+  {
+    "id": "algunos-dudaban",
+    "t": "Si lo estaban viendo y lo adoraban, ¿por qué algunos dudaban?",
+    "e": "Juicio y cruz",
+    "r": "MAT.28.17",
+    "d": "Los once van a Galilea, al monte que Jesús les dijo. Lo ven y lo adoran. Mateo añade «mas algunos dudaban» y no dice quiénes eran ni si dejaron de dudar.",
+    "p": [
+      { "r": "MAT.28.16-17", "v": ["rv1909", "blm"], "w": ["G1365", "G4352"] }
+    ],
+    "pistas": [
+      { "x": "El verbo es distádso: titubear, quedar entre dos. Sale solo dos veces en el Nuevo Testamento, las dos en Mateo. La otra es Pedro sobre el agua: «¿por qué dudaste?». En esa escena también, enseguida, los del barco lo adoran.",
+        "p": [{ "r": "MAT.14.31", "v": ["rv1909"], "w": ["G1365"] }, { "r": "MAT.14.33", "v": ["rv1909"], "w": ["G4352"] }] },
+      { "x": "En griego no hay palabra para «algunos». Dice hoi de: puede leerse «pero unos dudaron» o «pero ellos dudaron». La Vulgata pone quidam, «algunos», como casi todas las traducciones.",
+        "p": [{ "r": "MAT.28.17", "v": ["rv1909", "vul"], "w": ["G1365"] }] },
+      { "x": "Lucas cuenta que en Jerusalén, con Jesús delante, los discípulos «no creyéndolo aún de gozo», y él les pide algo de comer. Juan cuenta que Tomás no quiso creer sin ver las heridas.",
+        "p": [{ "r": "LUK.24.41", "v": ["rv1909"] }, { "r": "JHN.20.25", "v": ["rv1909"] }] },
+      { "x": "Pablo dice que Jesús se apareció una vez a más de quinientos hermanos juntos, y no dice dónde. En Mateo, antes del monte, solo lo han visto las mujeres.",
+        "p": [{ "r": "1CO.15.6", "v": ["rv1909"] }, { "r": "MAT.28.9-10", "v": ["rv1909"] }] }
+    ],
+    "no": "Mateo no dice que Jesús reprendiera a los que dudaban, ni que la duda se acabara. Lo siguiente que cuenta es que Jesús se acerca y les habla a todos.",
+    "salidas": [
+      { "q": "Dudaron algunos de los once",
+        "a": "La mayoría de las traducciones y muchos comentaristas, como las notas de la Biblia NET",
+        "x": "Mateo nombra solo a los once en el monte. Unos adoran y otros titubean, y aun así Jesús les da a todos la misión. Mateo no esconde la duda de los primeros testigos: la deja escrita junto a la adoración.",
+        "c": "Mateo no explica qué dudaban si lo tenían delante. Y si eran de los once, no dice que la duda se acabara antes de mandarlos." },
+      { "q": "Dudaron otros que estaban allí",
+        "a": "A. T. Robertson, en 1930, y antes el comentario de Jamieson, Fausset y Brown, de 1871",
+        "x": "Pablo habla de más de quinientos que lo vieron juntos, y un monte en Galilea sería un buen lugar. Para Robertson, los once ya estaban convencidos y los que dudaban eran otros que estaban ahí. Jamieson, Fausset y Brown piensan en algunos de esos quinientos.",
+        "c": "Mateo no dice que hubiera nadie más que los once. Y en Mateo los once tampoco lo habían visto antes: también para ellos era la primera vez." },
+      { "q": "Todos adoraron y todos titubearon",
+        "a": "Donald Hagner, en su comentario de Mateo de 1995, y otros estudiosos",
+        "x": "El griego puede leerse «y ellos dudaron». Distádso no es no creer: es quedar entre dos, como Pedro sobre el agua, que duda y luego ve a los otros adorar. Adorar y titubear van juntos en el mismo grupo.",
+        "c": "En Mateo no hay otro caso de hoi de que repita el mismo sujeto del verbo anterior: lo normal es que marque a otro grupo. Por eso casi todos traducen «algunos»." }
+    ],
+    "pregunta": "Cuando una frase se puede traducir de dos maneras, ¿qué miras para escoger: la gramática, el resto del libro o lo que te parece lógico?"
+  }
+]

@@ -1,0 +1,303 @@
+{
+  "id": "israel",
+  "t": "¿Quién es Israel hoy y a quién le tocan las promesas?",
+  "d": "Dios le prometió a Abraham una descendencia y una tierra para siempre. Pablo dice que los de Cristo son esa descendencia. Cada respuesta deja textos por explicar.",
+  "inicio": "pacto",
+  "nodos": {
+    "pacto": {
+      "x": "Dios hace pacto con Abraham y con su descendencia. Le promete ser su Dios y darle la tierra de Canaán. Dos veces dice que es para siempre: olám.",
+      "p": [
+        { "r": "GEN.17.7-8", "v": ["rv1909", "blm"], "w": ["H5769", "H2233"] }
+      ],
+      "q": "¿Quién es hoy esa descendencia a la que Dios le prometió?",
+      "op": [
+        {
+          "b": "El pueblo judío: los hijos de Jacob y los que se convierten a su fe",
+          "s": "Si es así, la promesa sigue en el pueblo de Israel y en su pacto. Te toca explicar a Pablo cuando les dice a creyentes de otras naciones que ellos son la simiente de Abraham.",
+          "va": "simiente"
+        },
+        {
+          "b": "Los que creen en Cristo, judíos o no: la fe hace hijos de Abraham",
+          "s": "Si es así, la descendencia se cuenta por la fe y no por la sangre. Te toca decir qué le queda al Israel de sangre que no cree en Jesús.",
+          "va": "desechado"
+        },
+        {
+          "b": "Los dos: Israel por nacimiento, y los creyentes por la fe",
+          "s": "Si es así, hay dos maneras de ser de Abraham. Te toca decir si forman un solo pueblo o dos, y a cuál le toca la tierra.",
+          "va": "pared"
+        }
+      ]
+    },
+    "simiente": {
+      "x": "Dices que la descendencia es el pueblo judío. Pablo, que era judío, les escribe a creyentes de Galacia que no lo eran.",
+      "p": [
+        { "r": "GAL.3.7", "v": ["rv1909", "blm"] },
+        { "r": "GAL.3.29", "v": ["rv1909", "blm"], "w": ["G4690"] }
+      ],
+      "q": "¿Qué haces con «la simiente de Abraham sois»?",
+      "op": [
+        {
+          "b": "Es la lectura de Pablo. La Torá no la da, y el pacto es de Israel",
+          "s": "Si es así, lees las promesas sin el Nuevo Testamento como autoridad. Te toca decir qué parte tienen las naciones en la bendición de Abraham.",
+          "va": "naciones"
+        },
+        {
+          "b": "Los creyentes heredan la salvación; la tierra y el reino siguen siendo de Israel",
+          "s": "Si es así, la promesa se parte en dos: lo espiritual para los creyentes, lo terreno para Israel. Te toca mostrar que Pablo hace ese reparto.",
+          "va": "pared"
+        },
+        {
+          "b": "Entran a la promesa por Cristo, sin sacar a Israel de ella",
+          "s": "Si es así, los de las naciones se suman a algo que sigue siendo de Israel. Te toca decir qué pasa con los judíos que no creen en Jesús.",
+          "va": "todo"
+        }
+      ]
+    },
+    "naciones": {
+      "x": "Para ti el pacto es de Israel. Pero desde la primera promesa a Abraham, Dios habla de todas las familias de la tierra.",
+      "p": [
+        { "r": "GEN.12.3", "v": ["rv1909", "blm"], "w": ["H4940"] }
+      ],
+      "q": "¿Cómo llega a las naciones la bendición de Abraham?",
+      "op": [
+        {
+          "b": "Por medio de Israel, sin que las naciones tengan que hacerse judías",
+          "s": "Si es así, las naciones pueden estar bien con Dios guardando lo que él pidió a todos los hombres, y el pacto de Sinaí sigue siendo solo de Israel.",
+          "va": "judia"
+        },
+        {
+          "b": "Por Jesús a las naciones; Israel ya está con Dios por su propio pacto",
+          "s": "Si es así, hay dos caminos que vienen de Abraham: uno para Israel y otro para las naciones. Ninguno de los dos anula al otro.",
+          "va": "pactos"
+        },
+        {
+          "b": "Por el Mesías de Israel, que es Jesús, y llega a los que creen en él",
+          "s": "Si es así, corriges en parte tu primera respuesta: la bendición pasa por un judío y alcanza a los que creen. Te toca decir qué pasa con el Israel que no cree.",
+          "va": "todo"
+        }
+      ]
+    },
+    "desechado": {
+      "x": "Para ti la descendencia son los que creen. Pablo pregunta si Dios desechó a su pueblo y responde que no. Más adelante dice de los que no creen el evangelio que siguen siendo amados.",
+      "p": [
+        { "r": "ROM.11.1-2", "v": ["rv1909", "blm"], "w": ["G2992"] },
+        { "r": "ROM.11.28-29", "v": ["rv1909", "blm"], "w": ["G0278"] }
+      ],
+      "q": "¿Quién es ese pueblo que Dios no desechó?",
+      "op": [
+        {
+          "b": "El Israel de sangre: aunque hoy no crea, le queda algo prometido",
+          "s": "Si es así, en Romanos 11 «Israel» no es la iglesia, y a ese pueblo le queda algo por cumplir aunque hoy no crea en Jesús. Te toca decir qué.",
+          "va": "todo"
+        },
+        {
+          "b": "El resto que cree, como Pablo. Con los gentiles forma el Israel de Dios",
+          "s": "Si es así, el pueblo que no fue desechado es el que cree, y el nombre Israel queda para la iglesia de judíos y gentiles. Te toca explicar «todo Israel será salvo».",
+          "va": "todo"
+        }
+      ]
+    },
+    "pared": {
+      "x": "Pones dos maneras de ser de Abraham. Pablo dice que Cristo de los dos hizo uno, derribó la pared que los separaba y los reconcilió en un mismo cuerpo.",
+      "p": [
+        { "r": "EPH.2.14-16", "v": ["rv1909", "blm"], "w": ["G1520", "G2537"] }
+      ],
+      "q": "¿Uno en qué?",
+      "op": [
+        {
+          "b": "Uno en la iglesia; Israel como nación conserva promesas aparte",
+          "s": "Si es así, la pared cae para la salvación, pero no para la tierra ni el reino. Te toca decir si a Israel todavía le falta recibir un reino.",
+          "va": "reino"
+        },
+        {
+          "b": "Uno en todo: un solo pueblo de Dios, sin dos planes",
+          "s": "Si es así, no queda un Israel aparte con promesas propias. Te toca explicar Romanos 11, donde Pablo habla de Israel aparte de los gentiles.",
+          "va": "desechado"
+        },
+        {
+          "b": "Uno en un cuerpo, y aun así el judío sigue siendo judío dentro",
+          "s": "Si es así, la unidad no borra a Israel. Te toca decir qué le queda por cumplir al Israel que hoy no cree.",
+          "va": "todo"
+        }
+      ]
+    },
+    "reino": {
+      "x": "Dices que Israel como nación tiene promesas aparte. Ya resucitado, los apóstoles le preguntan a Jesús si va a restituir el reino a Israel.",
+      "p": [
+        { "r": "ACT.1.6-7", "v": ["rv1909", "blm"], "w": ["G0600"] }
+      ],
+      "q": "¿Qué dice la respuesta de Jesús sobre ese reino?",
+      "op": [
+        {
+          "b": "Que vendrá, pero no les toca saber cuándo. No corrige la pregunta",
+          "s": "Si es así, la promesa de un reino para Israel sigue en pie, y la iglesia de ahora es otra etapa del plan de Dios, con otro pueblo.",
+          "va": "dos"
+        },
+        {
+          "b": "Que la pregunta mira mal: el reino sale con el Espíritu a toda la tierra (1:8)",
+          "s": "Si es así, la promesa a Israel se cumple cuando el evangelio sale de Jerusalén a las naciones, y no queda un reino nacional pendiente.",
+          "va": "nuevo"
+        },
+        {
+          "b": "Que vendrá, para un Israel que ya creyó, dentro del mismo pueblo",
+          "s": "Si es así, el reino de Israel no es un plan aparte: llega cuando Israel se vuelva a su Mesías y se una a los que ya creen.",
+          "va": "olivo"
+        }
+      ]
+    },
+    "todo": {
+      "x": "Pablo dice que el endurecimiento de Israel es en parte y por un tiempo. Luego viene una frase que se lee de muchas maneras. En griego dice «y así», hútos: rv1909 pone «luego».",
+      "p": [
+        { "r": "ROM.11.25-27", "v": ["rv1909", "blm"], "w": ["G3779", "G2474"] }
+      ],
+      "q": "¿Cómo se salva ese «todo Israel»?",
+      "op": [
+        {
+          "b": "Creyendo en Jesús al final, como pueblo, y entra al mismo pueblo de Dios",
+          "s": "Si es así, hay un solo pueblo, pero el Israel de sangre tiene todavía un futuro en él. «Todo Israel» es la nación, no cada judío uno por uno.",
+          "va": "olivo"
+        },
+        {
+          "b": "Creyendo en Jesús, y luego reina como nación aparte, en su tierra",
+          "s": "Si es así, Israel y la iglesia siguen siendo dos pueblos aun después de creer. A Israel le esperan la tierra y el trono de David.",
+          "va": "dos"
+        },
+        {
+          "b": "Por su propio pacto con Dios, sin tener que creer en Jesús",
+          "s": "Si es así, Pablo no pone condición a esa salvación, y el pacto con Israel basta. Te queda que Pablo pedía a Dios por Israel, para que se salvara (10:1).",
+          "va": "pactos"
+        },
+        {
+          "b": "«Así» quiere decir «de este modo»: todo Israel son los elegidos de ambos",
+          "s": "Si es así, «todo Israel» es el pueblo completo de Dios, judíos y gentiles, que se va juntando hasta el fin. No hay una conversión de la nación aparte.",
+          "va": "nuevo"
+        }
+      ]
+    }
+  },
+  "llegadas": {
+    "nuevo": {
+      "t": "La iglesia es el Israel de Dios",
+      "a": "Lo dice ya Justino Mártir, hacia el año 160, en su Diálogo con Trifón. Hoy, muchos reformados y otros que leen la Biblia por pactos.",
+      "x": "Dios hizo una sola promesa a Abraham, y se cumple en Cristo, la simiente. Los que son de Cristo, judíos o gentiles, son esa descendencia y heredan la promesa. La pared entre los dos cayó y no quedan dos planes. «Todo Israel» es el pueblo completo de Dios. La tierra prometida apunta a una tierra nueva para todos.",
+      "f": "Gálatas 3:16 y 3:29. Gálatas 6:16, «el Israel de Dios». Efesios 2:14-16. Romanos 9:6-8. 1 Pedro 2:9, que dice a los creyentes lo que Éxodo 19:6 dijo a Israel. Mateo 21:43.",
+      "c": "Les objetan que en Romanos 11 Pablo habla de Israel aparte de los gentiles y le promete algo a los que hoy no creen. Y que en la historia esta lectura sirvió para tratar a los judíos como un pueblo ya descartado.",
+      "pend": [
+        {
+          "r": "ROM.11.28-29",
+          "v": ["rv1909", "blm"],
+          "x": "De los mismos que son enemigos en cuanto al evangelio, Pablo dice que son amados por los padres, y que el llamado de Dios no tiene vuelta atrás.",
+          "c": "Dicen que la elección sigue abierta: cualquier judío puede volver a Cristo, y muchos lo harán. Eso no pide un plan aparte para la nación."
+        },
+        {
+          "r": "JER.31.35-36",
+          "v": ["rv1909", "blm"],
+          "x": "Dios ata la existencia de Israel como nación a las leyes del sol, la luna y las estrellas.",
+          "c": "Dicen que Israel sigue en el resto que cree, y que el mismo capítulo anuncia el pacto nuevo (31:31-34), que Hebreos 8 lee cumplido en Cristo."
+        },
+        {
+          "r": "ROM.11.23",
+          "v": ["rv1909", "blm"],
+          "x": "Pablo dice que Dios puede volver a injertar a las ramas de Israel que fueron cortadas. Habla de ellos, no de la iglesia.",
+          "c": "Dicen que se injertan en el mismo olivo, que es el pueblo de Dios de siempre. Vuelven a Israel al entrar en la iglesia."
+        }
+      ]
+    },
+    "dos": {
+      "t": "Israel y la iglesia: dos pueblos con promesas distintas",
+      "a": "El dispensacionalismo, nacido hacia 1830 entre los Hermanos de Plymouth y difundido por la Biblia de estudio Scofield desde 1909. Hoy lo siguen muchas iglesias evangélicas y pentecostales.",
+      "x": "Dios tiene dos pueblos y dos planes. A Israel le prometió una tierra y un reino en la tierra, y se cumplirán al pie de la letra. La iglesia, de judíos y gentiles, es otro pueblo que Dios formó en este tiempo. Cuando la iglesia sea quitada, Dios volverá a tratar con Israel: creerá en su Mesías y reinará con él mil años.",
+      "f": "Génesis 17:8, la tierra «en heredad perpetua». Jeremías 31:35-36. Romanos 11:25-29. Hechos 1:6-7, donde Jesús no niega que el reino vuelva a Israel. Apocalipsis 20:4, los mil años.",
+      "c": "Les objetan que Efesios 2 dice que de los dos se hizo uno, y que el Nuevo Testamento no habla de dos pueblos de Dios. También, que la división de la historia en etapas no se enseñó así antes del siglo XIX.",
+      "pend": [
+        {
+          "r": "EPH.2.14-16",
+          "v": ["rv1909", "blm"],
+          "x": "Cristo derribó la pared y de los dos hizo un nuevo hombre, en un mismo cuerpo.",
+          "c": "Dicen que habla de la iglesia de este tiempo, donde judío y gentil son uno. Eso no anula lo que Dios le prometió a Israel como nación."
+        },
+        {
+          "r": "GAL.3.29",
+          "v": ["rv1909", "blm"],
+          "x": "Los que son de Cristo son la simiente de Abraham y herederos según la promesa. No dice de qué parte de la promesa quedan fuera.",
+          "c": "Dicen que heredan la bendición espiritual de Abraham, la justicia por la fe, no la tierra ni el trono de David."
+        },
+        {
+          "r": "GAL.6.16",
+          "v": ["rv1909", "blm"],
+          "x": "Pablo dice «el Israel de Dios» al final de una carta escrita a gentiles, contra quienes les pedían circuncidarse.",
+          "c": "Leen el último «y» como suma: paz a los que siguen esta regla, y también a los judíos que creen. Para ellos, el Israel de Dios son esos judíos."
+        }
+      ]
+    },
+    "olivo": {
+      "t": "Un solo pueblo, y el Israel de sangre aún tiene futuro",
+      "a": "Muchos reformados desde los puritanos: el Catecismo Mayor de Westminster, de la década de 1640, pide la conversión de los judíos. Hoy, muchos que esperan un reino de Cristo de mil años en la tierra.",
+      "x": "Hay un solo pueblo de Dios, como un solo olivo. Los gentiles que creen fueron injertados en él, junto a los judíos que creen. Las ramas de Israel que no creen fueron cortadas por un tiempo, pero Dios no retiró su llamado. Al final, Israel como pueblo se volverá a su Mesías y entrará al mismo olivo. No hay dos planes: hay uno que aún no termina.",
+      "f": "Romanos 11:17-24, el olivo. Romanos 11:1-2 y 11:25-29. Efesios 2:14-16. Gálatas 3:29. Zacarías 12:10, «mirarán á mí, á quien traspasaron».",
+      "c": "Unos le objetan que Pablo no dice cuándo ni cómo se salva «todo Israel», y que hútos quiere decir «así», no «después». Otros, que si Israel tiene futuro como pueblo, también la tierra, y esta postura no siempre lo dice.",
+      "pend": [
+        {
+          "r": "ROM.9.6-8",
+          "v": ["rv1909", "blm"],
+          "x": "Pablo ya separó: no todos los que son de Israel son Israel. Un futuro para todo el pueblo de sangre parece ir contra eso.",
+          "c": "Dicen que en el capítulo 9 explica por qué hoy no creen todos, y en el 11 anuncia que eso cambiará. El resto de hoy es la prenda de lo que vendrá."
+        },
+        {
+          "r": "MAT.21.43",
+          "v": ["rv1909", "blm"],
+          "x": "Jesús dice a los jefes de Israel que el reino les será quitado y dado a gente que dé sus frutos.",
+          "c": "Dicen que habla a los jefes de ese tiempo y no a todo el pueblo para siempre. Romanos 11 dice que el endurecimiento es en parte y hasta un momento."
+        }
+      ]
+    },
+    "pactos": {
+      "t": "Dos pactos: Israel por el suyo, las naciones por Cristo",
+      "a": "Algunos teólogos cristianos después del Holocausto. No es doctrina católica: un texto de 2015 de la comisión vaticana para los judíos, sin rango de enseñanza oficial, rechaza dos caminos de salvación.",
+      "x": "El pacto con Abraham y el de Sinaí siguen en pie, y Dios no se arrepiente de lo que dio. Israel ya está con Dios por ese pacto, y no necesita volverse a Cristo para salvarse. Jesús abrió el camino a las naciones, que entran por él a la bendición de Abraham. Por eso no hace falta llevar a los judíos al cristianismo.",
+      "f": "Romanos 11:29, «sin arrepentimiento son las mercedes». Romanos 11:26, «todo Israel será salvo», sin decir que crea. Génesis 17:7, «alianza perpetua». Jeremías 31:35-36.",
+      "c": "Les objetan que los apóstoles predicaron primero a los judíos, y que Pablo sufría porque su pueblo no creía (Romanos 9:1-3). Si ya estaban a salvo, no tendría por qué.",
+      "pend": [
+        {
+          "r": "ACT.4.12",
+          "v": ["rv1909", "blm"],
+          "x": "Pedro lo dice en Jerusalén, ante los príncipes y ancianos de Israel: no hay otro nombre para salvarse.",
+          "c": "Dicen que Pedro anuncia lo que trae el Mesías, no que el pacto de Israel haya caído. Otros admiten que el texto aprieta y lo leen junto a Romanos 11."
+        },
+        {
+          "r": "ROM.10.1",
+          "v": ["rv1909", "blm"],
+          "x": "Pablo ora para que Israel sea salvo. Si ya lo estaba por su pacto, la oración sobra.",
+          "c": "Dicen que Pablo pide que Israel reconozca a Jesús como Mesías de las naciones, no que entre a otro pacto. Leen 11:26 como la respuesta a esa oración."
+        },
+        {
+          "r": "ROM.11.23",
+          "v": ["rv1909", "blm"],
+          "x": "Las ramas de Israel vuelven al olivo «si no permanecieren en incredulidad». Hay una condición.",
+          "c": "Dicen que la incredulidad que Pablo nombra es la de su tiempo, y que al final Dios mismo quita el pecado de Jacob (11:26-27), sin pedirle otra fe."
+        }
+      ]
+    },
+    "judia": {
+      "t": "Israel es el pueblo judío, y el pacto sigue en pie",
+      "a": "El judaísmo, en sus distintas ramas. Sobre los justos de otras naciones hablan la Tosefta, hacia el siglo III, y Maimónides, hacia 1180.",
+      "x": "Dios hizo con Abraham y con Israel un pacto para siempre, y no lo cambió por otro. Israel no es una idea: es un pueblo, con la Torá y con su tierra. Las naciones no tienen que hacerse judías; los justos de entre ellas, que guardan lo que Dios pidió a todos los hombres, tienen parte en el mundo venidero. El Mesías no ha venido; cuando venga, reunirá a Israel en su tierra.",
+      "f": "Génesis 17:7-8. Deuteronomio 7:6. Jeremías 31:35-36. Isaías 2:3-4, las naciones suben a aprender y se acaba la guerra.",
+      "c": "Los cristianos les objetan que el mismo capítulo de Jeremías anuncia un pacto nuevo, y que los profetas esperan que la bendición llegue a las naciones por medio del Mesías de Israel.",
+      "pend": [
+        {
+          "r": "JER.31.31-32",
+          "v": ["rv1909", "blm"],
+          "x": "Dios anuncia un pacto nuevo, no como el que hizo al sacarlos de Egipto.",
+          "c": "Leen que el pacto nuevo es la Torá escrita en el corazón (31:33), hecho con la misma casa de Israel, y no con otro pueblo."
+        },
+        {
+          "r": "ISA.49.6",
+          "v": ["rv1909", "blm"],
+          "x": "El siervo de Dios será luz de las gentes y salud hasta lo último de la tierra. Los cristianos ven ahí a Jesús.",
+          "c": "En la lectura judía el siervo es Israel, como dice 49:3, «Mi siervo eres, oh Israel», y su tarea con las naciones la cumple como pueblo."
+        }
+      ]
+    }
+  }
+}

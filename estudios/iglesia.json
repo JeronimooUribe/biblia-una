@@ -1,0 +1,40 @@
+{
+  "id": "iglesia",
+  "t": "Iglesia: ¿edificio, asamblea o pueblo?",
+  "d": "Hoy «iglesia» puede ser un templo, una institución o la gente que cree. La palabra griega era la de una asamblea que se reúne.",
+  "pasos": [
+    {
+      "t": "Kahál y edá",
+      "x": ["En hebreo hay dos palabras para el pueblo reunido: kahál, la asamblea, y edá, la congregación. En Números 14:5 salen las dos juntas.", "En Deuteronomio 4:10 Dios dice «júntame el pueblo», y en 9:10 el día del Sinaí es «el día de la asamblea». En 31:30 Moisés dice un cántico en oídos de toda la congregación.", "La Septuaginta pone ekklesía en 9:10 y en 31:30, y en 4:10 un verbo de la misma familia. En Números 14:5 pone sinagogué, de donde viene «sinagoga»."],
+      "p": [{ "r": "DEU.4.10", "v": ["rv1909", "lxx"], "w": ["H6950"] }, { "r": "DEU.9.10", "v": ["rv1909", "lxx"], "w": ["H6951"] }, { "r": "DEU.31.30", "v": ["rv1909", "lxx"], "w": ["H6951"] }, { "r": "NUM.14.5", "v": ["rv1909", "blm", "lxx"], "w": ["H6951", "H5712"] }]
+    },
+    {
+      "t": "Una asamblea en el teatro",
+      "x": ["Ekklesía no era una palabra solo de la Biblia. En Hechos 19, en Éfeso, la gente se arroja al teatro gritando. El texto llama a esa reunión ekklesía, y la Reina-Valera pone «concurrencia». El escribano dice que los reclamos se deciden «en legítima asamblea», y después despide la ekklesía.", "Esteban usa la misma palabra para Israel en el desierto. La Reina-Valera pone «congregación»; la King James, «church»."],
+      "p": [{ "r": "ACT.19.32", "v": ["rv1909", "vul"], "w": ["G1577"] }, { "r": "ACT.19.39", "v": ["rv1909", "vul"], "w": ["G1577"] }, { "r": "ACT.19.41", "v": ["blm", "kjv"], "w": ["G1577"] }, { "r": "ACT.7.38", "v": ["rv1909", "kjv"], "w": ["G1577"] }]
+    },
+    {
+      "t": "En los evangelios, solo en Mateo",
+      "x": ["Ekklesía sale 114 veces en el Nuevo Testamento. En los evangelios, solo en Mateo: en 16:18, «edificaré mi iglesia», y en 18:17, «dilo a la iglesia», cuando un hermano no oye.", "En 18:17 es un grupo que se reúne y decide. En 16:18 es algo que Jesús va a edificar, en futuro, y que no vencerán las puertas del infierno, o del Hades.", "Sobre qué piedra se edifica está en el estudio de Mateo 16:18."],
+      "p": [{ "r": "MAT.16.18", "v": ["rv1909", "blm", "ylt"], "w": ["G3618", "G1577"] }, { "r": "MAT.18.17", "v": ["rv1909", "blm"], "w": ["G1577"] }]
+    },
+    {
+      "t": "Una ciudad, una casa, un cuerpo",
+      "x": ["Pablo escribe «a la iglesia de Dios que está en Corinto», y saluda a «la iglesia de su casa». En Corinto, «cuando os juntáis en la iglesia» es cuando se reúnen. Había iglesias que se reunían en una casa.", "En Efesios la iglesia es el cuerpo de Cristo, y él es la cabeza sobre todas las cosas.", "Santiago 2:2 llama a la reunión con otra palabra, sinagogué. Young traduce «synagogue»."],
+      "p": [{ "r": "1CO.1.2", "v": ["rv1909", "blm"], "w": ["G1577"] }, { "r": "ROM.16.5", "v": ["rv1909", "ylt"], "w": ["G3624", "G1577"] }, { "r": "1CO.11.18", "v": ["rv1909", "ylt"], "w": ["G1577"] }, { "r": "EPH.1.22", "v": ["rv1909", "blm"], "w": ["G1577"] }, { "r": "EPH.1.23", "v": ["rv1909", "blm"], "w": ["G4983"] }, { "r": "JAS.2.2", "v": ["rv1909", "ylt"], "w": ["G4864"] }]
+    },
+    {
+      "t": "Iglesia, congregación, church",
+      "x": ["El latín tomó la palabra griega, ecclesia, y de ahí viene «iglesia». El inglés church y el alemán Kirche vienen de otra palabra griega, kiriakón, «del Señor», que se usó para la casa de culto.", "William Tyndale, en su Nuevo Testamento inglés de 1526, tradujo ekklesía como «congregación». Tomás Moro lo atacó por eso en 1529, junto con otras palabras. La King James, de 1611, pone «church»; Young pone «assembly»."],
+      "p": [{ "r": "MAT.18.17", "v": ["vul", "kjv", "ylt"], "w": ["G1577"] }, { "r": "1CO.1.2", "v": ["vul", "kjv", "ylt"], "w": ["G1577"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "La iglesia visible, con obispos desde los apóstoles", "a": "Lectura católica y ortodoxa. Ignacio de Antioquía, hacia el año 110, es el primero que se conserva llamándola «iglesia católica». El Concilio Vaticano II, en Lumen gentium 8, de 1964, dice que la iglesia de Cristo subsiste en la católica, gobernada por el sucesor de Pedro; el concilio ortodoxo de Creta, de 2016, dice que la Iglesia ortodoxa es la iglesia una, santa, católica y apostólica, sin el papa", "x": "Jesús edifica una iglesia que se ve: tiene quien decide, como en Mateo 18:17, y pastores que vienen de los apóstoles. Es una sola, aunque esté en muchas ciudades y casas, y es el cuerpo de Cristo en la tierra.", "f": "Se apoya en Mateo 16:18 y 18:17, Hechos 20:28, 1 Timoteo 3:15, «la iglesia del Dios vivo, columna y apoyo de la verdad», y Efesios 1:22-23.", "c": "El Nuevo Testamento no usa la expresión sucesión de obispos. En Romanos 16:5 hay iglesia en una casa sin que se nombre obispo. Y católicos y ortodoxos no se ponen de acuerdo en cuál de las dos es esa iglesia visible." },
+    { "q": "La iglesia invisible de todos los que creen", "a": "Lectura protestante clásica. La Confesión de Augsburgo, de 1530, la llama «congregación de los santos». La Confesión de Westminster, de 1646, capítulo 25, habla de la iglesia universal invisible, formada por todos los elegidos", "x": "La iglesia verdadera son todos los que pertenecen a Cristo, en todo tiempo y lugar, y solo Dios los conoce. Las iglesias que se ven la muestran, mezclada con quienes no creen. Por eso no depende de una cadena de obispos sino del evangelio predicado.", "f": "Se apoya en Efesios 1:22-23, Hebreos 12:23, «la congregación de los primogénitos que están alistados en los cielos», y 2 Timoteo 2:19, «Conoce el Señor á los que son suyos».", "c": "La palabra «invisible» no está en el texto. Casi siempre ekklesía es un grupo que se junta y se ve, y Mateo 18:17 manda decirle algo a la iglesia, cosa que no se le puede decir a una invisible." },
+    { "q": "La congregación local", "a": "Lectura bautista y congregacionalista. La Plataforma de Cambridge, de 1648, en Nueva Inglaterra, define la iglesia como una compañía de santos unida en un cuerpo por un pacto", "x": "En el Nuevo Testamento ekklesía es casi siempre un grupo concreto: la de Corinto, la de una casa. Cada congregación se gobierna bajo Cristo, sin un obispo sobre ella. La palabra es la gente reunida, no el templo ni la institución.", "f": "Se apoya en Romanos 16:5, 1 Corintios 1:2 y 16:19, Mateo 18:17 y Hechos 19:39, donde ekklesía es una asamblea que decide.", "c": "Mateo 16:18 dice «mi iglesia», en singular, y Efesios habla de un solo cuerpo que no cabe en una casa. En Hechos 15 las iglesias no deciden cada una sola: consultan a los apóstoles y ancianos en Jerusalén." },
+    { "q": "Un pueblo nuevo, distinto de Israel", "a": "Lectura dispensacionalista. Charles Ryrie, en «Dispensationalism Today», de 1965, pone como prueba básica la distinción entre Israel y la iglesia", "x": "La iglesia empieza en Pentecostés. Es el cuerpo de Cristo, judíos y gentiles juntos, algo que antes no se había dado a conocer. No es la continuación de la kahál de Israel: las promesas a Israel siguen aparte.", "f": "Se apoya en Mateo 16:18, «edificaré», en futuro; en Efesios 3:5-6, donde los gentiles son «juntamente herederos», y en Hechos 2.", "c": "Esteban llama ekklesía a Israel en el desierto, y la Septuaginta usa la palabra para la asamblea del Sinaí. Para muchos eso muestra que es el mismo pueblo. Esto sigue en el camino «¿Quién es Israel hoy y a quién le tocan las promesas?»." }
+  ],
+  "chocan": "Casi todas aceptan que ekklesía es gente reunida y no un edificio, y que en el Nuevo Testamento sirve para un grupo local y para toda la iglesia. Chocan en dónde está hoy la iglesia que Jesús edifica: en una institución visible, en todos los que creen, en cada congregación o en un pueblo distinto de Israel.",
+  "pregunta": "Lee Mateo 18:17 con «iglesia», después con «congregación» y después con «asamblea». ¿A quién te imaginas que le va a contar el problema, en cada caso?"
+}

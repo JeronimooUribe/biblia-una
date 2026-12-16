@@ -1,0 +1,40 @@
+{
+  "id": "tora",
+  "t": "Torá: ¿ley o enseñanza?",
+  "d": "En español casi siempre se lee «ley». La palabra hebrea sirve para un mandato, para el consejo de una madre y para los cinco libros de Moisés.",
+  "pasos": [
+    {
+      "t": "Una palabra de enseñar",
+      "x": ["Torá sale unas 220 veces en el Antiguo Testamento. Muchos la unen con el verbo yará, que es tirar, como el que tira saetas, y también enseñar.", "En Éxodo 24:12 están las dos juntas: Dios da las tablas, la torá y los mandamientos «para enseñarlos». En Isaías 2:3 los pueblos suben al monte para que Dios les enseñe sus caminos, «porque de Sión saldrá la ley»."],
+      "p": [{ "r": "EXO.24.12", "v": ["rv1909", "kjv", "ylt"], "w": ["H8451", "H3384"] }, { "r": "ISA.2.3", "v": ["rv1909", "blm"], "w": ["H3384", "H8451"] }, { "r": "1SA.20.36", "v": ["rv1909", "kjv"], "w": ["H3384"] }]
+    },
+    {
+      "t": "La torá de la madre",
+      "x": ["En Proverbios la torá es lo que enseñan un padre y una madre. En 1:8 la Reina-Valera de 1909 pone «la dirección de tu madre»; la de 1865, «la ley de tu madre», y la King James, «the law of thy mother». En 3:1 el padre dice «mi ley».", "En Levítico 6:9 torá es la regla de un rito: «esta es la ley del holocausto». En Deuteronomio 31:9 es lo que Moisés escribió y dio a los sacerdotes.", "La misma palabra sirve para el consejo de la casa, para una norma del culto y para un libro."],
+      "p": [{ "r": "PRO.1.8", "v": ["rv1909", "rv1865", "kjv"], "w": ["H8451"] }, { "r": "PRO.3.1", "v": ["rv1909", "bes"], "w": ["H8451"] }, { "r": "LEV.6.9", "v": ["rv1909", "kjv"], "w": ["H8451"] }, { "r": "DEU.31.9", "v": ["rv1909", "blm"], "w": ["H8451"] }]
+    },
+    {
+      "t": "Algo que se medita",
+      "x": ["El Salmo 1 llama dichoso al que tiene su delicia en la torá de Jehová y la medita de día y de noche. El Salmo 19 dice que es perfecta, que vuelve el alma y que hace sabio al pequeño.", "La traducción judía de la Jewish Publication Society de 1917 pone «law» en Salmo 1:2. La de 1985 pone «teaching», enseñanza."],
+      "p": [{ "r": "PSA.1.2", "v": ["rv1909", "kjv", "bsb"], "w": ["H8451", "H2656"] }, { "r": "PSA.19.7", "v": ["rv1909", "blm"], "w": ["H8451", "H7725"] }]
+    },
+    {
+      "t": "Del hebreo al griego",
+      "x": ["La Septuaginta, la traducción griega antigua, puso casi siempre nómos. El estudioso C. H. Dodd calculó unas 320 veces nómos en ella; en unas siete de cada ocho, el hebreo dice torá. Después el latín puso lex, y de ahí viene «ley».", "No siempre: en Proverbios 1:8 la Septuaginta pone otra palabra, thesmús.", "En el Nuevo Testamento nómos abarca más que mandamientos. Jesús cita un salmo como «vuestra ley». Pablo cita Isaías 28:11 con «en la ley está escrito». Lucas 24:44 nombra la ley de Moisés, los profetas y los salmos."],
+      "p": [{ "r": "PSA.1.2", "v": ["lxx", "vul"] }, { "r": "PRO.1.8", "v": ["lxx", "vul"] }, { "r": "JHN.10.34", "v": ["rv1909", "kjv"], "w": ["G3551"] }, { "r": "1CO.14.21", "v": ["rv1909", "blm"], "w": ["G3551"] }, { "r": "LUK.24.44", "v": ["rv1909", "blm"], "w": ["G3551"] }]
+    },
+    {
+      "t": "Nómos en Jesús, Pablo, Santiago y Juan",
+      "x": ["Jesús dice que no vino a abrogar la ley sino a cumplir. Pablo la llama santa, y dice que fue el ayo que llevaba a Cristo; Young pone «child-conductor», el que acompaña al niño. Santiago habla de «la perfecta ley, que es la de la libertad». Juan pone lado a lado la ley por Moisés y la gracia y la verdad por Jesucristo.", "Si hay que guardarla hoy está en el camino «¿Hay que guardar hoy la ley de Moisés?». Lo de Juan 1:17 está en el estudio de la gracia."],
+      "p": [{ "r": "MAT.5.17", "v": ["rv1909", "sev"], "w": ["G3551", "G4137"] }, { "r": "ROM.7.12", "v": ["rv1909", "blm"], "w": ["G3551"] }, { "r": "GAL.3.24", "v": ["rv1909", "ylt"], "w": ["G3551", "G3807"] }, { "r": "JAS.1.25", "v": ["rv1909", "kjv"], "w": ["G3551", "G1657"] }, { "r": "JHN.1.17", "v": ["rv1909", "blm"], "w": ["G3551", "G5485"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "Torá es enseñanza; la ley es una parte", "a": "Lectura judía rabínica y de muchos estudiosos judíos", "x": "Torá es todo lo que Dios enseña: relatos, promesas y mandamientos. Por eso los cinco libros, con todos sus relatos, se llaman Torá. Para los rabinos hay además una Torá oral, que se pasó de maestro a maestro.", "f": "Se apoya en Proverbios 1:8 y 3:1, en el Salmo 1:2 y en Éxodo 24:12. La Misná, puesta por escrito hacia el año 200, abre el tratado Avot así: Moisés recibió la Torá en el Sinaí y la pasó a Josué. La traducción de la Jewish Publication Society de 1985 pone «teaching» en Salmo 1:2.", "c": "Deuteronomio usa la palabra para mandatos con premio y castigo: «Maldito el que no confirmare las palabras de esta ley». En Levítico torá es la regla exacta de un rito, no un consejo." },
+    { "q": "«Ley» es una buena traducción", "a": "Lectura de las traducciones antiguas y de casi todas las Biblias cristianas: la Septuaginta, la Vulgata, la Reina-Valera y la King James", "x": "La torá trae mandatos con sanción, y el pueblo pacta cumplirla. Además nómos, en griego, no era solo ley escrita: también era costumbre y forma de vivir. Los autores del Nuevo Testamento, que eran judíos, usan nómos para la Torá.", "f": "Se apoya en Éxodo 24:12, Levítico 6:9, Deuteronomio 27:26 y 31:9, y en las unas 320 veces de nómos en la Septuaginta.", "c": "En Proverbios 1:8 «la ley de tu madre» suena raro, y la Reina-Valera de 1909 pone «dirección». En español «ley» no deja ver los relatos ni las promesas que también son torá." },
+    { "q": "Ley que manda y acusa, distinta del evangelio", "a": "Lectura luterana. La Fórmula de Concordia, de 1577, dedica su artículo V a la ley y el evangelio", "x": "Todo lo que manda y condena es ley, esté en Moisés o en el Nuevo Testamento. La ley muestra el pecado y lleva a Cristo, como el ayo lleva al niño. El evangelio es el anuncio del perdón. Mezclar las dos cosas confunde la fe.", "f": "Se apoya en Gálatas 3:24, Romanos 3:20, «por la ley es el conocimiento del pecado», y Juan 1:17.", "c": "Los salmos llaman a la torá delicia y dicen que vuelve el alma, y Pablo la llama santa y buena. En hebreo la torá también trae promesas, que esta lectura pone del lado del evangelio." },
+    { "q": "Enseñanza para la vida del que cree", "a": "Lectura reformada. Juan Calvino, en la Institución, libro 2, capítulo 7, sección 12, llama a este el uso principal de la ley", "x": "La ley ya no condena al que cree, pero le sigue enseñando qué agrada a Dios. Así vuelve a ser torá: enseñanza que se medita de día y de noche.", "f": "Se apoya en el Salmo 1:2, el Salmo 19:7, Romanos 7:12 y Santiago 1:25.", "c": "Pablo dice «ya no estamos bajo ayo» y «no estáis bajo la ley, sino bajo la gracia». Y hay que decidir qué parte de la ley enseña hoy y cuál no: eso no lo marca el texto." }
+  ],
+  "chocan": "Casi todas aceptan que torá es más ancha que la palabra «ley» y que en la Biblia sirve para mandatos y para enseñanza. Chocan en qué pesa más y en qué papel le queda después de Cristo.",
+  "pregunta": "Lee el Salmo 1:2 con «ley» y después con «enseñanza». ¿Qué te imaginas que hace, en cada caso, el que medita de día y de noche?"
+}

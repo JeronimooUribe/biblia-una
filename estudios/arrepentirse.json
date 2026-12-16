@@ -1,0 +1,45 @@
+{
+  "id": "arrepentirse",
+  "t": "¿Qué es arrepentirse?",
+  "d": "Detrás de una sola palabra en español hay dos verbos griegos y dos hebreos. No dicen lo mismo.",
+  "pasos": [
+    {
+      "t": "Metánoia: cambiar de mente",
+      "x": ["Juan el Bautista empieza con una orden: metanoéite. Jesús empieza con la misma en Mateo 4:17. El verbo sale 34 veces en el Nuevo Testamento y el nombre, metánoia, 22.", "Por sus partes es cambiar de mente, de manera de pensar. Pero las partes de una palabra no siempre dicen cómo se usa.", "La de 1909 traduce «Arrepentíos», que en español suena a sentir pesar. La Young traduce «Reform»: reformarse, cambiar de vida."],
+      "p": [{ "r": "MAT.3.2", "v": ["rv1909", "bes", "kjv", "ylt"], "w": ["G3340"] }, { "r": "MAT.4.17", "v": ["rv1909", "blm", "ylt"], "w": ["G3340"] }, { "r": "MRK.1.15", "v": ["rv1909", "blm", "ylt"], "w": ["G3340"] }]
+    },
+    {
+      "t": "«Haced penitencia»",
+      "x": ["La Vulgata pone «Pœnitentiam agite». En latín esa palabra es pesar por lo hecho, y con el tiempo fue también el nombre del sacramento. Scío y Torres Amat, que traducen del latín, dicen «Haced penitencia».", "No siempre coinciden: en Hechos 2:38 Scío pone «Arrepentíos» y Torres Amat «Haced penitencia». El latín es el mismo.", "La primera de las 95 tesis de Lutero, en 1517, parte de esta frase de Jesús: dice que pedía que toda la vida fuera penitencia. La segunda añade que no habla del sacramento."],
+      "p": [{ "r": "MAT.3.2", "v": ["rv1909", "scio1797", "ta1884", "vul"], "w": ["G3340"] }, { "r": "ACT.2.38", "v": ["rv1909", "scio1797", "ta1884", "vul"], "w": ["G3340"] }, { "r": "MAT.3.8", "v": ["rv1909", "scio1797", "bes"], "w": ["G3341"] }]
+    },
+    {
+      "t": "El otro verbo: el de Judas",
+      "x": ["Mateo 27:3 dice que Judas volvió «arrepentido» las monedas. Ahí no está metanoéo sino metamélomai, que es pesarle a uno. Sale 6 veces. La Berean traduce «remorse», remordimiento.", "No siempre acaba mal. En Mateo 21:29 el hijo dijo que no, después le pesó y fue. Es el mismo verbo de Judas.", "Pablo usa las dos familias en 2 Corintios 7: no le pesa haber escrito, y la tristeza de ellos llevó a metánoia. La de 1909 pone «arrepentirse» y «arrepentimiento» en todo."],
+      "p": [{ "r": "MAT.27.3", "v": ["rv1909", "bes", "bsb"], "w": ["G3338"] }, { "r": "MAT.21.29", "v": ["rv1909", "blm", "bsb"], "w": ["G3338"] }, { "r": "2CO.7.8", "v": ["rv1909", "blm"], "w": ["G3338"] }, { "r": "2CO.7.10", "v": ["rv1909", "blm"], "w": ["G3341", "G0278"] }]
+    },
+    {
+      "t": "En hebreo, volver",
+      "x": ["Los profetas usan shuv, que es volver. Sale 1057 veces y muchas son volver a un lugar. Oseas lo usa para volver a Dios. La de 1909 pone «conviértete» y la Biblia Libre «vuelve».", "Joel 2:12 pide volver con ayuno y lloro. El versículo siguiente pide romper el corazón y no la ropa.", "En estos pasajes la Septuaginta traduce shuv con epistréfo, volverse, o con un verbo de su familia, y no con metanoéo. En Hechos 3:19 y 26:20 están los dos juntos: arrepentirse y volverse."],
+      "p": [{ "r": "HOS.14.1", "v": ["rv1909", "blm", "lxx"], "w": ["H7725"] }, { "r": "JOL.2.12", "v": ["rv1909", "blm", "lxx"], "w": ["H7725"] }, { "r": "JOL.2.13", "v": ["rv1909", "blm"], "w": ["H7725", "H5162"] }, { "r": "EZK.18.30", "v": ["rv1909", "bes", "kjv"], "w": ["H7725"] }, { "r": "ACT.3.19", "v": ["rv1909", "bes"], "w": ["G3340", "G1994"] }]
+    },
+    {
+      "t": "Cuando se arrepiente Dios",
+      "x": ["En Génesis 6:6 Dios se arrepiente de haber hecho al hombre. El verbo es najám: dolerse, cambiar de decisión, y también consolarse. La Sencilla pone «lamentó».", "En 1 Samuel 15 hay dos frases que parecen chocar, con el mismo verbo. En 15:11 a Dios le pesa haber hecho rey a Saúl. En 15:29 se dice que él no se arrepiente, porque no es hombre.", "En Jonás 3:10 la ciudad vuelve, shuv, y Dios cambia, najám. La Septuaginta usa ahí metanoéo con Dios. No es dejar un pecado: es cambiar una decisión."],
+      "p": [{ "r": "GEN.6.6", "v": ["rv1909", "bes", "kjv"], "w": ["H5162"] }, { "r": "1SA.15.11", "v": ["rv1909", "bes"], "w": ["H5162"] }, { "r": "1SA.15.29", "v": ["rv1909", "bes"], "w": ["H5162"] }, { "r": "JON.3.10", "v": ["rv1909", "bes", "lxx"], "w": ["H7725", "H5162"] }]
+    },
+    {
+      "t": "Lo que se ve después",
+      "x": ["El Bautista pide frutos. En Hechos 26:20 Pablo cuenta qué anunciaba: que se arrepintieran, se volvieran a Dios e hicieran obras dignas de eso.", "Jesús dice que los de Nínive se arrepintieron al oír a Jonás. El libro cuenta qué hicieron: creyeron, ayunaron y dejaron su mal camino.", "En Lucas 17:4 hay que perdonar al que vuelve siete veces en un día y dice «me arrepiento». La de 1909 pone «pésame». Y Hechos 11:18 dice que el arrepentimiento lo da Dios."],
+      "p": [{ "r": "ACT.26.20", "v": ["rv1909", "bes", "ta1884", "ylt"], "w": ["G3340", "G1994", "G3341"] }, { "r": "MAT.12.41", "v": ["rv1909", "blm"], "w": ["G3340"] }, { "r": "JON.3.5", "v": ["rv1909", "blm"] }, { "r": "LUK.17.4", "v": ["rv1909", "blm"], "w": ["G1994", "G3340"] }, { "r": "ACT.11.18", "v": ["rv1909", "blm"], "w": ["G3341"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "Cambiar de mente", "a": "Una parte de los evangélicos, sobre todo los que insisten en que se salva solo por creer", "x": "Arrepentirse es cambiar lo que uno piensa de Dios, de Cristo y de sí mismo. El pesar y la vida nueva vienen después. Si se exige dejar el pecado primero, la fe se vuelve un pago.", "f": "Se apoya en las partes de la palabra metánoia y en Jonás 3:10, donde Dios cambia de decisión.", "c": "Mateo 3:8 y Hechos 26:20 piden obras junto con el arrepentimiento. Y Apocalipsis 9:21 habla de no arrepentirse de homicidios y hurtos: se trata de actos, no solo de ideas." },
+    { "q": "Dejar el pecado y volverse a Dios", "a": "Lectura de la mayoría de las iglesias protestantes y evangélicas", "x": "Es un giro completo: se reconoce el mal, duele y se deja. No compra el perdón. Es la otra cara de creer, y lo da Dios. La vida distinta es el fruto, y por el fruto se ve.", "f": "Se apoya en Hechos 3:19, 26:20 y 11:18, en Lucas 15:18-20, donde el hijo reconoce su falta y vuelve, y en el shuv de los profetas.", "c": "No es fácil decir cuánto cambio hace falta para que sea real, ni qué pasa con quien recae. En Lucas 17:4 se perdona a quien lo dice, siete veces al día, sin más prueba." },
+    { "q": "Penitencia: dolor, confesión y reparación", "a": "Lectura católica; la ortodoxa es cercana, con otro acento", "x": "Es conversión del corazón, y además se hace: se confiesa, se recibe el perdón por medio de la Iglesia y se repara el daño. Ayuno, oración y limosna la sostienen. Dura toda la vida.", "f": "Se apoya en Mateo 3:8, Joel 2:12, Juan 20:23 y en Zaqueo, que en Lucas 19:8 ofrece devolver cuatro veces lo que haya quitado.", "c": "«Haced penitencia» viene del latín. El griego metanoéite es una orden que no nombra confesión ni sacerdote. Muchos protestantes leen Juan 20:23 como el anuncio del perdón, no como un sacramento." },
+    { "q": "Teshuvá: volver", "a": "Lectura judía", "x": "La palabra sale de shuv. Se deja la falta, se confiesa a Dios y se decide no repetirla. Si el daño fue a otro, hay que pedirle perdón y reparar. El camino está siempre abierto y no pide intermediario.", "f": "Se apoya en Ezequiel 18:30, Oseas 14:1 y Jonás 3:10. Maimónides ordenó estos pasos hacia el año 1180.", "c": "Los cristianos objetan que volver no quita la culpa por sí solo, y que el Nuevo Testamento une el arrepentimiento con Jesús, como en Hechos 2:38." }
+  ],
+  "chocan": "Todas unen un cambio por dentro con una vida distinta. Chocan en el orden y en el peso: si las obras son parte del arrepentimiento o su resultado, y si basta con Dios o pasa por la Iglesia.",
+  "pregunta": "Lee Mateo 3:2 tres veces: «cambien de mente», «vuelvan» y «haced penitencia». ¿Qué le pediría cada una a quien la oye?"
+}

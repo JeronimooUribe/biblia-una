@@ -1,0 +1,176 @@
+{
+  "id": "morir",
+  "t": "¿Qué pasa cuando uno muere?",
+  "d": "Unos textos muestran muertos que hablan. Otros dicen que los muertos no saben nada. Según cómo los juntes, llegas a un sitio distinto.",
+  "inicio": "a",
+  "nodos": {
+    "a": {
+      "x": "Eclesiastés mira lo que se hace «debajo del sol» y dice que los muertos nada saben. En 9:10 añade que en el sepulcro no hay ciencia ni sabiduría. Ahí el hebreo dice sheól, el lugar de los muertos.",
+      "p": [{ "r": "ECC.9.5-6", "v": ["rv1909", "bes"] }, { "r": "ECC.9.10", "v": ["rv1909", "blm"], "w": ["H7585"] }],
+      "q": "«Los muertos nada saben». ¿Qué está diciendo?",
+      "op": [
+        { "b": "Lo que se ve desde acá: el muerto ya no toma parte en esta vida", "s": "Si es así, el texto no dice qué hay al otro lado. Queda abierta la pregunta, y toca buscar un texto que cuente qué le pasa al muerto allá.", "va": "b" },
+        { "b": "Lo que le pasa al muerto: no se da cuenta de nada", "s": "Si es así, morir es quedar sin conciencia. Toda promesa de estar con Dios enseguida después de morir hay que explicarla de otra manera.", "va": "c" }
+      ]
+    },
+    "b": {
+      "x": "Jesús cuenta de un rico y de un mendigo. Al rico lo sepultan, y aun así ve, habla y siente. Donde la Reina-Valera de 1909 dice «infierno», el griego dice hádes, el lugar de los muertos.",
+      "p": [{ "r": "LUK.16.22-23", "v": ["rv1909", "blm"], "w": ["G0086"] }],
+      "q": "¿Este relato muestra qué pasa al morir?",
+      "op": [
+        { "b": "Sí: después de morir la persona sigue consciente", "s": "Entonces hay conciencia antes de la resurrección. Queda por explicar por qué Jesús y Pablo, al hablar de la muerte, la llaman «dormir».", "va": "d" },
+        { "b": "Es una parábola sobre la riqueza; no quiere describir el más allá", "s": "Entonces este relato no prueba que el muerto esté despierto, ni que no lo esté. Hay que decidirlo con textos que hablen de muertos sin parábola.", "va": "d" }
+      ]
+    },
+    "c": {
+      "x": "En la cruz, Jesús le habla a un hombre que está por morir. Las versiones de esta app unen «hoy» con «estarás». Los manuscritos griegos más antiguos casi no llevan puntuación.",
+      "p": [{ "r": "LUK.23.43", "v": ["rv1909", "kjv"], "w": ["G4594", "G3857"] }],
+      "q": "Si el muerto no se da cuenta de nada, ¿qué le promete Jesús a este hombre?",
+      "op": [
+        { "b": "Estar con él ese mismo día, despierto", "s": "Entonces un muerto sí puede saber que está con Cristo, y Eclesiastés habla solo de lo que se ve acá. Falta explicar por qué a la muerte la llaman «dormir».", "va": "d" },
+        { "b": "El «hoy» es cuándo se lo dice: «te digo hoy: estarás conmigo»", "s": "Entonces la promesa queda sin fecha. Hay que explicar para qué aclara que habla hoy (Deuteronomio 30:18 trae un giro parecido) y cuándo se cumple.", "va": "f" },
+        { "b": "Cierra los ojos y lo siguiente que ve es el paraíso: no nota la espera", "s": "Entonces puede pasar mucho tiempo acá y ninguno para el que muere. Queda por decir si ese despertar es un solo día para todos.", "va": "h" },
+        { "b": "Es la esperanza que cuenta Lucas; no prueba qué pasa al morir", "s": "Entonces el texto dice lo que creían los primeros cristianos, y la pregunta sigue abierta: si de la muerte se vuelve o no.", "va": "f" }
+      ]
+    },
+    "d": {
+      "x": "Jesús dice que Lázaro duerme y luego aclara que ha muerto. Pablo habla igual de los cristianos muertos. El verbo griego koimáo, dormir, sale 18 veces en el Nuevo Testamento; en 14 se trata de gente muerta.",
+      "p": [{ "r": "JHN.11.11-14", "v": ["rv1909"], "w": ["G2837"] }, { "r": "1TH.4.13-14", "v": ["rv1909", "blm"], "w": ["G2837"] }],
+      "q": "Cuando dicen que el muerto duerme, ¿qué es lo que duerme?",
+      "op": [
+        { "b": "Solo el cuerpo: la persona ya está con Dios, o lejos de él", "s": "Entonces la suerte de cada uno queda decidida al morir. Falta explicar cómo entra ante Dios quien muere creyendo, pero con faltas.", "va": "m" },
+        { "b": "El cuerpo; la persona descansa despierta y espera la resurrección", "s": "Entonces lo que hay después de morir no es lo definitivo. Falta explicar los textos que hablan de estar ya con Cristo.", "va": "n" },
+        { "b": "La persona entera: no sabe nada hasta que la despierten", "s": "Entonces entre la muerte y la resurrección no hay conciencia. Los textos donde un muerto ve, habla o está ya con Cristo hay que leerlos de otra manera.", "va": "g" }
+      ]
+    },
+    "f": {
+      "x": "Daniel habla de muertos que duermen en el polvo y serán despertados. Jesús dice que saldrán los que están en los sepulcros. En ese tiempo no todos lo creían: los saduceos negaban la resurrección (Hechos 23:8).",
+      "p": [{ "r": "DAN.12.2", "v": ["rv1909"] }, { "r": "JHN.5.28-29", "v": ["rv1909", "blm"] }],
+      "q": "¿De la muerte se vuelve?",
+      "op": [
+        { "b": "Sí: un día Dios levanta a los muertos", "s": "Entonces la esperanza no es un alma que sale del cuerpo, sino que Dios dé vida otra vez. Falta explicar los textos donde los muertos hablan antes de ese día.", "va": "g" },
+        { "b": "No: al morir se acaba la persona", "s": "Entonces no hay premio ni castigo después, y la justicia que no llegue en esta vida ya no llega. Daniel, Lucas y Juan cuentan entonces una esperanza, no un hecho.", "va": "L5" }
+      ]
+    },
+    "g": {
+      "x": "Juan ve almas debajo del altar. Preguntan cuánto falta, y les dicen que reposen: todavía van a matar a otros. Es antes del final. En Génesis, la sangre de Abel también «clama».",
+      "p": [{ "r": "REV.6.9-11", "v": ["rv1909"], "w": ["G5590"] }, { "r": "GEN.4.10", "v": ["rv1909"] }],
+      "q": "Esas almas que claman, ¿están despiertas?",
+      "op": [
+        { "b": "Es una imagen: claman como clama la sangre de Abel", "s": "Entonces la visión dice que Dios no olvida esas muertes, no que los muertos hablen. Con la misma regla hay que leer al rico y a Lázaro en Lucas 16.", "va": "L4" },
+        { "b": "Sí: son personas que saben, preguntan y esperan", "s": "Entonces hay muertos conscientes antes de la resurrección, y «dormir» no puede ser no saber nada. Reposan, pero se dan cuenta.", "va": "L3" }
+      ]
+    },
+    "h": {
+      "x": "Pablo pone un orden: el Señor baja, los muertos en Cristo resucitan primero, y luego los vivos van junto con ellos.",
+      "p": [{ "r": "1TH.4.16-17", "v": ["rv1909", "blm"] }],
+      "q": "La resurrección, ¿es un solo día para todos o le llega a cada uno al morir?",
+      "op": [
+        { "b": "Un solo día: hasta entonces los muertos duermen sin sentir el tiempo", "s": "Entonces el muerto hoy no sabe nada. Estar con Cristo pasa después, aunque a él le parezca enseguida.", "va": "L4" },
+        { "b": "Quien muere sale del tiempo: para él ese día ya llegó", "s": "Entonces no hay espera ni sueño, ni hace falta un alma sin cuerpo. Pero hay que explicar en qué sentido resucitó alguien cuyo cuerpo sigue en la tumba.", "va": "L6" }
+      ]
+    },
+    "m": {
+      "x": "Pablo quiere partir del cuerpo y estar con el Señor. Apocalipsis dice que en la ciudad de Dios no entra ninguna cosa sucia. Falta ver cómo van juntas las dos cosas.",
+      "p": [{ "r": "2CO.5.6-8", "v": ["rv1909", "blm"] }, { "r": "REV.21.27", "v": ["rv1909"] }],
+      "q": "¿Cómo entra quien muere creyendo, pero con faltas?",
+      "op": [
+        { "b": "Cristo ya lo limpió del todo: entra de una vez", "s": "Entonces al morir no queda nada pendiente entre esa persona y Dios. Solo falta la resurrección del cuerpo, y orar por ella no le cambia la suerte.", "va": "L1" },
+        { "b": "Se termina de limpiar antes de entrar", "s": "Entonces hay algo entre la muerte y el cielo. Falta decir qué texto lo enseña y si los vivos pueden ayudar.", "va": "p" }
+      ]
+    },
+    "n": {
+      "x": "Para Pablo, morir es «estar con Cristo». Pedro, en Pentecostés, dice que David murió, que su sepulcro sigue ahí y que no subió a los cielos.",
+      "p": [{ "r": "PHP.1.23", "v": ["rv1909", "blm"] }, { "r": "ACT.2.34", "v": ["rv1909"], "f": "Porque David no subió á los cielos" }],
+      "q": "Si el muerto espera despierto, ¿qué tiene ya y qué le falta?",
+      "op": [
+        { "b": "Está con Cristo, pero lo completo llega con la resurrección", "s": "Entonces hay dos tiempos, uno de espera y otro definitivo. El muerto ya siente algo de lo que viene, pero no lo tiene entero.", "va": "L3" },
+        { "b": "Ya lo tiene todo en el cielo; solo le falta el cuerpo", "s": "Entonces el que espera es el cuerpo, no la persona. Hay que decir qué le agrega el juicio final a quien ya está en el cielo.", "va": "L1" },
+        { "b": "Unos ya están con Cristo; otros se purifican primero", "s": "Entonces no todos los salvados pasan lo mismo al morir. Hay que mostrar de dónde sale esa diferencia, porque Pablo no la nombra aquí.", "va": "L2" }
+      ]
+    },
+    "p": {
+      "x": "Pablo habla de uno que se salva «así como por fuego». En 2 Macabeos, Judas Macabeo manda ofrecer un sacrificio por soldados muertos. Ese libro está en la Biblia católica y en la ortodoxa; en la protestante no cuenta como Escritura.",
+      "p": [{ "r": "1CO.3.13-15", "v": ["rv1909"] }, { "r": "2MA.12.45", "v": ["blm", "ta1884"] }],
+      "q": "¿Estos textos hablan de una limpieza después de morir?",
+      "op": [
+        { "b": "Sí: hay una limpieza, y la oración de los vivos ayuda", "s": "Entonces quien muere en paz con Dios puede tener todavía algo por sanar. Y la muerte no corta el lazo entre los vivos y los muertos.", "va": "L2" },
+        { "b": "No: el fuego prueba la obra de cada uno el día del juicio", "s": "Entonces 1 Corintios 3 trata de recompensa, y 2 Macabeos cuenta lo que hizo Judas Macabeo, sin que obligue. La limpieza hay que dársela toda a Cristo.", "va": "L1" }
+      ]
+    }
+  },
+  "llegadas": {
+    "L1": {
+      "t": "Despierta, con Dios o lejos de él",
+      "a": "La mayoría de las iglesias evangélicas y reformadas. La Iglesia católica también enseña que el alma sigue consciente, y añade la purificación.",
+      "x": "Al morir, el cuerpo va a la tierra y la persona sigue consciente. Su suerte queda decidida ahí mismo. Quien muere en Cristo está ya con él; quien no, está lejos. Al final, el cuerpo resucita y se une a la persona.",
+      "f": "Lucas 16:22-23 y 23:43, 2 Corintios 5:8, Filipenses 1:23 y Apocalipsis 6:9-11. Eclesiastés habla de lo que se ve desde esta vida.",
+      "c": "Si el muerto ya tiene lo principal, la resurrección parece un añadido, y Pablo pone en ella toda la esperanza. Otros dicen que el alma que vive sin cuerpo viene más de los griegos que de los hebreos.",
+      "pend": [
+        { "r": "PSA.115.17", "v": ["rv1909", "blm"], "x": "Dice que los muertos no alaban y que bajan al silencio. Si están con Dios y despiertos, uno esperaría lo contrario.", "c": "El salmo habla del culto en la tierra: allí la voz del muerto ya no se oye. No mira qué hace su alma." },
+        { "r": "ACT.2.34", "v": ["rv1909"], "f": "Porque David no subió á los cielos", "x": "David había muerto hacía siglos, y Pedro dice que no subió a los cielos.", "c": "Pedro compara con Jesús, que subió en cuerpo a sentarse a la derecha de Dios. No trata del alma de David." },
+        { "r": "1CO.15.16-18", "v": ["rv1909"], "x": "Pablo dice que, sin resurrección, los que durmieron en Cristo «son perdidos». Si ya estuvieran con él, no estarían perdidos.", "c": "El punto de Pablo es que, si Cristo no resucitó, nadie tiene perdón, ni vivos ni muertos. De ahí sale el «perdidos»." }
+      ]
+    },
+    "L2": {
+      "t": "Una purificación antes de ver a Dios",
+      "a": "La Iglesia católica, que la llama purgatorio. Los ortodoxos también oran por sus muertos, pero no aceptan esa doctrina como la define Roma.",
+      "x": "El alma sigue consciente. Quien muere en paz con Dios está salvado, pero puede tener cosas por limpiar. Esa limpieza pasa antes de entrar, no es una segunda oportunidad, y la oración de los vivos ayuda.",
+      "f": "2 Macabeos 12:43-45, 1 Corintios 3:13-15, Mateo 12:32 («ni en este siglo, ni en el venidero») y Apocalipsis 21:27. También en la costumbre antigua de orar por los muertos.",
+      "c": "Ningún texto describe un lugar ni un tiempo así. El más directo está en un libro que los protestantes no tienen por Escritura, y allí la oración va unida a la resurrección.",
+      "pend": [
+        { "r": "LUK.23.43", "v": ["rv1909"], "x": "Al ladrón, con toda su vida detrás, le promete el paraíso «hoy». No le habla de ninguna limpieza.", "c": "Dios puede limpiar del todo a alguien en un momento. Aquel hombre sufrió y se arrepintió en la cruz; no todos mueren así." },
+        { "r": "HEB.10.14", "v": ["rv1909", "blm"], "x": "Con una sola ofrenda Cristo hizo perfectos para siempre a los santificados. Parece que no queda nada por completar.", "c": "La purificación no le agrega nada a esa ofrenda: es la misma ofrenda haciendo su efecto hasta el fondo en la persona." },
+        { "r": "HEB.9.27", "v": ["rv1909"], "x": "Pone la muerte y después el juicio. No nombra ninguna etapa en medio.", "c": "La purificación viene después de un juicio: al morir, la persona ya sabe que está salvada. El versículo no cuenta todos los pasos." }
+      ]
+    },
+    "L3": {
+      "t": "Despierta, pero en espera",
+      "a": "Ireneo, hacia el año 180, y Tertuliano, hacia el 210, hablan de una espera así. Hoy la sostienen parte de los evangélicos y, de forma parecida, muchos ortodoxos.",
+      "x": "El muerto sigue consciente, pero no ha llegado al final. Los de Dios descansan con Cristo; los demás ya sienten lo que viene. Lo completo, con cuerpo y juicio, llega el día de la resurrección.",
+      "f": "Lucas 16:22-23, que dice hádes y no el lago de fuego; Apocalipsis 6:9-11, donde las almas esperan; Hechos 2:34 y Apocalipsis 20:13.",
+      "c": "Los textos no explican bien ese lugar intermedio. Quien lo defiende junta piezas de un relato, una visión y un discurso, y Pablo habla de estar con Cristo, no de esperar.",
+      "pend": [
+        { "r": "ECC.9.10", "v": ["rv1909", "blm"], "w": ["H7585"], "x": "Dice que en el sheól no hay ciencia ni sabiduría. Es el lugar donde esta postura pone a gente que sabe y espera.", "c": "Eclesiastés dice lo que se alcanza a ver «debajo del sol». Lo que hay allá se fue sabiendo después." },
+        { "r": "HEB.12.22-23", "v": ["rv1909"], "x": "Pone en la Jerusalén del cielo a «los espíritus de los justos hechos perfectos». Suena a que ya llegaron.", "c": "Perfectos quiere decir que terminaron su carrera. La misma carta, en 11:39-40, dice que los antiguos no recibieron aún la promesa." },
+        { "r": "2TI.4.7-8", "v": ["rv1909"], "x": "Pablo espera la corona «en aquel día». Entre su muerte y ese día no menciona nada, ni descanso ni espera.", "c": "Ese texto mira el premio final, que llega ese día. Lo de en medio lo dice en Filipenses 1:23." }
+      ]
+    },
+    "L4": {
+      "t": "Dormido hasta la resurrección",
+      "a": "Los adventistas del séptimo día y otros grupos. Los testigos de Jehová enseñan algo cercano: el muerto no existe hasta que Dios lo resucite.",
+      "x": "La persona es una sola cosa, no un alma metida en un cuerpo. Al morir deja de saber y de sentir. No nota el tiempo. El día de la resurrección Dios la despierta, y ahí recibe lo suyo.",
+      "f": "Eclesiastés 9:5 y 9:10, Salmo 146:4, Daniel 12:2, Juan 11:11-14 y 1 Tesalonicenses 4:13-17. En Génesis 2:7 el hombre no recibe un alma: es «alma viviente».",
+      "c": "Tiene que leer como imagen o de otra manera varios textos: el rico y Lázaro, el ladrón, las almas del altar. Y «dormir» puede ser solo una forma suave de decir morir.",
+      "pend": [
+        { "r": "PHP.1.23", "v": ["rv1909", "blm"], "x": "Pablo prefiere morir porque es estar con Cristo, «mucho mejor». Si va a quedar sin conciencia, no se ve qué gana.", "c": "Quien duerme no siente el tiempo. Para Pablo, entre morir y ver a Cristo no hay espera, aunque pasen siglos." },
+        { "r": "MAT.17.3", "v": ["rv1909"], "x": "Moisés murió, y aparece hablando con Jesús antes de la resurrección final.", "c": "Jesús la llama «visión» en 17:9. Y muchos adventistas creen que Moisés fue resucitado aparte, por lo que dice Judas 9." },
+        { "r": "1SA.28.15", "v": ["rv1909"], "f": "Y Samuel dijo á Saúl: ¿Por qué me has inquietado haciéndome venir?", "x": "Samuel ya había muerto, y el relato lo pone a hablar con Saúl.", "c": "Dicen que no era Samuel, sino un engaño de la adivina o de un espíritu. El relato cuenta lo que Saúl creyó ver." }
+      ]
+    },
+    "L5": {
+      "t": "La muerte es el final",
+      "a": "Los saduceos del tiempo de Jesús negaban la resurrección, según Hechos 23:8. Hoy lo piensan muchas personas sin fe religiosa.",
+      "x": "Morir es dejar de existir. No hay alma que siga ni día en que se vuelva. Lo que cuenta es esta vida, y lo que queda de uno es lo que hizo y quien lo recuerda.",
+      "f": "Eclesiastés 9:5-6 y 3:19-20, Job 7:9 y Salmo 115:17. La mayor parte de la Biblia hebrea habla poco de vida después de la muerte; Daniel 12:2 es lo más directo.",
+      "c": "La fe cristiana se apoya en que Jesús resucitó, y esta postura tiene que explicar por qué sus discípulos lo afirmaron. Tampoco puede probar que después no haya nada.",
+      "pend": [
+        { "r": "LUK.20.37-38", "v": ["rv1909"], "x": "Es la respuesta de Jesús a los saduceos, con un texto de Moisés que ellos aceptaban: Dios no es Dios de muertos.", "c": "Dicen que en la zarza Dios se presenta como el Dios de los antepasados, y que el texto no afirma que ellos sigan vivos." },
+        { "r": "1CO.15.16-18", "v": ["rv1909"], "x": "Pablo no deja salida intermedia: si los muertos no resucitan, la fe es vana. Quien llega aquí no puede quedarse con la fe de Pablo.", "c": "Lo aceptan. Algunos guardan la enseñanza de Jesús sobre cómo vivir y sueltan la resurrección." },
+        { "r": "JOB.19.25-27", "v": ["rv1909"], "x": "Job espera ver a Dios después de deshecha su piel. Es un libro que también dice que el muerto no sube.", "c": "El hebreo de esos versículos es difícil y se discute. Puede ser que Job espere que le hagan justicia en vida." }
+      ]
+    },
+    "L6": {
+      "t": "Resucitado al morir, fuera del tiempo",
+      "a": "Algunos teólogos del siglo XX, católicos y protestantes. Es una propuesta de estudio, no la doctrina oficial de una iglesia grande.",
+      "x": "El tiempo es cosa de este mundo. Quien muere sale de él y llega directo al último día. Acá faltan siglos; para el que muere es ahora. No hay sueño, ni sala de espera, ni alma sin cuerpo.",
+      "f": "Lucas 23:43, 2 Corintios 5:1-4, donde hay otra casa lista cuando esta se deshace, y 2 Pedro 3:8: para el Señor un día es como mil años.",
+      "c": "La Biblia no dice en ninguna parte que el muerto salga del tiempo. Y si resucita al morir, el cuerpo de la tumba queda sin papel, cuando la tumba de Jesús estaba vacía.",
+      "pend": [
+        { "r": "2TI.2.18", "v": ["rv1909", "blm"], "x": "Pablo critica a quienes dicen que la resurrección «es ya hecha». Esta postura dice algo parecido de los muertos.", "c": "Aquellos hablaban de los vivos, como si ya no hubiera nada que esperar. Aquí sí hay algo que esperar, al morir." },
+        { "r": "REV.6.10-11", "v": ["rv1909"], "x": "Las almas preguntan «¿hasta cuándo?» y les dicen que esperen un poco de tiempo. Ahí hay un antes y un después.", "c": "Es una visión contada para gente que vive en el tiempo. No mide cómo corre allá." },
+        { "r": "JHN.5.28-29", "v": ["rv1909"], "x": "Los muertos están en los sepulcros y salen cuando llega la hora. Pone un momento, y pone los sepulcros.", "c": "Para quien muere esa hora llega enseguida. El texto la cuenta desde este lado." }
+      ]
+    }
+  }
+}

@@ -1,0 +1,311 @@
+[
+  {
+    "id": "mujer-de-cain",
+    "t": "¿Con quién se casó Caín, si hasta ahí solo se nombra a Adán, Eva y sus dos hijos?",
+    "e": "Génesis a Deuteronomio",
+    "r": "GEN.4.17",
+    "d": "Caín mata a Abel, teme que «cualquiera» lo mate, se va a Nod, tiene mujer y construye una ciudad. Hasta aquí el texto solo ha nombrado a Adán, Eva, Caín y Abel.",
+    "p": [
+      { "r": "GEN.4.14", "v": ["rv1909"] },
+      { "r": "GEN.4.16-17", "v": ["rv1909"], "w": ["H0802"] }
+    ],
+    "pistas": [
+      { "x": "Set nace después del crimen. Génesis 5 dice que Adán, después de engendrar a Set, «engendró hijos é hijas». Antes de eso, de los hijos de Adán solo se nombran Caín y Abel.",
+        "p": [{ "r": "GEN.4.25", "v": ["rv1909"] }, { "r": "GEN.5.4", "v": ["rv1909"] }] },
+      { "x": "A Eva se la llama «madre de todos los vivientes». Pablo dice en Atenas que Dios hizo «de una sangre» todo el linaje de los hombres.",
+        "p": [{ "r": "GEN.3.20", "v": ["rv1909"] }, { "r": "ACT.17.26", "v": ["rv1909"] }] },
+      { "x": "El libro de Jubileos, escrito en el siglo II antes de Cristo y hallado en fragmentos en Qumrán, nombra a una hija de Adán y Eva, Awán, y dice que Caín la tomó por esposa.",
+        "p": [{ "r": "JUB.4.1", "v": ["una"] }, { "r": "JUB.4.9", "v": ["una"] }] },
+      { "x": "La ley de Moisés, dada mucho después, prohíbe casarse con la hermana. Antes de esa ley, Abraham cuenta que Sara es hija de su padre, aunque no de su madre.",
+        "p": [{ "r": "LEV.18.9", "v": ["rv1909"] }, { "r": "GEN.20.12", "v": ["rv1909"] }] }
+    ],
+    "no": "El texto no dice cuándo ni dónde se casó Caín, ni que su mujer fuera de Nod. Tampoco dice que Adán y Eva tuvieran solo esos hijos: los demás no se nombran.",
+    "salidas": [
+      { "q": "Con una hermana",
+        "a": "Jubileos, el midrás Génesis Rabá, Agustín en La ciudad de Dios (libro 15) y la mayoría de lectores judíos y cristianos",
+        "x": "Adán tuvo hijos e hijas que no se nombran. Eva es madre de todos, así que la mujer de Caín tenía que ser hija suya. La ley contra casarse con la hermana llegó siglos después, y aun Abraham se casó con su media hermana.",
+        "c": "Hay que suponer hijas que el texto no menciona en ese momento. Y Caín teme a «cualquiera que me hallare» cuando, según esta lectura, en la tierra solo estaba su propia familia." },
+      { "q": "Había otra gente además de la familia de Adán",
+        "a": "Isaac La Peyrère en 1655, cuyo libro fue quemado en París, y otros autores después de él",
+        "x": "Caín teme que lo maten, se va a otra tierra, encuentra mujer y funda una ciudad. Todo eso supone gente que no viene de Adán. Génesis contaría la historia de una familia, no el origen de toda la humanidad.",
+        "c": "Eva es llamada «madre de todos los vivientes» y Pablo dice que todos vienen «de una sangre». Esta lectura tiene que explicar esos dos textos de otra manera." },
+      { "q": "El relato no se ocupa de esa pregunta",
+        "a": "Parte de los estudiosos modernos de la Biblia",
+        "x": "El narrador cuenta lo que le importa: el crimen, el castigo y la línea de Caín. Da por hecho que hay otra gente y no explica de dónde sale. Pedirle esa respuesta es pedirle algo que no quiso contar.",
+        "c": "No responde la pregunta: la deja de lado. Y quien lee Génesis como una historia seguida no acepta que el texto deje huecos de ese tamaño." }
+    ],
+    "pregunta": "Cuando el texto calla sobre algo, ¿se puede llenar el hueco, o hace falta otro texto que lo diga?"
+  },
+  {
+    "id": "hagamos-plural",
+    "t": "¿Por qué Dios dice «hagamos» y «a nuestra imagen», en plural?",
+    "e": "Génesis a Deuteronomio",
+    "r": "GEN.1.26",
+    "d": "Todo el capítulo cuenta que Dios crea. Al llegar al hombre, habla en plural: «hagamos», «nuestra imagen», «nuestra semejanza». No dice a quién le habla.",
+    "p": [
+      { "r": "GEN.1.26", "v": ["rv1909"], "w": ["H6213", "H6754"] },
+      { "r": "GEN.1.27", "v": ["rv1909"], "w": ["H1254"] }
+    ],
+    "pistas": [
+      { "x": "El versículo siguiente vuelve al singular: «crió Dios al hombre á su imagen». El verbo hebreo, vayivrá, está en singular. En el 26, «dijo», vayómer, también va en singular.",
+        "p": [{ "r": "GEN.1.27", "v": ["rv1909"], "w": ["H1254"] }] },
+      { "x": "El plural vuelve en otros lugares: «como uno de Nos» después del pecado, «descendamos» en Babel (Génesis 11:7) y, en la visión de Isaías, «¿quién nos irá?».",
+        "p": [{ "r": "GEN.3.22", "v": ["rv1909"] }, { "r": "ISA.6.8", "v": ["rv1909"] }] },
+      { "x": "Otros textos muestran a Dios con una corte: Micaías lo ve en su trono con «todo el ejército de los cielos» a los lados; en Job, los hijos de Dios se presentan delante de él.",
+        "p": [{ "r": "1KI.22.19", "v": ["rv1909"] }, { "r": "JOB.1.6", "v": ["rv1909"] }] },
+      { "x": "El Talmud (Meguilá 9a) cuenta que los que tradujeron la ley al griego pusieron aquí «haré» en vez de «hagamos», entre otros cambios hechos a propósito. La Septuaginta que se conserva dice «hagamos», en plural.",
+        "p": [{ "r": "GEN.1.26", "v": ["lxx"] }] }
+    ],
+    "no": "El texto no dice con quién habla Dios. Tampoco dice que alguien más ayudara a crear: el versículo 27 dice que lo creó Dios.",
+    "salidas": [
+      { "q": "El Padre le habla al Hijo",
+        "a": "La Carta de Bernabé (finales del siglo I o comienzos del II), los Padres de la Iglesia y hoy muchos católicos, ortodoxos y protestantes",
+        "x": "Dios habla con alguien que comparte su imagen y que crea con él. Bernabé ya dice que Dios se lo dijo al Hijo. Así cabe el plural «hagamos» junto al singular «crió»: un solo Dios, y más de uno que habla.",
+        "c": "Génesis no nombra aquí al Hijo ni al Espíritu. Y el mismo plural sale en Isaías 6:8, en una escena donde Dios está rodeado de serafines." },
+      { "q": "Dios le habla a su corte celestial",
+        "a": "Rashi (siglo XI), el midrás y muchos estudiosos modernos, que lo llaman «consejo divino»",
+        "x": "Como Micaías ve a Dios con el ejército de los cielos, aquí Dios consulta a su corte. Rashi dice que lo hace por humildad, y que el singular del versículo 27 deja claro que solo Dios creó. El Salmo 82 también pone a Dios en medio de una reunión.",
+        "c": "«A nuestra imagen» haría al hombre imagen también de esa corte, y el texto no lo dice. En Génesis 1 no aparece ningún ángel ni ningún otro ser junto a Dios." },
+      { "q": "Dios habla consigo mismo",
+        "a": "Algunos gramáticos y comentaristas, judíos y cristianos",
+        "x": "Es un plural de deliberación, como quien se dice «vamos a ver», o un plural de majestad. Dios se anima a sí mismo antes de su obra mayor. No hace falta buscar a otro: el versículo 27 lo dice en singular.",
+        "c": "No todos aceptan que el hebreo antiguo use así el plural. Y no explica bien «como uno de Nos» en 3:22, donde Dios habla de otros que conocen el bien y el mal." }
+    ],
+    "pregunta": "Un plural raro, ¿se explica mejor desde el mismo capítulo, desde otros libros o desde lo que se creyó después?"
+  },
+  {
+    "id": "ofrenda-de-cain",
+    "t": "¿Por qué Dios miró la ofrenda de Abel y no la de Caín?",
+    "e": "Génesis a Deuteronomio",
+    "r": "GEN.4.5",
+    "d": "Los dos hermanos traen ofrenda. Dios mira con agrado la de Abel y no la de Caín. El relato no dice por qué: solo cuenta qué trajo cada uno.",
+    "p": [
+      { "r": "GEN.4.3-5", "v": ["rv1909"], "w": ["H4503"] }
+    ],
+    "pistas": [
+      { "x": "Abel trae «de los primogénitos de sus ovejas, y de su grosura»; Caín, «del fruto de la tierra», sin decir que fuera lo primero. A las dos ofrendas el hebreo las llama igual: minjá.",
+        "p": [{ "r": "GEN.4.3-4", "v": ["rv1909"], "w": ["H4503", "H1060"] }] },
+      { "x": "Más adelante la ley acepta como minjá una ofrenda sin sangre: flor de harina con aceite e incienso.",
+        "p": [{ "r": "LEV.2.1", "v": ["rv1909"], "w": ["H4503"] }] },
+      { "x": "La traducción griega antigua lee el versículo 7 de otra manera: «si ofreciste correctamente, pero no repartiste correctamente, ¿no pecaste?». Así lo cita la carta 1 Clemente, de finales del siglo I.",
+        "p": [{ "r": "GEN.4.7", "v": ["rv1909", "lxx"] }, { "r": "1CL.4.4", "v": ["una"] }] },
+      { "x": "El Nuevo Testamento da dos datos: Abel ofreció «por la fe» mayor sacrificio; Caín «era del maligno» y sus obras eran malas.",
+        "p": [{ "r": "HEB.11.4", "v": ["rv1909"], "w": ["G4102"] }, { "r": "1JN.3.12", "v": ["rv1909"] }] }
+    ],
+    "no": "El texto no dice que Dios pidiera sangre, ni que antes hubiera dado reglas sobre ofrendas. Tampoco dice cómo se notó que Dios miraba una ofrenda y no la otra.",
+    "salidas": [
+      { "q": "Faltó la fe",
+        "a": "Muchos lectores cristianos, católicos, ortodoxos y protestantes",
+        "x": "Hebreos dice que Abel ofreció «por la fe», y Juan que las obras de Caín ya eran malas. Dios mira primero a la persona: «miró Jehová con agrado á Abel y á su ofrenda». Por eso le dice a Caín «si bien hicieres»: el problema estaba en él.",
+        "c": "Génesis no habla de fe ni describe a Caín antes de la ofrenda. Hebreos y 1 Juan se escribieron muchos siglos después y no dicen qué falló en la ofrenda misma." },
+      { "q": "Trajo de lo peor",
+        "a": "Rashi (siglo XI) y otros comentaristas judíos y cristianos",
+        "x": "Abel trae lo primero y lo mejor: primogénitos y grasa. De Caín solo se dice «del fruto», sin primicias. Rashi dice que trajo de los peores frutos. La diferencia está en el cuidado con que cada uno dio.",
+        "c": "El texto no dice que fuera lo peor; se deduce de lo que no dice. Y no explica por qué Dios mira primero a la persona y después a la ofrenda." },
+      { "q": "Faltó sangre",
+        "a": "Algunos predicadores y comentaristas evangélicos",
+        "x": "Sin derramamiento de sangre no hay perdón, dice Hebreos 9:22. Dios ya había vestido a Adán con pieles, lo que supone animales muertos. Abel trae un animal; Caín, fruto de la tierra que había sido maldita.",
+        "c": "La ley acepta la minjá de harina sin sangre, y Génesis llama minjá a las dos ofrendas. El relato no habla de un pecado que perdonar antes de la ofrenda." },
+      { "q": "El texto lo calla a propósito",
+        "a": "Parte de los estudiosos modernos",
+        "x": "El narrador no da la razón. Lo que importa es qué hace Caín cuando no lo miran: Dios le advierte que el pecado está a la puerta, y él igual mata. La historia trata de esa respuesta, no de la ofrenda.",
+        "c": "Hebreos y 1 Juan sí dan razones. Y la frase «si bien hicieres» supone que Caín sabía qué era hacer bien." }
+    ],
+    "pregunta": "Cuando un texto no explica algo, ¿cuánto peso tiene lo que dicen libros escritos mucho después?"
+  },
+  {
+    "id": "donde-estas-adan",
+    "t": "Si Dios lo sabe todo, ¿por qué le pregunta a Adán dónde está?",
+    "e": "Génesis a Deuteronomio",
+    "r": "GEN.3.9",
+    "d": "Adán y su mujer se esconden entre los árboles. Dios lo llama y le pregunta: «¿Dónde estás tú?». En otros textos se dice que nada se le esconde a Dios.",
+    "p": [
+      { "r": "GEN.3.8-9", "v": ["rv1909"], "w": ["H0335"] }
+    ],
+    "pistas": [
+      { "x": "Dios sigue preguntando cosas que el lector ya sabe: «¿Has comido del árbol?», «¿Dónde está Abel tu hermano?». Y a Caín le dice enseguida que la sangre de Abel clama a él.",
+        "p": [{ "r": "GEN.3.11", "v": ["rv1909"] }, { "r": "GEN.4.9-10", "v": ["rv1909"] }] },
+      { "x": "En otros relatos Dios va a ver o dice saber algo después: baja a ver Sodoma, «y si no, saberlo he»; ante Isaac dice «ya conozco», yadáti, «que temes á Dios».",
+        "p": [{ "r": "GEN.18.21", "v": ["rv1909"] }, { "r": "GEN.22.12", "v": ["rv1909"], "w": ["H3045"] }] },
+      { "x": "Otros textos dicen que Dios sabe la palabra antes de que esté en la lengua, y que solo él conoce el corazón de todos.",
+        "p": [{ "r": "PSA.139.4", "v": ["rv1909"] }, { "r": "1KI.8.39", "v": ["rv1909"] }] },
+      { "x": "La palabra hebrea de la pregunta, ayéka, se escribe con las mismas consonantes que eijá, «¡cómo!», la palabra con que empieza Lamentaciones.",
+        "p": [{ "r": "GEN.3.9", "v": ["rv1909"], "w": ["H0335"] }, { "r": "LAM.1.1", "v": ["rv1909"], "w": ["H0349"] }] }
+    ],
+    "no": "El texto no dice que Dios no supiera dónde estaba Adán. Tampoco dice que lo supiera: solo cuenta la pregunta y la respuesta de Adán.",
+    "salidas": [
+      { "q": "Pregunta para que Adán hable",
+        "a": "Rashi (siglo XI) y muchos comentaristas judíos y cristianos",
+        "x": "Dios sabía dónde estaba. Pregunta para abrir la conversación y darle a Adán la ocasión de hablar, igual que le pregunta a Caín por Abel cuando ya oye su sangre. Es la pregunta de quien sabe y espera que el otro lo diga.",
+        "c": "Es una razón de por qué preguntaría quien ya sabe; el texto no la da. Y Génesis 18:21 y 22:12 suenan a saber algo después, no antes." },
+      { "q": "Es un lamento, no una pregunta",
+        "a": "El midrás Génesis Rabá (19:9)",
+        "x": "Ayéka tiene las mismas letras que eijá, el «¡cómo!» de Lamentaciones. Dios no busca a Adán: llora lo que pasó. Lo puso en el huerto, le dio un mandato, Adán desobedeció y tuvo que echarlo. Lo mismo, dice el midrás, pasaría con Israel.",
+        "c": "Las vocales del texto dicen ayéka, «dónde estás», y Adán responde a esa pregunta: «escondíme». La lectura juega con las letras, algo que el relato no hace." },
+      { "q": "Dios pregunta de verdad y espera la respuesta",
+        "a": "El teísmo abierto, con autores como John Sanders, y biblistas como Terence Fretheim, que toman al pie de la letra textos como Génesis 22:12",
+        "x": "Si Dios dice «ya conozco» y «saberlo he», hay que tomarle la palabra: en estos relatos Dios se entera al tratar con las personas. Para ellos Dios sabe lo que pasó y lo que pasa, pero lo que las personas aún no han decidido está abierto. La pregunta espera una respuesta que Adán todavía no ha dado.",
+        "c": "La pregunta es «dónde», y dónde estaba Adán ya era un hecho, no algo por decidir. Y el Salmo 139 y 1 Reyes 8 dicen que Dios conoce hasta lo que aún no se ha dicho." },
+      { "q": "Es un retrato humano de Dios",
+        "a": "Muchos estudiosos modernos",
+        "x": "En estos relatos Dios se pasea en el huerto, baja a ver la torre de Babel y pregunta. Es la manera de contar del narrador: pinta a Dios con rasgos humanos para hablar de él. No busca enseñar cuánto sabe Dios.",
+        "c": "Deja sin decidir qué enseña el texto sobre Dios. Y quien lee Génesis como palabra de Dios no acepta que esos rasgos sean solo forma de contar." }
+    ],
+    "pregunta": "Para saber qué sabe Dios, ¿pesa más un relato con preguntas o un texto que lo dice directamente?"
+  },
+  {
+    "id": "moises-en-la-posada",
+    "t": "¿Por qué Dios quiso matar a Moisés justo después de enviarlo a Egipto?",
+    "e": "Génesis a Deuteronomio",
+    "r": "EXO.4.24",
+    "d": "Dios acaba de mandar a Moisés a sacar a Israel de Egipto. En el camino, en una posada, «le salió al encuentro Jehová, y quiso matarlo». Séfora circuncida a su hijo y el peligro pasa.",
+    "p": [
+      { "r": "EXO.4.24-26", "v": ["rv1909"], "w": ["H4191", "H2860"] }
+    ],
+    "pistas": [
+      { "x": "La circuncisión era la señal del pacto con Abraham: a los ocho días. Del varón que no la tuviera dice: «aquella persona será borrada de su pueblo».",
+        "p": [{ "r": "GEN.17.12", "v": ["rv1909"] }, { "r": "GEN.17.14", "v": ["rv1909"] }] },
+      { "x": "Justo antes, Dios manda decirle al faraón: «Israel es mi hijo, mi primogénito», y si no lo deja ir, «yo voy á matar á tu hijo, tu primogénito». En la Pascua, la sangre será la señal que libra a los de la casa.",
+        "p": [{ "r": "EXO.4.22-23", "v": ["rv1909"] }, { "r": "EXO.12.13", "v": ["rv1909"] }] },
+      { "x": "En hebreo, los versículos 24 a 26 no nombran a Moisés: dicen «le» y «lo». La traducción griega antigua dice que el que salió al encuentro fue un ángel del Señor.",
+        "p": [{ "r": "EXO.4.24", "v": ["rv1909", "lxx"] }] },
+      { "x": "Moisés viajaba con su mujer y «sus hijos», en plural; el texto no dice a cuál circuncidó Séfora. Más tarde ella aparece de vuelta con su padre, «después que él la envió».",
+        "p": [{ "r": "EXO.4.20", "v": ["rv1909"] }, { "r": "EXO.18.2", "v": ["rv1909"] }] }
+    ],
+    "no": "El texto no dice por qué Dios quiso matarlo, ni que Moisés hubiera dejado a propósito al niño sin circuncidar. Tampoco dice con claridad si el amenazado era Moisés o su hijo.",
+    "salidas": [
+      { "q": "Castigo por no haber circuncidado al hijo",
+        "a": "El Talmud (Nedarim 31b y 32a) y muchos comentaristas judíos y cristianos",
+        "x": "El que iba a guiar al pueblo del pacto no lo cumplía en su casa, y Génesis dice que el incircunciso sea borrado. El Talmud dice que al llegar a la posada se ocupó primero del alojamiento y no circuncidó enseguida. Apenas Séfora circuncida, Dios lo deja.",
+        "c": "El texto no dice que Moisés tuviera la culpa ni que se demorara. Y si la falta era tan grave, no se explica que Dios no se la dijera al enviarlo." },
+      { "q": "El amenazado era el niño",
+        "a": "Rabán Shimón ben Gamliel en el Talmud, y algunos comentaristas cristianos",
+        "x": "El hebreo no nombra a Moisés. El que no estaba circuncidado era el hijo, y la ley dice que él sería borrado. Por eso Séfora lo circuncida a él, y con la sangre el niño entra al pacto. El peligro termina ahí.",
+        "c": "Lo natural es que el «lo» se refiera a Moisés, de quien se venía hablando. Y jatán, la palabra que Séfora dice, significa esposo o yerno, no niño." },
+      { "q": "Anuncia la Pascua",
+        "a": "Estudiosas como Carol Meyers y otros biblistas",
+        "x": "El relato está pegado al anuncio de la muerte del primogénito de Egipto. Aquí el hijo de Moisés queda a salvo por la sangre, como los primogénitos de Israel lo estarán por la sangre en las puertas. El episodio adelanta lo que viene.",
+        "c": "El texto no lo une a la Pascua: habla de circuncisión, no de cordero. Y no explica por qué Dios amenazaría a la familia del que él mismo envió." }
+    ],
+    "pregunta": "Cuando un texto no dice a quién se refiere un «lo», ¿qué decide: la gramática, el contexto o la tradición?"
+  },
+  {
+    "id": "corazon-de-faraon",
+    "t": "¿Quién endureció el corazón del faraón: Dios o el faraón?",
+    "e": "Génesis a Deuteronomio",
+    "r": "EXO.9.12",
+    "d": "Unas veces el texto dice que Dios endureció el corazón del faraón; otras, que el faraón agravó su corazón; otras, que el corazón se endureció, sin decir quién.",
+    "p": [
+      { "r": "EXO.9.12", "v": ["rv1909"], "w": ["H2388"] },
+      { "r": "EXO.8.15", "v": ["rv1909"], "w": ["H3513"] },
+      { "r": "EXO.4.21", "v": ["rv1909"], "w": ["H2388"] }
+    ],
+    "pistas": [
+      { "x": "Antes de las plagas, Dios anuncia dos veces que endurecerá su corazón (4:21 y 7:3). Y desde el principio dice que el rey no los dejará ir «sino por mano fuerte».",
+        "p": [{ "r": "EXO.7.3", "v": ["rv1909"] }, { "r": "EXO.3.19", "v": ["rv1909"] }] },
+      { "x": "Desde la señal de la vara hasta la quinta plaga, el narrador nunca dice que Dios endureciera. Dice «se endureció» (7:13, 7:22, 8:19), «se agravó» (9:7) o que el faraón agravó su corazón (8:15, 8:32). La primera vez es en la sexta plaga, la de las úlceras.",
+        "p": [{ "r": "EXO.7.13", "v": ["rv1909"], "w": ["H2388"] }, { "r": "EXO.8.32", "v": ["rv1909"], "w": ["H3513"] }] },
+      { "x": "Después, el texto pone a Dios como el que endurece en 10:1, 10:20, 10:27, 11:10 y 14:8. Pero en el granizo el texto vuelve a decir que el faraón «perseveró en pecar, y agravó su corazón».",
+        "p": [{ "r": "EXO.9.34", "v": ["rv1909"], "w": ["H3513"] }, { "r": "EXO.10.20", "v": ["rv1909"], "w": ["H2388"] }] },
+      { "x": "El hebreo usa tres verbos: jazák, hacer fuerte; kavéd, hacer pesado; kashá, endurecer. Siglos después, los sacerdotes filisteos recuerdan que «los Egipcios y Faraón endurecieron su corazón», y Pablo dice que Dios «al que quiere, endurece».",
+        "p": [{ "r": "1SA.6.6", "v": ["rv1909"] }, { "r": "ROM.9.17-18", "v": ["rv1909"] }] }
+    ],
+    "no": "El texto no dice si el faraón pudo, o no, haber hecho otra cosa, ni explica cómo endurece Dios un corazón. Tampoco usa siempre el mismo verbo: donde la traducción pone «endureció» o «agravó» hay tres palabras hebreas distintas.",
+    "salidas": [
+      { "q": "Lo endureció Dios, porque quiso",
+        "a": "Juan Calvino (Institución, libro 1, capítulo 18) y la tradición reformada",
+        "x": "Dios lo anuncia antes de que empiece nada: «yo endureceré». Pablo lo resume: al que quiere, endurece. Calvino dice que no es un simple permiso. Que el faraón también agravara su corazón no lo quita: Dios obra por medio de esa voluntad.",
+        "c": "Durante cinco plagas el narrador no dice que Dios endureciera, y sí que el faraón lo hizo. Esta lectura tiene que explicar por qué el texto reparte así los sujetos." },
+      { "q": "Primero el faraón, después Dios",
+        "a": "Rashi (siglo XI), siguiendo al midrás, Maimónides (siglo XII) y muchos comentaristas cristianos",
+        "x": "En las primeras plagas el faraón se endurece solo. Después Dios lo endurece, como castigo. Maimónides dice que el faraón empezó a pecar por su cuenta, oprimiendo a Israel, y por eso se le negó el arrepentimiento.",
+        "c": "Dios anuncia el endurecimiento en 4:21 y 7:3, antes de cualquier plaga. Y Pablo no habla de castigo sino de que Dios endurece «al que quiere»." },
+      { "q": "El mismo sol derrite la cera y seca el barro",
+        "a": "Orígenes (siglo III), en Sobre los principios",
+        "x": "Dios hace lo mismo con todos: muestra su poder con señales. Lo que cambia es el corazón que lo recibe. El faraón ya era duro, y cada señal lo endurece más, como el mismo calor ablanda la cera y seca el barro. Por eso el texto dice las dos cosas.",
+        "c": "El texto dice «yo endureceré», no «mis señales lo endurecerán». La imagen del sol suaviza unos verbos que en hebreo tienen a Dios por sujeto." }
+    ],
+    "pregunta": "Cuando un mismo relato dice cosas que parecen opuestas, ¿se elige una, se ordenan en el tiempo o se sostienen las dos?"
+  },
+  {
+    "id": "moises-meriba",
+    "t": "¿Qué hizo Moisés en Meriba que le costó la entrada a la tierra?",
+    "e": "Génesis a Deuteronomio",
+    "r": "NUM.20.12",
+    "d": "Moisés saca agua de la peña y el pueblo bebe. Aun así, Dios le dice que no entrará a la tierra. El versículo dice «no creísteis», pero no dice qué hizo exactamente.",
+    "p": [
+      { "r": "NUM.20.10-12", "v": ["rv1909"] }
+    ],
+    "pistas": [
+      { "x": "Al comienzo del desierto, en Horeb, Dios le mandó herir la peña. Ahora le dice «hablad á la peña», pero también «toma la vara». Moisés la hiere dos veces.",
+        "p": [{ "r": "EXO.17.6", "v": ["rv1909"] }, { "r": "NUM.20.8", "v": ["rv1909"] }] },
+      { "x": "Moisés le dice al pueblo: «Oid ahora, rebeldes: ¿os hemos de hacer salir aguas de esta peña?». El Salmo 106 dice que por causa del pueblo le fue mal a Moisés, y que habló a la ligera con sus labios: el verbo hebreo es vayevaté, que la Biblia Libre traduce «habló precipitadamente».",
+        "p": [{ "r": "PSA.106.32-33", "v": ["rv1909", "blm"], "w": ["H0981"] }] },
+      { "x": "Otros textos dan el motivo con otras palabras: «fuisteis rebeldes á mi dicho» y «no me santificasteis en medio de los hijos de Israel».",
+        "p": [{ "r": "NUM.27.14", "v": ["rv1909"] }, { "r": "DEU.32.51", "v": ["rv1909"] }] },
+      { "x": "En Deuteronomio, Moisés dice que Dios se airó contra él «por vosotros». En 1:37 lo dice dentro del relato de los espías; en 3:26, al contar que pidió entrar. Ninguno de los dos nombra el agua de Meriba.",
+        "p": [{ "r": "DEU.1.37", "v": ["rv1909"] }, { "r": "DEU.3.26", "v": ["rv1909"] }] }
+    ],
+    "no": "El texto no dice que el pecado fuera golpear la peña, ni que Moisés se enojara. Y castiga también a Aarón, aunque no se cuenta nada que él hiciera aparte.",
+    "salidas": [
+      { "q": "Golpeó en vez de hablar",
+        "a": "Rashi (siglo XI) y muchos lectores judíos y cristianos",
+        "x": "Dios dijo «hablad á la peña» y Moisés la golpeó. Si hubiera hablado, dice Rashi, el pueblo habría visto que hasta una piedra obedece a Dios, y Dios habría quedado santificado. Por eso dice «no me santificasteis».",
+        "c": "Dios le mandó tomar la vara, y la vara servía para golpear, como en Horeb. Najmánides (siglo XIII) objetó que esta explicación no aclara los versículos." },
+      { "q": "Se enojó con el pueblo",
+        "a": "Maimónides (siglo XII), en Ocho capítulos",
+        "x": "Moisés llama «rebeldes» al pueblo, y el Salmo 106 dice que habló sin pensar. El que debía mostrar a Dios ante Israel mostró enojo, y el pueblo, que miraba cada gesto suyo, podía creer que Dios estaba enojado con ellos.",
+        "c": "Najmánides respondió que llamarlos rebeldes era reprensión, no ira. Y Aarón también fue castigado, sin que el texto diga que se enojara." },
+      { "q": "Se dio el mérito: «¿os hemos de hacer salir?»",
+        "a": "Rabenu Jananel (siglo XI); Najmánides la llamó la explicación más probable",
+        "x": "Moisés y Aarón dicen «¿os hemos de hacer salir aguas?», como si el agua viniera de ellos. El pueblo pudo creer que lo hacían por su propio saber. Por eso Dios dice que no lo santificaron delante de Israel.",
+        "c": "Es una sola palabra, «hemos», y el texto no la señala como la falta. Números 27:14 habla de rebeldía al mandato, no de orgullo." },
+      { "q": "Estropeó la figura de Cristo",
+        "a": "Algunos predicadores y comentaristas evangélicos",
+        "x": "Pablo dice que «la piedra era Cristo» (1 Corintios 10:4). La peña se hirió una vez en Horeb; la segunda vez bastaba hablarle. Al herirla otra vez, y dos veces, Moisés estropeó la figura de un Cristo herido una sola vez.",
+        "c": "Números no habla de ninguna figura, y Pablo no dice cuántas veces se hirió. Agustín leyó los dos golpes al revés: como imagen de los dos maderos de la cruz." }
+    ],
+    "pregunta": "Cuando varios textos dan el motivo con palabras distintas, ¿se busca una sola falta o se aceptan varias?"
+  },
+  {
+    "id": "jacob-lucha",
+    "t": "¿Con quién luchó Jacob toda la noche junto al río Jaboc?",
+    "e": "Génesis a Deuteronomio",
+    "r": "GEN.32.24",
+    "d": "El texto dice que luchó con él «un varón». Al final Jacob dice que vio a Dios cara a cara, y siglos después Oseas habla de un ángel. El que lucha no dice su nombre.",
+    "p": [
+      { "r": "GEN.32.24-25", "v": ["rv1909"], "w": ["H0376"] },
+      { "r": "GEN.32.28-30", "v": ["rv1909"], "w": ["H8280", "H0430"] }
+    ],
+    "pistas": [
+      { "x": "Oseas cuenta la misma lucha. En el versículo 3 el hebreo dice que luchó con elohím, Dios; en el 4, que luchó con el maláj, el ángel. La RV 1909 pone «ángel» en los dos.",
+        "p": [{ "r": "HOS.12.3-4", "v": ["rv1909", "blm"], "w": ["H0430", "H4397"] }] },
+      { "x": "La misma respuesta, «¿Por qué preguntas por mi nombre?», la da el ángel de Jehová a Manoa. Después Manoa dice: «á Dios hemos visto».",
+        "p": [{ "r": "JDG.13.18", "v": ["rv1909"] }, { "r": "JDG.13.22", "v": ["rv1909"] }] },
+      { "x": "Esa misma mañana, Jacob le dice a su hermano Esaú: «he visto tu rostro, como si hubiera visto el rostro de Dios». Al bendecir a sus nietos habla del «Angel que me liberta de todo mal».",
+        "p": [{ "r": "GEN.33.10", "v": ["rv1909"] }, { "r": "GEN.48.16", "v": ["rv1909"] }] },
+      { "x": "El que lucha pide irse porque «raya el alba». En hebreo, «luchó» es vayeavék, que suena como Yabók, el río, y como Yaakóv, Jacob.",
+        "p": [{ "r": "GEN.32.22", "v": ["rv1909"], "w": ["H2999"] }, { "r": "GEN.32.26", "v": ["rv1909"] }] }
+    ],
+    "no": "Génesis no llama ángel al varón, ni dice de dónde vino ni a dónde se fue. Lo de ángel lo dice Oseas.",
+    "salidas": [
+      { "q": "El ángel protector de Esaú",
+        "a": "El midrás Génesis Rabá (77:3) y comentaristas judíos que lo siguen",
+        "x": "Jacob está por encontrarse con Esaú, que viene con cuatrocientos hombres. Esa noche lucha con el ángel de su hermano. Por eso a la mañana le dice a Esaú que ver su rostro es como ver el de Dios: ya lo había visto en el otro.",
+        "c": "El texto no habla de un ángel de Esaú. Y Jacob dice «vi á Dios cara á cara», no a un ángel de otro." },
+      { "q": "Un ángel de Dios",
+        "a": "El profeta Oseas, y muchos lectores judíos y cristianos",
+        "x": "Oseas dice que luchó con el ángel, y que lloró y le rogó. Los ángeles hablan en nombre de Dios, y quien los ve dice haber visto a Dios, como Manoa. Además, la palabra elohím también se usa para seres del cielo.",
+        "c": "Génesis dice «un varón», no un ángel, y le da a Jacob el nombre Israel por haber luchado «con Dios». Oseas mismo usa las dos palabras." },
+      { "q": "Dios mismo: el Hijo antes de hacerse hombre",
+        "a": "Justino Mártir (hacia el año 160, Diálogo con Trifón 125 y 126) y muchos autores cristianos después",
+        "x": "Es un varón, y a la vez Jacob dice que vio a Dios cara a cara. Justino dice que era el mismo que después se hizo hombre. Así se explica que tenga cuerpo para luchar, que bendiga y que no diga su nombre.",
+        "c": "Génesis y Oseas no hablan de un Hijo. La lectura parte de lo que se creyó después y lo busca en el texto antiguo." },
+      { "q": "Un viejo relato del guardián del río",
+        "a": "Parte de los estudiosos modernos",
+        "x": "Un ser que guarda el vado y debe irse antes del alba es un tema de relatos antiguos. El narrador lo tomó y lo hizo historia del nombre Israel. El juego entre Yabók, vayeavék y Yaakóv muestra que es un relato sobre el origen de un nombre.",
+        "c": "Ese relato anterior se supone; no se tiene escrito. Y el texto, tal como está, dice que Jacob vio a Dios." }
+    ],
+    "pregunta": "Cuando un libro posterior explica uno anterior, ¿manda la explicación o manda el texto antiguo?"
+  }
+]

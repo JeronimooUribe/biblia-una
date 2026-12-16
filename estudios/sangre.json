@@ -1,0 +1,40 @@
+{
+  "id": "sangre",
+  "t": "¿Por qué sangre?",
+  "d": "La ley pide sangre en el altar y Hebreos dice que sin ella no hay perdón. Los profetas dicen que Dios no quiere sangre de animales. Las dos cosas están en la Biblia.",
+  "pasos": [
+    {
+      "t": "La sangre es la vida",
+      "x": ["Desde Noé se puede comer carne, pero no su sangre, «que es su vida». Levítico da la razón: la vida de la carne está en la sangre.", "En Levítico 17:11 la palabra néfesh sale tres veces: es la vida del animal y es también la persona. Dios dice que dio la sangre para el altar, para expiar las personas.", "La traducción griega antigua dice que la sangre expía antí psijés, «en lugar de la vida». El hebreo dice banéfesh: se puede leer «por medio de la vida» o «a cambio de la vida». Se discute."],
+      "p": [{ "r": "GEN.9.4", "v": ["rv1909", "blm"], "w": ["H5315", "H1818"] }, { "r": "LEV.17.11", "v": ["rv1909", "lxx", "kjv"], "w": ["H5315", "H1818", "H3722"] }, { "r": "LEV.17.14", "v": ["rv1909"], "w": ["H5315", "H1818"] }]
+    },
+    {
+      "t": "La sangre del pacto",
+      "x": ["En el Sinaí Moisés rocía sangre sobre el pueblo y dice: «la sangre de la alianza». Después los jefes ven a Dios, y comen y beben.", "En la cena Jesús dice: «esto es mi sangre del nuevo pacto», derramada por muchos para remisión de los pecados.", "Hebreos lo vuelve regla: casi todo se purifica con sangre, y sin derramamiento de sangre no hay remisión. Dice «casi». Levítico 5:11 deja al que no tiene para dos tórtolas ofrecer harina por su pecado."],
+      "p": [{ "r": "EXO.24.8", "v": ["rv1909", "blm"], "w": ["H1818", "H1285"] }, { "r": "EXO.24.11", "v": ["rv1909"], "w": ["H0398", "H8354"] }, { "r": "MAT.26.28", "v": ["rv1909", "blm"], "w": ["G0129", "G1242", "G0859"] }, { "r": "HEB.9.22", "v": ["rv1909", "blm", "kjv"], "w": ["G4975", "G0130", "G0859"] }, { "r": "LEV.5.11", "v": ["rv1909"], "w": ["H5560", "H2403"] }]
+    },
+    {
+      "t": "Hebreos: la de animales no alcanza",
+      "x": ["El mismo Hebreos dice que la sangre de toros y machos cabríos no puede quitar los pecados. Lo que limpia, dice, es la sangre de Cristo, que se ofreció a sí mismo.", "Para eso cita el Salmo 40 en su traducción griega: «sacrificio y presente no quisiste, mas me apropiaste cuerpo». El hebreo del salmo dice otra cosa: «has abierto mis oídos»."],
+      "p": [{ "r": "HEB.10.4", "v": ["rv1909", "blm"], "w": ["G0129", "G0851"] }, { "r": "HEB.9.14", "v": ["rv1909"], "w": ["G0129", "G0299"] }, { "r": "HEB.10.5", "v": ["rv1909"], "w": ["G4983"] }, { "r": "PSA.40.6", "v": ["rv1909", "lxx"], "w": ["H0241", "H3738"] }]
+    },
+    {
+      "t": "Los profetas: misericordia y no sacrificio",
+      "x": ["Oseas: «misericordia quise, y no sacrificio; y conocimiento de Dios más que holocaustos». Jesús lo cita dos veces en Mateo.", "Miqueas pregunta si basta con becerros, miles de carneros o el propio primogénito. Responde: hacer juicio, amar misericordia y andar humilde con Dios.", "El Salmo 51 dice que Dios no quiere sacrificio sino un espíritu quebrantado. Pero dos versículos después termina: «entonces te agradarán los sacrificios de justicia» y ofrecerán becerros sobre el altar."],
+      "p": [{ "r": "HOS.6.6", "v": ["rv1909", "blm"], "w": ["H2617", "H2077"] }, { "r": "MAT.9.13", "v": ["rv1909"], "w": ["G1656", "G2378"] }, { "r": "MIC.6.7", "v": ["rv1909"], "w": ["H0352", "H1060"] }, { "r": "MIC.6.8", "v": ["rv1909", "blm"], "w": ["H4941", "H2617"] }, { "r": "PSA.51.17", "v": ["rv1909"], "w": ["H2077", "H7307"] }, { "r": "PSA.51.19", "v": ["rv1909"], "w": ["H2077", "H4196"] }]
+    },
+    {
+      "t": "No comer sangre, también para los no judíos",
+      "x": ["Cuando la iglesia de Jerusalén decide qué pedir a los que vienen de otros pueblos, no les pide circuncidarse. Sí les pide apartarse de sangre y de ahogado, que es la carne con la sangre adentro.", "No comer sangre ya se le manda a Noé, antes de Moisés, y Levítico 17 se lo manda también al extranjero que vive en Israel. Se discute si la regla de Hechos era para siempre o para que judíos y no judíos pudieran comer juntos. Las iglesias no la guardan igual.", "En Juan 6, Jesús dice que hay que beber su sangre."],
+      "p": [{ "r": "ACT.15.20", "v": ["rv1909", "blm"], "w": ["G4156", "G0129"] }, { "r": "ACT.15.29", "v": ["rv1909"], "w": ["G0129", "G4156"] }, { "r": "LEV.17.12", "v": ["rv1909"], "w": ["H1818", "H1616"] }, { "r": "JHN.6.54", "v": ["rv1909", "blm"], "w": ["G0129", "G4095"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "Una vida en lugar de otra", "a": "Lectura de la sustitución, fuerte en la Reforma y entre evangélicos", "x": "El pecado merece la muerte. La sangre derramada es una vida entregada en lugar de la del culpable. Jesús muere en lugar del pecador y carga su castigo.", "f": "Se apoya en Levítico 17:11 en griego («en lugar de la vida»), Mateo 20:28 («rescate por muchos», con antí), Hebreos 9:22 e Isaías 53.", "c": "El hebreo de Levítico 17:11 también se puede leer «por medio de la vida», sin idea de cambio. La sangre de la Pascua y la del Sinaí no castigan a nadie. Y Levítico 5:11 acepta harina por el pecado." },
+    { "q": "La sangre es vida que se da y se comparte", "a": "Lectura de muchos teólogos católicos y ortodoxos y de estudiosos del sacrificio", "x": "En el altar no se castiga: se le devuelve a Dios la vida, que es suya, y se rehace la relación. El pacto del Sinaí se sella con sangre y con una comida delante de Dios. En la cena, beber la copa es entrar en el pacto.", "f": "Se apoya en Éxodo 24:8-11, Mateo 26:28, 1 Corintios 10:16 («la comunión de la sangre de Cristo») y Juan 6:54.", "c": "Mateo 26:28 dice «para remisión de los pecados», y Hebreos 9:22 une la sangre con el perdón. La comunión sola no explica por qué tenía que haber muerte." },
+    { "q": "Dios pide misericordia, no sangre", "a": "Lectura de parte de los estudiosos y de cristianos que leen a los profetas como crítica del culto", "x": "Lo que Dios busca es justicia, bondad y un corazón quebrantado. Los sacrificios eran un medio, y se volvieron vacíos. Jesús retoma a Oseas para poner la misericordia por encima del rito.", "f": "Se apoya en Oseas 6:6, Miqueas 6:6-8, Isaías 1:11, Salmo 51:17 y Mateo 9:13 y 12:7.", "c": "Oseas dice «más que holocaustos», que puede ser comparación y no rechazo. El Salmo 51 termina con becerros sobre el altar. Y el mismo Jesús, en la cena, habla de su sangre derramada." },
+    { "q": "Sin templo: la bondad y la oración", "a": "Lectura judía después del año 70", "x": "Sin templo no hay sangre en el altar. Una tradición cuenta que Yojanán ben Zakai, al ver el templo en ruinas, dijo que los actos de bondad expían igual, y citó Oseas 6:6. La oración ocupa el lugar de los sacrificios: «becerros de nuestros labios».", "f": "Se apoya en Oseas 6:6 y 14:2, en Levítico 5:11, y en el relato de Avot de Rabí Natán, capítulo 4, de fecha incierta.", "c": "La Torá sí manda sacrificios, y la Amidá, la oración judía de cada día, pide que vuelva el servicio del templo. Si la sangre ya no hacía falta, queda por explicar por qué se pide el altar otra vez." }
+  ],
+  "chocan": "Todas aceptan que la ley pone la vida en la sangre y que los profetas criticaron sacrificios sin justicia. Chocan en qué hace la sangre: si paga, si une, o si era solo un medio que se podía dejar.",
+  "pregunta": "Lee Levítico 17:11 y Oseas 6:6 uno detrás del otro. ¿Se contradicen, o uno dice para qué sirve el otro?"
+}

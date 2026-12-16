@@ -1,0 +1,277 @@
+{
+  "id": "gobierno",
+  "t": "¿Hay que obedecer siempre al gobierno?",
+  "d": "Pablo manda someterse a toda potestad. Pedro dice que hay que obedecer a Dios antes que a los hombres. Cada respuesta pone el límite en otro lugar.",
+  "inicio": "a",
+  "nodos": {
+    "a": {
+      "x": "Pablo manda que toda alma se someta a las potestades: no hay potestad sino de Dios, y el que se opone a la potestad resiste a la ordenación de Dios. A Tito le pide que obedezcan (3:1) con el verbo peitharjéo, el mismo de Pedro ante el concilio: obedecer a Dios antes que a los hombres.",
+      "p": [
+        { "r": "ROM.13.1-2", "v": ["rv1909", "blm"], "w": ["G1849", "G0436"] },
+        { "r": "ACT.5.29", "v": ["rv1909"], "w": ["G3980"] }
+      ],
+      "q": "Pablo manda someterse a toda potestad. ¿Dónde está el límite?",
+      "op": [
+        {
+          "b": "Cuando manda pecar: ahí se obedece a Dios; en lo demás, al gobierno, aunque sea malo",
+          "s": "Si es así, el límite es la orden y no el gobernante: a un gobierno injusto se le obedece mientras no mande pecar. Te toca decir qué hace el que desobedece esa orden.",
+          "va": "daniel"
+        },
+        {
+          "b": "En lo de Dios: el gobierno manda en cuerpos y bienes; en la fe y el culto, no",
+          "s": "Si es así, hay dos campos, y el gobierno solo manda en uno. Te toca decir qué le toca a César, según Jesús, y qué no.",
+          "va": "cesar"
+        },
+        {
+          "b": "En el tirano: el que aterra al que hace el bien ya no es el gobierno de Romanos 13",
+          "s": "Si es así, Pablo describe al gobierno que castiga al malo, y el que hace lo contrario pierde ese respaldo. Te toca explicar por qué David no tocó a Saúl, que lo perseguía sin causa.",
+          "va": "tirano"
+        },
+        {
+          "b": "En la espada: Dios se la dio al gobierno, pero el que sigue a Jesús no la toma",
+          "s": "Si es así, el creyente se somete y paga, pero no lleva la espada ni contra el gobierno ni por él. Te toca explicar por qué Pablo llama ministro de Dios al que lleva esa espada.",
+          "va": "espada"
+        }
+      ]
+    },
+    "daniel": {
+      "x": "Nabucodonosor manda adorar la estatua; los tres jóvenes dicen que no, y van al horno. Darío firma que nadie pida nada sino al rey; Daniel ora tres veces al día con las ventanas abiertas, y va a los leones. Ninguno se levanta contra el rey, y Daniel era uno de sus tres presidentes (6:2).",
+      "p": [
+        { "r": "DAN.3.18", "v": ["rv1909", "blm"] },
+        { "r": "DAN.6.10", "v": ["rv1909"] }
+      ],
+      "q": "Cuando el rey manda pecar, ¿basta con no obedecer y aceptar el castigo?",
+      "op": [
+        {
+          "b": "Sí: se desobedece esa orden y se sufre; levantarse contra el rey, nunca",
+          "s": "Si es así, el que está bajo un mal rey no tiene más arma que negarse y padecer. Te toca explicar un caso donde un sacerdote juntó a los jefes del ejército y quitó a una reina.",
+          "va": "joiada"
+        },
+        {
+          "b": "No siempre: si el rey destruye al pueblo, otras autoridades deben frenarlo",
+          "s": "Si es así, hay casos en que oponerse al rey es el deber de alguien. Te toca explicar por qué David no tocó a Saúl cuando pudo.",
+          "va": "tirano"
+        }
+      ]
+    },
+    "joiada": {
+      "x": "Atalía, madre del rey muerto, mató a la descendencia real y reinó seis años (11:1-3). Joiada, el sacerdote, escondió al niño Joás, juntó a los jefes del ejército, lo hizo rey y mandó matar a Atalía. El texto no se lo reprocha.",
+      "p": [
+        { "r": "2KI.11.1", "v": ["rv1909", "blm"] },
+        { "r": "2KI.11.15-16", "v": ["rv1909", "blm"], "w": ["H3077"] }
+      ],
+      "q": "Joiada no solo desobedeció: quitó a la reina con las armas. ¿Sirve de modelo para hoy?",
+      "op": [
+        {
+          "b": "No: fue un caso de Israel, para devolver el trono al heredero de David",
+          "s": "Si es así, lo de Joiada no pasa a otros pueblos ni a otros tiempos. Fuera de ese caso, el que sufre a un tirano se niega a pecar y espera a Dios.",
+          "va": "pasiva"
+        },
+        {
+          "b": "Sí: muestra que los que tienen autoridad pueden quitar al tirano",
+          "s": "Si es así, no se levanta el particular, sino otros que también tienen autoridad: el sacerdote y los jefes. La potestad de Romanos 13 los incluye a ellos.",
+          "va": "resistencia"
+        }
+      ]
+    },
+    "tirano": {
+      "x": "Pablo dice que los magistrados, árjontes, no son para temor del que hace el bien, sino del malo, y que el gobierno es ministro de Dios para tu bien. Saúl persigue a David sin causa; David lo tiene a su alcance en la cueva y no lo toca, porque es «el ungido de Jehová».",
+      "p": [
+        { "r": "ROM.13.3-4", "v": ["rv1909"], "w": ["G0758"] },
+        { "r": "1SA.24.6", "v": ["rv1909", "blm"], "w": ["H4899"] }
+      ],
+      "q": "Si David no tocó a Saúl, ¿quién puede frenar a un tirano?",
+      "op": [
+        {
+          "b": "Las autoridades menores: el particular sufre, pero ellas tienen el deber de frenarlo",
+          "s": "Si es así, David no tenía ese oficio y por eso no actuó; otros con cargo sí deben hacerlo. El que tiene autoridad y calla ante el tirano falla a su oficio.",
+          "va": "resistencia"
+        },
+        {
+          "b": "Nadie con armas: David esperó a Dios, y eso le toca al que sufre al tirano",
+          "s": "Si es así, aun el rey que persigue al inocente se le deja a Dios. Se le niega lo que manda contra Dios y se acepta lo que venga.",
+          "va": "pasiva"
+        }
+      ]
+    },
+    "cesar": {
+      "x": "Le muestran a Jesús la moneda con la imagen de César, y él dice: pagad a César lo que es de César, y a Dios lo que es de Dios. Jeremías escribe a los desterrados: procurad la paz, shalóm, de Babilonia y rogad por ella, porque en su paz tendréis paz.",
+      "p": [
+        { "r": "MAT.22.21", "v": ["rv1909", "blm"] },
+        { "r": "JER.29.7", "v": ["rv1909", "blm"], "w": ["H7965"] }
+      ],
+      "q": "¿Qué le toca a César, y qué no?",
+      "op": [
+        {
+          "b": "Cuerpos, bienes y espada; la fe, no. Y el creyente puede servirle de juez o soldado",
+          "s": "Si es así, el gobierno es de Dios aunque no mande en la fe, y el creyente puede llevar su espada. Te toca explicar lo que dijo Jesús: «no resistáis al mal».",
+          "va": "espada"
+        },
+        {
+          "b": "La ley del país, en lo civil y el dinero; en lo que manda la Torá, no",
+          "s": "Si es así, el judío obedece como ley la del reino donde vive y busca su paz, pero esa ley no entra en lo que Dios manda en la Torá.",
+          "va": "judia"
+        },
+        {
+          "b": "Todo menos lo que Dios pide para sí: si César lo exige, se le niega",
+          "s": "Si es así, el límite es la orden que choca con Dios, no un campo aparte. Te toca decir qué hace el que se la niega.",
+          "va": "daniel"
+        }
+      ]
+    },
+    "espada": {
+      "x": "Jesús dice «no resistáis al mal», y el verbo es anthístemi, el mismo que usa Pablo para el que resiste a la potestad (Ro 13:2). Pablo llama al que gobierna «ministro de Dios», que no en vano lleva el cuchillo. La palabra es májaira, la misma de la espada que Jesús manda a Pedro volver a su lugar (Mt 26:52).",
+      "p": [
+        { "r": "MAT.5.39", "v": ["rv1909", "blm"], "w": ["G0436"] },
+        { "r": "ROM.13.4", "v": ["rv1909", "blm"], "w": ["G1249", "G3162"] }
+      ],
+      "q": "¿Puede el que sigue a Jesús llevar la espada del gobierno, como juez o soldado?",
+      "op": [
+        {
+          "b": "No: la espada es de Dios, pero fuera de Cristo; el creyente no la toma ni para gobernar",
+          "s": "Si es así, el creyente obedece al gobierno, paga y ora por él, pero no es magistrado ni soldado. Si lo persiguen, sufre sin defenderse con armas.",
+          "va": "anabaptista"
+        },
+        {
+          "b": "Sí: no resistir es para lo que te hacen a ti; el juez la lleva por el prójimo",
+          "s": "Si es así, el mismo creyente pone la otra mejilla por sí mismo y castiga al malo cuando tiene el cargo. Son dos oficios, y Dios gobierna por los dos.",
+          "va": "dosreinos"
+        }
+      ]
+    }
+  },
+  "llegadas": {
+    "pasiva": {
+      "t": "Se obedece salvo que mande pecar, y nunca se rebela",
+      "a": "La Homilía contra la desobediencia y la rebelión voluntaria, de la Iglesia de Inglaterra, de 1570. Calvino, en la Institución (4.20.31-32), para el que no tiene cargo público.",
+      "x": "Toda potestad es de Dios, también la injusta. Se le obedece en todo lo que no sea pecado. Cuando manda pecar, se le niega esa orden, como Daniel y sus compañeros, y se acepta el castigo. Levantarse contra el rey no está permitido: David no tocó a Saúl, y lo de Joiada fue un caso de Israel. Al mal gobernante se le soporta y se le deja a Dios.",
+      "f": "Romanos 13:1-2. 1 Pedro 2:13-23, sufrir haciendo el bien, como Cristo. Daniel 3:18 y 6:10. 1 Samuel 24:6 y 26:9. Hechos 5:29 y 5:41, los apóstoles salen gozosos después de ser azotados.",
+      "c": "Les objetan que en la Biblia hay libertadores que matan al rey opresor, que el pueblo libró a Jonatán de Saúl, y que sin un límite así el gobierno puede destruir al pueblo sin que nadie lo detenga.",
+      "pend": [
+        {
+          "r": "JDG.3.15",
+          "v": ["rv1909", "blm"],
+          "x": "Jehová levanta a Aod como salvador contra Eglón, rey de Moab, que dominaba a Israel, y Aod lo mata con un puñal (3:21).",
+          "c": "Dicen que Eglón era un rey extranjero que oprimía a Israel, no su gobierno propio, y que Aod fue enviado por Dios de forma directa, como no lo es nadie hoy."
+        },
+        {
+          "r": "1SA.14.45",
+          "v": ["rv1909", "blm"],
+          "x": "Saúl quiere matar a Jonatán por romper su juramento. El pueblo le dice que no será así, y lo libra. El texto no lo reprocha.",
+          "c": "Dicen que el pueblo no quitó al rey ni tomó las armas contra él: le habló, y Saúl desistió."
+        }
+      ]
+    },
+    "resistencia": {
+      "t": "Las autoridades menores deben frenar al tirano",
+      "a": "Juan Calvino, Institución 4.20.31: los magistrados puestos para frenar a los reyes, si callan ante el tirano, traicionan al pueblo. John Knox, en su «Apelación» de 1558.",
+      "x": "Toda potestad es de Dios, y por eso el particular no toma las armas por su cuenta: obedece en lo que no es pecado, y sufre. Pero Dios puso también autoridades menores, y su oficio es frenar al rey que destruye al pueblo. Así hicieron Joiada y los jefes con Atalía. Resistir así no es oponerse a la ordenación de Dios, sino cumplirla.",
+      "f": "Romanos 13:3-4, el gobierno es para el bien. Hechos 5:29. 2 Reyes 11. 1 Samuel 14:45, el pueblo libra a Jonatán de Saúl. Éxodo 1:17-20, Dios hace bien a las parteras que desobedecen.",
+      "c": "Les objetan que Pablo escribe bajo Nerón y no pone excepción, que David no tocó a Saúl teniendo hombres armados, y que el que decide quién es tirano suele ser el que quiere el poder.",
+      "pend": [
+        {
+          "r": "ROM.13.2",
+          "v": ["rv1909", "blm"],
+          "w": ["G0436"],
+          "x": "El que se opone a la potestad resiste a la ordenación de Dios y gana condenación. Pablo no distingue cargos.",
+          "c": "Dicen que el magistrado menor también es potestad puesta por Dios, y que al frenar al rey no resiste a la ordenación de Dios: cumple su propio oficio."
+        },
+        {
+          "r": "1PE.2.20-21",
+          "v": ["rv1909", "blm"],
+          "x": "Pedro llama agradable a Dios sufrir haciendo el bien, y pone a Cristo de ejemplo, que padeció sin amenazar.",
+          "c": "Dicen que Pedro habla a siervos y particulares sin cargo, no a quien tiene autoridad para proteger a otros."
+        },
+        {
+          "r": "MAT.26.52",
+          "v": ["rv1909", "blm"],
+          "x": "Jesús manda guardar la espada: todos los que la toman, a espada perecerán.",
+          "c": "Dicen que Jesús detiene a Pedro, que no tenía cargo, y que la espada del magistrado es otra: la que Romanos 13:4 le da para castigar al malo."
+        }
+      ]
+    },
+    "dosreinos": {
+      "t": "Dos reinos: el gobierno manda en cuerpos y bienes, no en la fe",
+      "a": "Martín Lutero, en «Sobre la autoridad secular», de 1523. Las iglesias luteranas: la Confesión de Augsburgo (1530), artículo 16, deja al cristiano ser juez y soldado.",
+      "x": "Dios gobierna de dos maneras: por el evangelio en su reino, y por la espada en el mundo. El gobierno manda en cuerpos y bienes, y en eso se le obedece. Sobre la fe no tiene voz: si manda creer o dejar de creer, no se le obedece, y se sufre. El creyente pone la otra mejilla por sí mismo, pero puede ser juez o soldado por el prójimo.",
+      "f": "Mateo 22:21. Romanos 13:1-4. Juan 18:36, «mi reino no es de este mundo». Mateo 5:39. Lucas 3:14, Juan no manda a los soldados dejar su oficio. Hechos 5:29.",
+      "c": "Les objetan que con esa separación se puede callar ante un gobierno injusto mientras no toque el culto, y que Jesús no distingue oficios cuando dice «no resistáis al mal».",
+      "pend": [
+        {
+          "r": "2KI.23.5",
+          "v": ["rv1909", "blm"],
+          "x": "El rey Josías quita a los sacerdotes de los ídolos. Un rey que manda en el culto, y el texto lo alaba.",
+          "c": "Dicen que Josías era rey del pueblo de Dios bajo la ley de Moisés, y que eso no pasa a los gobiernos de hoy."
+        },
+        {
+          "r": "MAT.5.39",
+          "v": ["rv1909", "blm"],
+          "w": ["G0436"],
+          "x": "Jesús manda no resistir al mal, sin decir que eso valga solo para lo que le hacen a uno y no para el cargo.",
+          "c": "Dicen que Jesús habla del creyente ante la ofensa propia, y que Romanos 13:4 da la espada al gobierno para el bien de otros."
+        },
+        {
+          "r": "LUK.3.19",
+          "v": ["rv1909", "blm"],
+          "w": ["G1651"],
+          "x": "Juan reprende a Herodes por Herodías y «por todas las maldades» que había hecho. Un predicador que se mete en lo que hace el gobernante, no solo en el culto.",
+          "c": "Dicen que el predicador reprende al gobernante con la palabra, y eso es del reino espiritual; lo que no hace es tomar la espada ni quitarlo."
+        }
+      ]
+    },
+    "anabaptista": {
+      "t": "Se obedece al gobierno, pero el creyente no lleva la espada",
+      "a": "La Confesión de Schleitheim, de 1527, atribuida a Michael Sattler. Su artículo 6 dice que la espada es ordenación de Dios fuera de la perfección de Cristo. Los menonitas.",
+      "x": "Dios puso la espada en manos del gobierno para castigar al malo, y el creyente se somete, paga tributo y ora por las autoridades. Pero Jesús manda no resistir al mal y guardar la espada, y se retiró cuando quisieron hacerlo rey. Por eso el que lo sigue no es magistrado ni soldado, y si lo persiguen, sufre sin armas.",
+      "f": "Mateo 5:39-44. Mateo 26:52. Juan 6:15, Jesús se retira cuando quieren hacerlo rey. Juan 18:36. Romanos 12:19 a 13:4. 1 Pedro 2:21-23.",
+      "c": "Les objetan que si la espada sirve a Dios para el bien, no se ve por qué un creyente no puede servirla, y que el Nuevo Testamento nombra creyentes con cargos y soldados sin pedirles que dejen su oficio.",
+      "pend": [
+        {
+          "r": "LUK.3.14",
+          "v": ["rv1909", "blm"],
+          "x": "Los soldados le preguntan a Juan qué hacer. No les dice que dejen el ejército: que no extorsionen y se contenten con su paga.",
+          "c": "Dicen que Juan es del tiempo de antes del reino que trae Jesús, y que lo que Jesús enseña en el monte va más allá."
+        },
+        {
+          "r": "ACT.10.1-2",
+          "v": ["rv1909", "blm"],
+          "x": "Cornelio es centurión y temeroso de Dios. Pedro lo manda bautizar (10:48), y nadie le pide dejar el ejército.",
+          "c": "Dicen que el texto no cuenta qué hizo Cornelio después, y que callar sobre su oficio no es aprobarlo."
+        },
+        {
+          "r": "ROM.16.23",
+          "v": ["rv1909", "blm"],
+          "x": "Pablo manda saludos de Erasto, «tesorero de la ciudad»: un creyente con cargo público.",
+          "c": "Dicen que llevar las cuentas de la ciudad no es llevar la espada, y que el texto no dice que siguiera en el cargo."
+        }
+      ]
+    },
+    "judia": {
+      "t": "La ley del reino es ley, fuera de lo que manda la Torá",
+      "a": "El Talmud de Babilonia, en nombre de Samuel, maestro del siglo III: «la ley del reino es ley» (Nedarim 28a, Guitín 10b, Bava Batra 54b). El judaísmo rabínico.",
+      "x": "Dios mandó a los desterrados buscar la paz de Babilonia y orar por ella. Por eso la ley del país donde se vive obliga como ley, sobre todo en impuestos, dinero y propiedad. Pero no entra en lo que Dios manda en la Torá: ahí no manda el rey, y Daniel siguió orando. Un gobierno que pide idolatría no se obedece, aunque cueste la vida.",
+      "f": "Jeremías 29:7. Daniel 6:10. Esdras 7:26, la ley de Dios y la ley del rey juntas. Pirké Avot 3:2, «ora por la paz del gobierno».",
+      "c": "Les objetan que la Torá no deja poner rey extranjero, y que la línea entre lo civil y lo religioso no es clara cuando el gobierno regula la vida entera.",
+      "pend": [
+        {
+          "r": "DEU.17.15",
+          "v": ["rv1909", "blm"],
+          "x": "La Torá manda poner por rey a uno de los hermanos: «no podrás poner sobre ti hombre extranjero».",
+          "c": "Dicen que la ley habla del rey que Israel pone sobre sí en su tierra, y que en el destierro Dios mismo mandó buscar la paz de Babilonia."
+        },
+        {
+          "r": "EST.3.2",
+          "v": ["rv1909", "blm"],
+          "x": "El rey manda inclinarse ante Amán, y Mardoqueo no lo hace. El libro no da la razón, y no era un mandato de la Torá.",
+          "c": "El midrash Ester Rabá dice que Amán llevaba un ídolo en la ropa, y el Talmud (Sanedrín 61b), que se hacía tener por dios: inclinarse era idolatría."
+        },
+        {
+          "r": "NEH.9.37",
+          "v": ["rv1909", "blm"],
+          "x": "Los que vuelven del destierro llaman castigo por sus pecados a los reyes que se enseñorean de sus cuerpos. No lo ven como ley de Dios.",
+          "c": "Dicen que, aun siendo castigo, el profeta mandó buscar la paz de esa ciudad, y que reconocer la ley del rey no es llamarla buena."
+        }
+      ]
+    }
+  }
+}

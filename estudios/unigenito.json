@@ -1,0 +1,40 @@
+{
+  "id": "unigenito",
+  "t": "Unigénito: ¿único o engendrado?",
+  "d": "Juan llama a Jesús monoguenés. Unas Biblias dicen «unigénito», que suena a engendrado, y otras «único». La palabra es la misma.",
+  "pasos": [
+    {
+      "t": "Nueve veces",
+      "x": ["Monoguenés sale 9 veces en el Nuevo Testamento. Tres en Lucas, cuatro en el evangelio de Juan, una en 1 Juan y una en Hebreos.", "En Lucas son hijos de familias comunes: el hijo de la viuda de Naín, la hija de Jairo y el muchacho endemoniado. La de 1909 pone «unigénito» en el primero y «única» y «el único» en los otros.", "La Vulgata pone unicus, único, en los tres de Lucas, y unigenitus, unigénito, en Juan y en Hebreos. La palabra griega no cambia: cambia quién es el hijo."],
+      "p": [{ "r": "LUK.7.12", "v": ["rv1909", "vul"], "w": ["G3439", "G5207"] }, { "r": "LUK.8.42", "v": ["rv1909", "vul"], "w": ["G3439"] }, { "r": "LUK.9.38", "v": ["rv1909", "vul"], "w": ["G3439"] }, { "r": "JHN.3.16", "v": ["rv1909", "bes", "vul"], "w": ["G3439", "G5207"] }]
+    },
+    {
+      "t": "Juan 1:14 y 1:18",
+      "x": ["En 1:14 el griego dice «gloria como del monoguenés del Padre». No dice «Hijo». La de 1909 lo deja así; la Libre y la Sencilla añaden «Hijo».", "En 1:18 las copias se dividen. Dos papiros antiguos, el 66 y el 75, fechados por lo común hacia el año 200, dicen monoguenés theós: «unigénito Dios». El griego palabra por palabra de esta app sigue esa lectura. El Textus Receptus y la mayoría de copias tardías dicen «el unigénito Hijo», y así la de 1909 y la King James. En la Peshitta siria, Etheridge traduce «the one-begotten God».", "El estudio del Verbo también toca este versículo."],
+      "p": [{ "r": "JHN.1.14", "v": ["rv1909", "blm", "bes"], "w": ["G3439", "G3962"] }, { "r": "JHN.1.18", "v": ["rv1909", "tr", "etheridge"], "w": ["G3439", "G2316", "G2859"] }]
+    },
+    {
+      "t": "Dado y enviado",
+      "x": ["En Juan 3:16 Dios da a su Hijo monoguenés. En 3:18 el que no cree no ha creído «en el nombre del unigénito Hijo de Dios». En 1 Juan 4:9 Dios lo envía al mundo.", "En Juan 1:12 los que creen llegan a ser «hijos de Dios». Ahí el griego dice tékna, otra palabra.", "La Sencilla pone «Hijo único» en todos estos versículos. La de 1909, la Vulgata y la King James ponen «unigénito», «unigenitus» y «only begotten»."],
+      "p": [{ "r": "JHN.3.18", "v": ["rv1909", "bes"], "w": ["G3439", "G5207"] }, { "r": "1JN.4.9", "v": ["rv1909", "kjv"], "w": ["G3439", "G0649"] }, { "r": "JHN.1.12", "v": ["rv1909"], "w": ["G5043"] }]
+    },
+    {
+      "t": "Isaac, el único que no era el único",
+      "x": ["Hebreos 11:17 llama a Isaac monoguenés. Pero Abraham ya tenía a Ismael, hijo de Agar, y después tuvo seis hijos con Cetura.", "Génesis 22:2 dice «tu hijo, tu único». En hebreo es yajíd. La Septuaginta no pone monoguenés: pone agapetós, amado. La Vulgata pone unigenitum.", "Rashi, en el siglo XI, recoge un diálogo del midrás: Abraham dice que tiene dos hijos, y ante «tu único» responde que cada uno es el único de su madre. Al final Dios nombra a Isaac. Hebreos 11:18 da su razón: en Isaac será llamada la descendencia. La Sencilla traduce «hijo único de la promesa»."],
+      "p": [{ "r": "HEB.11.17", "v": ["rv1909", "bes", "kjv"], "w": ["G3439", "G2464"] }, { "r": "GEN.22.2", "v": ["rv1909", "lxx", "vul"], "w": ["H3173", "H3327"] }, { "r": "GEN.16.15", "v": ["rv1909"] }, { "r": "GEN.25.2", "v": ["rv1909"] }, { "r": "HEB.11.18", "v": ["rv1909"] }]
+    },
+    {
+      "t": "Fuera de los evangelios",
+      "x": ["Yajíd sale 12 veces. La hija de Jefté es yejidá, «la única suya», y la Septuaginta pone monoguenés. En el Salmo 22:20 el que sufre llama yejidatí a su propia vida: la de 1909 dice «mi única».", "Sabiduría 7:22 dice que en la sabiduría hay un espíritu monoguenés, junto a «santo» y «múltiple». La Libre traduce «único».", "La carta de Clemente de Roma, de fines del siglo I según la fecha más aceptada, habla del ave fénix: es monoguenés, única en su especie, y vive quinientos años. Cuando muere, de su carne nace un gusano que echa alas."],
+      "p": [{ "r": "JDG.11.34", "v": ["rv1909", "lxx"], "w": ["H3173"] }, { "r": "PSA.22.20", "v": ["rv1909", "lxx"], "w": ["H3173"] }, { "r": "WIS.7.22", "v": ["blm", "lxx"] }, { "r": "1CL.25.2", "v": ["una", "gri"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "Engendrado del Padre desde siempre", "a": "Lectura católica, ortodoxa y de la mayoría de las iglesias protestantes", "x": "El Hijo viene del Padre, de su mismo ser, y eso no tuvo comienzo. Unigénito dice las dos cosas: que es único y que es engendrado, no hecho.", "f": "Se apoya en Juan 1:14 y 1:18, donde la palabra va unida a «Padre», y en el credo de Nicea, del año 325: «engendrado del Padre, unigénito, es decir, de la sustancia del Padre». El credo del 381 añade «antes de todos los siglos». Charles Lee Irons, en 2017, defendió ese sentido de nacer.", "c": "En Lucas y en Hebreos la palabra dice que alguien es el único hijo, no cómo nació. Y ningún versículo dice que el Hijo sea engendrado sin comienzo: eso se deduce de otros textos." },
+    { "q": "Único en su clase", "a": "Lectura de muchos estudiosos del siglo XX, como Dale Moody en un artículo de 1953, y de muchas Biblias de hoy", "x": "Monoguenés viene de monos, solo, y guénos, clase o linaje. Dice que Jesús es el Hijo único, sin otro como él. No habla de cómo fue engendrado.", "f": "Se apoya en Hebreos 11:17, donde Isaac no era el único hijo; en el fénix de Clemente, «única en su especie»; en Sabiduría 7:22; y en que la Vulgata misma pone «único» en Lucas.", "c": "En Juan la palabra va siempre con Padre o con Hijo, y Juan habla mucho de nacer de Dios. Irons y otros dicen que en el griego antiguo, cuando se habla de hijos, la palabra suele querer decir el único hijo nacido." },
+    { "q": "El único creado directamente por Dios", "a": "Lectura de los Testigos de Jehová", "x": "Jesús es unigénito porque Dios lo creó a él solo, sin nadie de por medio. Todo lo demás lo hizo Dios por medio de él. Por eso es Hijo de un modo que nadie más es, pero tuvo comienzo.", "f": "Se apoya en Juan 1:14, Colosenses 1:15, «el primogénito de toda criatura», y Proverbios 8:22 en la Septuaginta, «me creó».", "c": "Monoguenés no quiere decir creado: en Lucas son hijos que nacieron. Y Juan 1:3 dice: «sin él nada de lo que es hecho, fué hecho»." },
+    { "q": "El hijo amado que se entrega, como Isaac", "a": "Lectura de una parte de los estudiosos, como Géza Vermes; otros, como Craig Keener, piden no forzarla", "x": "Juan 3:16 recuerda a Génesis 22: un padre que da a su hijo único. Unigénito no dice cómo nació, sino lo que cuesta darlo.", "f": "Se apoya en Génesis 22:2, «tu único, Isaac, á quien amas», en Hebreos 11:17 y en Romanos 8:32, «El que aun á su propio Hijo no perdonó».", "c": "Juan no nombra a Isaac en ninguna parte. Algunos estudiosos, como Michael Theobald, dicen que el evangelio sencillamente no habla de él." }
+  ],
+  "chocan": "Todas aceptan que monoguenés dice que no hay otro igual. Chocan en si dice también engendrado, y en qué clase de Hijo es Jesús: eterno, creado primero, o el amado que se entrega.",
+  "pregunta": "Lee Hebreos 11:17 con «unigénito» y después con «único». ¿Cuál de las dos encaja mejor con Ismael, y qué te dice eso de Juan 3:16?"
+}

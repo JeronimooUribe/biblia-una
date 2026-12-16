@@ -1,0 +1,294 @@
+[
+  {
+    "id": "sol-jaser",
+    "t": "¿Se detuvo el sol en Gabaón, si el relato lo toma de otro libro?",
+    "e": "Historia de Israel",
+    "r": "JOS.10.13",
+    "d": "Josué le habla al sol y el sol se para. En medio del relato, el texto pregunta: «¿No está aquesto escrito en el libro de Jasher?». Una de las escenas más grandes del libro se apoya en otro libro, que la Biblia no trae.",
+    "p": [
+      { "r": "JOS.10.12-13", "v": ["rv1909"], "w": ["H1826"] },
+      { "r": "JOS.10.14", "v": ["rv1909"] }
+    ],
+    "pistas": [
+      { "x": "La traducción griega antigua de Josué no trae la pregunta sobre el libro de Jaser. Ese libro se nombra una sola vez más, en 2 Samuel 1:18 (rv1909 lo traduce «libro del derecho»), y allí lo que estaba escrito en él es un canto: el lamento de David por Saúl y Jonatán.",
+        "p": [{ "r": "JOS.10.13", "v": ["lxx", "rv1909"] }, { "r": "2SA.1.18", "v": ["rv1909", "blm"] }] },
+      { "x": "«Sol, detente» es dom, del verbo damám, que casi siempre quiere decir callar o quedarse quieto. Es el mismo verbo de «Y Aarón calló» en Levítico 10:3. Sale 30 veces en el Antiguo Testamento.",
+        "p": [{ "r": "JOS.10.12", "v": ["rv1909"], "w": ["H1826"] }, { "r": "LEV.10.3", "v": ["rv1909"], "w": ["H1826"] }] },
+      { "x": "Otros textos ponen el cielo a pelear en una guerra: en el canto de Débora las estrellas pelean contra Sísara, y Habacuc dice que el sol y la luna se pararon en su estancia.",
+        "p": [{ "r": "JDG.5.20", "v": ["rv1909"] }, { "r": "HAB.3.11", "v": ["rv1909"] }] },
+      { "x": "Sirácida, escrito hacia el año 180 antes de Cristo, lo lee como un hecho: pregunta si por mano de Josué no se volvió un día en dos.",
+        "p": [{ "r": "SIR.46.4", "v": ["blm", "lxx"] }] }
+    ],
+    "no": "El texto no habla de la tierra ni de que dejara de girar: cuenta lo que se vio desde Gabaón. Tampoco dice qué parte de la escena viene del libro de Jaser y qué parte es del narrador.",
+    "salidas": [
+      { "q": "El sol se detuvo de verdad",
+        "a": "Lectura judía y cristiana tradicional; así lo leía ya Sirácida",
+        "x": "El versículo 14 lo dice sin poesía: nunca hubo un día así, porque Dios atendió la voz de un hombre. Si Dios hizo el sol, puede pararlo. Citar a Jaser no le quita nada al hecho: muestra que ya se contaba por escrito cuando se escribió Josué.",
+        "c": "Ningún otro pueblo dejó registro de un día así. Y lo que se cita de Jaser tiene forma de canto, y los cantos de guerra hablan con imágenes." },
+      { "q": "Es el lenguaje de un canto de guerra",
+        "a": "Muchos estudiosos, también algunos cristianos conservadores",
+        "x": "Las palabras de Josué vienen de un libro de cantos, como el lamento de 2 Samuel 1. En esos cantos las estrellas pelean y el sol se para: es la manera de decir que Dios ganó la batalla. El narrador cita el canto como prueba de la victoria, no como dato del cielo.",
+        "c": "El versículo 14 no es canto, y dice que nunca hubo un día como aquel ni antes ni después. Si todo era una imagen, esa frase sobra." },
+      { "q": "El sol dejó de brillar",
+        "a": "Robert Dick Wilson, estudioso presbiteriano, en un artículo de 1918, y otros después",
+        "x": "dom casi siempre quiere decir callar. Wilson comparó los verbos con palabras de la astronomía de Babilonia y leyó «sé eclipsado, sol»: un sol que se oscurece. El versículo 11 ya cuenta piedras de granizo cayendo del cielo. El sol «calla» y el día cambia, sin que el cielo se detenga.",
+        "c": "El versículo 13 dice que no se apresuró a ponerse casi un día entero: habla de tiempo, no de luz. Y la traducción griega antigua pone «que se pare el sol»." }
+    ],
+    "pregunta": "Cuando un relato cita un canto como fuente, ¿cómo decides qué frases son del canto y cuáles del narrador?"
+  },
+  {
+    "id": "jefte-hija",
+    "t": "¿Jefté ofreció a su hija en holocausto, si la ley prohíbe sacrificar hijos?",
+    "e": "Historia de Israel",
+    "r": "JDG.11.31",
+    "d": "Jefté promete ofrecer en holocausto lo primero que salga de su casa, y sale su hija. El texto dice que «hizo de ella conforme á su voto», pero no dice qué hizo.",
+    "p": [
+      { "r": "JDG.11.30-31", "v": ["rv1909"], "w": ["H5930"] },
+      { "r": "JDG.11.39", "v": ["rv1909"] }
+    ],
+    "pistas": [
+      { "x": "La ley llama cosa que Jehová aborrece quemar hijos e hijas, como hacían otros pueblos con sus dioses. Y para los votos de personas, Levítico pone un precio para rescatarlas: treinta siclos por una mujer.",
+        "p": [{ "r": "DEU.12.31", "v": ["rv1909"] }, { "r": "LEV.27.2-4", "v": ["rv1909"] }] },
+      { "x": "La hija no pide tiempo para llorar su muerte: pide dos meses para llorar su virginidad. Y justo después de «hizo de ella conforme á su voto», el texto agrega: «ella nunca conoció varón».",
+        "p": [{ "r": "JDG.11.37", "v": ["rv1909"], "w": ["H1331"] }, { "r": "JDG.11.39", "v": ["rv1909"] }] },
+      { "x": "Lo que iban a hacer las doncellas cada año es letanót. Esa palabra sale solo dos veces en la Biblia. La otra es Jueces 5:11, donde rv1909 la traduce «repetirán»: contar. En 11:40 la traduce «endechar».",
+        "p": [{ "r": "JDG.11.40", "v": ["rv1909"], "w": ["H8567"] }, { "r": "JDG.5.11", "v": ["rv1909"], "w": ["H8567"] }] },
+      { "x": "El espíritu de Jehová vino sobre Jefté antes del voto, y Hebreos lo nombra entre los que vivieron por fe. Ninguno de los dos textos dice nada del voto, ni a favor ni en contra.",
+        "p": [{ "r": "JDG.11.29", "v": ["rv1909"] }, { "r": "HEB.11.32", "v": ["rv1909"] }] }
+    ],
+    "no": "El texto no dice que la mataran ni que la quemaran. Tampoco dice que la llevaran a servir en el santuario. Dice que él cumplió el voto y que ella no conoció varón.",
+    "salidas": [
+      { "q": "La ofreció en holocausto de verdad",
+        "a": "Josefo, historiador judío, hacia el año 93, y muchos estudiosos de hoy",
+        "x": "El voto dice olá, holocausto, la ofrenda que se quema entera, y el texto dice que lo cumplió. Que las doncellas vayan cada año por ella encaja con una muerte. Josefo lo cuenta así y añade que no era legítimo ni agradaba a Dios. El libro muestra hasta dónde cayó Israel.",
+        "c": "Ningún versículo dice que la mataran, y después del voto cumplido el texto habla de su virginidad, no de su muerte. Hebreos lo pone entre los hombres de fe sin una palabra de reproche." },
+      { "q": "La consagró a Dios y vivió sin casarse",
+        "a": "El rabino David Kimjí, hacia el año 1200, siguiendo a su padre José, y otros comentaristas judíos y cristianos",
+        "x": "En hebreo la «y» de «y le ofreceré» es una sola letra que puede leerse «o»: si salía una persona, sería de Jehová; si era un animal, iría al altar. Ella llora su virginidad, no su muerte, y el texto remata que nunca conoció varón. Dios no recibe lo que su ley llama aborrecible.",
+        "c": "olá es la ofrenda que se quema entera, y leer «o» donde dice «y» no es lo común. El texto no cuenta que ella quedara apartada en ningún lugar. Y Levítico ya daba otra salida: rescatarla por treinta siclos." },
+      { "q": "El libro lo cuenta como señal de un tiempo torcido",
+        "a": "Parte de los estudiosos y de los lectores judíos y cristianos",
+        "x": "Jueces repite que no había rey y cada uno hacía lo que le parecía recto. Jefté hace un voto que nadie le pidió, y el narrador no lo comenta: deja que el lector lo juzgue con la ley en la mano. Que el espíritu viniera sobre él no vuelve bueno todo lo que hizo después.",
+        "c": "No resuelve qué le pasó a la hija: sirve con las dos lecturas anteriores. Y el texto nunca condena a Jefté por el voto." }
+    ],
+    "pregunta": "Cuando un relato calla lo que pasó, ¿con qué llenas el hueco: con la ley, con las palabras del texto o con lo que te parece normal?"
+  },
+  {
+    "id": "endor-samuel",
+    "t": "¿Era Samuel de verdad el que habló en Endor?",
+    "e": "Historia de Israel",
+    "r": "1SA.28.12",
+    "d": "Dios ya no le responde a Saúl, y él busca a una mujer que llama a los muertos. Ella grita al ver a Samuel, y el texto pone en boca de Samuel un anuncio que se cumple.",
+    "p": [
+      { "r": "1SA.28.12-14", "v": ["rv1909"] },
+      { "r": "1SA.28.19", "v": ["rv1909"] }
+    ],
+    "pistas": [
+      { "x": "La ley prohíbe preguntar a los muertos, y el mismo Saúl había echado a los adivinos de la tierra. Antes de ir a Endor, Jehová no le respondió ni por sueños, ni por Urim, ni por profetas.",
+        "p": [{ "r": "DEU.18.10-11", "v": ["rv1909"] }, { "r": "1SA.28.3-6", "v": ["rv1909"] }] },
+      { "x": "El texto dice que la mujer vio a Samuel. Ella habla de «dioses que suben de la tierra»: elohím, con el verbo en plural. Saúl le pregunta qué ha visto y qué forma tiene, y por lo que ella describe «entendió que era Samuel».",
+        "p": [{ "r": "1SA.28.13-14", "v": ["rv1909"], "w": ["H0430"] }] },
+      { "x": "Lo anunciado se cumple: Saúl y sus tres hijos mueren en la batalla. Crónicas dice que Saúl murió, entre otras cosas, por consultar al pitón. La traducción griega de ese versículo agrega «y le respondió Samuel el profeta»; el hebreo no lo trae.",
+        "p": [{ "r": "1SA.31.6", "v": ["rv1909"] }, { "r": "1CH.10.13", "v": ["rv1909", "lxx"] }] },
+      { "x": "Sirácida, que está en las Biblias católicas y ortodoxas, dice de Samuel que aun después de dormirse profetizó y le mostró al rey su final.",
+        "p": [{ "r": "SIR.46.20", "v": ["blm", "lxx"] }] }
+    ],
+    "no": "El texto no dice cómo lo hizo subir la mujer, ni que Saúl lo viera, ni de dónde venía. Tampoco habla de un demonio: esa palabra no está en el capítulo.",
+    "salidas": [
+      { "q": "Era Samuel, por permiso de Dios",
+        "a": "Orígenes en el siglo III, Sirácida antes que él, y muchos lectores judíos y cristianos",
+        "x": "El narrador lo llama Samuel una y otra vez y no dice que fuera otro. La mujer grita porque no esperaba que de verdad subiera. El anuncio se cumple entero. Dios hizo hablar a Samuel una vez más para juzgar a Saúl, no porque la adivina tuviera poder.",
+        "c": "Dios le había negado respuesta a Saúl por los caminos que él mismo dio. Que luego respondiera por uno que su ley prohíbe es difícil de encajar." },
+      { "q": "Era un espíritu malo con la figura de Samuel",
+        "a": "Tertuliano, Eustacio de Antioquía y Gregorio de Nisa, en los siglos III y IV, y otros después",
+        "x": "Un profeta muerto no queda a las órdenes de una adivina, y Dios no contradice su ley. La mujer ve «dioses que suben de la tierra». El que habla anuncia la muerte sin llamar a Saúl a volverse a Dios, y lo que dice podía adivinarlo quien viera al ejército filisteo.",
+        "c": "El capítulo nunca habla de un demonio y lo llama Samuel. El anuncio da detalles exactos: tú y tus hijos. Y la traducción griega de Crónicas dice que respondió Samuel el profeta." },
+      { "q": "Fue un engaño de la mujer",
+        "a": "Algunos comentaristas modernos y quien no cree en apariciones",
+        "x": "Saúl no ve nada: todo lo sabe por lo que ella le cuenta. Ella reconoce al rey disfrazado y arma la escena. Con los filisteos encima y Dios callado, anunciar una derrota era fácil. El narrador escribe «Samuel dijo» porque cuenta lo que se oyó esa noche.",
+        "c": "Ella grita de miedo al verlo, cosa rara si lo inventa. Y el anuncio fue exacto: Saúl y sus hijos murieron en esa batalla, como se dijo." }
+    ],
+    "pregunta": "Si el narrador escribe «Samuel dijo», ¿cuenta lo que pasó o lo que parecía? ¿Qué te haría falta en el texto para decidirlo?"
+  },
+  {
+    "id": "eliseo-osos",
+    "t": "¿Por qué una burla a Eliseo termina con cuarenta y dos muchachos despedazados?",
+    "e": "Historia de Israel",
+    "r": "2KI.2.24",
+    "d": "Unos muchachos le gritan «¡Calvo, sube!». Eliseo los maldice en el nombre de Jehová y salen dos osos del monte. Parece un castigo enorme para una burla de niños.",
+    "p": [
+      { "r": "2KI.2.23-24", "v": ["rv1909", "blm"], "w": ["H5288", "H3206"] }
+    ],
+    "pistas": [
+      { "x": "En 2:23 el hebreo dice nearím ketaním, «muchachos pequeños». Con esas mismas palabras, en singular, se llama Salomón cuando ya es rey: «yo soy mozo pequeño». A José, con diecisiete años, también lo llaman náar.",
+        "p": [{ "r": "1KI.3.7", "v": ["rv1909"], "w": ["H5288", "H6996"] }, { "r": "GEN.37.2", "v": ["rv1909"], "w": ["H5288"] }] },
+      { "x": "En 2:24 los llama yeladím. Es la palabra de los «mancebos» que se criaron con Roboam y le dieron consejo cuando él empezó a reinar, a los cuarenta y un años.",
+        "p": [{ "r": "1KI.12.8", "v": ["rv1909"], "w": ["H3206"] }, { "r": "1KI.14.21", "v": ["rv1909"] }] },
+      { "x": "Pasa en Betel, la ciudad donde el rey Jeroboam puso uno de los becerros de oro. Y «sube» es el mismo verbo con que, unos versículos antes, se cuenta que Elías subió al cielo; es un verbo muy común, que también dice que Eliseo subía a Betel.",
+        "p": [{ "r": "1KI.12.29", "v": ["rv1909"] }, { "r": "2KI.2.11", "v": ["rv1909"], "w": ["H5927"] }] },
+      { "x": "Entre las maldiciones del pacto, Levítico anuncia fieras que arrebatan a los hijos del pueblo que se aparta de Dios.",
+        "p": [{ "r": "LEV.26.22", "v": ["rv1909"] }] }
+    ],
+    "no": "El texto no dice que murieran: el verbo, baká, quiere decir abrir o partir. Tampoco dice que el grupo fuera de cuarenta y dos: dice «de ellos» cuarenta y dos. Y no dice que Eliseo mandara a los osos: dice que los maldijo.",
+    "salidas": [
+      { "q": "Era un desprecio a Dios, no una broma",
+        "a": "Lectura judía y cristiana tradicional",
+        "x": "Eliseo acaba de quedar en el lugar de Elías. En Betel, ciudad del becerro de oro, un grupo sale a gritarle que suba como su maestro. Burlarse del profeta era burlarse del que lo enviaba. La maldición va en el nombre de Jehová, y quien manda los osos es Dios.",
+        "c": "El texto no dice que los muchachos supieran de la subida de Elías ni que adoraran el becerro. Y el castigo sigue pareciendo muy grande para unas palabras." },
+      { "q": "Eran jóvenes, no niños, y venían en banda",
+        "a": "Muchos comentaristas cristianos conservadores",
+        "x": "náar sirve para un rey o para un joven de diecisiete, y yeladím para hombres de cuarenta. Si cuarenta y dos fueron alcanzados, el grupo era grande. Un profeta solo en un camino, ante una banda que sale de la ciudad a burlarse de él: eso es una amenaza.",
+        "c": "El texto agrega ketaním, pequeños, y no dice que lo amenazaran. Salomón usa la frase para hacerse humilde ante Dios, no para decir su edad." },
+      { "q": "Eliseo se pasó, y lo pagó",
+        "a": "El Talmud de Babilonia, terminado hacia el siglo VI (Sotá 46b y 47a)",
+        "x": "El Talmud cuenta que Eliseo enfermó tres veces, y una fue por echar los osos sobre los muchachos. Una página antes, Rabí Elazar lee nearím como «vacíos de mandamientos» y ketaním como «pequeños de fe». Los muchachos tenían culpa, y aun así al profeta se le cobró la dureza.",
+        "c": "La Biblia no dice que Eliseo enfermara por esto: solo cuenta la enfermedad de la que murió, en 2 Reyes 13:14. Y quien cumple la maldición es Dios, no él." }
+    ],
+    "pregunta": "Para saber quiénes eran «los muchachos», ¿basta con una palabra, o hay que mirar cómo la usa el resto de la Biblia?"
+  },
+  {
+    "id": "oseas-mujer",
+    "t": "¿Dios le mandó a Oseas casarse con una prostituta?",
+    "e": "Poesía y profetas",
+    "r": "HOS.1.2",
+    "d": "El libro empieza con una orden: «tómate una mujer fornicaria, é hijos de fornicaciones». Oseas se casa con Gomer. Choca con lo que se espera de un hombre de Dios.",
+    "p": [
+      { "r": "HOS.1.2-3", "v": ["rv1909"], "w": ["H2183"] }
+    ],
+    "pistas": [
+      { "x": "La palabra no es zoná, la de «ramera» que Levítico prohíbe a los sacerdotes. Es éshet zenuním, «mujer de fornicaciones». Y los «hijos de fornicaciones» todavía no han nacido cuando se da la orden.",
+        "p": [{ "r": "HOS.1.2", "v": ["rv1909"], "w": ["H2183"] }, { "r": "LEV.21.7", "v": ["rv1909"], "w": ["H2181"] }] },
+      { "x": "zenuním se usa para la idolatría: así habla Jehú de Jezabel, y Oseas dice que un «espíritu de fornicaciones» engañó a todo el pueblo.",
+        "p": [{ "r": "2KI.9.22", "v": ["rv1909"], "w": ["H2183"] }, { "r": "HOS.4.12", "v": ["rv1909"], "w": ["H2183"] }] },
+      { "x": "En el capítulo 3 hay otra orden: amar a una mujer adúltera, y él la compra por plata y cebada. No dice si es Gomer. rv1909 lee «Díjome otra vez Jehová: Ve», y blm lee «Ve otra vez».",
+        "p": [{ "r": "HOS.3.1-2", "v": ["rv1909", "blm"] }] },
+      { "x": "Otros profetas hicieron señales con su propia vida: Isaías anduvo desnudo y descalzo. Y Oseas mismo dice que Dios habló «por mano de los profetas» con semejanzas.",
+        "p": [{ "r": "ISA.20.2", "v": ["rv1909"] }, { "r": "HOS.12.10", "v": ["rv1909"] }] }
+    ],
+    "no": "El texto no dice que Oseas fuera sacerdote, así que Levítico 21 no lo alcanza de forma directa. Tampoco dice si Gomer ya era infiel al casarse o lo fue después.",
+    "salidas": [
+      { "q": "Sí, se casó con una mujer de mala vida",
+        "a": "Muchos lectores judíos y cristianos que toman el relato tal como suena",
+        "x": "Dios lo manda y Oseas obedece: el texto nombra a la mujer, a su padre y a los hijos. La boda es la señal: así de infiel es Israel con Dios, y así de fiel sigue Dios con Israel. Lo que sufre Oseas le enseña al lector lo que siente Dios.",
+        "c": "Dios le pide a su profeta unirse a lo que el mismo libro usa como imagen del pecado, sin explicarlo. Y el texto no usa zoná, la palabra de Levítico para ramera." },
+      { "q": "Fue una visión, no un hecho",
+        "a": "Maimónides, sabio judío del siglo XII, en su Guía de los perplejos (II, 46)",
+        "x": "Maimónides dice que la orden a Oseas, la boda, el nacimiento de los hijos y sus nombres pasaron en una visión profética. Lo mismo dice de Ezequiel acostado sobre su lado izquierdo y de Isaías desnudo. Dios no haría que sus profetas quedaran en ridículo delante de los ignorantes.",
+        "c": "El texto no dice «visión» en ningún lugar. Da el nombre de la mujer, el de su padre y el precio pagado en el capítulo 3. Nada lo distingue de un relato de hechos." },
+      { "q": "Se casó con ella, y ella fue infiel después",
+        "a": "Varios comentaristas católicos y protestantes modernos",
+        "x": "Oseas escribe después, y empieza por «el principio de la palabra». Mira hacia atrás y la llama por lo que llegó a ser. zenuním también habla de idolatría: pudo ser una mujer de un pueblo que se iba tras otros dioses. Así se parece más a Israel, que fue fiel al principio.",
+        "c": "La orden se da antes de la boda y ya usa la palabra. Leerla hacia atrás es una suposición: el texto no dice que Gomer cambiara." }
+    ],
+    "pregunta": "Si un profeta cuenta algo raro de su vida, ¿qué tendría que decir el texto para que lo leas como hecho, y qué para leerlo como visión?"
+  },
+  {
+    "id": "salmo-137-ninos",
+    "t": "¿Cómo puede un salmo llamar bienaventurado al que estrella niños contra las piedras?",
+    "e": "Poesía y profetas",
+    "r": "PSA.137.9",
+    "d": "El salmo empieza llorando junto a los ríos de Babilonia y termina bendiciendo al que estrelle a los niños de Babilonia. Está en el mismo libro con que se ora.",
+    "p": [
+      { "r": "PSA.137.7-9", "v": ["rv1909"], "w": ["H0835", "H5768"] }
+    ],
+    "pistas": [
+      { "x": "Lo mismo ya estaba anunciado: en la carga de Babilonia, Isaías dice que sus niños serán estrellados. Y Jeremías: «pagaré á Babilonia» todo el mal que hicieron en Sión.",
+        "p": [{ "r": "ISA.13.16", "v": ["rv1909"] }, { "r": "JER.51.24", "v": ["rv1909"] }] },
+      { "x": "Estrellar niños era cosa de las guerras de entonces: Eliseo llora porque sabe que Hazael lo hará con Israel. El salmo pide para Babilonia «el pago de lo que tú nos hiciste».",
+        "p": [{ "r": "2KI.8.12", "v": ["rv1909"], "w": ["H5768"] }, { "r": "PSA.137.8", "v": ["rv1909"], "w": ["H1576"] }] },
+      { "x": "La misma Biblia pone otro límite: Proverbios manda no alegrarse cuando cae el enemigo, y Jesús manda amar a los enemigos y orar por los que persiguen.",
+        "p": [{ "r": "PRO.24.17", "v": ["rv1909"] }, { "r": "MAT.5.44", "v": ["rv1909"] }] },
+      { "x": "En la Liturgia de las Horas católica, que salió en 1971, el salterio de cuatro semanas trae este salmo sin los versículos 7 a 9. La Septuaginta y la Vulgata le ponen un título que el hebreo no tiene: «de David, de Jeremías».",
+        "p": [{ "r": "PSA.137.1", "v": ["lxx", "vul"] }] }
+    ],
+    "no": "El salmo no dice que quien ora lo vaya a hacer, ni que Dios lo mande. Dice «bienaventurado el que», de otro. Y no habla de cualquier niño: habla de Babilonia, que había arrasado Jerusalén.",
+    "salidas": [
+      { "q": "Los niños son los malos deseos",
+        "a": "Agustín, obispo de Hipona (murió en el año 430), en sus sermones sobre los Salmos, y muchos lectores cristianos después",
+        "x": "Babilonia es la confusión del pecado. Sus niños son los malos deseos cuando apenas nacen, y la piedra es Cristo, como dice Pablo en 1 Corintios 10:4. Bienaventurado el que los estrella contra Cristo mientras son pequeños, antes de que crezcan.",
+        "c": "El salmo nombra lugares reales: los ríos de Babilonia, Edom, el día de Jerusalén. Leerlo así lo saca de su historia, y nada indica que el que lo escribió pensara en deseos." },
+      { "q": "Es un grito de dolor que se le entrega a Dios",
+        "a": "Muchos lectores protestantes y católicos de hoy",
+        "x": "Es la oración de gente que vio morir a sus hijos. No esconde la rabia: se la dice a Dios y le pide que se acuerde. No toma la espada; deja el pago en otras manos. La Biblia enseña a orar también con lo peor que uno siente, sin fingir.",
+        "c": "El salmo no le pide a Dios que lo haga: llama bienaventurado al hombre que lo haga. Y Jesús no enseña a orar así por los enemigos." },
+      { "q": "Es la justicia de su tiempo: el mismo pago",
+        "a": "Parte de los estudiosos de la Biblia",
+        "x": "El salmo pide un pago igual: «lo que tú nos hiciste». Así se hacían las guerras, y los profetas habían anunciado eso mismo para Babilonia. No es una regla para hoy: es la voz de un pueblo vencido que pide justicia con la medida que conocía.",
+        "c": "Explica de dónde salen las palabras, pero no por qué se siguen rezando. Y Proverbios ya pedía no alegrarse con la caída del enemigo." }
+    ],
+    "pregunta": "¿Todo lo que está en la Biblia es una enseñanza, o a veces es el testimonio de lo que alguien sintió? ¿Cómo lo distingues?"
+  },
+  {
+    "id": "jonas-huye",
+    "t": "¿Por qué huye Jonás, si él mismo dice que sabía que Dios es misericordioso?",
+    "e": "Poesía y profetas",
+    "r": "JON.4.2",
+    "d": "Al principio Jonás huye sin explicar nada. Lo explica al final, enojado porque Nínive se salvó: huyó porque sabía que Dios perdona. Huir por la bondad de Dios es raro.",
+    "p": [
+      { "r": "JON.1.3", "v": ["rv1909"] },
+      { "r": "JON.4.1-2", "v": ["rv1909"] }
+    ],
+    "pistas": [
+      { "x": "Jonás repite casi palabra por palabra lo que Dios dijo de sí mismo a Moisés. Joel usa la misma lista y también la cierra con que Dios «se arrepiente del castigo».",
+        "p": [{ "r": "EXO.34.6", "v": ["rv1909"] }, { "r": "JOL.2.13", "v": ["rv1909"] }] },
+      { "x": "El mensaje de Jonás no trae ninguna condición: «De aquí á cuarenta días Nínive será destruída». Y la ley dice que si lo que anuncia un profeta no viene, no lo habló Jehová.",
+        "p": [{ "r": "JON.3.4", "v": ["rv1909"] }, { "r": "DEU.18.22", "v": ["rv1909"] }] },
+      { "x": "Jeremías da la regla: si un pueblo se vuelve de su maldad, Dios se arrepiente del mal que pensaba hacerle. Es lo que pasa en Nínive.",
+        "p": [{ "r": "JER.18.8", "v": ["rv1909"] }, { "r": "JON.3.10", "v": ["rv1909"] }] },
+      { "x": "Jonás ya había profetizado que Israel recobraría tierras en tiempos de Jeroboam II. Nínive era una gran ciudad de Asiria, y años después un rey de Asiria tomó Samaria y se llevó a Israel.",
+        "p": [{ "r": "2KI.14.25", "v": ["rv1909"] }, { "r": "2KI.17.6", "v": ["rv1909"] }] }
+    ],
+    "no": "El libro no dice que Jonás odiara a los ninivitas ni que temiera por su fama. Solo da una razón, la de 4:2. Y termina con una pregunta de Dios que Jonás no responde.",
+    "salidas": [
+      { "q": "No quería quedar como falso profeta",
+        "a": "Pirké de Rabí Eliezer (capítulo 10), obra judía de hacia el siglo VIII, y otros lectores judíos",
+        "x": "Esa obra cuenta que a Jonás ya lo habían llamado profeta mentiroso cuando Dios perdonó a Jerusalén. Sabía que Dios perdona al que se vuelve: si Nínive se arrepentía, la destrucción anunciada no llegaría. La ley dice que lo que no se cumple no lo habló Jehová. Por eso huye, y por eso se enoja cuando Nínive se salva.",
+        "c": "Jonás no habla de su fama en ningún momento: habla de cómo es Dios. Y el libro no muestra a nadie llamándolo falso profeta." },
+      { "q": "Protegía a Israel de la comparación",
+        "a": "La Mejiltá de Rabí Ismael, comentario judío antiguo al Éxodo",
+        "x": "Los paganos se arrepienten rápido. Si Nínive se convertía con una sola predicación, Israel, que oía a tantos profetas sin volverse, quedaría acusado por la comparación. Por eso huye a Tarsis, fuera de la tierra de Israel, donde, según la Mejiltá, la presencia de Dios no se revela.",
+        "c": "El libro no nombra a Israel ni habla de comparar. Y Jonás pone la razón en la misericordia de Dios, no en la culpa de Israel." },
+      { "q": "No quería que Dios perdonara a los enemigos",
+        "a": "Muchos comentaristas cristianos y parte de los estudiosos",
+        "x": "Nínive era una ciudad enemiga; Nahúm la llama «ciudad de sangres». Jonás conocía a Dios y no quería que su bondad llegara hasta ellos. El libro termina con Dios preguntándole si no debe tener piedad de una ciudad tan grande, y deja la pregunta abierta para el lector.",
+        "c": "Jonás no dice que odie a Nínive, y Asiria no se nombra en el libro. Es una lectura del propósito del libro más que de una frase." }
+    ],
+    "pregunta": "Cuando un personaje explica sus razones, ¿le crees tal cual, o buscas en otros textos lo que no dice?"
+  },
+  {
+    "id": "vanidad-abel",
+    "t": "¿Qué quiere decir «vanidad» en Eclesiastés, si es la misma palabra que el nombre de Abel?",
+    "e": "Poesía y profetas",
+    "r": "ECC.1.2",
+    "d": "«Vanidad de vanidades» traduce hével. Abel, el hijo que Caín mató, en hebreo se escribe igual: Hével. En Eclesiastés la palabra sale 38 veces, y en español casi siempre queda «vanidad».",
+    "p": [
+      { "r": "ECC.1.2", "v": ["rv1909"], "w": ["H1892"] }
+    ],
+    "pistas": [
+      { "x": "Eva explica el nombre de Caín, y después el de Set, pero el de Abel no. Abel es el que muere a manos de su hermano, y el texto no le da hijos.",
+        "p": [{ "r": "GEN.4.1-2", "v": ["rv1909"], "w": ["H1893"] }, { "r": "GEN.4.8", "v": ["rv1909"] }] },
+      { "x": "El Salmo 144:4 junta las dos palabras: «El hombre es semejante á la vanidad», en hebreo adám y hével. Y sigue: sus días son como la sombra que pasa. Santiago dice que la vida es «un vapor».",
+        "p": [{ "r": "PSA.144.4", "v": ["rv1909"], "w": ["H0120", "H1892"] }, { "r": "JAS.4.14", "v": ["rv1909"] }] },
+      { "x": "hével también nombra a los ídolos. En Deuteronomio 32:21 Dios dice que lo hicieron enojar «con sus vanidades».",
+        "p": [{ "r": "DEU.32.21", "v": ["rv1909"], "w": ["H1892"] }] },
+      { "x": "En el mismo Eclesiastés la palabra va junto a una orden de gozar: «Goza de la vida con la mujer que amas, todos los días de tu vanidad». Y el libro cierra con «Teme á Dios».",
+        "p": [{ "r": "ECC.9.9", "v": ["rv1909"], "w": ["H1892"] }, { "r": "ECC.12.13", "v": ["rv1909"] }] }
+    ],
+    "no": "Eclesiastés no nombra a Abel: el parecido es de la palabra, no una cita. Y aquí «vanidad» no es el orgullo por verse bien, que es lo que hoy suele querer decir en español.",
+    "salidas": [
+      { "q": "Todo lo de la tierra es vacío sin Dios",
+        "a": "Jerónimo, que comentó Eclesiastés hacia el año 388, y la lectura cristiana tradicional",
+        "x": "Las traducciones griega y latina ponen «vanidad»: lo hueco. Jerónimo cuenta que leyó este libro con una joven romana, Blesila, para moverla a despreciar el mundo. El final lo resume: teme a Dios y guarda sus mandamientos. Riqueza, saber y placer no llenan; solo Dios llena.",
+        "c": "El libro también manda comer el pan con gozo y beber el vino con alegría, y no lo pone como pecado. Si todo fuera vacío, no tendría sentido mandar disfrutarlo." },
+      { "q": "Todo es breve, como un soplo",
+        "a": "Muchos traductores y estudiosos de hoy",
+        "x": "hével es aliento o vapor: lo que se ve un momento y se va. Así lo usan los Salmos para decir que la vida pasa, y la Vulgata, en 9:9, la traduce una vez «inestabilidad». Abel es eso, el que pasó rápido. Eclesiastés no dice que la vida no valga, sino que no dura y no se puede retener.",
+        "c": "En varios lugares hével califica cosas injustas, como que al justo le vaya como al malo (8:14). Ahí «breve» no encaja: suena más a algo que no tiene lógica." },
+      { "q": "Todo es un sinsentido que no se deja entender",
+        "a": "Parte de los estudiosos modernos del libro",
+        "x": "Muchas veces hével va con cosas que no cuadran: el sabio muere como el necio, al justo le toca lo del malo. La palabra marca lo que el hombre no logra entender, no lo que dura poco. Abel también: el que agradó a Dios muere y el que lo mató sigue vivo.",
+        "c": "No sirve en todos los usos: los días que se viven con la mujer amada no son un sinsentido. Y ninguna traducción antigua la leyó así: la griega y la latina ponen «vanidad»." }
+    ],
+    "pregunta": "Cuando una palabra tiene varios sentidos, ¿cómo eliges: por el diccionario, por el libro donde está o por cómo la usa el resto de la Biblia?"
+  }
+]

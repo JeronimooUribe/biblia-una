@@ -1,0 +1,41 @@
+{
+  "id": "reino",
+  "t": "¿Reino de los cielos o reino de Dios?",
+  "d": "Jesús anuncia que el reino está cerca. Mateo lo llama de los cielos y los demás de Dios. Más difícil que el nombre es saber dónde está y cuándo llega.",
+  "pasos": [
+    {
+      "t": "Dos nombres para lo mismo",
+      "x": ["«El reino de los cielos» sale 32 veces en el griego de esta app, y todas en Mateo. Ningún otro libro lo dice. Marcos y Lucas dicen siempre «el reino de Dios».", "La misma predicación de Jesús en Galilea es «el reino de los cielos se ha acercado» en Mateo 4:17 y «el reino de Dios está cerca» en Marcos 1:15.", "Mateo también dice «reino de Dios» unas pocas veces, como en 12:28 y 21:43."],
+      "p": [{ "r": "MAT.4.17", "v": ["rv1909"], "w": ["G0932", "G3772", "G1448"] }, { "r": "MRK.1.15", "v": ["rv1909"], "w": ["G0932", "G2316", "G1448"] }, { "r": "MAT.21.43", "v": ["rv1909"], "w": ["G0932"] }]
+    },
+    {
+      "t": "Los dos en un mismo párrafo",
+      "x": ["En Mateo 19:23 un rico difícilmente entra en el reino de los cielos. En el versículo siguiente, más fácil es que un camello pase por el ojo de una aguja que un rico entre en el reino de Dios. La Vulgata pone «de los cielos» en los dos, y Torres Amat la sigue.", "«Cielo» a veces se dice en lugar de Dios: «he pecado contra el cielo», «¿del cielo, o de los hombres?». En Daniel 4:26, «el señorío es en los cielos».", "Las notas de la Biblia de Scofield, en la edición de 1917, los toman como dos reinos distintos y dan cinco diferencias."],
+      "p": [{ "r": "MAT.19.23", "v": ["rv1909"], "w": ["G0932", "G3772"] }, { "r": "MAT.19.24", "v": ["rv1909", "vul", "ta1884"], "w": ["G0932", "G2316"] }, { "r": "LUK.15.18", "v": ["rv1909"], "w": ["G3772"] }, { "r": "MAT.21.25", "v": ["rv1909"], "w": ["G3772"] }, { "r": "DAN.4.26", "v": ["rv1909"], "w": ["H8065"] }]
+    },
+    {
+      "t": "¿Entre vosotros o dentro de vosotros?",
+      "x": ["Unos fariseos preguntan cuándo vendrá el reino. Jesús responde que no viene con paratéresis, algo que se pueda vigilar, y que está entós de ellos.", "Entós sale dos veces. La otra es Mateo 23:26: «lo de dentro del vaso».", "La de 1909 y la Libre ponen «entre vosotros»; la Sencilla, «en medio de ustedes». La de 1865 dice «dentro de vosotros», igual que la King James y la Vulgata. Torres Amat pone «en medio de vosotros» y añade «ó el Mesías».", "Jesús se lo dice a fariseos, no a sus discípulos."],
+      "p": [{ "r": "LUK.17.20", "v": ["rv1909"], "w": ["G0932", "G3907"] }, { "r": "LUK.17.21", "v": ["rv1909", "rv1865", "kjv", "vul", "ta1884"], "w": ["G0932", "G1787"] }, { "r": "MAT.23.26", "v": ["rv1909"], "w": ["G1787"] }]
+    },
+    {
+      "t": "Ya llegó y todavía no",
+      "x": ["Si Jesús echa demonios por el Espíritu de Dios, «ha llegado á vosotros el reino de Dios». El verbo, éfthasen, es llegar, alcanzar.", "Pero enseña a pedir «Venga tu reino», y lo une a que se haga la voluntad de Dios en la tierra como en el cielo.", "Pablo dice que el reino de Dios es justicia, paz y gozo por el Espíritu Santo. Y pone el fin cuando Cristo entregue el reino al Padre, después de quitar todo imperio y potestad."],
+      "p": [{ "r": "MAT.12.28", "v": ["rv1909"], "w": ["G5348", "G0932"] }, { "r": "MAT.6.10", "v": ["rv1909"], "w": ["G0932"] }, { "r": "ROM.14.17", "v": ["rv1909"], "w": ["G0932"] }, { "r": "1CO.15.24", "v": ["rv1909"], "w": ["G0932"] }]
+    },
+    {
+      "t": "¿De este mundo? ¿Para Israel?",
+      "x": ["En Daniel 2:44, en arameo, el Dios del cielo levanta un reino que desmenuza a los demás reinos y permanece para siempre.", "Ante Pilato, Jesús dice: «Mi reino no es de este mundo». El griego dice ek, «de», que marca de dónde viene. Y añade que si lo fuera, sus servidores pelearían.", "Después de la resurrección los discípulos preguntan: «¿restituirás el reino á Israel en este tiempo?». Jesús responde que no les toca saber los tiempos. Lo que eso significa para Israel está en el camino de Israel y las promesas, y los mil años, en el del milenio."],
+      "p": [{ "r": "DAN.2.44", "v": ["rv1909"], "w": ["H4437"] }, { "r": "JHN.18.36", "v": ["rv1909", "blm"], "w": ["G0932", "G1537", "G2889"] }, { "r": "ACT.1.6", "v": ["rv1909"], "w": ["G0600", "G0932"] }, { "r": "ACT.1.7", "v": ["rv1909"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "El reino ya está en la iglesia", "a": "Lectura católica tradicional y de muchos protestantes", "x": "Con Jesús el reino empezó, y hoy toma forma en la iglesia: ahí Cristo reina, entre trigo y cizaña, hasta que vuelva.", "f": "Se apoya en Mateo 16:19, las llaves del reino de los cielos, y en Colosenses 1:13, «trasladado al reino de su amado Hijo». Agustín, en La ciudad de Dios, libro XX, obra escrita entre los años 413 y 426, escribe que la Iglesia ya ahora es el reino de Cristo y el reino de los cielos.", "c": "Jesús sigue enseñando a pedir «Venga tu reino». Y Daniel 2:44 y 1 Corintios 15:24 hablan de un reino que quita a los demás y llega al fin." },
+    { "q": "Un reino que vendrá a la tierra", "a": "Lectura premilenarista y dispensacionalista, entre otras evangélicas", "x": "El reino es el gobierno del Mesías, hijo de David, sobre la tierra, con Israel restaurado. Se ofreció, Israel lo rechazó, y llegará cuando Cristo vuelva.", "f": "Se apoya en Daniel 2:44, en Hechos 1:6-7, donde Jesús no niega que el reino vuelva a Israel y solo calla el tiempo, y en Mateo 19:28, los doce tronos. Las notas de la Biblia de Scofield, en la edición de 1917, definen así el reino de los cielos.", "c": "Lucas 17:21 y Mateo 12:28 lo dan como presente ya. Y Juan 18:36 dice que el reino de Jesús no es de este mundo." },
+    { "q": "Un reino que está dentro", "a": "Lectura de la teología liberal, como Adolf von Harnack en sus lecciones de 1900; León Tolstói tituló un libro de 1894 «El reino de Dios está en vosotros»", "x": "El reino es Dios que reina en cada persona: en la conciencia, en el perdón, en el amor al prójimo. No hace falta esperar señales ni un trono.", "f": "Se apoya en Lucas 17:21 como lo traducen la de 1865, la King James y la Vulgata, «dentro de vosotros», y en Romanos 14:17: justicia, paz y gozo.", "c": "Jesús les habla a fariseos que lo rechazan. Y en Lucas 17:24, a renglón seguido, habla del Hijo del hombre que viene como un relámpago, a la vista de todos." },
+    { "q": "Ya, pero todavía no", "a": "Lectura de Oscar Cullmann, en Cristo y el tiempo, de 1946, y de muchos estudiosos después, católicos y protestantes", "x": "El reino llegó con Jesús, pero no del todo. Cullmann lo compara con una guerra: la batalla que la decide ya se ganó, pero el fin de la guerra todavía no llega. Así caben los textos del «ya» y los del «todavía no».", "f": "Se apoya en Mateo 12:28 junto a Mateo 6:10, y en 1 Corintios 15:24. Su lectura queda entre la de C. H. Dodd, que en 1935 decía que el reino ya había llegado, y Albert Schweitzer, que en 1906 decía que Jesús lo esperaba pronto y en el futuro.", "c": "Sus críticos dicen que, por abarcar todos los textos, decide poco: no dice qué parte ya llegó y qué parte falta. En eso los que la sostienen no se ponen de acuerdo." },
+    { "q": "Dios reina, y se le acepta cada día", "a": "Lectura judía rabínica", "x": "El reino de los cielos es que Dios es rey. Uno lo acepta al recitar el Shemá y al cumplir los mandamientos. En su forma plena llegará cuando todas las naciones lo reconozcan, y eso aún no ha pasado.", "f": "La Misná, en Berajot 2:2, cita a Josué ben Corjá, maestro del siglo II: primero se toma sobre sí el yugo del reino de los cielos, y después el de los mandamientos. Zacarías 14:9 dice: «Jehová será rey sobre toda la tierra».", "c": "Daniel 2:44 y 7:14 hablan de un reino que Dios levanta en un momento de la historia y que se da a alguien. No es solo aceptar su yugo cada día." }
+  ],
+  "chocan": "Casi todas aceptan que «reino de los cielos» y «reino de Dios» nombran lo mismo, y que es Dios reinando. Chocan en dónde está ese reino, si en la iglesia, en el corazón o en la tierra futura, y en cuánto llegó ya.",
+  "pregunta": "Lee Lucas 17:21 con «entre vosotros» y después con «dentro de vosotros», sabiendo que Jesús les habla a fariseos. ¿Qué cambia en lo que les está diciendo?"
+}

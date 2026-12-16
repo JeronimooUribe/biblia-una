@@ -1,0 +1,409 @@
+{
+  "id": "bautismo",
+  "t": "¿El bautismo salva?",
+  "d": "Unos textos unen el bautismo al perdón y a la salvación. Otros salvan a quien cree sin nombrar el agua. Cada respuesta deja unos u otros por explicar.",
+  "inicio": "pedro",
+  "nodos": {
+    "pedro": {
+      "x": "En Pentecostés la gente pregunta qué tiene que hacer. Pedro responde que se arrepientan y que cada uno se bautice en el nombre de Jesucristo «para perdón de los pecados», y que recibirán el Espíritu Santo.",
+      "p": [
+        {
+          "r": "ACT.2.38",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G0907",
+            "G0859"
+          ]
+        }
+      ],
+      "q": "En esa frase, ¿qué es lo que trae el perdón?",
+      "op": [
+        {
+          "b": "El bautismo mismo: en el agua Dios perdona los pecados",
+          "s": "Si es así, sin bautismo no hay perdón, por lo menos de ordinario. Te toca explicar a uno que Jesús salvó sin que conste que se bautizara.",
+          "va": "ladron"
+        },
+        {
+          "b": "El arrepentimiento y la fe; el bautismo viene a mostrarlo",
+          "s": "Si es así, el perdón llega al creer, y el agua lo hace ver ante todos. Te toca explicar el texto donde se dice que el bautismo salva.",
+          "va": "carta"
+        },
+        {
+          "b": "La promesa de Dios en Cristo; el bautismo es su señal y su sello",
+          "s": "Si es así, el bautismo no es solo algo que uno hace: es una señal que Dios pone. Te toca decir qué une de verdad a la persona con Cristo.",
+          "va": "romanos"
+        },
+        {
+          "b": "El Espíritu: el bautismo que vale es el suyo, y el agua fue de un comienzo",
+          "s": "Si es así, lo que perdona es el Espíritu que Pedro promete, y el agua queda atrás. Te toca explicar por qué los apóstoles siguieron usando agua.",
+          "va": "agua"
+        }
+      ]
+    },
+    "ladron": {
+      "x": "Dices que en el bautismo se perdonan los pecados. Uno de los crucificados con Jesús le pide que se acuerde de él, y Jesús le promete el paraíso ese mismo día. No consta que se hubiera bautizado.",
+      "p": [
+        {
+          "r": "LUK.23.42-43",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G4594"
+          ]
+        }
+      ],
+      "q": "¿Cómo se salvó sin bautismo?",
+      "op": [
+        {
+          "b": "Murió antes de que Jesús, ya resucitado, mandara bautizar",
+          "s": "Si es así, desde Pentecostés el perdón llega en el agua, y lo del ladrón no se repite. Te toca explicar a unos que recibieron el Espíritu antes de bautizarse.",
+          "va": "cornelio"
+        },
+        {
+          "b": "Dios une la salvación al bautismo, pero no queda atado: salva a quien no pudo",
+          "s": "Si es así, el bautismo es el camino ordinario, y Dios puede salvar fuera de él. Te toca explicar un texto que dice «no puede entrar».",
+          "va": "nicodemo"
+        }
+      ]
+    },
+    "cornelio": {
+      "x": "Dices que desde Pentecostés el perdón llega en el bautismo. En casa de Cornelio el Espíritu Santo cae sobre todos mientras Pedro habla, y ellos hablan en lenguas. Después Pedro manda bautizarlos.",
+      "p": [
+        {
+          "r": "ACT.10.44-48",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G0907"
+          ]
+        }
+      ],
+      "q": "¿Estaban perdonados antes del agua?",
+      "op": [
+        {
+          "b": "No: el Espíritu fue una señal para Pedro; el perdón llegó en el agua",
+          "s": "Si es así, recibir el Espíritu y ser perdonado no van siempre juntos. Lo de Cornelio fue una señal para que Pedro aceptara a los gentiles, y la regla sigue: el perdón en el bautismo.",
+          "va": "necesario"
+        },
+        {
+          "b": "Sí: Dios los recibió antes, y el agua vino a sellar lo que ya les había dado",
+          "s": "Si es así, corriges tu primera respuesta: el perdón puede llegar antes del agua. Te toca decir entonces qué hace el bautismo.",
+          "va": "romanos"
+        }
+      ]
+    },
+    "carta": {
+      "x": "Pedro recuerda que en el arca ocho personas «fueron salvas por agua», y dice que el bautismo, su figura, «nos salva». Enseguida aclara: no quitando la suciedad del cuerpo, sino como demanda de una buena conciencia ante Dios, por la resurrección de Jesús.",
+      "p": [
+        {
+          "r": "1PE.3.20-21",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G0499",
+            "G0908"
+          ]
+        }
+      ],
+      "q": "¿En qué sentido «salva» el bautismo?",
+      "op": [
+        {
+          "b": "Como figura: salva lo que representa, la fe que se compromete con Dios",
+          "s": "Si es así, el agua no da nada por sí misma: muestra lo que ya pasó al creer. «Nos salva» habla de lo que el bautismo figura.",
+          "va": "senal"
+        },
+        {
+          "b": "Como señal y sello que Dios da a quien cree, sin atarse al momento del agua",
+          "s": "Si es así, en el bautismo Dios confirma su promesa, y no solo el que se bautiza da testimonio. Pero la fe puede ir antes o después del agua.",
+          "va": "sello"
+        },
+        {
+          "b": "Salva de veras: Dios obra en el agua junto con su palabra",
+          "s": "Si es así, corriges lo que dijiste: el bautismo no solo muestra, también da. Te toca decir si sin él hay salvación.",
+          "va": "nicodemo"
+        }
+      ]
+    },
+    "romanos": {
+      "x": "Dices que el bautismo es algo que Dios hace o sella. Pablo dice que los bautizados fueron bautizados en la muerte de Cristo y sepultados con él «por el bautismo». En Colosenses añade que resucitaron con él «por la fe de la operación de Dios».",
+      "p": [
+        {
+          "r": "ROM.6.3-4",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G0908"
+          ]
+        },
+        {
+          "r": "COL.2.12",
+          "v": [
+            "rv1909",
+            "blm"
+          ]
+        }
+      ],
+      "q": "¿Qué une a la persona con Cristo?",
+      "op": [
+        {
+          "b": "La fe que da el Espíritu; el agua señala y sella esa unión",
+          "s": "Si es así, el bautismo es real pero no obra solo: Dios lo usa junto con la fe. El que cree y muere sin agua no queda fuera.",
+          "va": "sello"
+        },
+        {
+          "b": "Dios, por medio del agua: Pablo dice «por el bautismo»",
+          "s": "Si es así, el bautismo hace lo que dice: une con Cristo. Te toca decir si Dios puede salvar a alguien fuera de él.",
+          "va": "nicodemo"
+        },
+        {
+          "b": "La fe; ese «bautizados» habla del Espíritu, no del agua",
+          "s": "Si es así, Pablo habla de un bautismo sin agua, el del Espíritu. Te toca explicar por qué los apóstoles echaban agua a los que ya creían.",
+          "va": "agua"
+        }
+      ]
+    },
+    "nicodemo": {
+      "x": "Jesús le dice a Nicodemo que el que no nace «de agua y del Espíritu» no puede entrar en el reino de Dios.",
+      "p": [
+        {
+          "r": "JHN.3.5",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G5204"
+          ]
+        }
+      ],
+      "q": "¿Ese «no puede entrar» tiene excepciones?",
+      "op": [
+        {
+          "b": "Es la regla para quien puede recibirlo; Dios salva al que no pudo",
+          "s": "Si es así, el agua es el camino que Dios dio y no se desprecia. Pero quien muere deseándolo, o muerto por su fe antes de bautizarse, no queda fuera.",
+          "va": "medio"
+        },
+        {
+          "b": "No: sin nacer del agua nadie entra",
+          "s": "Si es así, el bautismo es condición para salvarse, y nadie que pueda oírlo queda dispensado. Lo que Dios haga fuera de esa regla no está prometido.",
+          "va": "necesario"
+        },
+        {
+          "b": "Ese «agua» no es el bautismo: es el nacimiento natural o la limpieza del Espíritu",
+          "s": "Si es así, corriges lo que venías diciendo: el versículo no habla del rito y no ata la salvación al agua. Lo que hace falta es nacer del Espíritu, y eso pasa al creer.",
+          "va": "senal"
+        }
+      ]
+    },
+    "agua": {
+      "x": "Dices que el bautismo que vale es el del Espíritu. Jesús manda bautizar a todas las naciones y promete estar con ellos hasta el fin del mundo. En casa de Cornelio, Pedro manda echar agua a los que ya recibieron el Espíritu.",
+      "p": [
+        {
+          "r": "MAT.28.19-20",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "w": [
+            "G0907"
+          ]
+        },
+        {
+          "r": "ACT.10.47",
+          "v": [
+            "rv1909",
+            "blm"
+          ]
+        }
+      ],
+      "q": "¿Por qué agua, si ya tenían el Espíritu?",
+      "op": [
+        {
+          "b": "Era la costumbre de los primeros años, heredada de Juan; lo que queda es el Espíritu",
+          "s": "Si es así, el agua fue una señal de paso, como otras cosas que la iglesia dejó. El «un bautismo» de Pablo es el del Espíritu.",
+          "va": "espiritu"
+        },
+        {
+          "b": "Porque Jesús lo mandó, y se obedece aunque el Espíritu ya esté",
+          "s": "Si es así, el agua sigue para todo creyente aunque ya tenga el Espíritu. No da el Espíritu ni el perdón, pero es mandato.",
+          "va": "senal"
+        }
+      ]
+    }
+  },
+  "llegadas": {
+    "necesario": {
+      "t": "Sí: sin bautismo no hay perdón de pecados",
+      "a": "Las Iglesias de Cristo, nacidas del movimiento de restauración del siglo XIX. Los pentecostales unicitarios, que bautizan en el nombre de Jesús.",
+      "x": "Pedro une el bautismo al perdón, y a Pablo le dicen «lava tus pecados». Creer es necesario, pero la fe que salva obedece, y obedecer es bautizarse. El ladrón murió antes de que se mandara el bautismo de Cristo. Cornelio recibió el Espíritu como señal, y aun así Pedro mandó bautizarlo.",
+      "f": "Hechos 2:38 y 22:16. Marcos 16:16. Juan 3:5. 1 Pedro 3:21. Romanos 6:3-4. Gálatas 3:27, «de Cristo estáis vestidos». Mateo 28:19.",
+      "c": "Les objetan que así un rito se vuelve una obra para salvarse, que Pablo da gracias por haber bautizado a pocos, y que muchos textos salvan por la fe sin nombrar el agua.",
+      "pend": [
+        {
+          "r": "EPH.2.8-9",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Por gracia sois salvos por la fe, «no por obras». Si el bautismo es condición, parece una obra que falta.",
+          "c": "Dicen que el bautismo no es obra del hombre sino de Dios: Colosenses 2:12 habla de «la operación de Dios». Obedecer no es ganarse nada."
+        },
+        {
+          "r": "1CO.1.17",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Pablo dice que Cristo no lo envió a bautizar sino a predicar el evangelio. Raro, si sin bautismo no hay perdón.",
+          "c": "Dicen que habla contra los bandos de Corinto, no contra el bautismo. Él bautizó a algunos (1:14-16), y los demás los bautizaban otros."
+        },
+        {
+          "r": "MRK.16.16",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Une creer y bautizarse para ser salvo, pero para condenar nombra solo el no creer. Y el final de Marcos, del 9 al 20, falta en los manuscritos Sinaítico y Vaticano, del siglo IV.",
+          "c": "Dicen que ese final está en la gran mayoría de los manuscritos, que Ireneo, hacia el año 180, ya cita su versículo 19, y que Hechos 2:38 dice lo mismo sin depender de Marcos."
+        }
+      ]
+    },
+    "medio": {
+      "t": "Sí, de ordinario: Dios une la salvación al bautismo, sin quedar atado",
+      "a": "La Iglesia católica y la luterana. El Catecismo católico (n. 1257) lo dice así: Dios ha unido la salvación al bautismo, pero él no queda sometido a sus sacramentos.",
+      "x": "En el bautismo Dios mismo da el perdón y la vida nueva: es nacer de agua y del Espíritu. Por eso no se deja de lado. Pero Dios no queda preso de su regalo: al que muere queriendo bautizarse, o creyendo sin haber podido, como el ladrón, lo puede salvar. Lo que pone en peligro es despreciarlo, no que falte.",
+      "f": "Juan 3:5. Tito 3:5, «el lavacro de la regeneración». Hechos 2:38. 1 Pedro 3:21. Romanos 6:3-4. La Confesión de Augsburgo (1530), artículo 9, lo llama necesario para la salvación.",
+      "c": "Unos les objetan que «no puede entrar» no deja salidas. Otros, que si Dios salva sin el agua, el agua no es la que salva, y que Pablo pone la fe donde ellos ponen el sacramento.",
+      "pend": [
+        {
+          "r": "EPH.2.8-9",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "La salvación es por gracia, por la fe, y no por obras. No se nombra el bautismo.",
+          "c": "Dicen que el bautismo es gracia que se recibe, no obra que se hace: en él obra Dios, y la fe lo recibe. Tito 3:5 junta el «no por obras» con el lavacro."
+        },
+        {
+          "r": "ROM.4.10-11",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Abraham fue contado justo antes de circuncidarse, y la señal vino después como sello. La gracia llegó antes que el rito.",
+          "c": "Dicen que eso muestra que Dios puede dar la gracia antes de la señal, cosa que ellos admiten. Lo ordinario sigue siendo recibirla en ella."
+        },
+        {
+          "r": "1CO.1.17",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Pablo dice que no fue enviado a bautizar sino a predicar. Pone el bautismo en segundo lugar.",
+          "c": "Dicen que habla de quién bautiza, no de lo que el bautismo hace, y que el mismo Pablo escribe que los bautizados fueron sepultados con Cristo."
+        }
+      ]
+    },
+    "sello": {
+      "t": "Es señal y sello de la promesa; la gracia no está atada al agua",
+      "a": "Las iglesias reformadas y presbiterianas. La Confesión de Westminster (1646) dice que la gracia no va unida al bautismo de modo que nadie se salve sin él, y llama gran pecado despreciarlo.",
+      "x": "Lo que une con Cristo es la fe que da el Espíritu. El bautismo es la señal que Dios pone y el sello de su promesa, como la circuncisión lo fue para Abraham después de creer. No es solo un acto del que se bautiza: Dios habla y da en él a quien cree. Pero el que muere sin él no queda fuera.",
+      "f": "Romanos 4:11, «por señal, por sello de la justicia de la fe». Colosenses 2:11-12. Romanos 6:3-4. 1 Pedro 3:21. Tito 3:5. Hechos 10:47.",
+      "c": "Unos les objetan que un sello que no da lo que sella es solo una señal. Otros, que bautizan a bebés que aún no creen, y entonces la señal va antes de la fe.",
+      "pend": [
+        {
+          "r": "ACT.22.16",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "A Saulo, que ya había visto al Señor, le dicen: bautízate y lava tus pecados. Parece que los pecados se lavan ahí.",
+          "c": "Dicen que el agua lava como señal lo que la sangre de Cristo lava de verdad, y que el versículo une el lavado a «invocando su nombre»."
+        },
+        {
+          "r": "JHN.3.5",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "El que no nace de agua y del Espíritu no puede entrar. Si el agua es el bautismo, no parece haber salida.",
+          "c": "Unos leen el agua como la limpieza que da el Espíritu, como en Ezequiel 36:25-27. Otros, que es el camino ordinario, no una regla sin salida."
+        }
+      ]
+    },
+    "senal": {
+      "t": "No: se bautiza al que ya cree, como señal de obediencia",
+      "a": "Los bautistas, la mayoría de los pentecostales y muchas iglesias evangélicas.",
+      "x": "Se salva por gracia, por medio de la fe, en el momento de creer. El bautismo viene después: es obedecer a Jesús y mostrar ante todos que uno murió y resucitó con él. Es mandato y no se deja, pero no da el perdón. El ladrón se salvó sin agua, y Cornelio tuvo el Espíritu antes de bautizarse.",
+      "f": "Efesios 2:8-9. Juan 3:16-18. Hechos 10:44-48 y 16:31-33. Lucas 23:43. 1 Corintios 1:17. Romanos 10:9-10, donde no se nombra el agua.",
+      "c": "Les objetan que Hechos 2:38 y 22:16 unen el bautismo al perdón, que 1 Pedro 3:21 dice «nos salva», y que en el Nuevo Testamento nadie esperaba días o meses para bautizarse.",
+      "pend": [
+        {
+          "r": "ACT.22.16",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Saulo ya creía, y le dicen: ¿por qué te detienes? Bautízate y lava tus pecados. Sus pecados seguían por lavar.",
+          "c": "Dicen que el lavado va unido a «invocando su nombre», que es la fe, y que el agua lo muestra. Saulo pasó tres días sin comer, y oraba (9:9-11)."
+        },
+        {
+          "r": "1PE.3.21",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Pedro escribe que el bautismo «nos salva». No dice que lo muestre.",
+          "c": "Dicen que el mismo versículo aclara: no el agua que limpia el cuerpo, sino la buena conciencia ante Dios. Salva lo que el bautismo figura."
+        },
+        {
+          "r": "ACT.2.38",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Arrepentíos y bautícese cada uno «para perdón de los pecados». El perdón está en la misma frase que el agua.",
+          "c": "Unos leen la palabra griega eis, «para», como «por causa de». Otros unen el perdón al «arrepentíos», y el bautismo lo acompaña."
+        }
+      ]
+    },
+    "espiritu": {
+      "t": "El bautismo que cuenta es el del Espíritu, sin agua",
+      "a": "Los cuáqueros, desde el siglo XVII, y el Ejército de Salvación, que dejó de celebrar los sacramentos en 1883.",
+      "x": "Juan bautizaba con agua y anunció a uno que bautizaría con el Espíritu. Hay un solo bautismo, y es ese: por un Espíritu todos fueron bautizados en un cuerpo. El agua fue la señal de un tiempo que pasaba. Lo que importa es la gracia de adentro, que no necesita un rito para darse.",
+      "f": "Mateo 3:11. Efesios 4:5, «un bautismo». 1 Corintios 12:13. 1 Corintios 1:17. 1 Pedro 3:21, «no quitando las inmundicias de la carne».",
+      "c": "Les objetan que Jesús mandó bautizar hasta el fin del mundo, y que los apóstoles echaban agua a quienes ya tenían el Espíritu. El agua no fue solo cosa de Juan.",
+      "pend": [
+        {
+          "r": "MAT.28.19-20",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Jesús manda bautizar a todas las naciones y promete estar con ellos hasta el fin del mundo. El mandato no parece tener fecha de fin.",
+          "c": "Dicen que bautizar «en el nombre» es meter a las personas en la vida de Dios, y que el mandato no nombra el agua."
+        },
+        {
+          "r": "ACT.8.38",
+          "v": [
+            "rv1909",
+            "blm"
+          ],
+          "x": "Felipe y el eunuco bajan al agua y Felipe lo bautiza. No es un rito de Juan: es en el nombre de Jesús, después de Pentecostés.",
+          "c": "Dicen que en Hechos la iglesia aún vivía entre lo viejo y lo nuevo, como cuando Pablo se purificó en el templo (21:26), y que eso no obliga hoy."
+        }
+      ]
+    }
+  }
+}

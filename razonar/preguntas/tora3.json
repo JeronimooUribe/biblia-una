@@ -1,0 +1,513 @@
+[
+  {
+    "id": "sara-hermana",
+    "t": "Si Sara era «hija de mi padre», ¿mintió Abraham al decir que era su hermana?",
+    "e": "Génesis a Deuteronomio",
+    "r": "GEN.20.12",
+    "d": "En Egipto y en Gerar, Abraham dice que Sara es su hermana, y un rey la toma. Cuando lo descubren, Abraham responde que es verdad: es hija de su padre, no de su madre.",
+    "p": [
+      { "r": "GEN.20.11-12", "v": ["rv1909"], "w": ["H0269"] },
+      { "r": "GEN.12.13", "v": ["rv1909"], "w": ["H0269"] }
+    ],
+    "pistas": [
+      {
+        "x": "La ley de Moisés prohíbe casarse con la hermana «hija de tu padre». Abraham vive antes de esa ley. Fuera de lo que él dice en Génesis 20, el libro no da el padre de Sara: en la lista de la familia, el texto la llama nuera de Taré, no hija.",
+        "p": [
+          { "r": "LEV.18.9", "v": ["rv1909"], "w": ["H0269"] },
+          { "r": "GEN.11.31", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "En Génesis, «hermano» se dice también de un pariente. Lot es hijo de Harán, hermano de Abram, o sea su sobrino. Aun así Abram le dice «somos hermanos», y Génesis 14 llama a Lot «su hermano».",
+        "p": [
+          { "r": "GEN.13.8", "v": ["rv1909"], "w": ["H0251"] },
+          { "r": "GEN.14.14", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Abraham explica que era un acuerdo de siempre: desde que salió de la casa de su padre, Sara diría en todo lugar «mi hermano es». En Egipto da la razón: «para que yo haya bien por causa tuya».",
+        "p": [
+          { "r": "GEN.20.13", "v": ["rv1909"] },
+          { "r": "GEN.12.13", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Isaac hace lo mismo en Gerar con Rebeca, que no era su hermana: era hija de Betuel, primo de Isaac. Y ante Abimelec, Dios llama a Abraham «profeta».",
+        "p": [
+          { "r": "GEN.26.7", "v": ["rv1909"], "w": ["H0269"] },
+          { "r": "GEN.20.7", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "El texto no dice que Dios reprenda a Abraham. Los que le reclaman son el faraón y Abimelec, y a ellos Dios los castiga o los amenaza (12:17, 20:3). Tampoco dice qué pensaba Sara, aunque ella también dijo «es mi hermano» (20:5).",
+    "salidas": [
+      {
+        "q": "No mintió: calló una parte de la verdad",
+        "a": "Agustín de Hipona (Contra Fausto 22, hacia el año 400) y otros comentaristas cristianos",
+        "x": "Sara sí era su hermana de padre, y en ese tiempo se podía casar uno dentro de la familia. Abraham calló que era su esposa, pero no dijo nada falso. La palabra hermano era amplia: a Lot, que era sobrino, también lo llama hermano. Agustín sabe que otros lo ven como una falta, pero dice que mentira no hubo.",
+        "c": "Callar justo lo que el rey necesitaba saber produjo el engaño que Abraham buscaba. El faraón se lo reclama: «¿Por qué no me declaraste que era tu mujer?» (12:18)."
+      },
+      {
+        "q": "Era su sobrina, y «hija de mi padre» quiere decir nieta de Taré",
+        "a": "El Talmud (Meguilá 14a) y Rashi, comentarista judío del siglo XI",
+        "x": "Génesis 11:29 nombra a Isca, hija de Harán, y no dice nada más de ella. El Talmud dice que Isca es Sara. Así Sara es hija del hermano de Abraham. Rashi explica que los nietos cuentan como hijos: Sara es nieta de Taré, y por eso Abraham la llama «hija de mi padre».",
+        "c": "Génesis nunca dice que Isca sea Sara; es una identificación de los rabinos, y Abraham ibn Ezra la acepta solo si es una tradición recibida. Además, Abraham precisa «no hija de mi madre», como quien habla de una media hermana."
+      },
+      {
+        "q": "Mintió por miedo, y eso estuvo mal",
+        "a": "Najmánides (Ramban), comentarista judío del siglo XIII, y muchos lectores cristianos",
+        "x": "Abraham mismo da la razón: tuvo miedo de que lo mataran por ella. Por salvarse, dejó a su esposa en manos de otro hombre. El texto no lo tapa: los reyes extranjeros quedan más rectos que él. Ramban dice que Abraham pecó sin querer, y que por esto sus hijos fueron después esclavos en Egipto.",
+        "c": "Dios no le reclama nada a Abraham: lo llama profeta y castiga a los reyes. Y Abraham sale de Egipto y de Gerar con más ganado y siervos que antes (12:16, 20:14)."
+      },
+      {
+        "q": "Son versiones distintas de un mismo relato",
+        "a": "Muchos estudiosos modernos de cómo se formó el Génesis",
+        "x": "La misma historia sale tres veces: un patriarca, una esposa hermosa, un rey extranjero y el «es mi hermana». Cambian los nombres, y Abimelec de Gerar está en dos. Para estos lectores son tradiciones que el libro junta. La de Génesis 20 explica más y disculpa más a Abraham que la de Génesis 12.",
+        "c": "Es una hipótesis sobre cómo se escribió el libro, no un dato del texto. Y el texto, tal como está, presenta tres hechos distintos, con Abraham diciendo que era una costumbre suya (20:13)."
+      }
+    ],
+    "pregunta": "¿Basta con que el texto cuente lo que alguien hizo para saber si lo aprueba, o hace falta que lo juzgue con palabras?"
+  },
+  {
+    "id": "raquel-terafim",
+    "t": "¿Por qué Raquel robó los ídolos de su padre?",
+    "e": "Génesis a Deuteronomio",
+    "r": "GEN.31.19",
+    "d": "Jacob huye con su familia mientras Labán trasquila sus ovejas. En ese momento Raquel le roba a su padre los terafim, sus ídolos de casa. El texto no dice para qué, y Jacob no lo sabe.",
+    "p": [
+      { "r": "GEN.31.19", "v": ["rv1909", "bes"], "w": ["H8655", "H1589"] },
+      { "r": "GEN.31.32", "v": ["rv1909"] }
+    ],
+    "pistas": [
+      {
+        "x": "Antes de huir, Raquel y Lea se quejan: ya no tienen parte ni herencia en la casa de su padre, que las vendió y se comió su precio. Los hijos de Labán, por su parte, dicen que Jacob se quedó con todo lo de su padre.",
+        "p": [
+          { "r": "GEN.31.14-15", "v": ["rv1909"] },
+          { "r": "GEN.31.1", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Los terafim se consultaban para saber cosas ocultas: Ezequiel cuenta que el rey de Babilonia, en una encrucijada, «consultó en ídolos», y la palabra es terafím. Labán mismo dice que supo por adivinación (nijáshti) que Dios lo bendecía por Jacob.",
+        "p": [
+          { "r": "EZK.21.21", "v": ["rv1909"], "w": ["H8655"] },
+          { "r": "GEN.30.27", "v": ["rv1909", "bes"], "w": ["H5172"] }
+        ]
+      },
+      {
+        "x": "Labán los llama «mis dioses». Jacob, sin saber nada, dice que muera aquel en cuyo poder estén. Raquel los esconde en la albarda del camello, se sienta encima y dice que tiene la regla.",
+        "p": [
+          { "r": "GEN.31.30", "v": ["rv1909"] },
+          { "r": "GEN.31.34-35", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Más adelante los suyos le entregan a Jacob «los dioses ajenos» que tenían, y él los esconde debajo de una encina junto a Siquem. Poco después Raquel muere en el camino, al dar a luz a Benjamín. El texto no une las dos cosas.",
+        "p": [
+          { "r": "GEN.35.4", "v": ["rv1909"] },
+          { "r": "GEN.35.18-19", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "El texto no dice que Raquel adorara esos ídolos ni que los usara. Tampoco dice qué hizo con ellos: Génesis 35 habla de dioses ajenos en la casa de Jacob sin decir si eran los de Labán.",
+    "salidas": [
+      {
+        "q": "Para apartar a su padre de la idolatría",
+        "a": "Génesis Rabá 74, midrash judío de hacia el siglo V, y Rashi, comentarista judío del siglo XI",
+        "x": "Raquel se llevó los ídolos para que su padre dejara de adorarlos. El midrash la pone pensando: nos vamos de aquí, ¿vamos a dejar al viejo en su pecado? Así el robo tiene un fin bueno, y se entiende que Labán diga «mis dioses» y salga a buscarlos con tanto afán.",
+        "c": "El texto no dice nada de esa intención. Raquel no los destruye: los guarda, los esconde y engaña a su padre para no devolverlos. Y Labán podía hacerse otros."
+      },
+      {
+        "q": "Para que Labán no supiera que se iban",
+        "a": "Un midrash antiguo (Tanjumá) y, según el estudioso Moshe Greenberg (1962), Rashbam, Ibn Ezra, Radak y Najmánides, comentaristas judíos medievales",
+        "x": "Los terafim servían para adivinar, y Labán practicaba la adivinación (30:27). Jacob huía a escondidas; si Labán consultaba los terafim, podía enterarse de la huida. Raquel se los quita para proteger la huida. Por eso no los usa ni los rompe: solo los necesita lejos de su padre.",
+        "c": "Labán se entera igual al tercer día, porque se lo dicen (31:22), y los alcanza en siete días. Génesis no muestra a Labán consultando terafim."
+      },
+      {
+        "q": "Para reclamar la herencia o el mando de la familia",
+        "a": "Cyrus Gordon y E. A. Speiser, a partir de tablillas de Nuzi",
+        "x": "En tablillas de Nuzi, en Mesopotamia, de hacia los siglos XV y XIV a. C., los dioses de la casa iban con el heredero principal. Raquel y Lea dicen que ya no tienen herencia. Llevarse los terafim sería reclamar un derecho para Jacob y sus hijos. Gordon mismo dijo después que daban más bien el mando de la familia.",
+        "c": "Labán estaba vivo y tenía hijos varones (31:1). Moshe Greenberg (1962) objeta que en Nuzi contaba que el padre dejara los dioses en herencia: tenerlos robados no daba ningún derecho. Y nadie en el relato reclama nada con ellos."
+      },
+      {
+        "q": "Seguía apegada a los dioses de su casa",
+        "a": "Juan Calvino (comentario a Génesis, siglo XVI) y Moshe Greenberg (1962), que lo apoya en una costumbre que cuenta Josefo",
+        "x": "Raquel se crió con esos dioses y no quiso irse sin ellos. Calvino habla de un amor terco a la idolatría: prefirió arriesgar el enojo de su padre y de su esposo antes que soltarlos. Greenberg cita a Josefo (Antigüedades 18.344), que cuenta que en esa región la gente llevaba sus dioses de casa cuando se iba lejos.",
+        "c": "El texto no la muestra adorándolos ni usándolos, y poco antes Jacob les habla a ella y a Lea del «Dios de mi padre» (31:5). La costumbre que cita Josefo es de siglos después y de otro pueblo."
+      }
+    ],
+    "pregunta": "Cuando el texto calla el motivo de alguien, ¿cuántos datos hacen falta para decir cuál fue?"
+  },
+  {
+    "id": "mujer-de-lot-sal",
+    "t": "¿Por qué la mujer de Lot se volvió sal solo por mirar atrás?",
+    "e": "Génesis a Deuteronomio",
+    "r": "GEN.19.26",
+    "d": "Los ángeles sacan de Sodoma a Lot, a su mujer y a sus hijas, y les dicen que no miren atrás. Ella mira y queda hecha una estatua de sal. El texto no dice por qué miró.",
+    "p": [
+      { "r": "GEN.19.26", "v": ["rv1909"], "w": ["H5027", "H4417"] },
+      { "r": "GEN.19.17", "v": ["rv1909"], "w": ["H5027"] }
+    ],
+    "pistas": [
+      {
+        "x": "Antes de salir, Lot se demoraba, y los ángeles tuvieron que tomar de la mano a él, a su mujer y a sus hijas para sacarlos. Ella miró atrás «a espaldas de él» (meajaráv, desde detrás de él): iba detrás de Lot.",
+        "p": [
+          { "r": "GEN.19.16", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "La zona está llena de sal: el valle de Sidim «es el mar salado», y Deuteronomio describe la tierra de Sodoma como «azufre y sal». El historiador judío Josefo, hacia el año 94, dice que vio la columna y que seguía en pie (Antigüedades 1.203).",
+        "p": [
+          { "r": "GEN.14.3", "v": ["rv1909"] },
+          { "r": "DEU.29.23", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Jesús la nombra cuando habla del día en que no hay que volver por las cosas de la casa: «el que en el campo, asimismo no vuelva atrás. Acordaos de la mujer de Lot».",
+        "p": [
+          { "r": "LUK.17.31-32", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "El libro de la Sabiduría, que está en las Biblias católicas y ortodoxas, dice que la columna de sal quedó como recuerdo de «un alma incrédula».",
+        "p": [
+          { "r": "WIS.10.7", "v": ["blm"] }
+        ]
+      }
+    ],
+    "no": "Génesis no dice que mirara por amor a Sodoma, ni que quisiera volver, ni que dudara. Tampoco da su nombre. Solo dice que miró atrás y quedó hecha sal.",
+    "salidas": [
+      {
+        "q": "Miró porque su corazón seguía en Sodoma",
+        "a": "Lectura cristiana común, que se apoya en Lucas 17:31-32",
+        "x": "Lucas pone su caso junto a la orden de no volver por las cosas de la casa. Mirar atrás no fue curiosidad: fue apego a lo que dejaba. Ya la habían tenido que sacar de la mano. La sal la deja quieta en el lugar del que no se quiso despegar, como aviso para los que vienen después.",
+        "c": "Génesis no dice qué pensaba al mirar. Lucas la usa de ejemplo, pero no explica su motivo. Lo del apego se lee desde Lucas hacia atrás."
+      },
+      {
+        "q": "No creyó en el poder de Dios",
+        "a": "Clemente de Roma (Carta a los Corintios 11, hacia el año 96) y el libro de la Sabiduría",
+        "x": "Clemente dice que ella pensaba distinto de su esposo y no estaba de acuerdo con él, y que quedó como señal para todas las generaciones: los que dudan del poder de Dios caen en juicio. Sabiduría la llama «alma incrédula». La falta no fue solo mirar, sino dudar de lo que Dios hacía.",
+        "c": "Génesis no habla de su fe ni de que pensara distinto de Lot. Es una lectura de siglos después, que busca en ella un ejemplo para sus lectores."
+      },
+      {
+        "q": "Pecó con la sal y fue castigada con sal",
+        "a": "Midrash judío (Génesis Rabá), que recoge Rashi",
+        "x": "Cuando llegaron los huéspedes, Lot le pidió sal para ellos y ella no quiso darla. Según el midrash, fue a pedirla a las vecinas, y así la ciudad supo que había forasteros en la casa. El castigo responde a la falta, medida por medida: la que negó la sal quedó hecha sal.",
+        "c": "Nada de esa historia está en Génesis: la cena de 19:3 habla de banquete y panes sin levadura, no de sal. La explicación se apoya solo en que la palabra coincide."
+      },
+      {
+        "q": "El relato explica unas rocas de sal",
+        "a": "Muchos estudiosos modernos",
+        "x": "Junto al mar Muerto hay columnas de sal, y una del monte Sodoma se llama hasta hoy «la mujer de Lot». Para estos lectores el relato explica el origen de esas formas y de la tierra salada. Mirar atrás y perderlo todo aparece en otros relatos antiguos, como el griego de Orfeo y Eurídice.",
+        "c": "Es una hipótesis sobre el origen del relato; no dice qué significa dentro de él. Y Génesis no lo cuenta como leyenda aparte, sino dentro del juicio de Sodoma."
+      }
+    ],
+    "pregunta": "Si un texto cuenta qué pasó pero no por qué, ¿cuánto pueden llenar ese hueco los textos escritos después?"
+  },
+  {
+    "id": "mujer-cusita",
+    "t": "¿Quién era la mujer etíope de Moisés, si su esposa era Séfora, de Madián?",
+    "e": "Génesis a Deuteronomio",
+    "r": "NUM.12.1",
+    "d": "María y Aarón hablan contra Moisés «a causa de la mujer Ethiope que había tomado». La única esposa de Moisés que se ha nombrado es Séfora, hija del sacerdote de Madián.",
+    "p": [
+      { "r": "NUM.12.1", "v": ["rv1909", "lxx"], "w": ["H3569"] },
+      { "r": "NUM.12.2", "v": ["rv1909"] }
+    ],
+    "pistas": [
+      {
+        "x": "La palabra es kushít, mujer de Cus. En la Biblia, Cus suele ser la tierra al sur de Egipto; la traducción griega antigua pone «etíope». Jeremías usa kushí para alguien que no puede cambiar el color de su piel.",
+        "p": [
+          { "r": "JER.13.23", "v": ["rv1909"], "w": ["H3569"] }
+        ]
+      },
+      {
+        "x": "Habacuc pone juntas, en el mismo verso, «las tiendas de Cushán» y «las tiendas de la tierra de Madián».",
+        "p": [
+          { "r": "HAB.3.7", "v": ["rv1909"], "w": ["H3572", "H4080"] }
+        ]
+      },
+      {
+        "x": "Séfora es hija del sacerdote de Madián. Antes del Sinaí, Moisés la había enviado de vuelta a su padre, y Jetro se la devuelve. Números 12:1 repite dos veces que «había tomado» mujer etíope, sin decir cuándo.",
+        "p": [
+          { "r": "EXO.2.21", "v": ["rv1909"] },
+          { "r": "EXO.18.2", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Lo que María y Aarón reclaman enseguida no es la mujer sino el mando: «¿Solamente por Moisés ha hablado Jehová?». Dios responde que con Moisés habla «boca a boca», y María queda «leprosa como la nieve».",
+        "p": [
+          { "r": "NUM.12.8", "v": ["rv1909"] },
+          { "r": "NUM.12.10", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "El texto no dice que Séfora hubiera muerto ni que Moisés tuviera dos esposas. Tampoco da el nombre de la mujer etíope ni dice de dónde venía.",
+    "salidas": [
+      {
+        "q": "Era Séfora, llamada cusita por otra razón",
+        "a": "El Sifré a Números (midrash judío del siglo III) y Rashi; también algunos estudiosos modernos, por Habacuc 3:7",
+        "x": "Era la misma Séfora. El Sifré y Rashi dicen que «cusita» habla de su aspecto, de lo hermosa que era, y que María y Aarón se quejaban de que Moisés se había apartado de ella. Habacuc junta Cusán con Madián: madianita y cusita podrían nombrar a la misma gente.",
+        "c": "Números repite que «había tomado» mujer cusita, y la queja llega en este momento, como si fuera algo nuevo y no un matrimonio de hacía años. Y en todo el Pentateuco Séfora sale como hija del sacerdote de Madián, nunca como cusita."
+      },
+      {
+        "q": "Era una segunda esposa, africana",
+        "a": "Flavio Josefo (Antigüedades 2.252-253, hacia el año 94), Ibn Caspi, comentarista judío del siglo XIV, y muchos lectores modernos",
+        "x": "Cus es en la Biblia la tierra al sur de Egipto, y así lo entendió la traducción griega: «etíope». Moisés se casó con otra mujer, extranjera. Josefo cuenta que, en Egipto, Moisés hizo guerra en Etiopía y se casó con una princesa de allí, Tarbis. Ibn Caspi dice que a María y Aarón les molestaba que tuviera dos esposas.",
+        "c": "La Biblia no cuenta ese matrimonio en ningún lado. La historia de Tarbis la cuenta Josefo muchos siglos después, sin apoyo en la Escritura."
+      },
+      {
+        "q": "Figura de los pueblos de fuera que se unen a Dios",
+        "a": "Orígenes de Alejandría (siglo III), en su comentario al Cantar de los Cantares, y otros autores cristianos antiguos",
+        "x": "Moisés, el que trae la ley, toma una mujer extranjera y de piel oscura, y Dios lo defiende ante sus propios hermanos. Orígenes ve en ella a la iglesia que viene de los pueblos no judíos, y en la queja de María y Aarón el rechazo de su propio pueblo.",
+        "c": "Es una lectura de figura; Números no habla de pueblos ni de iglesia. Y lo que Dios defiende en el capítulo es que Moisés habla con él boca a boca (12:8), no su matrimonio."
+      }
+    ],
+    "pregunta": "Cuando un nombre puede ser de alguien ya conocido o de alguien nuevo, ¿qué dato del texto inclina la balanza?"
+  },
+  {
+    "id": "ojo-por-ojo",
+    "t": "«Ojo por ojo»: ¿se sacaba un ojo de verdad, o se pagaba?",
+    "e": "Génesis a Deuteronomio",
+    "r": "EXO.21.24",
+    "d": "La ley dice «ojo por ojo, diente por diente» en un capítulo donde casi todos los daños se pagan con dinero o con bienes. Leída sola, la frase suena a que el castigo era hacer el mismo daño.",
+    "p": [
+      { "r": "EXO.21.23-25", "v": ["rv1909"], "w": ["H8478"] }
+    ],
+    "pistas": [
+      {
+        "x": "En el mismo capítulo, al que hiere a otro en una pelea, sin matarlo, se le manda pagar el tiempo perdido y la curación. Al amo que le daña el ojo a su esclavo no se le saca el ojo: el esclavo queda libre.",
+        "p": [
+          { "r": "EXO.21.19", "v": ["rv1909"] },
+          { "r": "EXO.21.26", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "La palabra «por» es tájat, «debajo» o «en lugar de». Es la misma de «pagará buey por buey» y de «animal por animal», donde se trata de pagar. Pero también es la de «vida por vida» (21:23), y por la vida del homicida la ley no acepta precio.",
+        "p": [
+          { "r": "EXO.21.36", "v": ["rv1909"], "w": ["H8478"] },
+          { "r": "LEV.24.18", "v": ["rv1909"], "w": ["H8478"] }
+        ]
+      },
+      {
+        "x": "La ley prohíbe aceptar precio por la vida del homicida; no dice lo mismo de un ojo o un diente. Levítico, en cambio, repite la frase así: «según hizo, así le sea hecho».",
+        "p": [
+          { "r": "NUM.35.31", "v": ["rv1909"] },
+          { "r": "LEV.24.19-20", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "El Código de Hammurabi, de Babilonia, de hacia el año 1750 a. C., manda sacar el ojo al que se lo saca a un hombre libre, y cobrar una mina de plata si la víctima es del pueblo bajo. Jesús cita la frase y manda «no resistáis al mal».",
+        "p": [
+          { "r": "MAT.5.38-39", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "El texto no dice que cada uno pudiera vengarse por su cuenta: en Deuteronomio la frase va para los jueces que juzgan a un testigo falso (19:18-21). Pero tampoco dice en ningún lado que un ojo se pagara con dinero.",
+    "salidas": [
+      {
+        "q": "Siempre se pagó con dinero",
+        "a": "La tradición rabínica, desde la Misná y el Talmud (Bava Kama 83b-84a)",
+        "x": "La frase fija el valor del daño: un ojo vale un ojo, y eso se paga. El capítulo cobra casi todo con dinero, tájat sirve para pagos, y solo por el homicida se prohíbe el rescate. Y sacar un ojo nunca es igual: si un ojo es grande y el otro pequeño, o si el que hiere es ciego, no se puede cumplir. Así discute el Talmud.",
+        "c": "El texto no dice dinero, y Levítico insiste en «según hizo, así le sea hecho». En el mismo Talmud, Rabí Eliezer lo lee al pie de la letra."
+      },
+      {
+        "q": "Era al pie de la letra, pero como tope",
+        "a": "Agustín de Hipona (Contra Fausto 19.25, hacia el año 400) y muchos comentaristas cristianos y estudiosos",
+        "x": "La ley sí mandaba hacer el mismo daño, como Hammurabi entre iguales. Pero su fin era poner un límite: quien se venga casi nunca se queda en un daño igual, siempre quiere más. Agustín dice que la regla no está para encender el odio, sino para frenar que crezca. Jesús, en Mateo 5, pide ir más lejos: no vengarse.",
+        "c": "En su propio capítulo la ley no actúa al pie de la letra: cobra las heridas con pagos y deja libre al esclavo herido en el ojo. Y tájat sirve para pagar."
+      },
+      {
+        "q": "Es una regla para los jueces, no para la venganza personal",
+        "a": "Juan Calvino (Armonía de los Evangelios, siglo XVI) y buena parte de la tradición protestante",
+        "x": "Dios mandó que los jueces castigaran con un daño igual al causado, y en Deuteronomio la frase se aplica al testigo falso ante los jueces. Lo que Jesús corrige en Mateo 5 es usarla en el trato entre personas: el que fue herido no debe vengarse; castigar le toca a la autoridad.",
+        "c": "Jesús no menciona a los jueces: cita la frase y dice «mas yo os digo». Y deja sin resolver si el castigo de los jueces era sacar el ojo o cobrarlo."
+      }
+    ],
+    "pregunta": "Para entender una frase de una ley, ¿pesa más cómo suena sola o cómo se aplica en el resto del mismo capítulo?"
+  },
+  {
+    "id": "animales-partidos",
+    "t": "¿Por qué solo el fuego pasa entre los animales partidos, y Abram no?",
+    "e": "Génesis a Deuteronomio",
+    "r": "GEN.15.17",
+    "d": "Abram pide una señal de que heredará la tierra. Dios le pide unos animales y Abram los parte por la mitad. Ya de noche, un horno que humea y una antorcha de fuego pasan entre las mitades.",
+    "p": [
+      { "r": "GEN.15.17", "v": ["rv1909"], "w": ["H3940", "H1506"] },
+      { "r": "GEN.15.10", "v": ["rv1909"], "w": ["H1334"] },
+      { "r": "GEN.15.12", "v": ["rv1909"] }
+    ],
+    "pistas": [
+      {
+        "x": "Jeremías describe ese rito: el pueblo hizo un pacto «dividiendo en dos partes el becerro y pasando por medio de ellas». A los que no lo cumplieron, Dios les dice que sus cuerpos serán comida de las aves.",
+        "p": [
+          { "r": "JER.34.18", "v": ["rv1909"], "w": ["H1335", "H3772"] },
+          { "r": "JER.34.20", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "En hebreo, hacer un pacto se dice karát berít: «cortar» un pacto. Un tratado arameo hallado en Sefire, del siglo VIII a. C., dice algo parecido: así como se corta este becerro, sea cortado el que rompa el pacto.",
+        "p": [
+          { "r": "GEN.15.18", "v": ["rv1909"], "w": ["H3772", "H1285"] }
+        ]
+      },
+      {
+        "x": "«Antorcha» es lapíd, la misma palabra de las «llamas» del Sinaí. Allí el monte humeaba «como el humo de un horno» (otra palabra para horno, kivshán), porque Jehová había bajado en fuego.",
+        "p": [
+          { "r": "EXO.20.18", "v": ["rv1909"], "w": ["H3940"] },
+          { "r": "EXO.19.18", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Antes del fuego, unas aves bajan sobre los cuerpos muertos y Abram las espanta. Luego le cae «el pavor de una grande obscuridad», y Dios le anuncia cuatrocientos años de aflicción en tierra ajena.",
+        "p": [
+          { "r": "GEN.15.11", "v": ["rv1909"] },
+          { "r": "GEN.15.13", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "El texto no dice que el horno y la antorcha sean Dios, ni explica qué significa pasar entre los animales. Tampoco dice que Abram pasara: antes había caído sobre él un sueño profundo (15:12).",
+    "salidas": [
+      {
+        "q": "Dios se compromete solo, con una maldición sobre sí",
+        "a": "Comentaristas protestantes, como las notas de la Reformation Study Bible, y estudiosos que lo comparan con los tratados antiguos",
+        "x": "En ese rito, el que pasa entre las mitades dice: que me pase a mí esto si no cumplo. Jeremías y el tratado de Sefire lo muestran. Aquí pasa solo el fuego, señal de Dios, y Abram duerme. Dios se ata solo y pone su propia vida de garantía: la promesa no depende de lo que haga Abram.",
+        "c": "Dios no puede morir, y Génesis no habla de maldición. Los paralelos vienen de otros textos y de otros pueblos, y Jeremías habla de hombres que pasan, no de Dios."
+      },
+      {
+        "q": "Los animales son las naciones; las aves, Israel",
+        "a": "Rashi, comentarista judío del siglo XI, siguiendo midrashim más antiguos",
+        "x": "Rashi dice que partir animales era la costumbre de los pactos, y que el horno y la antorcha son la presencia de Dios. Pero los animales partidos son además las naciones, que se irán acabando; las aves sin partir son Israel, que dura. Encaja con lo que sigue: aves sobre los cuerpos y cuatrocientos años de aflicción.",
+        "c": "Génesis no dice que los animales sean pueblos ni que las aves sean Israel. Es una lectura de figura que viene de fuera del texto."
+      },
+      {
+        "q": "Era la forma de cerrar un pacto en ese tiempo",
+        "a": "Estudiosos que lo comparan con cartas de Mari, del siglo XVIII a. C., donde «matar un asno» quería decir hacer un pacto",
+        "x": "En el antiguo Oriente un pacto se sellaba matando animales. Abram pidió una señal («¿en qué conoceré?»), y Dios se la da con un rito que Abram podía entender. Lo importante del relato es la frase final: ese día Jehová hizo un pacto con Abram, y le dio la tierra.",
+        "c": "No explica por qué pasa uno solo, que es justo lo raro del relato. Y Jeremías 34 sí une el rito con un castigo para el que no cumple."
+      }
+    ],
+    "pregunta": "Cuando un gesto sale en otros textos con un sentido claro, ¿basta eso para decir que aquí significa lo mismo?"
+  },
+  {
+    "id": "hijo-rebelde",
+    "t": "¿De verdad mandaba la ley apedrear a un hijo glotón y borracho?",
+    "e": "Génesis a Deuteronomio",
+    "r": "DEU.21.21",
+    "d": "Si un hijo no obedece a sus padres, aun castigado, y es glotón y borracho, lo llevan ante los ancianos y toda la ciudad lo apedrea. Leído hoy, parece un castigo enorme para esa falta.",
+    "p": [
+      { "r": "DEU.21.18-21", "v": ["rv1909"], "w": ["H5637", "H4784"] }
+    ],
+    "pistas": [
+      {
+        "x": "Los padres no lo pueden hacer solos: tienen que ir el padre y la madre juntos ante los ancianos, a la puerta de la ciudad. En Génesis, en cambio, Judá, jefe de familia, ordena él solo que quemen a Tamar.",
+        "p": [
+          { "r": "DEU.21.19", "v": ["rv1909"] },
+          { "r": "GEN.38.24", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "La pareja de palabras «glotón y borracho» (zolél y sové) sale también en Proverbios 23. Allí, el que bebe de más y el que come de más terminan pobres y vestidos de trapos.",
+        "p": [
+          { "r": "PRO.23.20-21", "v": ["rv1909"], "w": ["H5433", "H2151"] }
+        ]
+      },
+      {
+        "x": "La ley ya castiga con muerte al que golpea o maldice a su padre o a su madre. Jesús cita esa ley como mandato de Dios.",
+        "p": [
+          { "r": "EXO.21.15-17", "v": ["rv1909"] },
+          { "r": "MAT.15.4", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "La Misná, hacia el año 200, pone condiciones casi imposibles: un plazo corto al comienzo de la pubertad y medidas de carne y vino. El Talmud (Sanedrín 71a) dice que nunca hubo ni habrá un caso así; Rabí Jonatán dice que vio uno y se sentó sobre su tumba.",
+        "p": [
+          { "r": "DEU.21.20", "v": ["rv1909"], "w": ["H5433", "H2151"] }
+        ]
+      }
+    ],
+    "no": "Ningún relato de la Biblia cuenta que esta ley se aplicara. Y el texto no deja que los padres maten al hijo por su cuenta: decide la ciudad, ante los ancianos.",
+    "salidas": [
+      {
+        "q": "Nunca se aplicó: es una ley para estudiar",
+        "a": "Una enseñanza del Talmud (Sanedrín 71a) y buena parte de la tradición judía",
+        "x": "Los rabinos leyeron cada palabra con tanto cuidado que el caso se volvió casi imposible: padre y madre que se parezcan y hablen igual, una edad muy corta, medidas exactas de carne y vino. El Talmud concluye que nunca hubo ni habrá un hijo así, y que la ley se escribió para ganar premio al estudiarla.",
+        "c": "Deuteronomio la escribe como una ley para aplicar, con lugar, juicio y castigo, y termina «todo Israel oirá, y temerá». En el mismo Talmud, Rabí Jonatán dice que vio un caso."
+      },
+      {
+        "q": "Ponía un freno al poder del padre",
+        "a": "Juan Calvino (comentario a la ley, siglo XVI), que lo compara con la ley romana, y el comentario judío JPS a Deuteronomio (Jeffrey Tigay, 1996)",
+        "x": "En Roma el padre tenía poder de vida y muerte sobre sus hijos; en Génesis, Judá decide solo sobre Tamar. Esta ley se lo quita: el padre solo no puede matar; padre y madre deben ir juntos, y juzgan los ancianos. Lo que hoy parece duro era, para su tiempo, un límite.",
+        "c": "La ley no dice que su fin sea proteger al hijo: dice que es quitar el mal de en medio y que todos teman. Y el castigo sigue siendo la muerte."
+      },
+      {
+        "q": "Es una ley dura que hay que leer como es",
+        "a": "Lectores críticos de la Biblia, creyentes o no",
+        "x": "El texto dice lo que dice: un hijo que no obedece y come y bebe de más muere apedreado por la ciudad. Que los rabinos luego la volvieran casi imposible muestra que ya les pesaba. Para estos lectores no hay que suavizarla: hay que reconocer que viene de una sociedad con otra idea del castigo y de la familia.",
+        "c": "Lee la ley sin su marco: los padres no deciden solos, hay juicio ante ancianos y no se conoce ningún caso aplicado. No hay cómo saber si alguna vez se cumplió tal como está escrita."
+      }
+    ],
+    "pregunta": "Para saber cómo se vivía una ley, ¿basta con leer la ley, o hace falta ver si algún relato la muestra aplicada?"
+  },
+  {
+    "id": "mano-bajo-muslo",
+    "t": "¿Por qué Abraham hace jurar a su criado con la mano debajo del muslo?",
+    "e": "Génesis a Deuteronomio",
+    "r": "GEN.24.2",
+    "d": "Antes de mandar a buscar esposa para Isaac, Abraham le dice a su criado mayor: «Pon ahora tu mano debajo de mi muslo», y lo hace jurar por Jehová. El texto no explica el gesto.",
+    "p": [
+      { "r": "GEN.24.2-3", "v": ["rv1909"], "w": ["H3409"] },
+      { "r": "GEN.24.9", "v": ["rv1909"], "w": ["H3409"] }
+    ],
+    "pistas": [
+      {
+        "x": "El gesto sale una sola vez más: Jacob, cerca de morir, se lo pide a José para que no lo entierre en Egipto. En los dos casos el que lo pide es un anciano, y lo que se jura tiene que ver con su familia y su tierra.",
+        "p": [
+          { "r": "GEN.47.29", "v": ["rv1909"], "w": ["H3409"] },
+          { "r": "GEN.24.1", "v": ["rv1909"] }
+        ]
+      },
+      {
+        "x": "Muslo es yaréj. La misma palabra se usa para los hijos: «todas las almas de los que salieron del muslo de Jacob fueron setenta», y Gedeón tuvo setenta hijos «que salieron de su muslo».",
+        "p": [
+          { "r": "EXO.1.5", "v": ["rv1909"], "w": ["H3409"] },
+          { "r": "JDG.8.30", "v": ["rv1909"], "w": ["H3409"] }
+        ]
+      },
+      {
+        "x": "Antes de este juramento, Dios le había dado a Abraham la circuncisión como «señal del pacto» en la carne. En otros juramentos de Génesis, como el de Abraham con Abimelec, no hay ningún gesto con el muslo.",
+        "p": [
+          { "r": "GEN.17.11", "v": ["rv1909"] },
+          { "r": "GEN.21.23-24", "v": ["rv1909"] }
+        ]
+      }
+    ],
+    "no": "El texto no dice qué toca la mano ni por qué. Tampoco dice que fuera una costumbre de otros pueblos: en la Biblia solo lo piden Abraham y Jacob.",
+    "salidas": [
+      {
+        "q": "Se jura sobre la señal de la circuncisión",
+        "a": "Rashi, comentarista judío del siglo XI, siguiendo el midrash",
+        "x": "Para jurar había que tener en la mano algo sagrado. «Muslo» es una forma discreta de nombrar el lugar de la circuncisión, el primer mandamiento que recibió Abraham, y que le costó dolor. El criado jura con la mano sobre la señal del pacto y en el nombre de Jehová.",
+        "c": "Ibn Ezra objeta que, si el muslo nombrara la circuncisión, Abraham lo habría hecho jurar por ese pacto y no por Jehová. Y Génesis nunca une el gesto con el pacto de Génesis 17."
+      },
+      {
+        "q": "Es el gesto de quien está bajo la autoridad de otro",
+        "a": "Abraham ibn Ezra, comentarista judío del siglo XII",
+        "x": "Era costumbre de entonces que el que está bajo el mando de otro pusiera la mano bajo su muslo, como diciendo: estoy debajo de ti. Ibn Ezra cuenta que en su tiempo se hacía así en la India. El criado, que gobierna toda la casa, reconoce que sigue siendo siervo de Abraham y se somete a su orden.",
+        "c": "No encaja bien con José: él gobierna Egipto y su padre depende de él, y aun así es José quien pone la mano. Fuera de estos dos casos, la Biblia no muestra esa costumbre."
+      },
+      {
+        "q": "Se jura poniendo en juego la descendencia",
+        "a": "Varios comentaristas modernos, que como S. R. Driver, E. A. Speiser y Nahum Sarna leen «muslo» como el órgano de la generación",
+        "x": "Muslo nombra el lugar de donde salen los hijos, como dicen Éxodo 1:5 y Jueces 8:30. Tocarlo pone en juego la descendencia: la del que pide, que hará cumplir lo jurado, o la del que jura, que podría quedar sin hijos si falla. Los dos juramentos tratan justo de hijos, esposa y tierra.",
+        "c": "Ningún texto de la Biblia explica así el gesto. Además, una amenaza contra los hijos encaja mal entre un padre y su hijo, como Jacob y José."
+      },
+      {
+        "q": "El muslo apunta a Cristo, que vendría de Abraham",
+        "a": "Agustín de Hipona (La ciudad de Dios 16.33, siglo V)",
+        "x": "Abraham hace jurar por el Dios del cielo poniendo la mano en el muslo, de donde saldría su descendencia. Agustín ve ahí un anuncio: el Señor, Dios del cielo y de la tierra, vendría en la carne que saldría de ese muslo. Por eso importa tanto con quién se casa Isaac.",
+        "c": "Es una lectura de figura; Génesis no la sugiere. Y no explica por qué Jacob pide el mismo gesto a José para un asunto de entierro."
+      }
+    ],
+    "pregunta": "Cuando un gesto sale solo dos veces y nadie lo explica, ¿de dónde se puede sacar su sentido sin inventarlo?"
+  }
+]

@@ -1,0 +1,305 @@
+[
+  {
+    "id": "carros-de-hierro",
+    "t": "Si «fué Jehová con Judá», ¿por qué no pudo echar a los que tenían carros de hierro?",
+    "e": "Historia de Israel",
+    "r": "JDG.1.19",
+    "d": "En la misma frase el texto dice que Jehová estaba con Judá y que «no pudo echar» a los del llano, porque tenían carros herrados. No queda claro quién es el que no pudo.",
+    "p": [
+      { "r": "JDG.1.19", "v": ["rv1909", "ylt"], "w": ["H3423", "H7393", "H1270"] }
+    ],
+    "pistas": [
+      { "x": "En hebreo la frase no tiene el verbo poder: dice «pero no para echar». La Reina-Valera de 1865 pone [pudo] entre corchetes, como palabra añadida. La traducción griega antigua lo pone en plural, «no pudieron»: los de Judá.",
+        "p": [{ "r": "JDG.1.19", "v": ["rv1865", "lxx"], "w": ["H3423"] }] },
+      { "x": "Los hijos de José le dicen a Josué que los cananeos del llano tienen carros herrados. Josué les responde: «tú echarás al Cananeo, aunque tenga carros herrados».",
+        "p": [{ "r": "JOS.17.16", "v": ["rv1909"] }, { "r": "JOS.17.18", "v": ["rv1909"], "w": ["H1270"] }] },
+      { "x": "En el capítulo 2, el ángel de Jehová dice: «no habéis atendido á mi voz» y «no los echaré». El Targum, traducción aramea antigua de los profetas, añade a Jueces 1:19 que no pudieron echarlos porque habían pecado. Rashi lo cita.",
+        "p": [{ "r": "JDG.2.2-3", "v": ["rv1909"] }] },
+      { "x": "En 1 Reyes, los sirios dicen que los dioses de Israel son «dioses de los montes» y que en la llanura los vencerán. Un profeta responde: porque dijeron «Jehová es Dios de los montes, no Dios de los valles», Jehová los entregará. Y los vence en la llanura.",
+        "p": [{ "r": "1KI.20.23", "v": ["rv1909"] }, { "r": "1KI.20.28", "v": ["rv1909"] }] }
+    ],
+    "no": "El versículo no dice que los carros fueran más fuertes que Dios, ni nombra un pecado de Judá. En los versículos 21, 27 y 28 otras tribus tampoco echan a los cananeos, y ahí no se habla de carros.",
+    "salidas": [
+      { "q": "El que no pudo fue Judá, porque no obedeció",
+        "a": "El Targum de los profetas, Rashi y muchos lectores judíos y cristianos que leen Jueces de corrido",
+        "x": "La frase cuenta lo que hizo Judá: echó a los de los montes y no a los del llano. Dios estaba con él, pero la promesa iba atada a la obediencia. El capítulo 2 lo dice: no oísteis mi voz, no los echaré. Josué ya les había dicho que los carros no eran excusa.",
+        "c": "El versículo 19 no nombra ningún pecado: da los carros como razón. Y el reproche del capítulo 2 llega después, como resumen de todo lo que no se hizo." },
+      { "q": "Dios los dejó a propósito",
+        "a": "Lectores judíos y cristianos que leen Jueces junto con Éxodo 23 y Deuteronomio 7",
+        "x": "Moisés ya había dicho que los pueblos saldrían «poco á poco». Jueces 3 dice que Jehová dejó pueblos «para probar con ellas á Israel» y para enseñar la guerra a los que no la conocían. Que el llano quedara sin tomar entra en ese plan.",
+        "c": "El versículo no habla de plan ni de prueba: dice «porque tenían carros herrados». Y Deuteronomio da otra razón para ir poco a poco: que no crezcan las fieras." },
+      { "q": "Es el recuerdo de cómo fue la conquista",
+        "a": "Estudiosos de la historia antigua de Israel",
+        "x": "Josué 17 cuenta lo mismo de Bet-seán y del valle de Jezreel. El relato guarda un recuerdo: Israel se asentó en los montes y los cananeos, con sus carros, siguieron en los valles. El escritor cuenta lo que pasó sin dar una explicación de fe.",
+        "c": "Es una lectura del origen del relato, no de lo que el libro quiere decir. Y el mismo libro, en el capítulo 4, muestra a Jehová venciendo novecientos carros herrados." },
+      { "q": "Muestra un dios de poder limitado",
+        "a": "Lectores escépticos de la Biblia",
+        "x": "Leído tal cual en muchas traducciones, Jehová está con Judá y aun así no pueden contra el hierro. Para ellos, el versículo deja ver una idea antigua: el dios de un pueblo de montaña, que gana en los montes y no en el llano.",
+        "c": "En hebreo falta el verbo poder, y la frase cuenta lo que hizo Judá, no lo que pudo Jehová. Y 1 Reyes 20:28 rechaza esa idea: Jehová vence en el valle a los que lo llamaron Dios de los montes." }
+    ],
+    "pregunta": "Cuando una frase no deja claro quién hace algo, ¿qué pesa más: el orden de las palabras, el idioma original o el resto del libro?"
+  },
+  {
+    "id": "jael-bendita",
+    "t": "¿Por qué llaman «bendita entre las mujeres» a Jael, que mató a un hombre dormido en su tienda?",
+    "e": "Historia de Israel",
+    "r": "JDG.5.24",
+    "d": "Sísara llega huyendo a la tienda de Jael. Ella lo invita, lo tapa y le da leche. Cuando él duerme, le clava una estaca en la sien. El canto la llama bendita sobre las mujeres.",
+    "p": [
+      { "r": "JDG.5.24", "v": ["rv1909", "lxx", "vul"], "w": ["H1288", "H0802"] },
+      { "r": "JDG.4.21", "v": ["rv1909"] }
+    ],
+    "pistas": [
+      { "x": "Había paz entre el rey de Sísara y la casa de Heber, el marido de Jael. Ella sale a recibirlo y le dice: «no tengas temor».",
+        "p": [{ "r": "JDG.4.17-18", "v": ["rv1909"] }] },
+      { "x": "Antes de la batalla, la profetisa Débora le dice a Barac que no será suya la honra, «porque en mano de mujer venderá Jehová á Sísara».",
+        "p": [{ "r": "JDG.4.9", "v": ["rv1909"] }] },
+      { "x": "La traducción griega antigua de Jueces 5:24 y el griego de Lucas 1:42 usan el verbo bendecir y las mismas palabras, en guinaixín, «entre las mujeres». Isabel se lo dice a María. En Judit, libro de las Biblias católicas y ortodoxas, Ozías bendice así a Judit tras cortarle la cabeza a Holofernes.",
+        "p": [{ "r": "LUK.1.42", "v": ["rv1909"] }, { "r": "JDT.13.18", "v": ["blm"] }] },
+      { "x": "El canto es de Débora y Barac. Celebra la victoria, imagina a la madre de Sísara esperándolo en la ventana y termina: «Así perezcan todos tus enemigos, oh Jehová».",
+        "p": [{ "r": "JDG.5.1", "v": ["rv1909"] }, { "r": "JDG.5.31", "v": ["rv1909"] }] }
+    ],
+    "no": "El capítulo 4 no alaba ni culpa a Jael: cuenta lo que hizo. La bendición sale en el canto. Ningún texto dice que Dios le mandara matar a Sísara.",
+    "salidas": [
+      { "q": "Fue la mano que Dios había anunciado",
+        "a": "Lectura judía y cristiana tradicional; el Talmud (Nazir 23b) la pone de ejemplo de una falta hecha por amor al cielo",
+        "x": "Débora lo anunció: Sísara caería en mano de mujer. Jabín y su general Sísara llevaban veinte años oprimiendo a Israel con novecientos carros. Jael, que no era israelita, se puso del lado del pueblo de Dios en la guerra. El canto la bendice por eso.",
+        "c": "Débora habla de una mujer, pero no dice cuál ni cómo. Y queda sin resolver la paz con la casa de Heber y el «no tengas temor»: un engaño a quien llegó en paz." },
+      { "q": "Es figura de lo que vendría",
+        "a": "Ambrosio de Milán, en el siglo IV (Sobre las viudas 8), y el Espejo de la salvación humana, libro ilustrado del siglo XIV",
+        "x": "Para Ambrosio, la victoria no fue del pueblo judío sino de Jael, una mujer, y en eso ve anunciada la Iglesia que nace de entre los gentiles. El Espejo pone a Jael, que hiere la cabeza del enemigo, junto a Judit, como figura de María que vence al diablo. La historia apunta más allá de sí misma.",
+        "c": "Jueces no dice que Jael sea figura de nada, y cuenta que el ejército de Sísara cayó delante de Barac (4:15-16). El parecido con María está en unas palabras: la muerte de Sísara no se parece a nada de lo que hace María en Lucas." },
+      { "q": "Es un canto de guerra, no un juicio de Dios",
+        "a": "Parte de los estudiosos y de los lectores que se fijan en la ética del relato",
+        "x": "El canto es poesía de victoria. Celebra con detalle la muerte del enemigo y hasta imagina a su madre esperándolo. Que el canto llame bendita a Jael dice lo que sintió el pueblo ese día. No dice que Dios apruebe cada gesto.",
+        "c": "El canto está en boca de Débora, a quien el libro llama profetisa (4:4), y está dentro de la Escritura. Si su bendición no cuenta, hay que decir con qué regla se separa lo que cuenta de lo que no." }
+    ],
+    "pregunta": "Cuando alguien en la Biblia bendice a otro, ¿eso basta para saber qué piensa Dios de lo que hizo?"
+  },
+  {
+    "id": "pedir-rey",
+    "t": "Si Deuteronomio ya preveía un rey, ¿por qué pedirlo fue desechar a Dios?",
+    "e": "Historia de Israel",
+    "r": "1SA.8.7",
+    "d": "Los ancianos piden un rey «como todas las gentes». Jehová le dice a Samuel que no lo desechan a él, sino a Dios. Pero la ley de Moisés ya hablaba del día en que Israel pondría rey.",
+    "p": [
+      { "r": "1SA.8.5-7", "v": ["rv1909"], "w": ["H1471", "H3988"] }
+    ],
+    "pistas": [
+      { "x": "Deuteronomio 17 dice: cuando digas «pondré rey sobre mí, como todas las gentes», pondrás al que Jehová escoja. En hebreo, «como todas las gentes» es kejól hagoyím, las mismas palabras de los ancianos en 1 Samuel 8:5.",
+        "p": [{ "r": "DEU.17.14-15", "v": ["rv1909"], "w": ["H1471", "H4428"] }] },
+      { "x": "Génesis promete a Jacob que «reyes saldrán de tus lomos». Y Jueces termina con una queja: «no había rey en Israel: cada uno hacía lo recto delante de sus ojos».",
+        "p": [{ "r": "GEN.35.11", "v": ["rv1909"] }, { "r": "JDG.21.25", "v": ["rv1909"] }] },
+      { "x": "Gedeón no quiso reinar: «Jehová será vuestro Señor». Y después de ungir a Saúl, el pueblo mismo dice: «hemos añadido este mal de pedir rey para nosotros».",
+        "p": [{ "r": "JDG.8.23", "v": ["rv1909"] }, { "r": "1SA.12.19", "v": ["rv1909"] }] },
+      { "x": "Jehová manda ungir a Saúl porque «su clamor ha llegado hasta mí». En el Talmud (Sanedrín 20b), rabí Yehudá dice que poner rey era un mandamiento, y rabí Nehorai dice que no: que Deuteronomio solo se adelantaba a la queja.",
+        "p": [{ "r": "1SA.9.16", "v": ["rv1909"] }] }
+    ],
+    "no": "El texto no dice que tener rey fuera malo en sí, ni que Saúl fuera puesto contra la voluntad de Dios: Jehová mismo le dice a Samuel «pon rey sobre ellos» (8:22).",
+    "salidas": [
+      { "q": "Era un mandamiento; lo malo fue el motivo",
+        "a": "Rabí Yehudá y rabí Eliezer en el Talmud (Sanedrín 20b), y Maimónides en el siglo XII (Leyes de los reyes 1:1-2)",
+        "x": "Deuteronomio manda poner rey, el que Dios escoja y bajo la ley. Según rabí Eliezer, los ancianos pidieron bien un rey «que nos juzgue»; otros lo dañaron al querer ser «como todas las gentes», con un rey para sus guerras (8:20). Maimónides dice que lo pidieron por queja, hartos de Samuel, no para cumplir el mandamiento.",
+        "c": "Deuteronomio usa la misma frase, «como todas las gentes», sin reproche. Y 1 Samuel 8:7 y 10:19 no separan una buena y una mala manera de pedir: dicen que pedir rey fue desechar a Dios." },
+      { "q": "Deuteronomio lo permite, no lo manda",
+        "a": "Rabí Nehorai en el Talmud; Ibn Ezra y Abravanel, comentaristas judíos de la Edad Media",
+        "x": "La ley empieza por lo que el pueblo dirá: «y dijeres: Pondré rey sobre mí». Solo entonces manda poner al que Dios escoja. Es una concesión a lo que el pueblo iba a pedir, con límites para que no hiciera daño. El ideal era el de Gedeón: que reinara Jehová. Por eso Samuel se disgusta y el pueblo confiesa su mal.",
+        "c": "Si era solo una concesión, ¿por qué Dios escoge y unge a Saúl y luego a David, y le promete a David un reino para siempre (2 Samuel 7:16)? Génesis ya hablaba de reyes como promesa." },
+      { "q": "El libro junta dos voces sobre el rey",
+        "a": "Julius Wellhausen, en el siglo XIX, y muchos estudiosos después de él",
+        "x": "En 1 Samuel 8 a 12 hay partes que ven al rey como regalo de Dios: Saúl ungido para salvar a Israel (capítulos 9 y 11). Otras lo ven como rechazo de Dios (capítulos 8, 10:17-27 y 12). Para estos estudiosos vienen de fuentes distintas, unidas después.",
+        "c": "Cómo se dividen esas fuentes se discute, y otros estudiosos leen los capítulos como un solo relato pensado. Además, la pregunta sigue: el libro, tal como quedó, pone las dos voces juntas." }
+    ],
+    "pregunta": "Cuando una ley dice «cuando hagas esto», ¿manda, permite o avisa? ¿Qué en el texto lo decide?"
+  },
+  {
+    "id": "saul-holocausto",
+    "t": "¿Por qué Saúl pierde el reino por ofrecer un holocausto, si David y Salomón también los ofrecieron?",
+    "e": "Historia de Israel",
+    "r": "1SA.13.9",
+    "d": "Saúl espera siete días a Samuel, el pueblo se le va y él ofrece el holocausto. Samuel le dice que por eso su reino no durará. Más adelante David y Salomón ofrecen holocaustos y no pasa nada.",
+    "p": [
+      { "r": "1SA.13.8-9", "v": ["rv1909"], "w": ["H5927", "H5930"] },
+      { "r": "1SA.13.13-14", "v": ["rv1909"] }
+    ],
+    "pistas": [
+      { "x": "Samuel le había dicho: «Espera siete días, hasta que yo venga á ti». Al reprenderlo no le dice «no eres sacerdote»; le dice «no guardaste el mandamiento de Jehová».",
+        "p": [{ "r": "1SA.10.8", "v": ["rv1909"] }, { "r": "1SA.13.13", "v": ["rv1909"], "w": ["H4687"] }] },
+      { "x": "En 2 Samuel 6, David lleva un efod de lino y luego «sacrificó David holocaustos». En hebreo es vayáal, el mismo verbo que se usa con Saúl. Crónicas cuenta lo mismo y dice «ofrecieron», en plural.",
+        "p": [{ "r": "2SA.6.14-17", "v": ["rv1909"], "w": ["H0646", "H5927", "H5930"] }, { "r": "1CH.16.1", "v": ["rv1909"] }] },
+      { "x": "En hebreo, 2 Samuel 8:18 dice que los hijos de David eran kohaním, sacerdotes. La Vulgata pone «sacerdotes»; la Reina-Valera de 1909, «príncipes». Crónicas, al contarlo, dice «los primeros cerca del rey».",
+        "p": [{ "r": "2SA.8.18", "v": ["rv1909", "vul"], "w": ["H3548"] }, { "r": "1CH.18.17", "v": ["rv1909"] }] },
+      { "x": "Siglos después, el rey Uzías entra al templo a quemar incienso y le sale lepra en la frente. Los sacerdotes le dicen que eso no es para él, sino para los hijos de Aarón.",
+        "p": [{ "r": "2CH.26.18-19", "v": ["rv1909"] }] }
+    ],
+    "no": "En 1 Samuel 13, Samuel no menciona el sacerdocio. Tampoco dice el texto si Saúl ofreció con sus manos o por medio de un sacerdote: el verbo es el mismo que se usa con David.",
+    "salidas": [
+      { "q": "Su falta fue no esperar, no el holocausto",
+        "a": "Radak y Ralbag, comentaristas judíos de la Edad Media; Keil y Delitzsch, comentaristas luteranos del siglo XIX",
+        "x": "Samuel le había dado un plazo y una orden. Saúl la rompió por miedo, antes de que llegara. Radak dice que en ese tiempo uno que no era sacerdote podía ofrecer en un altar alto, así que el holocausto no era la falta. Para Radak y Ralbag, la falta fue no guardar la orden que Dios le dio por el profeta.",
+        "c": "Saúl esperó los siete días «conforme al plazo» (13:8). Perder el reino por no esperar unas horas más parece mucho, y el texto no explica por qué esa orden pesaba tanto." },
+      { "q": "Saúl tomó un oficio que no era suyo",
+        "a": "Matthew Henry, comentarista protestante del siglo XVIII, y buena parte de la predicación cristiana",
+        "x": "Números 18 deja el altar a los hijos de Aarón, y Uzías fue castigado por entrar a quemar incienso. Saúl, en vez de esperar al hombre de Dios, hizo él mismo lo sagrado. David, en cambio, llamó a los sacerdotes y levitas (1 Crónicas 15:11), y Crónicas dice que «ofrecieron».",
+        "c": "Samuel no dice eso en 1 Samuel 13. Y el hebreo usa el mismo verbo para David, y para Salomón, que «sacrificaba mil holocaustos» (1 Reyes 3:4), sin que nadie se lo reproche." },
+      { "q": "Los primeros reyes ofrecían, y el relato mira desde David",
+        "a": "Parte de los estudiosos de la historia de Israel",
+        "x": "2 Samuel 8:18 llama sacerdotes a los hijos de David, y David lleva efod y bendice al pueblo. Ofrecer no era raro en un rey de entonces. El libro cuenta la caída de Saúl para explicar por qué el reino pasó a David, y por eso su falta pesa tanto.",
+        "c": "Es una lectura del propósito del escritor, no un dato. Y Crónicas, al contar lo mismo, no llama sacerdotes a los hijos de David." }
+    ],
+    "pregunta": "Cuando dos personajes hacen lo mismo y solo uno es castigado, ¿qué hay que mirar antes de decir por qué?"
+  },
+  {
+    "id": "salomon-mujeres",
+    "t": "¿Cómo tuvo Salomón setecientas mujeres, si la ley le prohibía al rey aumentar mujeres?",
+    "e": "Historia de Israel",
+    "r": "1KI.11.3",
+    "d": "Salomón, el rey al que Dios dio sabiduría, tuvo setecientas mujeres reinas y trescientas concubinas. Deuteronomio 17 le dice al rey que no aumente mujeres, para que su corazón no se desvíe.",
+    "p": [
+      { "r": "1KI.11.3", "v": ["rv1909"], "w": ["H0802", "H5186"] }
+    ],
+    "pistas": [
+      { "x": "Deuteronomio 17 pone al rey tres límites: no aumentar caballos ni volver a Egipto por ellos, no aumentar mujeres «porque su corazón no se desvíe», y no aumentar plata y oro. Salomón traía caballos de Egipto y ponía la plata «como piedras».",
+        "p": [{ "r": "DEU.17.16-17", "v": ["rv1909"], "w": ["H7235", "H5493"] }, { "r": "1KI.10.27-28", "v": ["rv1909"] }] },
+      { "x": "El narrador no cita Deuteronomio 17, sino otra ley: no casarse con mujeres de esos pueblos, «porque ciertamente harán inclinar vuestros corazones tras sus dioses».",
+        "p": [{ "r": "1KI.11.2", "v": ["rv1909"] }, { "r": "DEU.7.3-4", "v": ["rv1909"] }] },
+      { "x": "David también tomó «más concubinas y mujeres de Jerusalem». Y Dios le dice por Natán: «te dí la casa de tu señor, y las mujeres de tu señor en tu seno».",
+        "p": [{ "r": "2SA.5.13", "v": ["rv1909"] }, { "r": "2SA.12.8", "v": ["rv1909"] }] },
+      { "x": "Nehemías pone a Salomón de aviso. La Misná, hacia el año 200, fija el límite del rey en dieciocho mujeres (Sanedrín 2:4). El Talmud cuenta que Salomón pensó: «aumentaré, y no me desviaré» (Sanedrín 21b).",
+        "p": [{ "r": "NEH.13.26", "v": ["rv1909"] }] }
+    ],
+    "no": "1 Reyes 11 no dice que Salomón conociera Deuteronomio 17 ni que lo leyera. Tampoco culpa al número: dice que lo malo fue que le inclinaron el corazón tras otros dioses (11:4).",
+    "salidas": [
+      { "q": "Conocía la ley y se creyó más fuerte que ella",
+        "a": "El Talmud (Sanedrín 21b) y muchos comentaristas judíos y cristianos",
+        "x": "La ley daba su razón: para que el corazón no se desvíe. Salomón, el más sabio, pensó que a él no le pasaría. 1 Reyes 11:4 cuenta lo que la ley había dicho: en la vejez sus mujeres inclinaron su corazón. Nehemías lo pone de aviso para todos.",
+        "c": "Ningún texto dice que Salomón leyera esa ley ni que razonara así: eso lo pone el Talmud. Y David también tuvo muchas mujeres sin que se le reproche el número." },
+      { "q": "La ley pone un límite; la falta fue con quién se casó",
+        "a": "La Misná (Sanedrín 2:4) y lectores que se fijan en la ley que cita 1 Reyes 11",
+        "x": "Deuteronomio no da un número; la Misná lo pone en dieciocho. Dios mismo dice por Natán que le dio mujeres a David. 1 Reyes 11 no acusa a Salomón por cuántas eran, sino por casarse con mujeres de los pueblos que la ley nombraba y seguir a sus dioses.",
+        "c": "Setecientas pasan cualquier límite que se ponga. Y Deuteronomio 17 da justo la razón que se cumplió con Salomón: «porque su corazón no se desvíe»." },
+      { "q": "Deuteronomio se escribió después, mirando a Salomón",
+        "a": "Estudiosos críticos que, desde de Wette en 1805, fechan Deuteronomio en tiempos de Josías",
+        "x": "Para ellos, el libro de la ley hallado en el templo en tiempos de Josías (2 Reyes 22:8) es Deuteronomio o su centro, del siglo VII antes de Cristo. Así, la ley del rey es posterior a Salomón, y sus tres límites, caballos, mujeres y oro, describen sus excesos al revés.",
+        "c": "Es una hipótesis sobre la fecha que otros estudiosos discuten, y la tradición judía y cristiana atribuye la ley a Moisés. Además, el libro, tal como está, pone la ley antes que al rey." },
+      { "q": "La ley no estaba a la vista",
+        "a": "El Documento de Damasco, escrito judío del que se hallaron copias en Qumrán, para el caso de David",
+        "x": "Este escrito usa Deuteronomio 17:17 contra tener dos mujeres. Para disculpar a David dice que el libro de la ley estaba sellado y no se abrió en Israel por mucho tiempo. 2 Reyes 22 cuenta que en tiempos de Josías el libro de la ley se halló en el templo.",
+        "c": "En 1 Reyes 2:3 David le manda a Salomón guardar lo «escrito en la ley de Moisés». Y el Documento de Damasco habla de David, no de Salomón." }
+    ],
+    "pregunta": "Cuando un personaje rompe una ley que el texto no cita, ¿cómo sabes si el escritor la tenía en mente?"
+  },
+  {
+    "id": "mesa-hijo-muro",
+    "t": "¿De quién fue el «grande enojo» cuando el rey de Moab sacrificó a su hijo en el muro?",
+    "e": "Historia de Israel",
+    "r": "2KI.3.27",
+    "d": "Israel, Judá y Edom van ganando. El rey de Moab sube a su hijo mayor al muro y lo ofrece en holocausto. «Y hubo grande enojo en Israel», y se vuelven a su tierra. No dice de quién era el enojo.",
+    "p": [
+      { "r": "2KI.3.27", "v": ["rv1909", "blm"], "w": ["H7110", "H5930"] }
+    ],
+    "pistas": [
+      { "x": "La palabra hebrea del enojo es kétsef. Sale 29 veces; en 25 se habla de la ira de Dios. Solo dos veces es enojo de personas (Ester 1:18, Eclesiastés 5:17). «Ira sobre Israel» se dice también del censo de David.",
+        "p": [{ "r": "1CH.27.24", "v": ["rv1909"], "w": ["H7110"] }, { "r": "JOS.22.20", "v": ["rv1909"], "w": ["H7110"] }] },
+      { "x": "La traducción griega antigua no pone ira: pone metámelos, de la familia del verbo que usa Mateo para Judas «arrepentido». La Torres Amat de 1884 traduce: «cosa que causó grande horror á los Israelitas».",
+        "p": [{ "r": "2KI.3.27", "v": ["lxx", "ta1884"] }, { "r": "MAT.27.3", "v": ["rv1909"], "w": ["G3338"] }] },
+      { "x": "El dios de Moab era Quemós (kemósh): Números llama a Moab «pueblo de Chêmos». En 1868 se halló en Dibón, en Jordania, una piedra del rey Mesa, de hacia el año 840 antes de Cristo. Dice que Omri oprimió a Moab porque Quemós estaba enojado con su tierra, y que luego Mesa venció a Israel.",
+        "p": [{ "r": "2KI.3.4-5", "v": ["rv1909"] }, { "r": "NUM.21.29", "v": ["rv1909"], "w": ["H3645"] }] },
+      { "x": "Eliseo había dicho que Jehová entregaría a Moab en sus manos y que destruirían sus ciudades, árboles y fuentes. El versículo 25 cuenta que lo hicieron. No dice que tomaran Kir-hareset.",
+        "p": [{ "r": "2KI.3.18-19", "v": ["rv1909"] }, { "r": "2KI.3.25", "v": ["rv1909"] }] }
+    ],
+    "no": "El texto no dice que Quemós tuviera poder, ni dice que Dios se enojara. Tampoco dice que Israel perdiera la guerra: dice que se fueron.",
+    "salidas": [
+      { "q": "Fue la ira de Dios contra Israel",
+        "a": "Una de las dos opiniones del Talmud (Sanedrín 39b) y comentaristas que siguen el uso de la palabra",
+        "x": "Kétsef casi siempre es la ira de Dios, y «ira sobre Israel» se dice así en 1 Crónicas 27:24. En el Talmud, una opinión dice que Mesa ofreció a su hijo al Dios del cielo, y la ira cayó sobre Israel, que no servía a Dios como ese rey pagano creía servirlo.",
+        "c": "El texto no nombra ningún pecado de Israel en esa guerra, y Eliseo la había anunciado con promesa. ¿Por qué castigaría Dios a Israel por lo que hizo el rey de Moab?" },
+      { "q": "Fue la ira de Quemós, o el miedo a ella",
+        "a": "La nota de la New American Bible, Biblia católica de Estados Unidos, y parte de los estudiosos",
+        "x": "El hijo se ofreció a Quemós. La piedra de Mesa muestra que los moabitas leían sus guerras como enojo o favor de su dios. El relato cuenta lo que pasó como lo vivieron allí: tras el sacrificio, algo hizo que los ejércitos se fueran. La nota católica dice que Israel, intimidado, se retiró.",
+        "c": "Sería raro que un libro que solo reconoce a Jehová diga que el enojo de otro dios echó a Israel. Y en las otras 28 veces kétsef nunca es la ira de otro dios." },
+      { "q": "Fue horror o furia de hombres",
+        "a": "La traducción griega antigua, la Torres Amat y otros traductores y comentaristas",
+        "x": "Ver a un rey quemar a su heredero sobre el muro causa espanto. La traducción griega pone pesar; Torres Amat, horror. Puede ser que Israel sintiera vergüenza de haber llevado a eso, o que Moab, enfurecido, peleara con más fuerza. Así se entiende que se volvieran.",
+        "c": "Kétsef casi nunca es enojo de personas: solo dos veces de 29. Y el hebreo dice que el enojo fue «sobre Israel», no que los israelitas lo sintieran." }
+    ],
+    "pregunta": "Cuando el texto no dice quién hace algo, ¿cuánto puede decidir el uso de la misma palabra en el resto de la Biblia?"
+  },
+  {
+    "id": "necao-de-dios",
+    "t": "¿Cómo podía hablar Dios por boca del faraón Necao, y por qué muere Josías por no oírlo?",
+    "e": "Historia de Israel",
+    "r": "2CH.35.22",
+    "d": "Necao, rey de Egipto, le avisa a Josías que no viene contra él y que Dios está con él. Josías sale a pelear disfrazado. Crónicas dice que esas palabras «eran de boca de Dios». Josías muere.",
+    "p": [
+      { "r": "2CH.35.21-22", "v": ["rv1909"], "w": ["H0430", "H6310"] }
+    ],
+    "pistas": [
+      { "x": "2 Reyes cuenta la misma muerte en un versículo: Necao subía contra el rey de Asiria, Josías salió contra él, y Necao lo mató en Meguido. No dice que Necao hablara de parte de Dios.",
+        "p": [{ "r": "2KI.23.29", "v": ["rv1909"] }] },
+      { "x": "La profetisa Hulda le había dicho a Josías: «serás recogido á tu sepulcro en paz». Y 2 Reyes dice que no hubo rey como él, ni antes ni después.",
+        "p": [{ "r": "2KI.22.20", "v": ["rv1909"] }, { "r": "2KI.23.25", "v": ["rv1909"] }] },
+      { "x": "El libro griego de 1 Esdras, que traen las Biblias ortodoxas, cuenta la misma escena. Ahí Josías no hace caso «a las palabras del profeta Jeremías que provenían de la boca del Señor».",
+        "p": [{ "r": "1ES.1.28", "v": ["blm"] }] },
+      { "x": "Los historiadores fechan la batalla en el año 609 antes de Cristo. Las crónicas de Babilonia cuentan que ese año un ejército egipcio subió a ayudar a Asiria contra Babilonia. En hebreo, Necao dice elohím, que puede ser Dios o dioses.",
+        "p": [{ "r": "2CH.35.21", "v": ["rv1909"], "w": ["H0430"] }] }
+    ],
+    "no": "El texto no dice cómo supo Necao lo que decía, ni cómo podía Josías saber que venía de Dios. Tampoco dice que Josías consultara a un profeta antes de salir.",
+    "salidas": [
+      { "q": "Dios habló por un extranjero, y Josías no preguntó",
+        "a": "Keil y Delitzsch, comentaristas luteranos del siglo XIX; Matthew Henry, comentarista protestante del siglo XVIII",
+        "x": "Necao habla de Dios en general, sin una revelación especial. Pero el cronista dice que esas palabras eran de boca de Dios, y Dios habla también a gente de fuera de su pueblo: a Abimelec en sueños, y por boca de Balaam. Josías fue contra la voluntad de Dios. Henry añade que debió preguntar a Jehová tras el aviso.",
+        "c": "Necao servía a otros dioses. Aceptar su palabra como de Dios era arriesgado, y la prueba que da Deuteronomio 18:22 solo sirve después, cuando ya se cumplió." },
+      { "q": "La falta fue no oír a Jeremías",
+        "a": "El libro de 1 Esdras, que las Iglesias ortodoxas leen como Escritura; el Talmud (Taanit 22b)",
+        "x": "1 Esdras pone el aviso en boca de Jeremías: Josías desoyó al profeta. El Talmud dice que fue castigado por no consultar a Jeremías. Allí, Rav lee «Dios, que está conmigo» como el ídolo de Necao. Josías se apoyó en Levítico 26:6, «no pasará por vuestro país la espada», sin saber que su generación no lo merecía.",
+        "c": "Ni Crónicas ni el libro de Jeremías cuentan que Jeremías diera ese aviso. La relación entre 1 Esdras y Crónicas se discute. Y Crónicas no dice que la palabra viniera de Jeremías: dice que era la de Necao." },
+      { "q": "Crónicas explica la muerte de un buen rey",
+        "a": "Estudiosos de los libros de Crónicas",
+        "x": "Crónicas suele mostrar que el castigo llega tras una falta. 2 Reyes no da razón de la muerte de Josías, y la promesa de Hulda parecía decir lo contrario. Crónicas busca la falta y la pone en no escuchar una palabra de Dios, aunque viniera de un faraón.",
+        "c": "Es una lectura del propósito del escritor, no un dato. Quien lee Crónicas como relato de lo que pasó ve aquí una explicación desde fuera del texto." },
+      { "q": "Fue el destino, no una desobediencia",
+        "a": "Josefo, historiador judío del siglo I (Antigüedades, libro 10)",
+        "x": "Josefo cuenta que Necao le mandó decir que iba al Éufrates y no contra él, y que Josías le cerró el paso. Dice que, según cree, fue el destino el que lo empujó, para tener ocasión contra él. Un arquero lo hirió y murió en Jerusalén. Josefo no lo cuenta como castigo.",
+        "c": "Crónicas dice otra cosa: que las palabras eran de boca de Dios y Josías no las oyó. Y hablar de destino no explica por qué la promesa de Hulda decía «en paz»." }
+    ],
+    "pregunta": "Si una palabra de Dios puede venir de alguien inesperado, ¿con qué se distingue de una que no lo es?"
+  },
+  {
+    "id": "poner-el-sentido",
+    "t": "¿Qué hacían los levitas cuando «ponían el sentido» a la ley que se leía?",
+    "e": "Historia de Israel",
+    "r": "NEH.8.8",
+    "d": "Esdras lee la ley ante todo el pueblo, desde el alba hasta el mediodía. Los levitas leen «claramente» y «ponían el sentido», para que el pueblo entendiera. No dice cómo lo hacían.",
+    "p": [
+      { "r": "NEH.8.7-8", "v": ["rv1909"] },
+      { "r": "NEH.8.8", "v": ["bes", "ylt"], "w": ["H6567", "H7922"] }
+    ],
+    "pistas": [
+      { "x": "«Claramente» es meforásh. En arameo, la misma palabra sale en Esdras 4:18, cuando el rey de Persia dice que la carta «claramente fué leída» delante de él. Algunas traducciones ponen ahí «traducida». Poco antes, Esdras 4:7 dice que una carta al mismo rey estaba escrita «en siriaco», que es el arameo.",
+        "p": [{ "r": "EZR.4.18", "v": ["rv1909", "bsb"], "w": ["H6568"] }, { "r": "EZR.4.7", "v": ["rv1909"] }] },
+      { "x": "Años después, Nehemías ve judíos casados con extranjeras: la mitad de sus hijos hablaba asdod y «no sabían hablar judaico». Más de dos siglos antes, con Ezequías, los jefes de Jerusalén piden al enviado asirio que les hable en siriaco, que ellos entienden, y no en judaico ante el pueblo del muro.",
+        "p": [{ "r": "NEH.13.24", "v": ["rv1909"] }, { "r": "2KI.18.26", "v": ["rv1909"] }] },
+      { "x": "El verbo hebreo de «claramente» sale 5 veces. En Levítico 24:12 y Números 15:34 es esperar a que se declare qué manda Jehová en un caso que la ley no decía.",
+        "p": [{ "r": "LEV.24.12", "v": ["rv1909"], "w": ["H6567"] }, { "r": "NUM.15.34", "v": ["rv1909"], "w": ["H6567"] }] },
+      { "x": "En el Talmud (Meguilá 3a y Nedarim 37b), Rav lee el versículo por partes: «claramente» es la traducción al arameo; «ponían el sentido», la división en versículos; «entendiesen la lectura», los acentos con que se canta.",
+        "p": [{ "r": "NEH.8.8", "v": ["rv1909"], "w": ["H6567"] }] }
+    ],
+    "no": "El texto no dice que tradujeran, ni a qué lengua, ni que añadieran algo propio. Tampoco dice que el pueblo no entendiera el hebreo.",
+    "salidas": [
+      { "q": "Traducían al arameo mientras se leía",
+        "a": "El Talmud (Meguilá 3a) y muchos estudiosos, que ven aquí el comienzo de los targumes",
+        "x": "Tras el destierro, muchos judíos hablaban arameo, la lengua del imperio. La misma palabra se usa en Esdras 4:18 para una carta leída ante el rey. Así se hacía después en la sinagoga, según la Misná (Meguilá 4:4): uno lee el hebreo y otro lo dice en arameo, versículo por versículo.",
+        "c": "El hebreo no dice traducir, y el capítulo no dice que el pueblo no entendiera hebreo: la queja de Nehemías 13:24 es por los hijos de matrimonios con extranjeras. Que el targum empiece aquí también se discute entre estudiosos." },
+      { "q": "Leían claro y explicaban lo que quería decir",
+        "a": "Muchas traducciones, como la Reina-Valera y la King James, y la tradición protestante de predicar explicando el texto",
+        "x": "El versículo tiene tres pasos: leer claro, dar el sentido y que el pueblo entienda. Los levitas iban entre la gente «haciendo entender» (8:7). Es enseñar: decir qué significa lo leído y cómo se aplica. Por eso al final el pueblo se alegra, porque había entendido (8:12).",
+        "c": "No dice qué explicaron ni cómo. Y en arameo la misma palabra se usa para una carta que quizá se tradujo. Ver aquí la predicación de hoy es leer el texto desde después." },
+      { "q": "Ya era interpretar la ley para un caso nuevo",
+        "a": "Parte de los estudiosos modernos",
+        "x": "El verbo de «claramente» se usa en Levítico y Números para declarar qué manda la ley en un caso que no estaba escrito. Leído así, los levitas no solo traducían: aplicaban la ley a su tiempo. En el mismo capítulo, al leer, hallan la fiesta de las cabañas y la celebran como no se hacía desde Josué.",
+        "c": "Que el verbo signifique declarar en Levítico no obliga a que signifique eso aquí. Y el texto no muestra a los levitas cambiando ni añadiendo nada." }
+    ],
+    "pregunta": "Para entender un texto leído en voz alta, ¿basta con oírlo, o hace falta quien lo traduzca o lo explique? ¿Y cómo sabes si añade algo?"
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "id": "jaser",
+  "t": "¿Este Jaser es el que cita la Biblia?",
+  "d": "La Biblia nombra dos veces un libro de Jaser. Hoy existe uno con ese nombre. Qué calza y qué no.",
+  "pasos": [
+    {
+      "t": "La Biblia lo nombra dos veces",
+      "x": ["Josué lo cita cuando el sol se detiene. 2 Samuel lo cita cuando David llora a Saúl y a Jonatán.", "En hebreo las dos veces es la misma palabra, yashár: recto. No hay ninguna copia antigua de ese libro."],
+      "p": [{ "r": "JOS.10.13", "v": ["rv1909", "kjv"], "w": ["H3477"] }, { "r": "2SA.1.18", "v": ["rv1909", "kjv"], "w": ["H3477"] }]
+    },
+    {
+      "t": "El que existe hoy trae las dos escenas",
+      "x": ["Se imprimió en hebreo en Venecia en 1625. Su prólogo cuenta que el libro se salvó cuando los romanos destruyeron Jerusalén. No hay otra prueba de esa historia.", "Aquí también se detiene el sol, y Jacob le dice a Judá que enseñe a sus hijos a usar el arco."],
+      "p": [{ "r": "JSR.88.64", "v": ["una", "ing"] }, { "r": "JSR.56.9", "v": ["una", "ing"] }]
+    },
+    {
+      "t": "Nombres que no son de esa época",
+      "x": ["La lista de naciones de Génesis nombra a Javán y a sus hijos. Jaser añade que de Elisa, uno de ellos, salió el pueblo de Lumbardi, que conquistó Italia: los lombardos.", "Los lombardos entraron a Italia en el año 568 después de Cristo. El libro que cita Josué es más de mil años anterior."],
+      "p": [{ "r": "GEN.10.4", "v": ["rv1909", "kjv"] }, { "r": "JSR.10.15", "v": ["una", "ing"] }]
+    },
+    {
+      "t": "Lo que cuenta y la Biblia no",
+      "x": ["Aquí Abram sale vivo de un horno, Moisés se quema la lengua de niño y la mujer de Potifar se llama Zelica. Génesis y Éxodo no dicen nada de eso.", "2 Timoteo nombra a Janes y Jambres, que no salen en Éxodo. Jaser también los nombra, y dice que eran hijos de Balaam."],
+      "p": [{ "r": "JSR.12.24", "v": ["una"] }, { "r": "JSR.70.29", "v": ["una"] }, { "r": "EXO.4.10", "v": ["rv1909", "kjv"] }, { "r": "JSR.79.27", "v": ["una"] }, { "r": "2TI.3.8", "v": ["rv1909", "kjv"] }]
+    },
+    {
+      "t": "Donde no cuadran",
+      "x": ["Según Hechos, Moisés tenía cuarenta años cuando fue a ver a sus hermanos. Según Jaser, dieciocho.", "Éxodo lo lleva de Egipto a Madián. Jaser pone en medio cuarenta años como rey de Cus."],
+      "p": [{ "r": "ACT.7.23", "v": ["rv1909", "kjv"] }, { "r": "JSR.71.1", "v": ["una"] }, { "r": "EXO.2.15", "v": ["rv1909", "kjv"] }, { "r": "JSR.73.2", "v": ["una"] }]
+    }
+  ],
+  "lecturas": [
+    { "q": "Es otro libro con el mismo nombre", "a": "Lectura histórica", "x": "Alguien que conocía bien la Biblia y los relatos judíos armó una historia seguida, y el libro terminó con un nombre famoso.", "f": "Se apoya en los nombres medievales y en que no hay ninguna copia antes de 1625.", "c": "No se sabe quién lo escribió ni cuándo. Las fechas que se proponen van del siglo IX al XVI." },
+    { "q": "Un relato para leer junto a la Biblia", "a": "Lectura judía tradicional", "x": "No es el libro perdido ni es Escritura, pero junta enseñanzas antiguas de los rabinos que sirven para pensar el texto.", "f": "Se apoya en que varias de sus historias, como la de Abram en el horno, ya estaban en escritos judíos mucho más viejos.", "c": "El propio libro no avisa qué tomó de otros y qué es suyo." },
+    { "q": "Puede guardar algo del original", "a": "Lectura de quienes lo defienden", "x": "El libro habría pasado de mano en mano, con cambios, y todavía tendría partes antiguas.", "f": "Se apoya en que trae el sol detenido y el arco de Judá, justo lo que la Biblia le atribuye.", "c": "Quien ya había leído Josué y Samuel pudo escribir esas dos escenas para que calzaran." }
+  ],
+  "chocan": "Todas aceptan que la Biblia nombra un libro de Jaser y que este salió impreso en 1625. Chocan en si queda algo del antiguo dentro del nuevo.",
+  "pregunta": "¿Qué tendría que aparecer para que tú creyeras que es el mismo libro?"
+}

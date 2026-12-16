@@ -1,0 +1,298 @@
+{
+  "id": "divorcio",
+  "t": "¿Se puede divorciar y volver a casar?",
+  "d": "Moisés regula la carta de repudio. Jesús dice que lo que Dios juntó no lo aparte el hombre, y Mateo trae una excepción que Marcos y Lucas no traen.",
+  "inicio": "a",
+  "nodos": {
+    "a": {
+      "x": "Malaquías reprocha la deslealtad con «la mujer de tu mocedad» (2:14). El hebreo pone juntos sané, odiar, y shaláj, despedir: la rv1909 lee que Dios aborrece que sea repudiada; la Vulgata, «si la aborreces, despídela». Jesús dice: lo que Dios juntó, no lo aparte el hombre.",
+      "p": [
+        { "r": "MAL.2.16", "v": ["rv1909", "blm", "vul"], "w": ["H8130", "H7971"] },
+        { "r": "MAT.19.6", "v": ["rv1909"] }
+      ],
+      "q": "¿Puede romperse de verdad un matrimonio mientras viven los dos?",
+      "op": [
+        {
+          "b": "No: lo que Dios juntó dura hasta la muerte; se pueden separar, no volver a casar",
+          "s": "Si es así, ninguna causa rompe el vínculo, ni el adulterio. Te toca explicar la excepción que trae Mateo: «si no fuere por causa de fornicación».",
+          "va": "excepcion"
+        },
+        {
+          "b": "Sí, por causas graves que nombran Jesús y Pablo",
+          "s": "Si es así, hay causas que dejan libre para casarse otra vez. Te toca explicar por qué Marcos y Lucas dan la regla sin ninguna excepción.",
+          "va": "sinexcepcion"
+        },
+        {
+          "b": "Sí: Moisés lo reguló con carta de repudio, y con ella se rompe",
+          "s": "Si es así, el divorcio es una institución de la ley de Dios y no una falta en sí. Te toca explicar lo que Jesús dice de por qué Moisés lo permitió.",
+          "va": "deut"
+        },
+        {
+          "b": "No debería, pero si el matrimonio ya murió, la iglesia bendice otra boda con penitencia",
+          "s": "Si es así, un matrimonio puede morir antes que los esposos, y la misericordia lo reconoce. Te toca explicar por qué Pablo pone la muerte como el fin del vínculo.",
+          "va": "romanos"
+        }
+      ]
+    },
+    "excepcion": {
+      "x": "Mateo trae dos veces lo que Marcos y Lucas no traen: «fuera de causa de fornicación». La palabra es pornéia. Mateo 15:19 la nombra aparte del adulterio, moijéia, y Pablo la usa para el que tiene la mujer de su padre (1 Co 5:1).",
+      "p": [
+        { "r": "MAT.19.9", "v": ["rv1909", "blm"], "w": ["G4202"] },
+        { "r": "MAT.5.32", "v": ["rv1909"], "w": ["G4202"] }
+      ],
+      "q": "Si el vínculo no se rompe, ¿qué deja hacer esa excepción?",
+      "op": [
+        {
+          "b": "Separarse por esa causa; casarse con otro, no, porque el vínculo sigue",
+          "s": "Si es así, la excepción permite repudiar, pero no casarse con otra. Y si pornéia es una unión prohibida, como con la mujer del padre, ese matrimonio nunca valió.",
+          "va": "catolica"
+        },
+        {
+          "b": "Casarse otra vez: la fornicación rompe el vínculo y el cónyuge fiel queda libre",
+          "s": "Si es así, cambias de respuesta: un matrimonio sí puede romperse en vida. Te toca decir si Pablo añade otra causa, la del creyente abandonado.",
+          "va": "abandono"
+        }
+      ]
+    },
+    "sinexcepcion": {
+      "x": "Marcos y Lucas dan la regla sin excepción: el que repudia y se casa con otra, adultera. Marcos añade a la mujer que repudia al marido, caso que Deuteronomio 24 no trae: allí solo el marido da la carta. Jesús lo dice en casa, cuando los discípulos le vuelven a preguntar (10:10).",
+      "p": [
+        { "r": "MRK.10.11-12", "v": ["rv1909", "blm"], "w": ["G3429"] },
+        { "r": "LUK.16.18", "v": ["rv1909"] }
+      ],
+      "q": "Si Marcos y Lucas no traen excepción, ¿de dónde salen las causas?",
+      "op": [
+        {
+          "b": "De Mateo: Marcos y Lucas dan la regla, y Mateo la excepción que se daba por sabida",
+          "s": "Si es así, la fornicación deja libre al cónyuge fiel, y un evangelio completa al otro. Te toca decir si Pablo añade otra causa, la del abandono.",
+          "va": "abandono"
+        },
+        {
+          "b": "De toda la ley: Éxodo 21 libera a la mujer a quien le niegan comida, ropa y débito",
+          "s": "Si es así, Jesús no borró las causas de la ley; rechazó repudiar «por cualquiera causa». Las causas son más de una: también el descuido y el maltrato.",
+          "va": "instone"
+        },
+        {
+          "b": "No salen: si Marcos y Lucas no la traen, la regla es sin causas",
+          "s": "Si es así, cambias de respuesta: el vínculo no se rompe mientras viven los dos, y la excepción de Mateo tiene que leerse de otro modo.",
+          "va": "catolica"
+        }
+      ]
+    },
+    "abandono": {
+      "x": "Pablo da la orden del Señor: que la mujer no se aparte, y si se aparta, que se quede sin casar o vuelva con el marido. Luego habla de lo que Jesús no trató: si el que no cree se va, el hermano «no es sujeto á servidumbre». El verbo es dedúlotai, de esclavizar.",
+      "p": [
+        { "r": "1CO.7.10-11", "v": ["rv1909", "blm"] },
+        { "r": "1CO.7.15", "v": ["rv1909", "blm"], "w": ["G1402"] }
+      ],
+      "q": "Al creyente abandonado por el que no cree, ¿lo deja libre Pablo para casarse otra vez?",
+      "op": [
+        {
+          "b": "Sí: no quedar sujeto es quedar libre; fornicación y abandono son las dos causas",
+          "s": "Si es así, hay dos causas y solo dos: la que da Jesús y la que da Pablo. Todo otro divorcio deja el vínculo en pie.",
+          "va": "reformada"
+        },
+        {
+          "b": "Sí, pero solo en el matrimonio de dos no bautizados, cuando uno se bautiza",
+          "s": "Si es así, Pablo habla de un matrimonio que no era sacramento, y por eso puede romperse a favor de la fe. Entre bautizados, el vínculo dura hasta la muerte.",
+          "va": "catolica"
+        },
+        {
+          "b": "Sí, y no solo ese abandono: el que maltrata o deja de cuidar también abandona",
+          "s": "Si es así, abandonar es una forma de romper el pacto, y caben otras: el descuido y el maltrato. Te apoyas en lo que la ley ya pedía al marido en Éxodo 21.",
+          "va": "instone"
+        }
+      ]
+    },
+    "deut": {
+      "x": "Deuteronomio manda dar carta de repudio, y la despedida puede casarse con otro. Hacia el año 200, la Misná (Guitín 9:10) recoge cómo leían «cosa torpe», ervát davár: la casa de Shamai, solo una falta de castidad; la de Hilel, aun la comida quemada. Jesús dice que Moisés lo permitió por la dureza del corazón.",
+      "p": [
+        { "r": "DEU.24.1-2", "v": ["rv1909", "blm"], "w": ["H6172", "H3748"] },
+        { "r": "MAT.19.7-8", "v": ["rv1909", "blm"] }
+      ],
+      "q": "Si Moisés lo permitió por la dureza del corazón, ¿sigue valiendo la carta?",
+      "op": [
+        {
+          "b": "Sí: es ley dada por Dios a Israel, y sigue en pie",
+          "s": "Si es así, el divorcio con carta es lícito, aunque sea triste. Queda discutir por qué causas se da, y eso lo resuelve la tradición que interpreta la ley.",
+          "va": "judia"
+        },
+        {
+          "b": "Sí, por algo grave: Jesús rechaza el «por cualquiera causa», no la carta",
+          "s": "Si es así, Jesús toma el lado de los que piden una causa seria. Te toca explicar por qué Marcos y Lucas no nombran ninguna.",
+          "va": "sinexcepcion"
+        },
+        {
+          "b": "No: Jesús vuelve al principio, y la carta ya no rompe lo que Dios juntó",
+          "s": "Si es así, lo que Moisés permitió queda atrás y el vínculo no se rompe. Te toca explicar la excepción que el mismo Jesús pone en Mateo.",
+          "va": "excepcion"
+        }
+      ]
+    },
+    "romanos": {
+      "x": "Pablo usa el matrimonio de ejemplo: la mujer está atada al marido mientras él vive, y si es de otro viviendo el marido, se llamará adúltera. A los corintios les dice lo mismo, y añade que, muerto el marido, se case con quien quiera, «en el Señor».",
+      "p": [
+        { "r": "ROM.7.2-3", "v": ["rv1909", "blm"], "w": ["G1210"] },
+        { "r": "1CO.7.39", "v": ["rv1909"] }
+      ],
+      "q": "Si la mujer queda atada mientras vive el marido, ¿cómo se bendice una segunda boda?",
+      "op": [
+        {
+          "b": "Por misericordia: un matrimonio puede morir en vida, y se reconoce con penitencia",
+          "s": "Si es así, la regla de Pablo dice lo que el matrimonio debe ser, y la iglesia aplica misericordia al que fracasó. La segunda boda no se celebra como la primera.",
+          "va": "ortodoxa"
+        },
+        {
+          "b": "No se bendice: Pablo pone la muerte como el único fin del vínculo",
+          "s": "Si es así, cambias de respuesta: el que se casa en vida del otro está en adulterio. Lo único que se puede revisar es si hubo matrimonio.",
+          "va": "catolica"
+        },
+        {
+          "b": "Pablo usa una imagen para hablar de la ley; las causas que dio Jesús siguen",
+          "s": "Si es así, Romanos 7 no enseña sobre el divorcio, y las causas se buscan en Jesús y en lo que Pablo dice a los corintios sobre el abandono.",
+          "va": "abandono"
+        }
+      ]
+    }
+  },
+  "llegadas": {
+    "catolica": {
+      "t": "El vínculo dura hasta la muerte; se examina si hubo matrimonio",
+      "a": "La Iglesia católica. Código de Derecho Canónico de 1983, canon 1141: el matrimonio rato y consumado no puede ser disuelto por ningún poder humano ni por ninguna causa, fuera de la muerte.",
+      "x": "Lo que Dios juntó no lo separa el hombre, y Pablo pone la muerte como el fin del vínculo. Por causa grave se pueden separar, pero no casarse con otro. La Iglesia puede declarar nulo un matrimonio que nunca existió. Y por 1 Corintios 7:15 se disuelve el de dos no bautizados si uno se bautiza, el otro se va y el bautizado se casa de nuevo (canon 1143).",
+      "f": "Marcos 10:11-12. Lucas 16:18. Mateo 19:6. Romanos 7:2-3. 1 Corintios 7:10-11 y 7:39. Efesios 5:31-32, el matrimonio y Cristo con la iglesia.",
+      "c": "Les objetan que la excepción de Mateo va unida a «se casare con otra», y que la nulidad, en la práctica, hace lo que hace un divorcio con otro nombre.",
+      "pend": [
+        {
+          "r": "MAT.19.9",
+          "v": ["rv1909", "blm"],
+          "w": ["G4202"],
+          "x": "La excepción está en la misma frase que «y se casare con otra». Leída de corrido, el que repudia por fornicación y se casa no adultera.",
+          "c": "Dicen que la excepción va solo con «repudiar», o que pornéia es aquí una unión que nunca fue matrimonio, como la de 1 Corintios 5:1."
+        },
+        {
+          "r": "1CO.7.15",
+          "v": ["rv1909", "blm"],
+          "w": ["G1402"],
+          "x": "«No es sujeto á servidumbre» parece dejar al abandonado libre del todo, sin hablar de bautismo ni de sacramento.",
+          "c": "Dicen que por eso mismo la Iglesia aplica el texto, pero solo donde Pablo lo pone: a un matrimonio con un no creyente, que no era sacramento."
+        },
+        {
+          "r": "DEU.24.2",
+          "v": ["rv1909", "blm"],
+          "x": "La ley de Dios dejaba a la despedida casarse con otro hombre. El vínculo se rompía en vida.",
+          "c": "Dicen que Jesús llama a eso una concesión por la dureza del corazón, y que él devuelve el matrimonio a lo que era al principio."
+        }
+      ]
+    },
+    "reformada": {
+      "t": "Libres para casarse otra vez: por adulterio o por abandono",
+      "a": "La Confesión de Westminster (1646), capítulo 24.5-6: solo el adulterio o el abandono voluntario que no tiene remedio bastan para disolver el vínculo. Muchas iglesias reformadas y evangélicas.",
+      "x": "El matrimonio es para toda la vida, pero puede romperse. Jesús da una causa: la fornicación del otro, y Mateo la pone dos veces. Pablo da otra: el que no cree se va, y el creyente no queda sujeto a servidumbre. En esos casos el inocente puede casarse otra vez. Todo otro divorcio deja el vínculo en pie.",
+      "f": "Mateo 5:32 y 19:9. 1 Corintios 7:15. Jeremías 3:8, Dios da carta de repudio a Israel por sus fornicaciones. Deuteronomio 24:1-2.",
+      "c": "Les objetan que Marcos, Lucas y Pablo en 7:11 no dan ninguna excepción, y que el «no es sujeto» de 7:15 puede ser solo libertad para dejar ir al que se fue.",
+      "pend": [
+        {
+          "r": "MRK.10.11-12",
+          "v": ["rv1909", "blm"],
+          "x": "Marcos da la regla sin excepción, para el marido y para la mujer: el que repudia y se casa con otro, adultera.",
+          "c": "Dicen que Marcos da la regla y Mateo la excepción, y que un evangelio no tiene que repetir todo lo que dice el otro."
+        },
+        {
+          "r": "1CO.7.11",
+          "v": ["rv1909", "blm"],
+          "x": "Pablo dice que la que se aparta se quede sin casar o vuelva con su marido. No le abre la puerta a otra boda.",
+          "c": "Dicen que Pablo habla de un apartarse sin causa entre dos creyentes, y que de la causa del abandono habla después, en 7:15."
+        },
+        {
+          "r": "ROM.7.3",
+          "v": ["rv1909", "blm"],
+          "x": "Viviendo el marido, la mujer que es de otro se llamará adúltera. Pablo no menciona excepciones.",
+          "c": "Dicen que Pablo usa el matrimonio como ejemplo para hablar de la ley, y no da ahí una enseñanza completa sobre el divorcio."
+        }
+      ]
+    },
+    "ortodoxa": {
+      "t": "Una segunda boda, con penitencia",
+      "a": "Las iglesias ortodoxas. Permiten una segunda boda y, rara vez, una tercera; nunca una cuarta. En el rito de segundas nupcias, oraciones de penitencia toman el lugar de partes alegres.",
+      "x": "El matrimonio es para siempre, y el divorcio es pecado y fracaso. Pero un matrimonio puede morir antes que los esposos, como muestra la excepción de Jesús por fornicación. La iglesia no lo deshace: reconoce que ya murió, y por misericordia, que llama economía, permite otra boda con penitencia, para no dejar sola a la persona en su caída.",
+      "f": "Mateo 5:32 y 19:9. 1 Corintios 7:9, «mejor es casarse que quemarse». 1 Corintios 7:15. Juan 8:11, «ni yo te condeno: vete, y no peques más».",
+      "c": "Les objetan que Jesús no dice que un matrimonio muera en vida, que Pablo ata a la mujer mientras vive el marido, y que la misericordia no deshace lo que Dios juntó.",
+      "pend": [
+        {
+          "r": "ROM.7.3",
+          "v": ["rv1909", "blm"],
+          "x": "Pablo dice que la mujer que es de otro viviendo el marido se llamará adúltera. No da lugar a una segunda boda en vida.",
+          "c": "Dicen que Pablo describe la regla, y que la iglesia, como el padre del hijo pródigo, puede recibir al que la rompió sin negar que la rompió."
+        },
+        {
+          "r": "MAT.19.6",
+          "v": ["rv1909", "blm"],
+          "x": "Jesús dice que el hombre no aparte lo que Dios juntó. Si la iglesia bendice otra boda, parece dar por apartado lo que Dios juntó.",
+          "c": "Dicen que la iglesia no aparta nada: reconoce que otros ya lo rompieron, y por eso la segunda boda se hace con oraciones de penitencia."
+        },
+        {
+          "r": "MRK.10.11",
+          "v": ["rv1909", "blm"],
+          "x": "Marcos llama adulterio a casarse con otra después de repudiar, sin excepción y sin hablar de penitencia.",
+          "c": "Dicen que el texto juzga el pecado de romper el matrimonio, y que la penitencia existe justo para el que pecó."
+        }
+      ]
+    },
+    "judia": {
+      "t": "La ley da el divorcio con carta, el guet",
+      "a": "El judaísmo rabínico. La Misná, hacia el año 200, discute las causas en Guitín 9:10: la casa de Shamai, solo falta de castidad; la de Hilel, aun una comida quemada; Akiva, aun hallar otra más hermosa.",
+      "x": "Dios dio a Israel la ley del divorcio en Deuteronomio 24: el marido escribe la carta, se la da en la mano, y ella queda libre para casarse con otro. Sin esa carta, el guet, sigue casada. Divorciarse es triste: el Talmud dice que por el que deja a su primera mujer aun el altar derrama lágrimas (Guitín 90b). Pero no es pecado.",
+      "f": "Deuteronomio 24:1-4. Isaías 50:1, «¿qué es de la carta de repudio de vuestra madre?». Jeremías 3:8. Malaquías 2:16, que el Talmud lee de dos maneras (Guitín 90b).",
+      "c": "Los cristianos les objetan que Jesús dice que Moisés lo permitió por la dureza del corazón. Y se les señala que, si el marido niega la carta, la mujer queda atada sin salida.",
+      "pend": [
+        {
+          "r": "MAT.19.8",
+          "v": ["rv1909", "blm"],
+          "x": "Jesús dice que Moisés permitió repudiar por la dureza del corazón, y que al principio no fue así.",
+          "c": "Dicen que la Torá presenta la carta como ley de Dios, sin decir que sea una concesión, y no aceptan que un maestro posterior la corrija."
+        },
+        {
+          "r": "MAL.2.16",
+          "v": ["rv1909", "blm"],
+          "w": ["H8130"],
+          "x": "Leído como la rv1909, Dios aborrece que la mujer sea repudiada.",
+          "c": "En el Talmud (Guitín 90b), Rabí Yehudá lee «si la aborreces, despídela», y Rabí Yojanán, que es aborrecido el que despide. El versículo se discute desde antiguo."
+        },
+        {
+          "r": "GEN.2.24",
+          "v": ["rv1909", "blm"],
+          "x": "El hombre se une a su mujer y son una sola carne. Una carta no parece poder partir una carne.",
+          "c": "Dicen que la misma Torá que dice «una carne» da la carta en Deuteronomio, y que una ley no anula a la otra."
+        }
+      ]
+    },
+    "instone": {
+      "t": "Siguen las causas de la ley: adulterio, descuido y maltrato",
+      "a": "David Instone-Brewer, en «Divorce and Remarriage in the Bible», de 2002. Lo siguen algunos evangélicos; otros lo critican por abrir demasiado las causas.",
+      "x": "Los fariseos preguntan si se puede repudiar «por cualquiera causa», como leía Hilel. Jesús dice que no: solo por fornicación. No toca Éxodo 21, que nadie discutía: la mujer a quien niegan comida, ropa y débito sale libre. Pablo pide lo mismo a los dos esposos (1 Co 7:3-4) y libra al abandonado. El descuido y el maltrato también rompen el pacto.",
+      "f": "Mateo 19:3, «por cualquiera causa». Éxodo 21:10-11. 1 Corintios 7:3-4 y 7:15. Malaquías 2:14, la deslealtad con «la mujer de tu pacto».",
+      "c": "Les objetan que Jesús da una sola causa y no cita Éxodo 21, que esa ley trata de una sierva tomada por mujer, y que con estas causas casi cualquier matrimonio difícil podría deshacerse.",
+      "pend": [
+        {
+          "r": "MAT.19.9",
+          "v": ["rv1909", "blm"],
+          "x": "Jesús nombra una sola excepción, la fornicación. No menciona descuido ni maltrato.",
+          "c": "Dicen que Jesús respondió solo a lo que le preguntaron, el sentido de Deuteronomio 24, y que las causas de Éxodo 21 no estaban en discusión."
+        },
+        {
+          "r": "1CO.7.11",
+          "v": ["rv1909", "blm"],
+          "x": "Pablo dice que la que se aparta se quede sin casar o vuelva con su marido, sin abrir otras causas.",
+          "c": "Dicen que Pablo habla de quien se aparta sin causa, y que la mujer maltratada no es la que rompe el pacto."
+        },
+        {
+          "r": "MRK.10.11",
+          "v": ["rv1909", "blm"],
+          "x": "Marcos llama adulterio a casarse otra vez después de repudiar, sin ninguna excepción.",
+          "c": "Dicen que Marcos condena el divorcio sin causa que se había vuelto común, y que no pretende dar la lista entera de causas."
+        }
+      ]
+    }
+  }
+}
