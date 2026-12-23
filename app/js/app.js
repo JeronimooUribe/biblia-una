@@ -1,4 +1,4 @@
-// Una · Biblia de estudio. Sin dependencias: todo el texto vive en /data como JSON por libro.
+// Nerí · Biblia de estudio. Sin dependencias: todo el texto vive en /data como JSON por libro.
 import { preguntar, iaDisponible } from './ia.js';
 import { decir, callar, hayVoz, hayNativa } from './voz.js';
 import { conectores, sinDecidir, TIPOS } from './hilo.js';

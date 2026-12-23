@@ -1,10 +1,10 @@
-# Una · Biblia de estudio
+# Nerí · Biblia de estudio
 
 PWA para leer la Biblia en una sola hoja y estudiar cada versículo sin salir de ella:
 original hebreo o griego palabra por palabra (con audio, piezas, raíces y dónde más aparece),
 otras traducciones, referencias cruzadas, estudios guiados, herramientas para razonar con botones, preguntas a la IA con varios puntos de vista y notas propias. Gratis, sin cuenta, sin publicidad.
 
-> El nombre «Una» es provisional («que en una esté todo»). Lo decide Jerónimo. Para cambiarlo: `app/js/nombre.js`, `app/index.html` (títulos y vista previa), `app/manifest.webmanifest` y `herramientas/vista-previa.html`. Las llaves `una:*` del aparato y las cachés `una-*` NO se renombran: ahí viven las notas de la gente.
+> **Nerí** es «mi lámpara» en hebreo (Salmo 18:28, Strong H5216). Lo escogió Jerónimo el 22-dic-2026; antes se llamó «Una». El nombre sale de `app/js/nombre.js`, `app/index.html` (títulos y vista previa), `app/manifest.webmanifest` y `herramientas/vista-previa.html`. La carpeta, el enlace, las llaves `una:*` del aparato y las cachés `una-*` NO se renombran: ahí viven las notas de la gente.
 
 ## Dónde está cada cosa
 

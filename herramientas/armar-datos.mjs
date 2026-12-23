@@ -237,7 +237,7 @@ for (const x of await leerExtra('versiones.json', [])) {
 }
 // 2c. Libros antiguos fuera de toda Biblia usual (Enoc, Jubileos, Didaché…)
 const PROPIAS = {
-  es: { id: 'una', n: 'Traducción de esta app', corto: 'Una', idioma: 'es', idiomaN: 'Español · hecha con IA desde el griego o el inglés, sin revisión experta', grupo: 'otros', sec: 'otra', libros: [] },
+  es: { id: 'una', n: 'Traducción de esta app', corto: 'Nerí', idioma: 'es', idiomaN: 'Español · hecha con IA desde el griego o el inglés, sin revisión experta', grupo: 'otros', sec: 'otra', libros: [] },
   en: { id: 'ing', n: 'Traducción inglesa antigua', corto: 'Ing', idioma: 'en', idiomaN: 'Inglés', grupo: 'otros', sec: 'antigua', libros: [] },
   grc: { id: 'gri', n: 'Texto griego', corto: 'Gr', idioma: 'grc', idiomaN: 'Griego', grupo: 'otros', sec: 'original', libros: [] },
   la: { id: 'lat', n: 'Texto latino', corto: 'Lat', idioma: 'la', idiomaN: 'Latín', grupo: 'otros', sec: 'original', libros: [] },
