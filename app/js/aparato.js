@@ -14,7 +14,7 @@ export function crearAparato(A) {
       : ['Toca los tres puntos del navegador, arriba o abajo a la derecha.', 'Toca «Instalar app» o «Agregar a la pantalla principal».', 'Confirma con «Instalar».']);
   async function instalar() {
     if (pedir) { const p = pedir; pedir = null; await p.prompt(); await p.userChoice.catch(() => {}); alCambiar(); return; }
-    $('#instalarCuerpo').replaceChildren(...[el('ol', { class: 'pasos' }, pasos().map((t) => el('li', { text: t }))), el('p', { class: 'ayuda', text: 'Es gratis, no pide cuenta y casi no ocupa espacio. Instálala antes de escribir notas: en iPhone, lo escrito en Safari no pasa a la app instalada.' }),
+    $('#instalarCuerpo').replaceChildren(...[el('ol', { class: 'pasos' }, pasos().map((t) => el('li', { text: t }))), el('p', { class: 'ayuda', text: 'Es gratis, no pide cuenta y casi no ocupa espacio. Instálala antes de escribir notas: en iPhone, lo escrito en Safari no pasa solo a la app instalada. Si ya escribiste, guarda una copia en «Mis notas» y recupérala allá.' }),
       dentroDeOtra ? el('button', { class: 'btn btn-sec btn-ancho', type: 'button', onclick: () => A.copiar(enlaceDe(), 'Enlace copiado') }, icono('copy'), 'Copiar el enlace') : null].filter(Boolean));
     if (!ios) $('#instalarCuerpo .ayuda').textContent = 'Es gratis, no pide cuenta y casi no ocupa espacio.';
     A.abrirPanel('#panelInstalar');

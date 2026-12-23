@@ -11,6 +11,9 @@ import { crearAparato } from './aparato.js';
 import { NOMBRE, enlaceDe } from './nombre.js';
 import { crearMarcador } from './marcador.js';
 import { crearDevocional } from './devocional.js';
+import { crearAnimo } from './animo.js';
+import { crearRecordatorio } from './recordatorio.js';
+import { crearRespaldo } from './respaldo.js';
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -31,6 +34,7 @@ const icono = (nombre) => el('i', { class: `ph-bold ph-${nombre}`, 'aria-hidden'
 
 /* ---------- Guardado en el aparato (puede no existir: todo va con try) ---------- */
 const guardado = {
+  quitar(k) { try { localStorage.removeItem(k); } catch { /* sin permiso */ } },
   leer(k, def) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : def; } catch { return def; } },
   poner(k, v) {
     try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch {
@@ -350,7 +354,7 @@ function mostrarVista(v) {
   $('#barra').dataset.vista = v;
   if (v !== 'leer') { cerrarEstudio(); $('#bajar').hidden = true; }
   if (v === 'buscar') setTimeout(() => $('#q').focus(), 50);
-  if (v === 'notas') pintarNotas();
+  if (v === 'notas') { $('#copiaFila').replaceChildren(RP.fila()); pintarNotas(); }
   if (v === 'hoy') { try { history.replaceState(history.state, '', location.pathname + location.search); } catch { /* marco sin historial */ } PL.pintar(); }
   if (v === 'estudios') pintarEstudios();
   window.scrollTo({ top: 0 }); vigilarFin();
@@ -1051,14 +1055,17 @@ const A = { $, el, icono, S, guardado, traer, estudios, libro, version, tieneLib
   abrirEstudio: (id, desde, cita) => (cita || !desde?.txt ? abrirEstudioEn(id, desde, cita) : abrirEstudioEn(id, desde)), abrirPasaje: (o) => MP.abrir(o), abrirNotas: () => mostrarVista('notas'),
   abrirEstudios: () => { estActual = null; mostrarVista('estudios'); },
   botonLeer, asomar, abrirPanel, cerrarPanel, ponerBase, seguirLeyendo, escogerLugar: abrirLugar, donde: () => S.donde,
-  compartir: (...x) => COMP.abrir(...x), enviarTexto: (t) => COMP.enviar(t), enlaceDe, marcador: () => MK, devocional: () => DV, NOMBRE, volverA: (x) => { PL.en(x); mostrarVista('hoy'); },
+  compartir: (...x) => COMP.abrir(...x), enviarTexto: (t) => COMP.enviar(t), enlaceDe, marcador: () => MK, devocional: () => DV, animo: () => AN, recordatorio: () => RC,
+  panelExtra(titulo, nodos) { $('#extraTit').textContent = titulo; $('#extraCuerpo').replaceChildren(...nodos.flat(Infinity).filter(Boolean)); abrirPanel('#panelExtra'); $('#extraCuerpo').scrollTop = 0; },
+  bajar: (f) => COMP.bajar(f), entregar: (f) => COMP.entregar(f), repintarHoy: () => { if (vistaActual === 'hoy' && PL.enRaiz()) PL.pintar(); }, repintarNotas: () => $('#copiaFila').replaceChildren(RP.fila()),
+  NOMBRE, volverA: (x) => { PL.en(x); mostrarVista('hoy'); },
   irA: (lib, c, v) => ir(lib, c).then(() => irAlPunto(v)),
   abrirPregunta: (id, volver) => R.abrir({ tipo: 'pregunta', id }, volver),
   preguntasDe: async (lib, c, a, b) => (await estudios()).hitos.filter((h) => h.e.startsWith('pregunta:')).map((h) => ({ id: h.e.slice(9), t: h.t, x: partirRef(h.r) })).filter(({ x }) => x.lib === lib && x.c === c && x.v >= a && x.v <= b),
   // Una distinta cada día, la misma para todos: sirve para conversarla.
   preguntaDelDia: async () => { const volver = { txt: 'Volver a Hoy', fn: () => mostrarVista('hoy') }; try { const q = (await estudios()).hitos.filter((h) => h.e.startsWith('pregunta:')); const hoy = new Date(); R.abrir({ tipo: 'pregunta', id: q[Math.floor(Date.UTC(hoy.getFullYear(), hoy.getMonth(), hoy.getDate()) / 864e5) * 31 % q.length].e.slice(9) }, volver); } catch { aviso('No se pudo abrir la pregunta. Revisa la conexión.'); } },
   filaInstalar: (hacer) => AP.fila(hacer), estadoSinInternet: () => AP.estado() };
-const R = crearRazonar(A), MP = crearPasaje(A, R), MK = crearMarcador(A), DV = crearDevocional(A), PL = crearPlan(A), COMP = crearCompartir(A), AP = crearAparato(A);
+const R = crearRazonar(A), MP = crearPasaje(A, R), MK = crearMarcador(A), DV = crearDevocional(A), AN = crearAnimo(A), RC = crearRecordatorio(A), RP = crearRespaldo(A), PL = crearPlan(A), COMP = crearCompartir(A), AP = crearAparato(A);
 AP.alCambiar(() => { if (vistaActual === 'hoy' && PL.enRaiz()) PL.pintar(); });
 
 /* ---------- Botón Atrás del teléfono: cierra lo abierto, retrocede y termina en Hoy ---------- */
@@ -1101,6 +1108,7 @@ async function arrancar() {
   const abrirEnlace = async () => { const v = S.vers; cerrarPanel(); cerrarEstudio(); S.vers = v; mostrarVista('leer'); await pintarCapitulo({ enfocar: !!v }); S.vers = null; };
   if (deEnlace && leerHash()) await abrirEnlace();
   else { mostrarVista('hoy'); setTimeout(marcas, 1500); }
+  RP.saludo();
   addEventListener('hashchange', () => { if (Date.now() - porAtras < 500) return; try { if (!history.state) history.replaceState({ dentro: 1 }, ''); } catch { /* marco sin historial */ } if (leerHash()) abrirEnlace(); else if (vistaActual !== 'hoy') { PL.hoy(); mostrarVista('hoy'); } });
   if ('serviceWorker' in navigator && location.protocol.startsWith('http')) { navigator.serviceWorker.register('sw.js').catch(() => {}); setTimeout(() => AP.guardar(), 4000); }
 }

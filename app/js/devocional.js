@@ -49,7 +49,7 @@ export function crearDevocional(A) {
       el('a', { class: 'btn btn-txt', href: `https://www.youtube.com/watch?v=${d.v}`, target: '_blank', rel: 'noopener' }, icono('export'), 'Abrirlo en YouTube'), pie('Seguir', () => mover(2))];
     return [cab, el('h1', { class: 'titulo', text: 'Para hoy' }), el('p', { class: 'parrafo', text: d.hoy }), el('h2', { class: 'tema-est', text: 'Una oración, si quieres' }), el('p', { class: 'lectura-dia oracion', text: d.ora }),
       boton('Compartir el devocional', () => A.enviarTexto(texto(d.r).then((t) => `*${d.t}*\n\n${t}\n${cita(d.r)}\n\n${d.x.join('\n\n')}\n\nPara hoy: ${d.hoy}\n\nMás en ${A.NOMBRE}: ${A.enlaceDe(x.lib, x.c, x.v)}`)), 'btn btn-sec btn-ancho', 'share-network'),
-      pie('Terminar', () => { mio.hechos[i] = fecha(); mio.paso = 0; guardar(); ir('hoy').then(() => A.aviso('Devocional terminado. Mañana hay otro.', 'Ver los demás', () => ir('devos'))); }, 'check')];
+      pie('Terminar', () => { mio.hechos[i] = fecha(); mio.paso = 0; guardar(); ir('hoy').then(() => (A.recordatorio().hay() ? A.aviso('Devocional terminado. Mañana hay otro.', 'Ver los demás', () => ir('devos')) : A.aviso('Devocional terminado. Mañana hay otro.', 'Recordármelo', () => A.recordatorio().abrir()))); }, 'check')];
   }
   async function lista(ir) {
     await traer(); const h = deHoy();

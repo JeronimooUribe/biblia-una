@@ -60,6 +60,7 @@
 .ph-arrows-in-simple::before { content: "\e09e"; }
 .ph-arrows-left-right::before { content: "\e0a0"; }
 .ph-arrows-out-simple::before { content: "\e0a6"; }
+.ph-bell::before { content: "\e0ce"; }
 .ph-book-bookmark::before { content: "\e0e4"; }
 .ph-book-open::before { content: "\e0e6"; }
 .ph-book-open-text::before { content: "\e8f2"; }
@@ -81,6 +82,7 @@
 .ph-download-simple::before { content: "\e20c"; }
 .ph-equals::before { content: "\e21c"; }
 .ph-export::before { content: "\eaf0"; }
+.ph-file::before { content: "\e230"; }
 .ph-git-branch::before { content: "\e278"; }
 .ph-heart::before { content: "\e2a8"; }
 .ph-highlighter::before { content: "\ec76"; }
@@ -118,6 +120,7 @@
 .ph-text-aa::before { content: "\e6ee"; }
 .ph-translate::before { content: "\e4a2"; }
 .ph-trash::before { content: "\e4a6"; }
+.ph-video::before { content: "\e740"; }
 .ph-warning-circle::before { content: "\e4e2"; }
 .ph-whatsapp-logo::before { content: "\e5d0"; }
 .ph-wifi-slash::before { content: "\e4f2"; }

@@ -42,6 +42,9 @@
 <link rel="modulepreload" href="js/nombre.js">
 <link rel="modulepreload" href="js/marcador.js">
 <link rel="modulepreload" href="js/devocional.js">
+<link rel="modulepreload" href="js/animo.js">
+<link rel="modulepreload" href="js/recordatorio.js">
+<link rel="modulepreload" href="js/respaldo.js">
 </head>
 <body>
 <a class="salto" href="#hoja">Ir al texto</a>
@@ -103,6 +106,7 @@
       <div class="hoja hoja-plana">
         <h1 class="titulo">Mis notas</h1>
         <p class="ayuda">Se guardan solo en este aparato.</p>
+        <div id="copiaFila"></div>
         <div id="notasLista"></div>
       </div>
     </section>
@@ -230,6 +234,14 @@
     <button type="button" class="btn-icono" data-cerrar aria-label="Cerrar"><i class="ph-bold ph-x" aria-hidden="true"></i></button>
   </div>
   <div class="panel-cuerpo" id="instalarCuerpo"></div>
+</section>
+
+<section class="panel panel-bajo" id="panelExtra" role="dialog" aria-modal="true" aria-labelledby="extraTit" hidden>
+  <div class="panel-cab">
+    <div class="panel-tit"><h2 id="extraTit"></h2></div>
+    <button type="button" class="btn-icono" data-cerrar aria-label="Cerrar"><i class="ph-bold ph-x" aria-hidden="true"></i></button>
+  </div>
+  <div class="panel-cuerpo" id="extraCuerpo"></div>
 </section>
 
 <div class="aviso" id="aviso" role="status" hidden></div>

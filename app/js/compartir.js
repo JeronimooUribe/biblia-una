@@ -30,6 +30,11 @@ export function crearCompartir(A) {
     if (navigator.share) { try { await navigator.share({ text: txt }); A.cerrarPanel(); return; } catch (e) { if (e.name === 'AbortError') return; } }
     window.open(`https://wa.me/?text=${encodeURIComponent(txt)}`, '_blank', 'noopener');
   }
+  function bajar(f) { const a = el('a', { href: URL.createObjectURL(f), download: f.name }); document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 9000); }
+  async function entregar(f) { // «enviado», «bajado» o null si la persona lo cerró
+    try { if (navigator.canShare?.({ files: [f] })) { await navigator.share({ files: [f] }); return 'enviado'; } } catch (e) { if (e.name === 'AbortError') return null; }
+    bajar(f); return 'bajado';
+  }
   async function abrir(lib, c, v) {
     const ver = A.baseDe(lib), T = await A.textoLibro(ver, lib).catch(() => null);
     if (!T) { A.aviso('No se pudo traer el versículo. Revisa la conexión.'); return; }
@@ -51,7 +56,7 @@ export function crearCompartir(A) {
       try {
         if (navigator.canShare?.({ files: [archivo] })) { await navigator.share({ files: [archivo], text: enTexto() }); A.cerrarPanel(); return; }
       } catch (e) { if (e.name === 'AbortError') return; }
-      const a = el('a', { href: URL.createObjectURL(archivo), download: archivo.name }); document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 9000);
+      bajar(archivo);
       A.aviso('Imagen guardada en Descargas.');
     };
     const texto = () => enviar(enTexto());
@@ -62,5 +67,5 @@ export function crearCompartir(A) {
         el('button', { class: 'btn btn-txt', type: 'button', onclick: () => A.copiar(enTexto(), 'Versículo copiado') }, icono('copy'), 'Copiar')));
     A.abrirPanel('#panelCompartir'); cuerpo.scrollTop = 0; pon();
   }
-  return { abrir, enviar };
+  return { abrir, enviar, bajar, entregar };
 }

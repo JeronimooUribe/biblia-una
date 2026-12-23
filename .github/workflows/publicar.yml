@@ -27,6 +27,8 @@ jobs:
         run: node herramientas/armar-planes.mjs --probar
       - name: Devocionales (cada cita existe)
         run: node herramientas/armar-devocionales.mjs --probar
+      - name: Copia y recuperación (no se pierde nada)
+        run: node herramientas/respaldo.test.mjs
       - name: Rutas de razonar y marcas en la hoja
         run: node herramientas/razonar.test.mjs
       - name: Numeración de versiones
