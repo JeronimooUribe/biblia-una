@@ -24,6 +24,12 @@ function dibujar(lienzo, { texto, cita, version, estilo }) {
 export function crearCompartir(A) {
   const { el, icono, $ } = A, cuerpo = $('#compartirCuerpo');
   let estilo = A.guardado.leer('una:tarjeta', 'papel'); if (!ESTILOS[estilo]) estilo = 'papel';
+  // El menú de compartir del teléfono; si no hay, WhatsApp.
+  async function enviar(que) {
+    const txt = await Promise.resolve(que).catch(() => null); if (!txt) { A.aviso('No se pudo traer el texto. Revisa la conexión.'); return; }
+    if (navigator.share) { try { await navigator.share({ text: txt }); A.cerrarPanel(); return; } catch (e) { if (e.name === 'AbortError') return; } }
+    window.open(`https://wa.me/?text=${encodeURIComponent(txt)}`, '_blank', 'noopener');
+  }
   async function abrir(lib, c, v) {
     const ver = A.baseDe(lib), T = await A.textoLibro(ver, lib).catch(() => null);
     if (!T) { A.aviso('No se pudo traer el versículo. Revisa la conexión.'); return; }
@@ -48,10 +54,7 @@ export function crearCompartir(A) {
       const a = el('a', { href: URL.createObjectURL(archivo), download: archivo.name }); document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 9000);
       A.aviso('Imagen guardada en Descargas.');
     };
-    const texto = async () => {
-      if (navigator.share) { try { await navigator.share({ text: enTexto() }); A.cerrarPanel(); return; } catch (e) { if (e.name === 'AbortError') return; } }
-      window.open(`https://wa.me/?text=${encodeURIComponent(enTexto())}`, '_blank', 'noopener');
-    };
+    const texto = () => enviar(enTexto());
     const puede = !!navigator.canShare;
     cuerpo.replaceChildren(lienzo, el('div', { class: 'perilla' }, el('span', { text: 'Versículos' }), menos, num, mas), tonos,
       el('div', { class: 'pila' }, el('button', { class: 'btn btn-pri btn-ancho', type: 'button', onclick: imagen }, icono(puede ? 'share-network' : 'download-simple'), puede ? 'Enviar imagen' : 'Descargar imagen'),
@@ -59,5 +62,5 @@ export function crearCompartir(A) {
         el('button', { class: 'btn btn-txt', type: 'button', onclick: () => A.copiar(enTexto(), 'Versículo copiado') }, icono('copy'), 'Copiar')));
     A.abrirPanel('#panelCompartir'); cuerpo.scrollTop = 0; pon();
   }
-  return { abrir };
+  return { abrir, enviar };
 }

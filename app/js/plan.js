@@ -30,13 +30,17 @@ export function crearPlan(A) {
     const t = ++turno, caja = $('#hoyCaja');
     const espera = setTimeout(() => { if (t === turno) caja.replaceChildren(A.esqueleto(6)); }, 300);
     let nodos;
-    try { await planes(); nodos = await (en === 'planes' ? listaPlanes() : en === 'dia' ? dia() : en === 'fin' ? fin() : hoy()); }
+    try { await planes(); nodos = await (en === 'planes' ? listaPlanes() : en === 'dia' ? dia() : en === 'fin' ? fin() : en === 'mapa' ? mapa() : en === 'devo' ? A.devocional().pantalla(ir) : en === 'devos' ? A.devocional().lista(ir) : en === 'libro' ? A.marcador().delLibro(libroVisto, irMapa, async (foco) => { const y = scrollY; if (await pintar()) { window.scrollTo(0, y); if (foco) $(`#hoyCaja ${foco}`)?.focus({ preventScroll: true }); } }) : hoy()); }
     catch (e) { console.error(e); nodos = [A.cajaError('No se pudo abrir la lectura. Revisa la conexión.', 'Reintentar', pintar)]; }
     clearTimeout(espera); if (t !== turno) return false;
     caja.replaceChildren(...nodos.flat(Infinity).filter(Boolean), el('div', { class: 'fin-vista' }));
     A.vigilarFin(); return true;
   }
   const ir = (a) => { A.callar(); en = a; return pintar().then((si) => { if (si) { window.scrollTo({ top: 0 }); A.anunciar($('#hoyCaja')); } }); };
+  let libroVisto = null;
+  const hechosPlanes = () => P.flatMap((p) => Object.entries(hechos(p)).filter(([i]) => p.dias[i]).map(([i, f]) => [`${p.id}.${i}`, p.dias[i].r, f]));
+  const irMapa = (a) => { if (a && a !== 'mapa') { libroVisto = a; return ir('libro'); } return ir(a || 'hoy'); };
+  const mapa = async () => { await A.marcador().sumarPlanes(hechosPlanes()); return A.marcador().mapa(irMapa); };
   const abrirDia = (i, paso) => { if (mio.dia !== i) mio.paso = 0; mio.dia = i; if (paso != null) mio.paso = paso; guardar(); return ir('dia'); };
   const abrirPlan = (id) => { if (id !== mio.plan) { mio.plan = id; mio.dia = null; mio.paso = 0; guardar(); } return ir('hoy'); };
 
@@ -57,10 +61,13 @@ export function crearPlan(A) {
           : [boton(sigueAhi ? `Seguir en el paso ${mio.paso + 1} de 4` : 'Empezar la lectura', () => abrirDia(i), 'btn btn-pri btn-ancho', null, 'arrow-right'),
             el('p', { class: 'ayuda dato', text: `${cita(d.r)} · ${min} ${min === 1 ? 'minuto' : 'minutos'} de lectura` })]);
     }
-    const donde = A.donde();
-    return [arriba, el('h2', { class: 'tema-est', text: 'También puedes' }), el('ul', { class: 'lista lista-est' },
-      donde ? fila('book-open', `Seguir en ${A.refLarga(donde.lib, donde.c, donde.v)}`, 'Donde ibas leyendo por tu cuenta', () => A.seguirLeyendo())
+    const donde = A.donde(), MK = A.marcador(), m = MK.en();
+    await MK.sumarPlanes(hechosPlanes()); const n66 = MK.total(), devo = await A.devocional().fila(fila, ir).catch(() => null);
+    return [arriba, el('h2', { class: 'tema-est', text: 'También puedes' }), el('ul', { class: 'lista lista-est' }, devo,
+      m ? fila('bookmark-simple', `Seguir en ${MK.cita(m)}`, 'Ahí dejaste tu marcador', () => MK.abrir())
+        : donde ? fila('book-open', `Seguir en ${A.refLarga(donde.lib, donde.c, donde.v)}`, 'Donde ibas leyendo por tu cuenta', () => A.seguirLeyendo())
         : fila('book-open', 'Leer por tu cuenta', 'Escoge un libro y un capítulo', () => A.escogerLugar()),
+      fila('chart-bar', 'Dónde voy en la Biblia', n66 ? `${MK.cuenta(n66)} leídos` : 'Tu marcador y los capítulos que ya leíste', () => ir('mapa')),
       fila('question', 'Una pregunta para pensar', 'Un detalle del texto que no cuadra a primera vista', () => A.preguntaDelDia()),
       i === null ? null : fila('list', 'Cambiar de plan', `${P.length} planes, de 5 a 16 días`, () => ir('planes')),
       A.filaInstalar(fila)), A.estadoSinInternet()];
@@ -124,10 +131,10 @@ export function crearPlan(A) {
     return el('div', { class: 'opciones cortas dos-textos', role: 'group', 'aria-label': 'Traducción' }, [...l, ...(otra ? [[otra.id, otra.n]] : [])].map(([id, n]) => el('button', { class: 'opcion', type: 'button', 'aria-pressed': String(S.base === id), onclick: () => { A.callar(); A.ponerBase(id); pintar(); } }, el('span', { text: n }))));
   }
   return {
-    pintar, hoy: () => { en = 'hoy'; },
+    pintar, hoy: () => { en = 'hoy'; }, en: (x) => { en = x; },
     enRaiz: () => en === 'hoy',
     // El botón Atrás del teléfono: un paso atrás dentro del día, y luego a Hoy.
-    atras() { if (en === 'hoy') return false; if (en === 'dia' && mio.paso) mover(mio.paso - 1); else ir('hoy'); return true; },
+    atras() { if (en === 'hoy') return false; if (en === 'dia' && mio.paso) mover(mio.paso - 1); else if (en === 'libro') ir('mapa'); else if (en === 'devo' && A.devocional().atras()) ir('devo'); else ir('hoy'); return true; },
     respuestas: async () => { if (!Object.keys(mio.resp).length) return []; await planes(); return Object.entries(mio.resp).map(([k, r]) => { const [id, i] = k.split('.'), p = P.find((y) => y.id === id), d = p?.dias[i]; return d ? { t: d.piensa, pie: `${p.t}, día ${+i + 1}`, x: r.x, f: r.f, fn: () => { mio.plan = id; mio.dia = +i; mio.paso = 2; guardar(); en = 'dia'; A.mostrar('hoy'); } } : null; }).filter(Boolean); },
   };
 }

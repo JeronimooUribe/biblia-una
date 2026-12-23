@@ -592,3 +592,31 @@ button.senal { min-height: 44px; border-radius: 22px; }
 .pasos { margin: 0 0 16px; padding: 0; list-style: none; counter-reset: p; display: grid; gap: 16px; }
 .pasos li { counter-increment: p; display: grid; grid-template-columns: 32px 1fr; gap: 12px; line-height: 1.6; }
 .pasos li::before { content: counter(p); width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%; background: var(--tinta); color: var(--papel); font-weight: 600; font-size: .875rem; }
+
+/* ---------- Marcador y capítulos leídos ---------- */
+.cinta { display: flex; align-items: center; gap: 8px; margin: 16px 0 4px; padding-bottom: 4px; border-bottom: 2px solid var(--rojo-700); font: 600 .875rem/1.25rem var(--ui); color: var(--rojo-700); }
+.cap-leido { margin-top: 32px; }
+.cap-leido + .pie-cap { margin-top: 16px; }
+.cap-leido .btn[aria-pressed="true"] { background: var(--ok-100); border-color: var(--ok-800); color: var(--ok-800); }
+.cuenta-leida { margin: 32px 0 8px; font: 400 1rem/1.5rem var(--ui); font-variant-numeric: tabular-nums; }
+.titulo + .cuenta-leida { margin-top: 0; }
+#hoyCaja .avance + .ayuda { margin-bottom: 16px; }
+.tema-est + .rejilla { margin-top: 16px; }
+.rejilla.libros-leidos { grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); }
+.libros-leidos button { position: relative; display: grid; gap: 2px; align-content: start; min-height: 64px; padding-bottom: 16px; overflow: hidden; }
+.libros-leidos small { display: flex; align-items: center; gap: 4px; font: 400 .8125rem/1.25rem var(--ui); color: var(--tinta-2); font-variant-numeric: tabular-nums; }
+.libros-leidos .completo small { color: var(--ok-800); font-weight: 600; }
+.libros-leidos .raya { position: absolute; left: 0; right: 0; bottom: 0; height: 6px; background: var(--linea); }
+.libros-leidos .raya::before { content: ''; display: block; height: 100%; background: var(--rojo-700); transform-origin: left; transform: scaleX(var(--p, 0)); }
+.rejilla-num button.leido { display: inline-flex; align-items: center; justify-content: center; gap: 4px; padding-inline: 4px; background: var(--ok-100); color: var(--ok-800); }
+.rejilla-num button.leido i { font-size: .75rem; }
+.todo-libro { margin-top: 24px; }
+@media (max-width: 479px) { .acciones button { flex-direction: column; gap: 2px; min-height: 52px; padding: 4px; font-size: .8125rem; } .acciones i { font-size: 1.125rem; } }
+
+/* ---------- Devocional ---------- */
+.video { aspect-ratio: 16 / 9; margin: 0 0 16px; border-radius: var(--r2); overflow: hidden; background: #1d1c1a; }
+.video iframe { display: block; width: 100%; height: 100%; border: 0; }
+.video-poner { display: grid; place-content: center; justify-items: center; gap: 4px; width: 100%; height: 100%; background: none; border: 0; color: #f1eee7; font: 400 1rem/1.5rem var(--ui); }
+.video-poner i { display: grid; place-content: center; width: 56px; height: 56px; margin-bottom: 8px; border-radius: 50%; background: #c8352c; color: #fff; font-size: 1.5rem; }
+.video-poner:active i { transform: scale(.96); }
+.oracion { margin: 16px 0 24px; font: 400 calc(var(--tam) * 1.05)/1.6 var(--txt); }

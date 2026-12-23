@@ -63,10 +63,12 @@
 .ph-book-bookmark::before { content: "\e0e4"; }
 .ph-book-open::before { content: "\e0e6"; }
 .ph-book-open-text::before { content: "\e8f2"; }
+.ph-bookmark-simple::before { content: "\e0ea"; }
 .ph-calendar-check::before { content: "\e712"; }
 .ph-caret-down::before { content: "\e136"; }
 .ph-caret-left::before { content: "\e138"; }
 .ph-caret-right::before { content: "\e13a"; }
+.ph-chart-bar::before { content: "\e150"; }
 .ph-chat-circle-text::before { content: "\e16e"; }
 .ph-chats::before { content: "\e17c"; }
 .ph-check::before { content: "\e182"; }

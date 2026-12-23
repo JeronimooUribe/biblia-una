@@ -8,7 +8,9 @@ import { crearPasaje } from './pasaje.js';
 import { crearPlan } from './plan.js';
 import { crearCompartir } from './compartir.js';
 import { crearAparato } from './aparato.js';
-import { NOMBRE } from './nombre.js';
+import { NOMBRE, enlaceDe } from './nombre.js';
+import { crearMarcador } from './marcador.js';
+import { crearDevocional } from './devocional.js';
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -214,12 +216,13 @@ async function pintarCapitulo({ enfocar = false } = {}) {
     });
     if (!vv.length) frag.append(cajaError('Este capítulo no está en esta traducción.', 'Elegir otro capítulo', abrirLugar));
     const ant = vecino(-1), sig = vecino(1);
+    const yaLeido = MK.botonLeido(S.libro, S.cap, sig); if (yaLeido && vv.length) frag.append(yaLeido);
     frag.append(el('div', { class: 'pie-cap' },
       ant ? el('button', { class: 'btn btn-sec', type: 'button', onclick: () => ir(ant.lib, ant.c) }, icono('arrow-left'), `${libro(ant.lib).ab} ${ant.c}`) : null,
       sig ? el('button', { class: 'btn btn-pri', type: 'button', onclick: () => ir(sig.lib, sig.c) }, `Seguir en ${libro(sig.lib).ab} ${sig.c}`, icono('arrow-right')) : null,
     ), el('div', { id: 'finHoja' }));
     hoja.replaceChildren(frag); pintada = `${S.libro}.${S.cap}`;
-    vigilarFin(); vigilarLugar(); llenarReferencias(base);
+    MK.pintarCinta(); vigilarFin(); vigilarLugar(); llenarReferencias(base);
     if (S.vers) marcarSel(enfocar);
     else if (enfocar) window.scrollTo({ top: 0 });
   } catch (e) {
@@ -342,6 +345,7 @@ function mostrarVista(v) {
   if (v !== 'razonar') turnoCaja.n++;
   document.title = `${VISTAS[v] || `${libro(S.libro).n} ${S.cap}`} · ${NOMBRE}`;
   for (const s of $$('.vista')) s.hidden = s.id !== `vista-${v}`;
+  for (const c of $$('.video')) if (c.querySelector('iframe')) c.replaceChildren(); // un video escondido seguiría sonando
   for (const b of $$('#nav button')) { if (b.dataset.vista === (v === 'estudios' ? 'razonar' : v)) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); }
   $('#barra').dataset.vista = v;
   if (v !== 'leer') { cerrarEstudio(); $('#bajar').hidden = true; }
@@ -507,6 +511,8 @@ $('#estResaltar').addEventListener('click', () => {
   guardarNotas(); const p = $(`#v${S.vers}`, hoja); if (p) { if (c) p.dataset.color = c; else delete p.dataset.color; }
   pintarResaltar(); if (S.tab === 'nota') pintarEstudio();
 });
+$('#estMarcador').addEventListener('click', () => MK.alternar(S.libro, S.cap, S.vers, pintarMarcador));
+function pintarMarcador() { if (S.vers) $('#estMarcador').setAttribute('aria-pressed', String(MK.esAqui(S.libro, S.cap, S.vers))); }
 function pintarResaltar() { const si = !!notas[clave(S.libro, S.cap, S.vers)]?.c; $('#estResaltar').setAttribute('aria-pressed', String(si)); $('#estResaltar span').textContent = si ? 'Resaltado' : 'Resaltar'; }
 $('#estCopiar').addEventListener('click', () => { const { libro: l, cap: c, vers: v } = S; copiar(verso(baseDe(l), l, c, v).then((t) => `${t}\n${refLarga(l, c, v)} (${version(baseDe(l)).n})`), 'Versículo copiado'); });
 $('#estAmpliar').addEventListener('click', () => {
@@ -520,7 +526,7 @@ async function pintarEstudio() {
   const mio = ++turnoEst;
   cortarIA?.abort();
   const { libro: lib, cap: c, vers: v } = S;
-  $('#estRef').textContent = refLarga(lib, c, v); pintarResaltar();
+  $('#estRef').textContent = refLarga(lib, c, v); pintarResaltar(); pintarMarcador();
   const base = baseDe(lib);
   verso(base, lib, c, v).then((t) => { if (mio === turnoEst) $('#estTxt').textContent = t; });
   for (const b of $$('#tabs button')) b.setAttribute('aria-selected', String(b.dataset.tab === S.tab));
@@ -875,7 +881,7 @@ function pintarLasNotas(concl, esperando = false) {
 const copiarTodo = (pasajes, concl, orden) => copiar(todoLoMio(pasajes, concl, orden), 'Copiado. Pégalo donde lo quieras guardar');
 async function todoLoMio(pasajes, concl, orden) {
   const vv = await Promise.all(orden.map(async ([k, n]) => { const x = partirRef(k); return `${refLarga(x.lib, x.c, x.v)}: ${await verso(baseDe(x.lib), x.lib, x.c, x.v)}${n.n ? `\nMi nota: ${n.n}` : ''}`; }));
-  const partes = [['MIS ESTUDIOS', await Promise.all(pasajes.map((x) => MP.enTexto(x.k)))], ['MIS CONCLUSIONES', concl.map((x) => `${x.t}\n${x.pie}${x.x ? `\n${x.x}` : ''}`)], ['VERSÍCULOS MARCADOS', vv]].filter(([, l]) => l.length);
+  const partes = [['POR DÓNDE VOY', MK.hay() ? [MK.enTexto().split('\n')[0]] : []], ['MIS ESTUDIOS', await Promise.all(pasajes.map((x) => MP.enTexto(x.k)))], ['MIS CONCLUSIONES', concl.map((x) => `${x.t}\n${x.pie}${x.x ? `\n${x.x}` : ''}`)], ['VERSÍCULOS MARCADOS', vv]].filter(([, l]) => l.length);
   return partes.map(([t, l]) => `${t}\n\n${l.join('\n\n')}`).join('\n\n\n');
 }
 // «que» puede ser una promesa: el portapapeles se pide dentro del toque (Safari lo exige) y el texto llega después.
@@ -994,7 +1000,7 @@ function pasoCapitulo(l) {
   if (l.c === 1) { irElegido(l.id, 1); return; }
   $('#lugarPaso').textContent = 'Paso 2 de 2'; $('#lugarTit').textContent = `${l.n}: elige el capítulo`; $('#lugarAtras').hidden = false;
   $('#lugarCuerpo').replaceChildren(el('div', { class: 'rejilla rejilla-num' }, Array.from({ length: l.c }, (_, i) =>
-    el('button', { type: 'button', class: l.id === S.libro && i + 1 === S.cap ? 'actual' : '', text: i + 1, 'aria-label': `Capítulo ${i + 1}`, onclick: () => irElegido(l.id, i + 1) }))));
+    el('button', { type: 'button', class: `${l.id === S.libro && i + 1 === S.cap ? 'actual' : ''}${MK.leido(l.id, i + 1) ? ' leido' : ''}`, 'aria-label': `Capítulo ${i + 1}${MK.leido(l.id, i + 1) ? ', leído' : ''}`, onclick: () => irElegido(l.id, i + 1) }, String(i + 1), MK.leido(l.id, i + 1) ? icono('check') : null))));
   $('#lugarCuerpo').scrollTop = 0;
 }
 $('#btnLugar').addEventListener('click', abrirLugar);
@@ -1045,13 +1051,14 @@ const A = { $, el, icono, S, guardado, traer, estudios, libro, version, tieneLib
   abrirEstudio: (id, desde, cita) => (cita || !desde?.txt ? abrirEstudioEn(id, desde, cita) : abrirEstudioEn(id, desde)), abrirPasaje: (o) => MP.abrir(o), abrirNotas: () => mostrarVista('notas'),
   abrirEstudios: () => { estActual = null; mostrarVista('estudios'); },
   botonLeer, asomar, abrirPanel, cerrarPanel, ponerBase, seguirLeyendo, escogerLugar: abrirLugar, donde: () => S.donde,
-  compartir: (...x) => COMP.abrir(...x),
+  compartir: (...x) => COMP.abrir(...x), enviarTexto: (t) => COMP.enviar(t), enlaceDe, marcador: () => MK, devocional: () => DV, NOMBRE, volverA: (x) => { PL.en(x); mostrarVista('hoy'); },
+  irA: (lib, c, v) => ir(lib, c).then(() => irAlPunto(v)),
   abrirPregunta: (id, volver) => R.abrir({ tipo: 'pregunta', id }, volver),
   preguntasDe: async (lib, c, a, b) => (await estudios()).hitos.filter((h) => h.e.startsWith('pregunta:')).map((h) => ({ id: h.e.slice(9), t: h.t, x: partirRef(h.r) })).filter(({ x }) => x.lib === lib && x.c === c && x.v >= a && x.v <= b),
   // Una distinta cada día, la misma para todos: sirve para conversarla.
   preguntaDelDia: async () => { const volver = { txt: 'Volver a Hoy', fn: () => mostrarVista('hoy') }; try { const q = (await estudios()).hitos.filter((h) => h.e.startsWith('pregunta:')); const hoy = new Date(); R.abrir({ tipo: 'pregunta', id: q[Math.floor(Date.UTC(hoy.getFullYear(), hoy.getMonth(), hoy.getDate()) / 864e5) * 31 % q.length].e.slice(9) }, volver); } catch { aviso('No se pudo abrir la pregunta. Revisa la conexión.'); } },
   filaInstalar: (hacer) => AP.fila(hacer), estadoSinInternet: () => AP.estado() };
-const R = crearRazonar(A), MP = crearPasaje(A, R), PL = crearPlan(A), COMP = crearCompartir(A), AP = crearAparato(A);
+const R = crearRazonar(A), MP = crearPasaje(A, R), MK = crearMarcador(A), DV = crearDevocional(A), PL = crearPlan(A), COMP = crearCompartir(A), AP = crearAparato(A);
 AP.alCambiar(() => { if (vistaActual === 'hoy' && PL.enRaiz()) PL.pintar(); });
 
 /* ---------- Botón Atrás del teléfono: cierra lo abierto, retrocede y termina en Hoy ---------- */

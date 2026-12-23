@@ -19,6 +19,9 @@ otras traducciones, referencias cruzadas, estudios guiados, herramientas para ra
 | `app/fuentes/`, `app/css/letras.css` | Letras e íconos propios. Los arma `herramientas/armar-letras.py` (correrlo al usar un ícono nuevo). |
 | `app/vista-previa.jpg` | Foto del enlace en WhatsApp. La arma `herramientas/armar-vista-previa.py` desde `vista-previa.html`. |
 | `planes/planes.json` | Los 6 planes (56 días). Se editan aquí y se pasan a la app con `node herramientas/armar-planes.mjs`, que comprueba cada cita. |
+| `app/js/marcador.js` | Marcador fijo, capítulos leídos y la pantalla «Dónde voy». Se guarda solo en el aparato. |
+| `app/js/devocional.js` | Devocional de hoy en 3 pasos (Lee, Mira, Ora). El video es de YouTube y solo carga al tocarlo. |
+| `devocionales/devocionales.json` | Los 31 devocionales. Se editan aquí y se pasan a la app con `node herramientas/armar-devocionales.mjs`; con `--videos` revisa además que cada video siga en YouTube. |
 | `app/js/razonar.js` | Sección Razonar: preguntas con botones, choques entre textos, un hecho en varios evangelios, hilo del argumento. |
 | `app/js/pasaje.js` | «Estudia un pasaje tú»: 7 pasos sobre los versículos que uno escoja. |
 | `app/js/hilo.js` | Encuentra en el original las palabras que unen ideas (porque, por tanto, para que, si, pero). |
@@ -46,7 +49,7 @@ otras traducciones, referencias cruzadas, estudios guiados, herramientas para ra
 
 1. Probar en el PC: servidor `biblia-una` (puerto 4610) → http://localhost:4610
 2. Si cambian las fuentes o las traducciones: `node herramientas/armar-datos.mjs`
-3. Pruebas: `node herramientas/numeracion.test.mjs`, `pronunciacion-hebreo.test.mjs`, `pronunciacion-griego.test.mjs`, `armar-partes.test.mjs`, `stendal.test.mjs`, `razonar.test.mjs` y `node herramientas/armar-planes.mjs --probar`.
+3. Pruebas: `node herramientas/numeracion.test.mjs`, `pronunciacion-hebreo.test.mjs`, `pronunciacion-griego.test.mjs`, `armar-partes.test.mjs`, `stendal.test.mjs`, `razonar.test.mjs`, `node herramientas/armar-planes.mjs --probar` y `node herramientas/armar-devocionales.mjs --probar`.
 4. Al publicar cambios: subir `VERSION` en `app/sw.js` para que los teléfonos reciban lo nuevo.
 5. Publicar: correr en el PC las pruebas que usan `fuentes/` (`armar-partes.test.mjs`, `stendal.test.mjs`), hacer commit y `git push`. GitHub corre las demás pruebas y, si pasan, publica en https://jeronimoouribe.github.io/biblia-una/ (1 a 3 minutos).
 6. Si cambia el servidor de la IA (`api/` o `app/js/reglas-ia.js`): `node herramientas/ia-servidor.test.mjs` y luego `netlify deploy --prod --site una-biblia-ia --dir api/public`. Cada publicación ahí gasta 15 de los 300 créditos gratis del mes.
