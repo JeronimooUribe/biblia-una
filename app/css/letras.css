@@ -1,0 +1,122 @@
+/* Letras e íconos propios: nada se pide a otros servidores. Figtree, Literata y Noto Serif Hebrew (SIL OFL 1.1); Phosphor Icons (MIT), solo los que se usan. Se arma con herramientas/armar-letras.py */
+@font-face {
+  font-family: 'Figtree';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(../fuentes/figtree-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Literata';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(../fuentes/literata-greek-ext.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+@font-face {
+  font-family: 'Literata';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(../fuentes/literata-greek.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+@font-face {
+  font-family: 'Literata';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(../fuentes/literata-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Literata';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(../fuentes/literata-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Noto Serif Hebrew';
+  font-style: normal;
+  font-weight: 400 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../fuentes/noto-hebrew.woff2) format('woff2');
+  unicode-range: U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+}
+@font-face { font-family: "Phosphor-Bold"; src: url(../fuentes/iconos.woff2) format("woff2"); font-display: block; }
+.ph-bold { font-family: "Phosphor-Bold" !important; font-style: normal; font-weight: normal; line-height: 1; speak: never; text-transform: none; -webkit-font-smoothing: antialiased; }
+.ph-arrow-bend-down-right::before { content: "\e01a"; }
+.ph-arrow-bend-up-left::before { content: "\e024"; }
+.ph-arrow-counter-clockwise::before { content: "\e038"; }
+.ph-arrow-down::before { content: "\e03e"; }
+.ph-arrow-left::before { content: "\e058"; }
+.ph-arrow-right::before { content: "\e06c"; }
+.ph-arrow-u-up-left::before { content: "\e08a"; }
+.ph-arrows-in-simple::before { content: "\e09e"; }
+.ph-arrows-left-right::before { content: "\e0a0"; }
+.ph-arrows-out-simple::before { content: "\e0a6"; }
+.ph-book-bookmark::before { content: "\e0e4"; }
+.ph-book-open::before { content: "\e0e6"; }
+.ph-book-open-text::before { content: "\e8f2"; }
+.ph-calendar-check::before { content: "\e712"; }
+.ph-caret-down::before { content: "\e136"; }
+.ph-caret-left::before { content: "\e138"; }
+.ph-caret-right::before { content: "\e13a"; }
+.ph-chat-circle-text::before { content: "\e16e"; }
+.ph-chats::before { content: "\e17c"; }
+.ph-check::before { content: "\e182"; }
+.ph-check-circle::before { content: "\e184"; }
+.ph-cloud-check::before { content: "\e1b0"; }
+.ph-columns::before { content: "\e546"; }
+.ph-copy::before { content: "\e1ca"; }
+.ph-device-mobile::before { content: "\e1e0"; }
+.ph-dots-three-vertical::before { content: "\e208"; }
+.ph-download-simple::before { content: "\e20c"; }
+.ph-equals::before { content: "\e21c"; }
+.ph-export::before { content: "\eaf0"; }
+.ph-git-branch::before { content: "\e278"; }
+.ph-heart::before { content: "\e2a8"; }
+.ph-highlighter::before { content: "\ec76"; }
+.ph-highlighter-circle::before { content: "\e632"; }
+.ph-house::before { content: "\e2c2"; }
+.ph-image::before { content: "\e2ca"; }
+.ph-info::before { content: "\e2ce"; }
+.ph-lightbulb::before { content: "\e2dc"; }
+.ph-list::before { content: "\e2f0"; }
+.ph-list-checks::before { content: "\eadc"; }
+.ph-magnifying-glass::before { content: "\e30c"; }
+.ph-minus::before { content: "\e32a"; }
+.ph-note::before { content: "\e348"; }
+.ph-note-pencil::before { content: "\e34c"; }
+.ph-path::before { content: "\e39c"; }
+.ph-pi::before { content: "\ec80"; }
+.ph-play::before { content: "\e3d0"; }
+.ph-plus::before { content: "\e3d4"; }
+.ph-plus-square::before { content: "\ed4a"; }
+.ph-puzzle-piece::before { content: "\e596"; }
+.ph-question::before { content: "\e3e8"; }
+.ph-quotes::before { content: "\e660"; }
+.ph-radio::before { content: "\e77e"; }
+.ph-scales::before { content: "\e750"; }
+.ph-share-network::before { content: "\e408"; }
+.ph-signpost::before { content: "\e89c"; }
+.ph-speaker-high::before { content: "\e44a"; }
+.ph-speaker-low::before { content: "\e44c"; }
+.ph-stack::before { content: "\e466"; }
+.ph-stop::before { content: "\e46c"; }
+.ph-sun::before { content: "\e472"; }
+.ph-sun-horizon::before { content: "\e5b6"; }
+.ph-tabs::before { content: "\e778"; }
+.ph-target::before { content: "\e47c"; }
+.ph-text-aa::before { content: "\e6ee"; }
+.ph-translate::before { content: "\e4a2"; }
+.ph-trash::before { content: "\e4a6"; }
+.ph-warning-circle::before { content: "\e4e2"; }
+.ph-whatsapp-logo::before { content: "\e5d0"; }
+.ph-wifi-slash::before { content: "\e4f2"; }
+.ph-x::before { content: "\e4f6"; }

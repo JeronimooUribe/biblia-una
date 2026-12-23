@@ -51,7 +51,7 @@ export function crearPasaje(A, R) {
     catch (x) { console.error(x); nodos = [A.cajaError('No se pudo abrir este paso. Revisa la conexión.', 'Reintentar', pintar)]; }
     clearTimeout(espera); if (t !== T.n) return;
     const salir = () => { const f = regreso; regreso = null; if (f) f.fn(); else R.inicio(); };
-    caja.replaceChildren(...[el('button', { class: 'btn btn-txt', type: 'button', onclick: salir }, icono('arrow-left'), regreso?.txt || 'Razonar'),
+    caja.replaceChildren(...[el('button', { class: 'btn btn-txt', type: 'button', onclick: salir }, icono('arrow-left'), regreso?.txt || 'Estudiar'),
       el('p', { class: 'paso', text: `Paso ${e.paso + 1} de ${PASOS.length}${e.paso ? ` · ${nombre(e)}` : ''}` }), el('h1', { class: 'titulo', text: e.paso === 1 && !enEspanol(e).length ? 'Léelo dos veces' : PASOS[e.paso] }), ...nodos, el('div', { class: 'fin-vista' })].flat(Infinity).filter(Boolean));
     window.scrollTo({ top: 0 }); A.vigilarFin(); A.anunciar(caja);
   }

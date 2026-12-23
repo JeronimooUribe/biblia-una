@@ -4,7 +4,7 @@ PWA para leer la Biblia en una sola hoja y estudiar cada versículo sin salir de
 original hebreo o griego palabra por palabra (con audio, piezas, raíces y dónde más aparece),
 otras traducciones, referencias cruzadas, estudios guiados, herramientas para razonar con botones, preguntas a la IA con varios puntos de vista y notas propias. Gratis, sin cuenta, sin publicidad.
 
-> El nombre «Una» es provisional («que en una esté todo»). Lo decide Jerónimo.
+> El nombre «Una» es provisional («que en una esté todo»). Lo decide Jerónimo. Para cambiarlo: `app/js/nombre.js`, `app/index.html` (títulos y vista previa), `app/manifest.webmanifest` y `herramientas/vista-previa.html`. Las llaves `una:*` del aparato y las cachés `una-*` NO se renombran: ahí viven las notas de la gente.
 
 ## Dónde está cada cosa
 
@@ -12,6 +12,13 @@ otras traducciones, referencias cruzadas, estudios guiados, herramientas para ra
 |---|---|
 | `app/` | La app completa (HTML, CSS y JS sin compilar). Es lo que se publica. |
 | `app/js/app.js` | Toda la pantalla: hoja, panel de estudio, buscador, notas, ajustes. |
+| `app/js/plan.js` | Pantalla «Hoy»: plan guiado, cada día en 4 pasos (Lee, Mira, Piensa, Llévate un versículo). |
+| `app/js/compartir.js` | Compartir un versículo como imagen o como texto con enlace. |
+| `app/js/aparato.js` | Instalar en el celular y guardar los 66 libros para leer sin internet. |
+| `app/js/nombre.js` | Nombre y enlace público de la app. |
+| `app/fuentes/`, `app/css/letras.css` | Letras e íconos propios. Los arma `herramientas/armar-letras.py` (correrlo al usar un ícono nuevo). |
+| `app/vista-previa.jpg` | Foto del enlace en WhatsApp. La arma `herramientas/armar-vista-previa.py` desde `vista-previa.html`. |
+| `planes/planes.json` | Los 6 planes (56 días). Se editan aquí y se pasan a la app con `node herramientas/armar-planes.mjs`, que comprueba cada cita. |
 | `app/js/razonar.js` | Sección Razonar: preguntas con botones, choques entre textos, un hecho en varios evangelios, hilo del argumento. |
 | `app/js/pasaje.js` | «Estudia un pasaje tú»: 7 pasos sobre los versículos que uno escoja. |
 | `app/js/hilo.js` | Encuentra en el original las palabras que unen ideas (porque, por tanto, para que, si, pero). |
@@ -39,7 +46,7 @@ otras traducciones, referencias cruzadas, estudios guiados, herramientas para ra
 
 1. Probar en el PC: servidor `biblia-una` (puerto 4610) → http://localhost:4610
 2. Si cambian las fuentes o las traducciones: `node herramientas/armar-datos.mjs`
-3. Pruebas: `node herramientas/numeracion.test.mjs`, `pronunciacion-hebreo.test.mjs`, `pronunciacion-griego.test.mjs`, `armar-partes.test.mjs`, `stendal.test.mjs`, `razonar.test.mjs`.
+3. Pruebas: `node herramientas/numeracion.test.mjs`, `pronunciacion-hebreo.test.mjs`, `pronunciacion-griego.test.mjs`, `armar-partes.test.mjs`, `stendal.test.mjs`, `razonar.test.mjs` y `node herramientas/armar-planes.mjs --probar`.
 4. Al publicar cambios: subir `VERSION` en `app/sw.js` para que los teléfonos reciban lo nuevo.
 5. Publicar: correr en el PC las pruebas que usan `fuentes/` (`armar-partes.test.mjs`, `stendal.test.mjs`), hacer commit y `git push`. GitHub corre las demás pruebas y, si pasan, publica en https://jeronimoouribe.github.io/biblia-una/ (1 a 3 minutos).
 6. Si cambia el servidor de la IA (`api/` o `app/js/reglas-ia.js`): `node herramientas/ia-servidor.test.mjs` y luego `netlify deploy --prod --site una-biblia-ia --dir api/public`. Cada publicación ahí gasta 15 de los 300 créditos gratis del mes.
@@ -53,8 +60,8 @@ panel de estudio (`tab...` en `app.js`) y, si aplica, un interruptor en «Capas�
 ## Formato de los datos
 
 - `indice.json`: libros, versiones y fuentes.
-- `v/<versión>/<LIBRO>.json`: capítulos → versículos (texto). Solo rv1909 y blm.
-- `v/otros/<LIBRO>.json`: las demás traducciones juntas, `{versión: capítulos}` (la página publicada admite máximo 512 archivos).
+- `v/<versión>/<LIBRO>.json`: capítulos → versículos (texto). Solo rv1909, blm y bes.
+- `v/otros/<LIBRO>.json`: las demás traducciones juntas, `{versión: capítulos}` (se juntaron cuando la app vivía en Claude, que admite 512 archivos; el enlace público no tiene ese tope).
 - `v/antiguas/<LIBRO>.json`: igual, con las traducciones antiguas (`fuentes/extra/versiones.json`).
 - `conc/<H0…G5>.json`: concordancia. Strong → `{r: posiciones (diferencias), k: índice de traducción, t: [traducción, veces]}`.
 - `estudios.json`: estudios y marcas. Una marca lleva a un estudio (`pactos`), a una pregunta (`camino:obras`) o a un choque (`choque:judas`).

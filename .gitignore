@@ -1,4 +1,4 @@
-fuentes/
+/fuentes/
 node_modules/
 .env*
 .netlify/

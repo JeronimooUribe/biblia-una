@@ -1,4 +1,4 @@
 { "name": "Una · Biblia de estudio", "short_name": "Una", "lang": "es", "start_url": "./", "scope": "./", "display": "standalone",
   "background_color": "#ffffff", "theme_color": "#ffffff",
   "description": "La Biblia en una sola hoja: original palabra por palabra, traducciones, referencias, preguntas y notas.",
-  "icons": [ { "src": "icono-192.png", "sizes": "192x192", "type": "image/png" }, { "src": "icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }, { "src": "icono.svg", "sizes": "any", "type": "image/svg+xml" } ] }
+  "icons": [ { "src": "icono-192.png", "sizes": "192x192", "type": "image/png" }, { "src": "icono-512.png", "sizes": "512x512", "type": "image/png" }, { "src": "icono-mascara-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }, { "src": "icono.svg", "sizes": "any", "type": "image/svg+xml" } ] }

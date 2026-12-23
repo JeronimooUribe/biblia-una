@@ -5,6 +5,10 @@ import { conectores, sinDecidir, TIPOS } from './hilo.js';
 import { cambios } from './comparar.js';
 import { crearRazonar } from './razonar.js';
 import { crearPasaje } from './pasaje.js';
+import { crearPlan } from './plan.js';
+import { crearCompartir } from './compartir.js';
+import { crearAparato } from './aparato.js';
+import { NOMBRE } from './nombre.js';
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -35,12 +39,12 @@ const guardado = {
 };
 const PREFS = 'una:prefs', NOTAS = 'una:notas';
 const S = Object.assign(
-  { libro: 'MAT', cap: 28, vers: null, base: null, comp: null, capas: { orig: false, comp: false, ref: false, hilo: false }, nRef: 3, marcar: true, vistaVers: 'todas', letras: 'es', voz: 'auto', tam: 18, tema: 'auto', tab: 'orig' },
+  { libro: 'MRK', cap: 1, vers: null, donde: null, base: null, comp: null, capas: { orig: false, comp: false, ref: false, hilo: false }, nRef: 3, marcar: true, vistaVers: 'todas', letras: 'es', voz: 'auto', tam: 18, tema: 'auto', tab: 'vers' },
   guardado.leer(PREFS, {}),
 );
 S.vers = null;
 let notas = guardado.leer(NOTAS, {}), relojAviso;
-const guardarPrefs = () => guardado.poner(PREFS, { libro: S.libro, cap: S.cap, base: S.base, comp: S.comp, capas: S.capas, nRef: S.nRef, marcar: S.marcar, vistaVers: S.vistaVers, letras: S.letras, voz: S.voz, tam: S.tam, tema: S.tema, tab: S.tab });
+const guardarPrefs = () => guardado.poner(PREFS, { libro: S.libro, cap: S.cap, donde: S.donde, base: S.base, comp: S.comp, capas: S.capas, nRef: S.nRef, marcar: S.marcar, vistaVers: S.vistaVers, letras: S.letras, voz: S.voz, tam: S.tam, tema: S.tema, tab: S.tab });
 const guardarNotas = () => guardado.poner(NOTAS, notas);
 
 /* ---------- Datos ---------- */
@@ -113,13 +117,13 @@ async function comoSuena(texto, idioma) {
 }
 
 /* ---------- Audio ---------- */
-function botonVoz(texto, piezas, idioma, { lento = false, alIr, clase = 'btn btn-sec' } = {}) {
+function botonVoz(texto, piezas, idioma, { lento = false, alIr, clase = 'btn btn-sec', tal = false } = {}) {
   if (!hayVoz()) return null;
   const b = el('button', { class: clase, type: 'button' }, icono(lento ? 'speaker-low' : 'speaker-high'), texto);
   b.addEventListener('click', () => {
     if (b.dataset.suena) { callar(); return; }
     b.dataset.suena = '1'; b.replaceChildren(icono('stop'), 'Parar');
-    decir(piezas, { idioma, modo: S.voz, lento, alIr })
+    decir(piezas, { idioma, modo: S.voz, lento, alIr, tal })
       .then(() => b.parentNode?.querySelector('.error-voz')?.remove(), () => {
         if (!b.parentNode?.querySelector('.error-voz')) b.after(el('p', { class: 'caja caja-error error-voz', role: 'alert' }, icono('warning-circle'), el('span', { text: 'Este aparato no pudo leer en voz alta. Prueba otra voz en Letra, o abre la app en Chrome o Safari.' })));
       })
@@ -128,9 +132,14 @@ function botonVoz(texto, piezas, idioma, { lento = false, alIr, clase = 'btn btn
   return b;
 }
 
+// Lee en español un texto seguido, versículo por versículo, y lleva la vista a lo que va sonando.
+const botonLeer = (rotulo, textos, alIr) => botonVoz(rotulo, textos.map((s) => ({ s })), 'es', { alIr, tal: true, clase: 'btn btn-sec btn-voz' });
+const quieto = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+function asomar(n) { const r = n.getBoundingClientRect(); if (r.top < 80 || r.bottom > innerHeight - 140) n.scrollIntoView({ block: 'center', behavior: quieto() ? 'auto' : 'smooth' }); }
+
 /* ---------- La hoja ---------- */
 const hoja = $('#hoja');
-let turno = 0;
+let turno = 0, pintada = '';
 function esqueleto(n = 9) { return el('div', { class: 'esq', 'aria-hidden': 'true' }, Array.from({ length: n }, () => el('i'))); }
 
 async function pintarCapitulo({ enfocar = false } = {}) {
@@ -138,7 +147,7 @@ async function pintarCapitulo({ enfocar = false } = {}) {
   const L = libro(S.libro);
   $('#lugarTxt').textContent = `${L.n.length > 8 ? L.ab : L.n} ${S.cap}`;
   $('#btnLugar').setAttribute('aria-label', `${L.n} ${S.cap}. Cambiar de libro o capítulo`);
-  document.title = `${L.n} ${S.cap} · Una`;
+  document.title = `${L.n} ${S.cap} · ${NOMBRE}`;
   const espera = setTimeout(() => { if (mio === turno) hoja.replaceChildren(esqueleto()); }, 300);
   try {
     let base = baseDe(S.libro), falta = '';
@@ -160,8 +169,9 @@ async function pintarCapitulo({ enfocar = false } = {}) {
     if (mio !== turno) return;
     const frag = document.createDocumentFragment();
     frag.append(
-      el('div', { class: 'folio' }, el('span', { text: L.n }), el('span', { text: version(base).corto })),
-      el('h1', { class: 'cap-tit' }, `${L.n} ${S.cap}`, el('small', { text: 'Toca un versículo para estudiarlo' })),
+      el('div', { class: 'folio' }, el('span', { text: L.n }), el('button', { class: 'btn-version', type: 'button', 'aria-label': `Traducción: ${version(base).n}. Cambiarla`, onclick: elegirVersion }, version(base).n, icono('caret-down'))),
+      el('h1', { class: 'cap-tit' }, `${L.n} ${S.cap}`, el('small', { text: 'Toca un versículo para estudiarlo, resaltarlo o compartirlo' })),
+      version(base).idioma === 'es' && hayVoz() ? el('div', { class: 'fila-voz voz-cap' }, botonLeer('Escuchar', vv.filter(Boolean), (k) => { const pp = $$('.v', hoja); pp.forEach((n, j) => n.classList.toggle('sonando', j === k)); if (k >= 0 && pp[k]) asomar(pp[k]); })) : null,
       falta ? el('p', { class: 'ayuda', text: falta }) : '',
       S.capas.hilo ? el('div', { class: 'aviso-hilo' }, el('p', { class: 'ayuda', text: O?.[S.cap - 1]?.length ? 'Hilo encendido: cada señal dice cómo se une una idea con otra en el original. Toca una.' : O ? 'Hilo encendido, pero este libro no trae el original palabra por palabra.' : 'No se pudo traer el original. Revisa la conexión.' }), O ? null : el('button', { class: 'btn btn-txt', type: 'button', text: 'Reintentar', onclick: () => pintarCapitulo() }), el('button', { class: 'btn btn-txt', type: 'button', text: 'Apagar', onclick: () => ponerHilo(false) })) : '',
       base === 'una' ? el('p', { class: 'quien' }, el('b', { text: 'Traducción de esta app. ' }), 'La hizo una IA y ningún experto la ha revisado. En Versiones está el texto del que salió.') : '',
@@ -208,8 +218,8 @@ async function pintarCapitulo({ enfocar = false } = {}) {
       ant ? el('button', { class: 'btn btn-sec', type: 'button', onclick: () => ir(ant.lib, ant.c) }, icono('arrow-left'), `${libro(ant.lib).ab} ${ant.c}`) : null,
       sig ? el('button', { class: 'btn btn-pri', type: 'button', onclick: () => ir(sig.lib, sig.c) }, `Seguir en ${libro(sig.lib).ab} ${sig.c}`, icono('arrow-right')) : null,
     ), el('div', { id: 'finHoja' }));
-    hoja.replaceChildren(frag);
-    vigilarFin(); llenarReferencias(base);
+    hoja.replaceChildren(frag); pintada = `${S.libro}.${S.cap}`;
+    vigilarFin(); vigilarLugar(); llenarReferencias(base);
     if (S.vers) marcarSel(enfocar);
     else if (enfocar) window.scrollTo({ top: 0 });
   } catch (e) {
@@ -250,6 +260,24 @@ function cajaError(msg, accion, fn) {
   return el('div', { class: 'vacio' }, el('div', { class: 'caja caja-error' }, icono('warning-circle'), el('span', { text: msg })),
     accion ? el('button', { class: 'btn btn-sec', type: 'button', text: accion, onclick: fn }) : null);
 }
+// Dónde va leyendo: el versículo que está arriba en la pantalla. Así «Seguir» vuelve al punto, no al comienzo.
+let ojoLugar, relojLugar;
+function vigilarLugar() {
+  ojoLugar?.disconnect();
+  const visibles = new Set(), lib = S.libro, c = S.cap;
+  ojoLugar = new IntersectionObserver((ee) => {
+    if ($('#vista-leer').hidden) return;
+    for (const e of ee) e.isIntersecting ? visibles.add(+e.target.dataset.v) : visibles.delete(+e.target.dataset.v);
+    if (!visibles.size) return;
+    const v = Math.min(...visibles); clearTimeout(relojLugar);
+    relojLugar = setTimeout(() => { if (pila.length || (S.donde?.lib === lib && S.donde.c === c && S.donde.v === v)) return; S.donde = { lib, c, v }; guardarPrefs(); }, 400);
+  }, { rootMargin: '-72px 0px -55% 0px' });
+  $$('.v', hoja).forEach((n) => ojoLugar.observe(n));
+}
+function irAlPunto(v) { if (v > 1) $(`#v${v}`, hoja)?.scrollIntoView({ block: 'start' }); }
+// Volver a donde iba, sin abrir el panel de estudio.
+function seguirLeyendo() { const d = S.donde || { lib: S.libro, c: S.cap, v: 1 }; return ir(d.lib, d.c).then(() => irAlPunto(d.v)); }
+function elegirVersion() { abrirPanel('#panelLetra'); ayudaVoz(); const d = $('#panelLetra .plegable'); d.open = true; $('summary', d).focus({ preventScroll: true }); d.scrollIntoView({ block: 'start' }); }
 function vecino(d) {
   const i = IDX.libros.findIndex((l) => l.id === S.libro);
   let c = S.cap + d, li = i;
@@ -272,7 +300,7 @@ hoja.addEventListener('keydown', (e) => {
 
 /* ---------- Navegación ---------- */
 const pila = []; // para "Volver" al saltar por referencias
-function ponerHash() { try { history.replaceState(null, '', `#${S.libro}-${S.cap}${S.vers ? '-' + S.vers : ''}`); } catch { /* marco sin historial */ } }
+function ponerHash() { try { history.replaceState(history.state, '', `#${S.libro}-${S.cap}${S.vers ? '-' + S.vers : ''}`); } catch { /* marco sin historial */ } }
 function ir(lib, c, v = null, { deHistoria = false } = {}) {
   S.libro = lib; S.cap = c; S.vers = v;
   if (!deHistoria) { pila.length = 0; pintarVolver(); }
@@ -307,30 +335,34 @@ function leerHash() {
 }
 // Cada pantalla que se arma pide un turno; al salir de ella, lo que llegue tarde ya no se pinta.
 const turnoCaja = { n: 0 };
-const VISTAS = { buscar: 'Buscar', notas: 'Mis notas', estudios: 'Estudios', razonar: 'Razonar' };
+const VISTAS = { hoy: 'Hoy', buscar: 'Buscar', notas: 'Mis notas', estudios: 'Estudios', razonar: 'Estudiar' };
+let vistaActual = 'leer';
 function mostrarVista(v) {
+  vistaActual = v; if (v !== 'hoy') dejarRastro();
   if (v !== 'razonar') turnoCaja.n++;
-  document.title = `${VISTAS[v] || `${libro(S.libro).n} ${S.cap}`} · Una`;
+  document.title = `${VISTAS[v] || `${libro(S.libro).n} ${S.cap}`} · ${NOMBRE}`;
   for (const s of $$('.vista')) s.hidden = s.id !== `vista-${v}`;
-  for (const b of $$('#nav button')) b.toggleAttribute('aria-current', b.dataset.vista === v), b.dataset.vista === v && b.setAttribute('aria-current', 'page');
-  $('#btnLugar').hidden = false;
+  for (const b of $$('#nav button')) { if (b.dataset.vista === (v === 'estudios' ? 'razonar' : v)) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); }
+  $('#barra').dataset.vista = v;
   if (v !== 'leer') { cerrarEstudio(); $('#bajar').hidden = true; }
   if (v === 'buscar') setTimeout(() => $('#q').focus(), 50);
   if (v === 'notas') pintarNotas();
+  if (v === 'hoy') { try { history.replaceState(history.state, '', location.pathname + location.search); } catch { /* marco sin historial */ } PL.pintar(); }
   if (v === 'estudios') pintarEstudios();
   window.scrollTo({ top: 0 }); vigilarFin();
 }
 // Al cambiar de pantalla, el foco va al comienzo: así el lector de pantalla dice dónde quedó la persona.
 function anunciar(caja) {
   const n = $('.paso, .titulo', caja), t = $('.titulo, .pregunta', caja);
-  if (t) document.title = `${t.textContent} · Una`;
+  if (t) document.title = `${t.textContent} · ${NOMBRE}`;
   if (n) { n.tabIndex = -1; n.focus({ preventScroll: true }); }
 }
 $('#nav').addEventListener('click', (e) => {
   const b = e.target.closest('button'); if (!b) return;
   callar(); const v = b.dataset.vista;
-  if (v === 'estudios') estActual = null;
   if (v === 'razonar') { R.inicio(); return; }
+  if (v === 'hoy') PL.hoy();
+  if (v === 'leer') { if (vistaActual !== 'leer') seguirLeyendo(); return; }
   mostrarVista(v);
 });
 
@@ -367,7 +399,7 @@ async function pintarEstudios() {
   };
   campo.addEventListener('input', pintar);
   caja.replaceChildren(
-    el('h1', { class: 'titulo', text: 'Estudios' }),
+    el('button', { class: 'btn btn-txt', type: 'button', onclick: () => R.inicio() }, icono('arrow-left'), 'Estudiar'), el('h1', { class: 'titulo', text: 'Estudios guiados' }),
     el('p', { class: 'ayuda', text: 'Una pregunta, los versículos lado a lado y las lecturas que existen. La conclusión la escribes tú.' }),
     el('label', { class: 'etq', for: 'qEstudio', text: 'Buscar un estudio' }), el('div', { class: 'campo-buscar' }, icono('magnifying-glass'), campo), zona, el('div', { class: 'fin-vista' }));
   pintar();
@@ -467,6 +499,16 @@ function cerrarEstudio() {
   vigilarFin();
 }
 $('#estCerrar').addEventListener('click', cerrarEstudio);
+$('#estCompartir').addEventListener('click', () => COMP.abrir(S.libro, S.cap, S.vers));
+// Resaltar de un toque: amarillo, y otro toque lo quita. Los demás colores están en «Mi nota».
+$('#estResaltar').addEventListener('click', () => {
+  const k = clave(S.libro, S.cap, S.vers), n = notas[k] || { c: '', n: '' }, c = n.c ? '' : 'amarillo';
+  if (!c && !n.n) delete notas[k]; else notas[k] = { c, n: n.n, t: Date.now() };
+  guardarNotas(); const p = $(`#v${S.vers}`, hoja); if (p) { if (c) p.dataset.color = c; else delete p.dataset.color; }
+  pintarResaltar(); if (S.tab === 'nota') pintarEstudio();
+});
+function pintarResaltar() { const si = !!notas[clave(S.libro, S.cap, S.vers)]?.c; $('#estResaltar').setAttribute('aria-pressed', String(si)); $('#estResaltar span').textContent = si ? 'Resaltado' : 'Resaltar'; }
+$('#estCopiar').addEventListener('click', () => { const { libro: l, cap: c, vers: v } = S; copiar(verso(baseDe(l), l, c, v).then((t) => `${t}\n${refLarga(l, c, v)} (${version(baseDe(l)).n})`), 'Versículo copiado'); });
 $('#estAmpliar').addEventListener('click', () => {
   const a = estudio.classList.toggle('amplio');
   $('#estAmpliar').setAttribute('aria-label', a ? 'Reducir panel' : 'Ampliar panel');
@@ -478,7 +520,7 @@ async function pintarEstudio() {
   const mio = ++turnoEst;
   cortarIA?.abort();
   const { libro: lib, cap: c, vers: v } = S;
-  $('#estRef').textContent = refLarga(lib, c, v);
+  $('#estRef').textContent = refLarga(lib, c, v); pintarResaltar();
   const base = baseDe(lib);
   verso(base, lib, c, v).then((t) => { if (mio === turnoEst) $('#estTxt').textContent = t; });
   for (const b of $$('#tabs button')) b.setAttribute('aria-selected', String(b.dataset.tab === S.tab));
@@ -774,6 +816,7 @@ async function tabNota(lib, c, v) {
     estado.textContent = ok ? 'Guardado en este aparato' : 'Este navegador no deja guardar; la nota se pierde al cerrar.';
     const p = $(`#v${v}`, hoja);
     if (p) { if (color) p.dataset.color = color; else delete p.dataset.color; }
+    pintarResaltar();
   };
   const area = el('textarea', { id: 'notaTxt', rows: '4', placeholder: 'Lo que entiendes, preguntas, oraciones' });
   area.value = actual.n || '';
@@ -791,7 +834,7 @@ async function tabNota(lib, c, v) {
 /* ---------- Mis notas ---------- */
 async function misConclusiones() {
   const E = (await estudios().catch(() => ({ estudios: [] }))).estudios;
-  return [...E.filter((e) => conclusiones[e.id]?.texto).map((e) => ({ t: e.t, pie: 'Estudio', x: conclusiones[e.id].texto, f: conclusiones[e.id].t || 0, fn: () => abrirEstudioGuiado(e.id, e.pasos.length) })), ...await R.conclusiones().catch(() => [])].sort((a, b) => b.f - a.f);
+  return [...E.filter((e) => conclusiones[e.id]?.texto).map((e) => ({ t: e.t, pie: 'Estudio', x: conclusiones[e.id].texto, f: conclusiones[e.id].t || 0, fn: () => abrirEstudioGuiado(e.id, e.pasos.length) })), ...await R.conclusiones().catch(() => []), ...await PL.respuestas().catch(() => [])].sort((a, b) => b.f - a.f);
 }
 let turnoNotas = 0;
 // Lo que está en el aparato sale de una vez; las conclusiones se agregan cuando llega su lista de preguntas.
@@ -814,7 +857,7 @@ function pintarLasNotas(concl, esperando = false) {
   if (!orden.length && arriba.length) { caja.replaceChildren(...arriba, el('p', { class: 'ayuda estado', text: 'No has resaltado ni anotado versículos. Toca uno y abre «Mi nota».' })); return; }
   if (!orden.length) {
     caja.replaceChildren(el('div', { class: 'vacio' }, el('p', { text: 'Aquí aparecen los versículos que resaltes o anotes, tus estudios y tus conclusiones. Toca un versículo y abre «Mi nota».' }),
-      el('button', { class: 'btn btn-pri', type: 'button', text: 'Ir a leer', onclick: () => { mostrarVista('leer'); vigilarFin(); } })));
+      el('button', { class: 'btn btn-pri', type: 'button', text: 'Ir a leer', onclick: () => seguirLeyendo() })));
     return;
   }
   const ul = el('ul', { class: 'lista' });
@@ -915,7 +958,7 @@ let panelAbierto = null, focoPrevio = null, alElegir = null; // alElegir: qué h
 function abrirPanel(id) {
   cerrarPanel();
   focoPrevio = document.activeElement;
-  panelAbierto = $(id); panelAbierto.hidden = false; $('#velo').hidden = false;
+  dejarRastro(); panelAbierto = $(id); panelAbierto.hidden = false; $('#velo').hidden = false;
   $('[data-cerrar]', panelAbierto).focus();
 }
 function cerrarPanel() {
@@ -958,12 +1001,19 @@ $('#btnLugar').addEventListener('click', abrirLugar);
 $('#lugarAtras').addEventListener('click', pasoLibro);
 
 function contarCapas() { $('#btnCapas').dataset.activas = Object.values(S.capas).filter(Boolean).length; }
+function ponerBase(id) {
+  S.base = id; $('#baseVal').textContent = version(id).n; indice = null; cargandoIndice = null; guardarPrefs();
+  const r = $(`#radiosBase input[value="${id}"]`); if (r) r.checked = true;
+  if (vistaActual === 'leer') pintarCapitulo().then(() => irAlPunto(S.donde?.v)); else pintada = '';
+  if (S.vers) pintarEstudio();
+  AP.guardar();
+}
 function prepararAjustes() {
   const otras = (lista, nombre, actual, alCambiar) => lista.replaceChildren(...porSeccion(IDX.versiones).flatMap(([tit, vv]) => [el('h4', { text: tit }), ...vv.map((v) => el('label', {},
     el('input', { type: 'radio', name: nombre, value: v.id, checked: v.id === actual, onchange: () => alCambiar(v.id) }),
     el('span', {}, v.n, el('small', { text: v.idiomaN + (v.testamento ? ` · solo ${{ AT: 'Antiguo Testamento', NT: 'Nuevo Testamento', DC: 'libros fuera del canon' }[v.testamento]}` : '') }))))]));
   $('#baseVal').textContent = version(S.base).n;
-  otras($('#radiosBase'), 'base', S.base, (id) => { S.base = id; $('#baseVal').textContent = version(id).n; indice = null; cargandoIndice = null; guardarPrefs(); pintarCapitulo(); if (S.vers) pintarEstudio(); });
+  otras($('#radiosBase'), 'base', S.base, (id) => { ponerBase(id); if (vistaActual === 'hoy') PL.pintar(); });
   otras($('#radiosComp'), 'comp', S.comp, (id) => { S.comp = id; guardarPrefs(); if (S.capas.comp) pintarCapitulo(); });
   for (const [id, k] of [['#swOrig', 'orig'], ['#swComp', 'comp'], ['#swRef', 'ref'], ['#swHilo', 'hilo']]) {
     $(id).checked = S.capas[k];
@@ -992,25 +1042,59 @@ const A = { $, el, icono, S, guardado, traer, estudios, libro, version, tieneLib
   unicos, senal, marcado, turnoCaja, anunciar, pintarPasaje, irDesde, elegirLugar, mostrar: mostrarVista, vigilarFin: () => vigilarFin(), IDX: () => IDX,
   irPalabra: (txt, fn, lib, c, v, i) => { palabraPendiente = i; S.tab = 'orig'; irDesde(txt, fn, lib, c, v); },
   encenderHilo: (lib, c) => { S.capas.hilo = true; $('#swHilo').checked = true; contarCapas(); irDesde('El hilo del argumento', () => R.ver({ v: 'hilo' }), lib, c, null); },
-  abrirEstudio: abrirEstudioEn, abrirPasaje: (o) => MP.abrir(o), abrirNotas: () => mostrarVista('notas') };
-const R = crearRazonar(A), MP = crearPasaje(A, R);
+  abrirEstudio: (id, desde, cita) => (cita || !desde?.txt ? abrirEstudioEn(id, desde, cita) : abrirEstudioEn(id, desde)), abrirPasaje: (o) => MP.abrir(o), abrirNotas: () => mostrarVista('notas'),
+  abrirEstudios: () => { estActual = null; mostrarVista('estudios'); },
+  botonLeer, asomar, abrirPanel, cerrarPanel, ponerBase, seguirLeyendo, escogerLugar: abrirLugar, donde: () => S.donde,
+  compartir: (...x) => COMP.abrir(...x),
+  abrirPregunta: (id, volver) => R.abrir({ tipo: 'pregunta', id }, volver),
+  preguntasDe: async (lib, c, a, b) => (await estudios()).hitos.filter((h) => h.e.startsWith('pregunta:')).map((h) => ({ id: h.e.slice(9), t: h.t, x: partirRef(h.r) })).filter(({ x }) => x.lib === lib && x.c === c && x.v >= a && x.v <= b),
+  // Una distinta cada día, la misma para todos: sirve para conversarla.
+  preguntaDelDia: async () => { const volver = { txt: 'Volver a Hoy', fn: () => mostrarVista('hoy') }; try { const q = (await estudios()).hitos.filter((h) => h.e.startsWith('pregunta:')); const hoy = new Date(); R.abrir({ tipo: 'pregunta', id: q[Math.floor(Date.UTC(hoy.getFullYear(), hoy.getMonth(), hoy.getDate()) / 864e5) * 31 % q.length].e.slice(9) }, volver); } catch { aviso('No se pudo abrir la pregunta. Revisa la conexión.'); } },
+  filaInstalar: (hacer) => AP.fila(hacer), estadoSinInternet: () => AP.estado() };
+const R = crearRazonar(A), MP = crearPasaje(A, R), PL = crearPlan(A), COMP = crearCompartir(A), AP = crearAparato(A);
+AP.alCambiar(() => { if (vistaActual === 'hoy' && PL.enRaiz()) PL.pintar(); });
+
+/* ---------- Botón Atrás del teléfono: cierra lo abierto, retrocede y termina en Hoy ---------- */
+let porAtras = 0;
+try { if (!history.state) history.replaceState({ base: 1 }, ''); } catch { /* marco sin historial */ }
+function dejarRastro() { try { if (!history.state?.dentro) history.pushState({ dentro: 1 }, ''); } catch { /* marco sin historial */ } }
+function unoAtras() { // devuelve false si ya estaba en Hoy y no había nada que cerrar
+  if (panelAbierto) { cerrarPanel(); return true; }
+  if (!estudio.hidden && vistaActual === 'leer') { if (pila.length) $('#volver button').click(); else cerrarEstudio(); return true; }
+  if (vistaActual === 'leer' && pila.length) { $('#volver button').click(); return true; }
+  if (vistaActual === 'hoy') return PL.atras();
+  if (vistaActual === 'estudios' || vistaActual === 'razonar') { const b = $(`#vista-${vistaActual} .hoja > .btn-txt:first-child`); if (b) { b.click(); return true; } }
+  PL.hoy(); mostrarVista('hoy'); return true;
+}
+addEventListener('popstate', (e) => { 
+  if (!e.state) return; // un enlace nuevo: lo atiende hashchange
+  if (e.state.dentro) { // Atrás entre enlaces: si hay algo abierto, solo se cierra
+    if (!panelAbierto && estudio.hidden) return;
+    porAtras = Date.now(); unoAtras(); try { history.pushState({ dentro: 1 }, ''); } catch { /* marco sin historial */ } if (vistaActual === 'leer') ponerHash(); return;
+  }
+  porAtras = Date.now(); if (unoAtras() && !(vistaActual === 'hoy' && PL.enRaiz())) dejarRastro(); });
 
 /* ---------- Arranque ---------- */
 async function arrancar() {
   aplicarAspecto();
-  hoja.replaceChildren(esqueleto());
-  traer('estudios.json').then((x) => { const antes = EST; EST = x; if (!antes && IDX && !$('#vista-leer').hidden && x.hitos.some((h) => h.r.startsWith(`${S.libro}.${S.cap}.`))) pintarCapitulo({ enfocar: !!S.vers }); }).catch(() => { /* se reintenta al abrir Estudios */ });
+  const deEnlace = /^#[A-Z0-9]{3}-\d/.test(location.hash);
+  if (deEnlace) hoja.replaceChildren(esqueleto()); else { vistaActual = 'hoy'; $('#vista-leer').hidden = true; $('#vista-hoy').hidden = false; $('#hoyCaja').replaceChildren(esqueleto(6)); }
+  const marcas = () => traer('estudios.json').then((x) => { const antes = EST; EST = x; if (!antes && IDX && !$('#vista-leer').hidden && x.hitos.some((h) => h.r.startsWith(`${S.libro}.${S.cap}.`))) pintarCapitulo({ enfocar: !!S.vers }); }).catch(() => { /* se reintenta al abrir Estudios */ });
+  if (deEnlace) marcas();
   try { IDX = await traer('indice.json'); }
-  catch { hoja.replaceChildren(cajaError('No se pudo abrir la Biblia. Revisa la conexión.', 'Reintentar', arrancar)); return; }
+  catch { $(deEnlace ? '#hoja' : '#hoyCaja').replaceChildren(cajaError('No se pudo abrir la Biblia. Revisa la conexión.', 'Reintentar', arrancar)); return; }
   const es = IDX.versiones.filter((v) => v.idioma === 'es');
-  if (!version(S.base || '')) S.base = es[0].id;
+  if (!version(S.base || '')) S.base = 'bes'; // quien ya la usaba conserva la suya
   if (!version(S.comp || '')) S.comp = (IDX.versiones.find((v) => v.idioma === 'en') || es[1] || es[0]).id;
-  if (!libro(S.libro)) { S.libro = 'MAT'; S.cap = 28; }
-  leerHash();
+  if (!libro(S.libro)) { S.libro = 'MRK'; S.cap = 1; }
+  if (S.donde && !libro(S.donde.lib)) S.donde = null;
+  if (new URLSearchParams(location.search).has('leer') && S.donde) { S.libro = S.donde.lib; S.cap = S.donde.c; }
   prepararAjustes();
-  if (S.vers) abrirEstudio();
-  await pintarCapitulo({ enfocar: !!S.vers });
-  addEventListener('hashchange', () => { if (leerHash()) { mostrarVista('leer'); if (S.vers) abrirEstudio(); else cerrarEstudio(); pintarCapitulo({ enfocar: true }); } });
-  if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});
+  // Un enlace compartido abre el capítulo con el versículo señalado; el panel de estudio se abre solo si lo tocan.
+  const abrirEnlace = async () => { const v = S.vers; cerrarPanel(); cerrarEstudio(); S.vers = v; mostrarVista('leer'); await pintarCapitulo({ enfocar: !!v }); S.vers = null; };
+  if (deEnlace && leerHash()) await abrirEnlace();
+  else { mostrarVista('hoy'); setTimeout(marcas, 1500); }
+  addEventListener('hashchange', () => { if (Date.now() - porAtras < 500) return; try { if (!history.state) history.replaceState({ dentro: 1 }, ''); } catch { /* marco sin historial */ } if (leerHash()) abrirEnlace(); else if (vistaActual !== 'hoy') { PL.hoy(); mostrarVista('hoy'); } });
+  if ('serviceWorker' in navigator && location.protocol.startsWith('http')) { navigator.serviceWorker.register('sw.js').catch(() => {}); setTimeout(() => AP.guardar(), 4000); }
 }
 arrancar();

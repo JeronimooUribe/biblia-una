@@ -14,7 +14,7 @@ const medir = (nombre, lib, A, testigos) => A.forEach((c, i) => {
   if (peor >= 5) fallas.push(`${nombre} ${lib} ${i + 1} (${peor} seguidos)`);
 });
 for (const f of readdirSync(new URL('../app/data/orig/', import.meta.url))) {
-  const lib = f.slice(0, -5), O = lee(`v/otros/${f}`), A = lee(`v/antiguas/${f}`), R = lee(`v/rv1909/${f}`), B = lee(`v/blm/${f}`);
+  const lib = f.slice(0, -5), O = { ...lee(`v/otros/${f}`), bes: lee(`v/bes/${f}`) }, A = lee(`v/antiguas/${f}`), R = lee(`v/rv1909/${f}`), B = lee(`v/blm/${f}`);
   medir('rv1909', lib, R, [A.rv1865, B]); medir('rv1865', lib, A.rv1865, [R, B]); medir('sev', lib, A.sev, [A.rv1865, B]); medir('ta1884', lib, A.ta1884, [A.rv1865, B]);
   medir('bes', lib, O.bes, [B, R]); medir('ylt', lib, A.ylt, [O.kjv, O.bsb]); medir('bsb', lib, O.bsb, [O.kjv, A.ylt]);
   if (O.vul) medir('vul', lib, O.vul, [A.rv1865, A.ta1884]);

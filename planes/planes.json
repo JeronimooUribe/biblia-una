@@ -1,0 +1,70 @@
+[
+ {"id":"luz","t":"De las tinieblas a la luz","d":"Siete lecturas cortas, del primer «que haya luz» a 1 Pedro 2:9.","ico":"sun-horizon","dias":[
+  {"t":"Que haya luz","r":"GEN.1.1-5","m":"GEN.1.3","mira":"¿Cómo estaba la tierra antes de que Dios hablara?","pista":"GEN.1.2","piensa":"Lo primero que Dios hace es separar la luz de la oscuridad. ¿Dónde te hace falta a ti ver claro hoy?"},
+  {"t":"El pueblo que andaba en la oscuridad","r":"ISA.9.1-7","m":"ISA.9.2","mira":"¿Qué cambia para ese pueblo cuando le llega la luz? Busca al menos dos cosas.","pista":"ISA.9.3-4","piensa":"La luz llega con un niño que nace. ¿Qué te dice que Dios responda así y no con un ejército?"},
+  {"t":"La luz que nadie apagó","r":"JHN.1.1-14","m":"JHN.1.5","mira":"¿Qué hicieron con la luz los que eran suyos, y qué reciben los que sí la reciben?","pista":"JHN.1.11-12","piensa":"¿Qué sería, en tu vida de esta semana, recibir esa luz?"},
+  {"t":"Yo era ciego y ahora veo","r":"JHN.9.1-25","m":"JHN.9.25","mira":"Al hombre le preguntan varias veces lo mismo. ¿Qué sabe con seguridad y qué dice que no sabe?","pista":"JHN.9.25","piensa":"Él contó lo que le pasó, sin saberlo todo. ¿Qué podrías contar tú?"},
+  {"t":"Un hombre cambia de camino","r":"ACT.26.9-20","m":"ACT.26.18","mira":"¿Para qué envía Jesús a Pablo? El texto da varias razones seguidas.","pista":"ACT.26.18","piensa":"Pablo iba convencido por el camino contrario. ¿Has cambiado de rumbo alguna vez después de estar muy seguro?"},
+  {"t":"Vivir como hijos de luz","r":"EPH.5.1-14","m":"EPH.5.8","mira":"¿En qué consiste el fruto de la luz, según el texto?","pista":"EPH.5.9","piensa":"De esas tres cosas, ¿cuál te cuesta más y con quién?"},
+  {"t":"Llamados a su luz admirable","r":"1PE.2.1-12","m":"1PE.2.9","mira":"Pedro les da cuatro nombres. ¿Cuáles son, y para qué se los da?","pista":"1PE.2.9","piensa":"El versículo empieza por lo que son y sigue con lo que anuncian. ¿A quién le anunciarías algo bueno esta semana?"}
+ ]},
+ {"id":"nacimiento","t":"El nacimiento de Jesús","d":"Cinco lecturas de Mateo y de Lucas.","ico":"book-open","dias":[
+  {"t":"Una noticia para María","r":"LUK.1.26-38","m":"LUK.1.38","mira":"¿Qué pregunta hace María, y qué responde al final?","pista":"LUK.1.34","piensa":"María pregunta y también acepta. ¿Qué te cuesta más a ti: preguntarle a Dios o decirle que sí?"},
+  {"t":"José decide","r":"MAT.1.18-25","m":"MAT.1.23","mira":"¿Qué pensaba hacer José antes del sueño, y por qué en secreto?","pista":"MAT.1.19","piensa":"José pudo dejarla mal delante de todos y no quiso. ¿A quién podrías cuidar así?"},
+  {"t":"Un niño en un pesebre","r":"LUK.2.1-20","m":"LUK.2.11","mira":"¿Quiénes reciben primero la noticia, y qué estaban haciendo?","pista":"LUK.2.8","piensa":"Los pastores fueron a ver y luego lo contaron. María lo guardó en el corazón. ¿A cuál te pareces más?"},
+  {"t":"Dos que esperaban","r":"LUK.2.21-40","m":"LUK.2.30","mira":"¿Qué dice Simeón que ese niño será para las naciones y para Israel?","pista":"LUK.2.32","piensa":"Simeón y Ana esperaron años. ¿Qué estás esperando tú?"},
+  {"t":"Los sabios de oriente","r":"MAT.2.1-23","m":"MAT.2.10","mira":"¿Cuántos sabios dice el texto que eran? Míralo con calma.","pista":"MAT.2.1","piensa":"Todos oyeron la misma noticia: los sabios, Herodes y los sacerdotes. ¿Qué hizo cada uno, y qué haces tú con ella?"}
+ ]},
+ {"id":"marcos","t":"Conoce a Jesús","d":"El evangelio de Marcos, un capítulo por día.","ico":"path","dias":[
+  {"t":"Empieza la buena noticia","r":"MRK.1.1-45","m":"MRK.1.15","mira":"Muy de mañana, con toda la ciudad buscándolo, ¿qué hace Jesús?","pista":"MRK.1.35","piensa":"Si hoy dejaras un rato para estar a solas con Dios, ¿cuándo sería?"},
+  {"t":"Cuatro amigos y un techo","r":"MRK.2.1-28","m":"MRK.2.17","mira":"¿Qué le dice Jesús primero al paralítico? ¿Era lo que esperaban?","pista":"MRK.2.5","piensa":"Cuatro personas cargaron a su amigo. ¿A quién cargas tú, o quién te ha cargado?"},
+  {"t":"¿Quién es mi familia?","r":"MRK.3.1-35","m":"MRK.3.35","mira":"¿Qué siente Jesús cuando nadie le responde en la sinagoga?","pista":"MRK.3.5","piensa":"Jesús llama familia al que hace la voluntad de Dios. ¿Qué te dice eso de los que tienes cerca?"},
+  {"t":"La semilla y la tormenta","r":"MRK.4.1-41","m":"MRK.4.40","mira":"La semilla es la misma siempre. ¿Qué es lo que cambia?","pista":"MRK.4.15-20","piensa":"¿Cuál de esas tierras se parece a tu semana?"},
+  {"t":"Tres que no tenían salida","r":"MRK.5.1-43","m":"MRK.5.36","mira":"¿Cuánto llevaba enferma la mujer, y qué había intentado?","pista":"MRK.5.25-26","piensa":"Jesús se detuvo por una sola persona entre la multitud. ¿Qué le dirías tú si se detuviera contigo?"},
+  {"t":"Cinco panes","r":"MRK.6.1-56","m":"MRK.6.34","mira":"¿Qué siente Jesús al ver a la gente, y qué es lo primero que hace?","pista":"MRK.6.34","piensa":"«Denles ustedes de comer». ¿Qué tienes hoy, aunque sea poco, que le sirva a alguien?"},
+  {"t":"Lo que sale de adentro","r":"MRK.7.1-37","m":"MRK.7.37","mira":"Según Jesús, ¿qué es lo que ensucia a una persona y de dónde sale?","pista":"MRK.7.20-23","piensa":"¿Qué cuidas más: cómo te ven o lo que llevas por dentro?"},
+  {"t":"¿Quién dices que soy?","r":"MRK.8.1-38","m":"MRK.8.36","mira":"Jesús hace dos preguntas sobre quién es él. ¿En qué se diferencian?","pista":"MRK.8.27-29","piensa":"Responde tú la segunda con tus palabras."},
+  {"t":"Creo, ayúdame","r":"MRK.9.1-50","m":"MRK.9.24","mira":"El papá del muchacho dice dos cosas que parecen contrarias. ¿Cuáles?","pista":"MRK.9.24","piensa":"¿En qué crees y dudas al mismo tiempo? Puedes decírselo a Dios así, tal cual."},
+  {"t":"Vino a servir","r":"MRK.10.1-52","m":"MRK.10.45","mira":"Jesús les pregunta lo mismo a Santiago y Juan, y luego a Bartimeo. ¿Qué pide cada uno?","pista":"MRK.10.36-37","piensa":"«¿Qué quieres que haga por ti?» ¿Qué le responderías?"},
+  {"t":"Entra a Jerusalén","r":"MRK.11.1-33","m":"MRK.11.25","mira":"¿Para qué era el templo, según lo que Jesús cita, y en qué lo habían convertido?","pista":"MRK.11.17","piensa":"Jesús une la oración con perdonar. ¿Hay alguien en quien pensaste al leerlo?"},
+  {"t":"Lo más importante","r":"MRK.12.1-44","m":"MRK.12.30","mira":"Le piden un solo mandamiento. ¿Cuántos da?","pista":"MRK.12.29-31","piensa":"La viuda echó dos moneditas, todo lo que tenía. ¿Qué das tú de lo que te sobra y qué de lo que te hace falta?"},
+  {"t":"Estén despiertos","r":"MRK.13.1-37","m":"MRK.13.31","mira":"¿Quién dice Jesús que sabe el día y la hora?","pista":"MRK.13.32","piensa":"El capítulo termina pidiendo estar despiertos. ¿Qué cambiaría en tu día si lo tomaras en serio?"},
+  {"t":"La última noche","r":"MRK.14.1-72","m":"MRK.14.36","mira":"En el huerto, ¿qué pide Jesús, y con qué frase termina?","pista":"MRK.14.36","piensa":"Pedro estaba seguro de que no fallaría, y lloró. ¿Qué haces tú después de fallarle a alguien?"},
+  {"t":"La cruz","r":"MRK.15.1-47","m":"MRK.15.39","mira":"¿Quién dice al final que ese hombre era Hijo de Dios?","pista":"MRK.15.39","piensa":"Lee otra vez el momento en que Jesús muere. ¿Qué te quedas pensando?"},
+  {"t":"No está aquí","r":"MRK.16.1-20","m":"MRK.16.6","mira":"¿Qué preocupación llevaban las mujeres por el camino?","pista":"MRK.16.3","piensa":"La piedra ya estaba quitada cuando llegaron. Después de leer todo Marcos, ¿quién es Jesús para ti?","est":"anadidos","estT":"Los versículos 9 al 20 no están en los dos manuscritos completos más antiguos. Mira por qué."}
+ ]},
+ {"id":"salmos","t":"Salmos para hablar con Dios","d":"Diez oraciones para cuando no salen las palabras.","ico":"chat-circle-text","dias":[
+  {"t":"Dos caminos","r":"PSA.1.1-6","m":"PSA.1.3","mira":"¿A qué compara el salmo a cada persona?","pista":"PSA.1.3-4","piensa":"¿De qué agua estás bebiendo estos días: qué oyes, qué ves, con quién andas?"},
+  {"t":"¿Qué es el ser humano?","r":"PSA.8.1-9","m":"PSA.8.4","mira":"¿Qué estaba mirando el que escribió cuando hizo su pregunta?","pista":"PSA.8.3","piensa":"¿Cuándo fue la última vez que miraste el cielo sin afán? Prueba hoy."},
+  {"t":"El cielo habla sin palabras","r":"PSA.19.1-14","m":"PSA.19.14","mira":"El salmo habla primero del cielo y después de otra cosa. ¿De qué?","pista":"PSA.19.7","piensa":"Convierte el último versículo en tu oración de hoy."},
+  {"t":"El Señor es mi pastor","r":"PSA.23.1-6","m":"PSA.23.4","mira":"Al comienzo habla de Dios; en medio del valle empieza a hablarle a Dios. ¿En qué versículo cambia?","pista":"PSA.23.3-4","piensa":"¿Por qué valle estás pasando, o quién que conoces?"},
+  {"t":"El Señor es mi luz","r":"PSA.27.1-14","m":"PSA.27.1","mira":"Si pudiera pedir una sola cosa, ¿cuál sería?","pista":"PSA.27.4","piensa":"¿A qué le tienes miedo hoy? Ponlo al lado del primer versículo."},
+  {"t":"Decirlo en voz alta","r":"PSA.32.1-11","m":"PSA.32.5","mira":"¿Cómo se sentía mientras se quedaba callado?","pista":"PSA.32.3-4","piensa":"¿Hay algo que llevas guardado y te pesa?"},
+  {"t":"Un corazón limpio","r":"PSA.51.1-19","m":"PSA.51.10","mira":"¿Qué sacrificio dice el salmo que Dios no desprecia?","pista":"PSA.51.17","piensa":"Escribe con tus palabras lo que pide el versículo 10."},
+  {"t":"No olvides lo bueno","r":"PSA.103.1-22","m":"PSA.103.2","mira":"Cuenta las cosas que Dios hace en los primeros versículos. ¿Cuántas ves?","pista":"PSA.103.3-5","piensa":"Escribe tres cosas buenas de esta semana."},
+  {"t":"¿De dónde viene mi ayuda?","r":"PSA.121.1-8","m":"PSA.121.2","mira":"¿Qué palabra se repite más en este salmo sobre lo que hace Dios?","pista":"PSA.121.7-8","piensa":"¿A quién quisieras que Dios cuide hoy? Lee el salmo pensando en esa persona."},
+  {"t":"Tú me conoces","r":"PSA.139.1-24","m":"PSA.139.14","mira":"¿A qué lugares imagina ir, y qué encuentra en todos?","pista":"PSA.139.7-10","piensa":"Que Dios lo sepa todo de ti, ¿te da tranquilidad o te incomoda? ¿Por qué?"}
+ ]},
+ {"id":"monte","t":"Lo que enseñó Jesús","d":"El Sermón del monte, en seis partes.","ico":"lightbulb","dias":[
+  {"t":"Los felices","r":"MAT.5.1-16","m":"MAT.5.14","mira":"¿A quiénes llama felices o bienaventurados? ¿Cuál te sorprende?","pista":"MAT.5.3-6","piensa":"«Ustedes son la luz del mundo». ¿Dónde estás tapando la tuya?"},
+  {"t":"Más allá de la letra","r":"MAT.5.17-48","m":"MAT.5.44","mira":"Varias veces dice «oyeron que se dijo… pero yo les digo». Escoge una: ¿qué cambia?","pista":"MAT.5.43-44","piensa":"¿Por qué persona difícil podrías orar hoy?"},
+  {"t":"Cuando nadie te ve","r":"MAT.6.1-18","m":"MAT.6.6","mira":"Dar, orar y ayunar: ¿qué se repite en las tres?","pista":"MAT.6.3-6","piensa":"¿Qué bien harías aunque nadie se enterara?"},
+  {"t":"No se preocupen","r":"MAT.6.19-34","m":"MAT.6.33","mira":"¿Qué ejemplos pone Jesús para hablar de la preocupación?","pista":"MAT.6.26-28","piensa":"¿Qué preocupación de mañana estás cargando hoy?"},
+  {"t":"La viga y la paja","r":"MAT.7.1-12","m":"MAT.7.12","mira":"¿Qué hay que hacer antes de ayudarle al otro con lo suyo?","pista":"MAT.7.5","piensa":"¿Cómo quisieras que te trataran hoy? Hazlo primero tú con alguien."},
+  {"t":"Dos casas","r":"MAT.7.13-29","m":"MAT.7.24","mira":"Los dos hombres oyen lo mismo. ¿En qué se diferencian?","pista":"MAT.7.24-26","piensa":"De todo el Sermón, ¿qué parte puedes empezar a hacer hoy?"}
+ ]},
+ {"id":"comienzo","t":"El comienzo de todo","d":"De la creación a Abraham, en doce lecturas de Génesis.","ico":"git-branch","dias":[
+  {"t":"Siete días","r":"GEN.1.1-31","m":"GEN.1.31","mira":"¿Qué dice Dios de lo que hace, una y otra vez?","pista":"GEN.1.31","piensa":"¿Qué cambia si lo creado, y tú con ello, empezó siendo bueno?"},
+  {"t":"Un jardín","r":"GEN.2.1-25","m":"GEN.2.18","mira":"En medio de tanto bueno, ¿qué es lo primero que Dios dice que no es bueno?","pista":"GEN.2.18","piensa":"¿Con quién no estás solo? Díselo hoy."},
+  {"t":"¿Dónde estás?","r":"GEN.3.1-24","m":"GEN.3.9","mira":"Cuando Dios pregunta, ¿a quién le echa la culpa cada uno?","pista":"GEN.3.12-13","piensa":"Dios llama con una pregunta: «¿Dónde estás?». ¿Qué le responderías?"},
+  {"t":"Dos hermanos","r":"GEN.4.1-16","m":"GEN.4.7","mira":"¿Qué le advierte Dios a Caín antes de que haga nada?","pista":"GEN.4.6-7","piensa":"¿Qué haces con la rabia cuando apenas está a la puerta?"},
+  {"t":"El arca","r":"GEN.6.5-22","m":"GEN.6.22","mira":"¿Qué siente Dios al ver la maldad, según el texto?","pista":"GEN.6.6","piensa":"Noé obedeció sin ver todavía la lluvia. ¿En qué te toca confiar sin ver?"},
+  {"t":"El diluvio","r":"GEN.7.1-24","m":"GEN.7.16","mira":"¿Quién cierra la puerta del arca?","pista":"GEN.7.16","piensa":"¿Qué puerta cerrada, vista desde hoy, te terminó cuidando?"},
+  {"t":"Una paloma con una hoja","r":"GEN.8.1-22","m":"GEN.8.22","mira":"¿Qué hace Noé primero al salir del arca?","pista":"GEN.8.20","piensa":"¿Qué señal pequeña te ha dicho que algo empezaba a mejorar?"},
+  {"t":"El arco en las nubes","r":"GEN.9.1-17","m":"GEN.9.15","mira":"¿Con quiénes hace Dios este pacto? No es solo con Noé.","pista":"GEN.9.9-10","piensa":"¿Qué promesa te sostiene a ti?"},
+  {"t":"Una torre","r":"GEN.11.1-9","m":"GEN.11.4","mira":"¿Para qué querían construir la torre?","pista":"GEN.11.4","piensa":"¿Qué estás construyendo para que te vean?"},
+  {"t":"Vete de tu tierra","r":"GEN.12.1-9","m":"GEN.12.2","mira":"¿Le dice Dios a Abram a dónde va?","pista":"GEN.12.1","piensa":"Abram recibe una bendición para ser bendición. ¿Para quién lo eres tú?"},
+  {"t":"Cuenta las estrellas","r":"GEN.15.1-21","m":"GEN.15.6","mira":"Abram cree y también pregunta. ¿Qué pregunta?","pista":"GEN.15.8","piensa":"¿Qué le preguntarías a Dios sin dejar de creerle?"},
+  {"t":"En el monte","r":"GEN.22.1-19","m":"GEN.22.14","mira":"¿Qué pregunta Isaac por el camino, y qué le responde su papá?","pista":"GEN.22.7-8","piensa":"Es un relato duro. ¿Qué pregunta te deja? Escríbela, aunque no tengas respuesta."}
+ ]}
+]

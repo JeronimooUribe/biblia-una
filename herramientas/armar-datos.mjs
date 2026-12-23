@@ -54,7 +54,7 @@ const CANON = 66;
 const VERSIONES = [
   { id: 'rv1909', api: 'spa_r09', n: 'Reina-Valera 1909', corto: 'RV 1909', idioma: 'es', idiomaN: 'Español' },
   { id: 'blm', api: 'spa_blm', n: 'Biblia Libre para el Mundo', corto: 'BLM', idioma: 'es', idiomaN: 'Español' },
-  { id: 'bes', grupo: 'otros', api: 'spa_bes', n: 'Biblia en Español Sencillo', corto: 'BES', idioma: 'es', idiomaN: 'Español' },
+  { id: 'bes', api: 'spa_bes', n: 'Biblia en Español Sencillo', corto: 'BES', idioma: 'es', idiomaN: 'Español' },
   { id: 'kjv', grupo: 'otros', api: 'eng_kjv', n: 'King James Version', corto: 'KJV', idioma: 'en', idiomaN: 'Inglés' },
   { id: 'bsb', grupo: 'otros', api: 'BSB', n: 'Berean Standard Bible', corto: 'BSB', idioma: 'en', idiomaN: 'Inglés' },
   { id: 'wlc', grupo: 'otros', api: 'hbo_wlc', n: 'Códice de Leningrado', corto: 'WLC', idioma: 'he', idiomaN: 'Hebreo', dir: 'rtl', testamento: 'AT' },

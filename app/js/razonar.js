@@ -60,9 +60,10 @@ export function crearRazonar(A) {
   function inicio() {
     desde = null;
     const nc = Object.values(mio.caminos).filter((x) => x.vistas?.length).length, nq = Object.values(mio.choques).filter((x) => x.v).length, np = D.preguntas.filter((p) => mio.preguntas[p.id]?.v != null).length;
-    return [titulo('Razonar'), parrafo('Tú respondes con botones. La app muestra a dónde lleva cada respuesta y qué textos quedan por explicar. Ninguna viene marcada como la correcta.', 'ayuda'),
+    return [titulo('Estudiar'), parrafo('La app muestra los textos y todas las lecturas. Ninguna viene marcada como la correcta: la conclusión es tuya.', 'ayuda'),
       el('ul', { class: 'lista lista-est' },
         D.preguntas.length ? fila({ ic: 'question', t: 'Preguntas que salen al leer', d: 'Un detalle del texto que no cuadra. Lo lees, miras las pistas en otros textos y das tu respuesta.', pie: `${D.preguntas.length} pregunta${D.preguntas.length > 1 ? 's' : ''}${np ? ` · ${np} respondida${np > 1 ? 's' : ''}` : ''}`, fn: () => ver({ v: 'preguntas' }) }) : null,
+        fila({ ic: 'book-open-text', t: 'Estudios guiados', d: 'Una pregunta, los versículos lado a lado y las lecturas que existen.', pie: '47 estudios', fn: () => A.abrirEstudios() }),
         fila({ ic: 'signpost', t: 'Si respondes esto, ¿qué sigue?', d: 'Escoges una respuesta y la pregunta siguiente la pone a prueba con otro texto.', pie: `${D.caminos.length} preguntas${nc ? ` · ${nc} recorrida${nc > 1 ? 's' : ''}` : ''}`, fn: () => ver({ v: 'caminos' }) }),
         fila({ ic: 'scales', t: '¿Se contradicen?', d: 'Dos textos que parecen decir lo contrario, tres preguntas para probarlo y tu veredicto.', pie: `${D.choques.length} casos${nq ? ` · ${nq} con tu veredicto` : ''}`, fn: () => ver({ v: 'choques' }) }),
         fila({ ic: 'columns', t: 'Un hecho, varios evangelios', d: 'El mismo momento en Mateo, Marcos, Lucas y Juan, con lo que solo cuenta cada uno marcado.', pie: `${D.paralelos.length} hechos`, fn: () => ver({ v: 'hechos' }) }),
@@ -79,7 +80,7 @@ export function crearRazonar(A) {
   };
   const faltan = (c, k) => (c.llegadas[k] ? 0 : 1 + Math.max(...c.nodos[k].op.map((o) => faltan(c, o.va))));
   function caminos() {
-    return [atras('Razonar', () => ver({ v: 'inicio' })), titulo('Si respondes esto, ¿qué sigue?'), parrafo('Escoge una pregunta. Puedes devolverte y probar la respuesta contraria cuantas veces quieras.', 'ayuda'),
+    return [atras('Estudiar', () => ver({ v: 'inicio' })), titulo('Si respondes esto, ¿qué sigue?'), parrafo('Escoge una pregunta. Puedes devolverte y probar la respuesta contraria cuantas veces quieras.', 'ayuda'),
       el('ul', { class: 'lista lista-est' }, D.caminos.map((c) => {
         const { g, k } = ruta(c), n = Object.keys(c.llegadas).length;
         const pie = c.llegadas[k] ? `Llegaste a: ${c.llegadas[k].t}` : g.ruta.length ? `Vas en la pregunta ${g.ruta.length + 1}` : `${n} llegadas posibles`;
@@ -144,7 +145,7 @@ export function crearRazonar(A) {
   const veredicto = (k) => VEREDICTO.find(([x]) => x === k)?.[1].toLowerCase();
   const DICE = { si: 'Hasta donde deja ver el texto: sí', no: 'Hasta donde deja ver el texto: no', nose: 'El texto no alcanza para saberlo' };
   function choques() {
-    return [atras('Razonar', () => ver({ v: 'inicio' })), titulo('¿Se contradicen?'), parrafo('Para que dos frases se contradigan tienen que hablar de lo mismo, del mismo momento y en el mismo sentido. Eso es lo que se prueba en cada caso.', 'ayuda'),
+    return [atras('Estudiar', () => ver({ v: 'inicio' })), titulo('¿Se contradicen?'), parrafo('Para que dos frases se contradigan tienen que hablar de lo mismo, del mismo momento y en el mismo sentido. Eso es lo que se prueba en cada caso.', 'ayuda'),
       el('ul', { class: 'lista lista-est' }, D.choques.map((q) => { const g = mio.choques[q.id]; return fila({ t: q.t, d: q.d, pie: g?.v ? `Tu veredicto: ${veredicto(g.v)}` : g?.paso ? `Vas en el paso ${g.paso + 1} de 4` : '4 pasos', fn: () => ver({ v: 'choque', id: q.id }) }); }))];
   }
   async function choque({ id, paso: pedido }) {
@@ -193,7 +194,7 @@ export function crearRazonar(A) {
       }))]) : [parrafo('Ninguna pregunta lleva esa palabra. Prueba con un nombre: «Pilato», «Moisés», «Pedro».', 'estado')]));
     };
     campo.addEventListener('input', pintar); pintar();
-    return [atras('Razonar', () => ver({ v: 'inicio' })), titulo('Preguntas que salen al leer'),
+    return [atras('Estudiar', () => ver({ v: 'inicio' })), titulo('Preguntas que salen al leer'),
       parrafo('Cada una nace de un versículo que, leído con cuidado, no cuadra. También aparecen en la hoja, encima de ese versículo.', 'ayuda'),
       el('label', { class: 'etq', for: 'qPregunta', text: 'Buscar una pregunta' }), el('div', { class: 'campo-buscar' }, icono('magnifying-glass'), campo), zona];
   }
@@ -244,7 +245,7 @@ export function crearRazonar(A) {
         fila({ t: h.t, pie: evs(h).map((x) => A.libro(x).n).join(' · '), fn: () => ver({ v: 'hecho', id: h.id }) })))]) : [parrafo('Ningún hecho se llama así. Prueba con otra palabra: «cena», «ciego», «semilla».', 'estado')]));
     };
     campo.addEventListener('input', pintar); pintar();
-    return [atras('Razonar', () => ver({ v: 'inicio' })), titulo('Un hecho, varios evangelios'), parrafo('En el orden en que suelen ponerlos quienes los comparan. Cada evangelio a veces trae otro.', 'ayuda'),
+    return [atras('Estudiar', () => ver({ v: 'inicio' })), titulo('Un hecho, varios evangelios'), parrafo('En el orden en que suelen ponerlos quienes los comparan. Cada evangelio a veces trae otro.', 'ayuda'),
       el('label', { class: 'etq', for: 'qHecho', text: 'Buscar un hecho' }), el('div', { class: 'campo-buscar' }, icono('magnifying-glass'), campo), zona];
   }
   async function textoRango(r) {
@@ -272,7 +273,7 @@ export function crearRazonar(A) {
 
   /* ---------- El hilo ---------- */
   function hilo() {
-    return [atras('Razonar', () => ver({ v: 'inicio' })), titulo('El hilo del argumento'),
+    return [atras('Estudiar', () => ver({ v: 'inicio' })), titulo('El hilo del argumento'),
       parrafo('En la hoja aparece, antes de cada versículo, cómo se une con el anterior: da la razón, saca la conclusión, contrasta. Sale de las palabras hebreas y griegas del texto.'),
       parrafo('Al tocar una de las que van antes del versículo ves las dos partes juntas. Las que dicen «Dentro» unen ideas del mismo versículo.'),
       A.libro(S.libro).t === 'DC' ? parrafo(`${A.libro(S.libro).n} todavía no trae el original palabra por palabra. Escoge uno de estos capítulos.`, 'ayuda') : boton(`Encenderlo en ${A.libro(S.libro).n} ${S.cap}`, () => A.encenderHilo(S.libro, S.cap), 'btn btn-pri btn-ancho', 'arrow-right'),

@@ -29,7 +29,7 @@ let turno = 0;
 export function callar() { turno++; try { sint?.cancel(); } catch { /* sin voz */ } }
 
 // piezas: [{ o: letras originales, s: como suena }]. alIr(i) avisa cuál está sonando; -1 al terminar.
-export function decir(piezas, { idioma, modo = 'auto', lento = false, alIr = () => {} }) {
+export function decir(piezas, { idioma, modo = 'auto', lento = false, alIr = () => {}, tal = false }) {
   if (!hayVoz()) return Promise.reject(new Error('sin voz'));
   callar(); cargar();
   const mio = turno;
@@ -40,12 +40,12 @@ export function decir(piezas, { idioma, modo = 'auto', lento = false, alIr = () 
       if (mio !== turno) { alIr(-1); bien(false); return; }
       if (i >= piezas.length) { alIr(-1); bien(true); return; }
       const k = i++, p = piezas[k];
-      const texto = nativa && p.o && !/YHVH/.test(p.s || '') ? sinCantilacion(p.o) : paraVozEs(p.s || '', /^es.es/i.test(vozEs()?.lang || ''));
+      const texto = nativa && p.o && !/YHVH/.test(p.s || '') ? sinCantilacion(p.o) : tal ? p.s : paraVozEs(p.s || '', /^es.es/i.test(vozEs()?.lang || ''));
       if (!texto) { sigue(); return; }
       const u = new SpeechSynthesisUtterance(texto);
       const v = nativa && !/YHVH/.test(p.s || '') ? nativa : vozEs();
       if (v) { u.voice = v; u.lang = v.lang; } else u.lang = 'es-CO';
-      u.rate = lento ? 0.5 : 0.85;
+      u.rate = lento ? 0.5 : tal ? 0.95 : 0.85;
       u.onstart = () => { if (mio === turno) alIr(k); };
       u.onend = sigue;
       u.onerror = (e) => { if (mio !== turno || e.error === 'canceled' || e.error === 'interrupted') { alIr(-1); bien(false); } else { alIr(-1); mal(new Error(e.error || 'voz')); } };

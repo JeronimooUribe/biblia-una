@@ -4,22 +4,48 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Una · Biblia de estudio</title>
+<meta name="description" content="Lee la Biblia un ratico cada día, con preguntas para pensar. En español sencillo o Reina-Valera. Gratis, sin cuenta y sin publicidad.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CO">
+<meta property="og:site_name" content="Una">
+<meta property="og:title" content="Una · Lee la Biblia un ratico cada día">
+<meta property="og:description" content="Una lectura corta y dos preguntas para pensar. Gratis, sin cuenta y sin publicidad.">
+<meta property="og:url" content="https://jeronimoouribe.github.io/biblia-una/">
+<meta property="og:image" content="https://jeronimoouribe.github.io/biblia-una/vista-previa.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="1 Pedro 2:9 en la Reina-Valera 1909: «…os ha llamado de las tinieblas á su luz admirable»">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://jeronimoouribe.github.io/biblia-una/">
 <meta name="claude:search" content="Biblia de estudio en español en una sola hoja. Se lee un capítulo y al tocar un versículo se abre el original hebreo o griego palabra por palabra, las referencias cruzadas, otras traducciones, preguntas a la IA con varios puntos de vista y notas propias. Aspecto de página de Biblia impresa, blanca, con pestañas rojas. Lector bíblico, interlineal, Biblia paralela.">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#191817" media="(prefers-color-scheme: dark)">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icono.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icono-192.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Literata:opsz,wght@7..72,400;7..72,600&family=Noto+Serif+Hebrew:wght@400;600&display=swap">
-<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/bold/style.css">
+<link rel="preload" href="fuentes/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes/literata-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/letras.css">
 <link rel="stylesheet" href="css/app.css">
+<link rel="modulepreload" href="js/app.js">
+<link rel="modulepreload" href="js/ia.js">
+<link rel="modulepreload" href="js/reglas-ia.js">
+<link rel="modulepreload" href="js/voz.js">
+<link rel="modulepreload" href="js/hilo.js">
+<link rel="modulepreload" href="js/comparar.js">
+<link rel="modulepreload" href="js/razonar.js">
+<link rel="modulepreload" href="js/pasaje.js">
+<link rel="modulepreload" href="js/plan.js">
+<link rel="modulepreload" href="js/compartir.js">
+<link rel="modulepreload" href="js/aparato.js">
+<link rel="modulepreload" href="js/nombre.js">
 </head>
 <body>
 <a class="salto" href="#hoja">Ir al texto</a>
 
-<header class="barra" id="barra">
+<header class="barra" id="barra" data-vista="hoy">
+  <span class="marca">Una</span>
   <button class="btn-lugar" id="btnLugar" type="button" aria-haspopup="dialog">
     <span id="lugarTxt">Cargando…</span><i class="ph-bold ph-caret-down" aria-hidden="true"></i>
   </button>
@@ -31,14 +57,18 @@
 
 <div class="marco" id="marco">
   <nav class="nav" id="nav" aria-label="Secciones">
-    <button type="button" data-vista="leer" aria-current="page"><i class="ph-bold ph-book-open" aria-hidden="true"></i><span>Leer</span></button>
-    <button type="button" data-vista="estudios"><i class="ph-bold ph-book-open-text" aria-hidden="true"></i><span>Estudios</span></button>
-    <button type="button" data-vista="razonar"><i class="ph-bold ph-signpost" aria-hidden="true"></i><span>Razonar</span></button>
+    <button type="button" data-vista="hoy" aria-current="page"><i class="ph-bold ph-sun-horizon" aria-hidden="true"></i><span>Hoy</span></button>
+    <button type="button" data-vista="leer"><i class="ph-bold ph-book-open" aria-hidden="true"></i><span>Leer</span></button>
+    <button type="button" data-vista="razonar"><i class="ph-bold ph-signpost" aria-hidden="true"></i><span>Estudiar</span></button>
     <button type="button" data-vista="buscar"><i class="ph-bold ph-magnifying-glass" aria-hidden="true"></i><span>Buscar</span></button>
     <button type="button" data-vista="notas"><i class="ph-bold ph-note-pencil" aria-hidden="true"></i><span>Mis notas</span></button>
   </nav>
 
   <main class="centro" id="centro">
+    <section class="vista" id="vista-hoy" hidden>
+      <div class="hoja hoja-plana" id="hoyCaja"></div>
+    </section>
+
     <section class="vista" id="vista-leer">
       <div class="volver" id="volver" hidden></div>
       <article class="hoja" id="hoja" tabindex="-1" aria-live="polite"></article>
@@ -85,9 +115,14 @@
       <button type="button" class="btn-icono" id="estAmpliar" aria-label="Ampliar panel"><i class="ph-bold ph-arrows-out-simple" aria-hidden="true"></i></button>
       <button type="button" class="btn-icono" id="estCerrar" aria-label="Cerrar estudio"><i class="ph-bold ph-x" aria-hidden="true"></i></button>
     </div>
+    <div class="acciones">
+      <button type="button" id="estCompartir"><i class="ph-bold ph-share-network" aria-hidden="true"></i><span>Compartir</span></button>
+      <button type="button" id="estResaltar" aria-pressed="false"><i class="ph-bold ph-highlighter" aria-hidden="true"></i><span>Resaltar</span></button>
+      <button type="button" id="estCopiar"><i class="ph-bold ph-copy" aria-hidden="true"></i><span>Copiar</span></button>
+    </div>
     <div class="tabs" role="tablist" id="tabs">
-      <button role="tab" type="button" data-tab="orig" aria-selected="true">Original</button>
-      <button role="tab" type="button" data-tab="vers">Versiones</button>
+      <button role="tab" type="button" data-tab="vers" aria-selected="true">Versiones</button>
+      <button role="tab" type="button" data-tab="orig">Original</button>
       <button role="tab" type="button" data-tab="ref">Referencias</button>
       <button role="tab" type="button" data-tab="razonar">Razonar</button>
       <button role="tab" type="button" data-tab="ia">Preguntar</button>
@@ -177,12 +212,28 @@
   </div>
 </section>
 
+<section class="panel panel-bajo" id="panelCompartir" role="dialog" aria-modal="true" aria-labelledby="compartirTit" hidden>
+  <div class="panel-cab">
+    <div class="panel-tit"><h2 id="compartirTit">Compartir el versículo</h2></div>
+    <button type="button" class="btn-icono" data-cerrar aria-label="Cerrar"><i class="ph-bold ph-x" aria-hidden="true"></i></button>
+  </div>
+  <div class="panel-cuerpo" id="compartirCuerpo"></div>
+</section>
+
+<section class="panel panel-bajo" id="panelInstalar" role="dialog" aria-modal="true" aria-labelledby="instalarTit" hidden>
+  <div class="panel-cab">
+    <div class="panel-tit"><h2 id="instalarTit">Instalar en el celular</h2></div>
+    <button type="button" class="btn-icono" data-cerrar aria-label="Cerrar"><i class="ph-bold ph-x" aria-hidden="true"></i></button>
+  </div>
+  <div class="panel-cuerpo" id="instalarCuerpo"></div>
+</section>
+
 <div class="aviso" id="aviso" role="status" hidden></div>
 
 <script>
 // Si un archivo de la app no llega, se dice y se puede reintentar (en vez de quedarse en «Cargando…»).
 function noArranco() {
-  var h = document.getElementById('hoja'); if (!h) return;
+  var h = document.getElementById(location.hash ? 'hoja' : 'hoyCaja'); if (!h) return; h.parentNode.hidden = false;
   h.innerHTML = '<div class="vacio"><div class="caja caja-error"><span>La app no cargó completa. Revisa la conexión.</span></div><button class="btn btn-sec" type="button" onclick="location.reload()">Reintentar</button></div>';
 }
 </script>
