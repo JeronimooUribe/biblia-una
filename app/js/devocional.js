@@ -45,7 +45,7 @@ export function crearDevocional(A) {
         boton('Leer el capítulo completo', () => A.irDesde('el devocional', () => A.volverA('devo'), x.lib, x.c, null), 'btn btn-sec btn-ancho', 'book-open'), pie('Seguir', () => mover(1))];
     }
     if (p === 1) return [cab, el('h1', { class: 'titulo', text: 'Un video sobre el mismo versículo' }), video(d),
-      el('p', { class: 'ayuda', text: 'Es de Ministerios Nuestro Pan Diario y se ve desde YouTube. Dice lo que piensan ellos, no la app. Gasta datos.' }),
+      el('p', { class: 'ayuda', text: 'Es de Ministerios Nuestro Pan Diario y se ve desde YouTube. Dice lo que piensan ellos, no la app. Si sale la marca «IA», es que usaron inteligencia artificial en el video. Gasta datos.' }),
       el('a', { class: 'btn btn-txt', href: `https://www.youtube.com/watch?v=${d.v}`, target: '_blank', rel: 'noopener' }, icono('export'), 'Abrirlo en YouTube'), pie('Seguir', () => mover(2))];
     return [cab, el('h1', { class: 'titulo', text: 'Para hoy' }), el('p', { class: 'parrafo', text: d.hoy }), el('h2', { class: 'tema-est', text: 'Una oración, si quieres' }), el('p', { class: 'lectura-dia oracion', text: d.ora }),
       boton('Compartir el devocional', () => A.enviarTexto(texto(d.r).then((t) => `*${d.t}*\n\n${t}\n${cita(d.r)}\n\n${d.x.join('\n\n')}\n\nPara hoy: ${d.hoy}\n\nMás en ${A.NOMBRE}: ${A.enlaceDe(x.lib, x.c, x.v)}`)), 'btn btn-sec btn-ancho', 'share-network'),
