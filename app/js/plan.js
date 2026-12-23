@@ -2,12 +2,12 @@
 // No hay rachas ni castigos: el día siguiente espera hasta que la persona vuelva.
 import { hayVoz } from './voz.js';
 
-const GUARDA = 'una:plan', PASOS = ['Lee', 'Mira', 'Piensa', 'Llévate un versículo'];
+const INICIO = 'una:inicio', GUARDA = 'una:plan', PASOS = ['Lee', 'Mira', 'Piensa', 'Llévate un versículo'];
 export function crearPlan(A) {
   const { el, icono, S, $ } = A;
   const mio = Object.assign({ plan: 'luz', hechos: {}, resp: {}, dia: null, paso: 0 }, A.guardado.leer(GUARDA, {}));
   const guardar = () => A.guardado.poner(GUARDA, mio);
-  let P = null, en = 'hoy', turno = 0;
+  let P = null, en = 'hoy', turno = 0, masAbierto = false;
   const planes = async () => (P ||= await A.traer('planes.json'));
   const plan = () => P.find((p) => p.id === mio.plan) || P[0];
   const hechos = (p = plan()) => (mio.hechos[p.id] ||= {});
@@ -46,6 +46,7 @@ export function crearPlan(A) {
 
   /* ---------- Hoy ---------- */
   async function hoy() {
+    if (A.estreno() && A.guardado.leer(INICIO, null) === null && mio.dia === null) return bienvenida();
     const p = plan(), i = sigue(p), n = Object.keys(hechos(p)).length, total = p.dias.length;
     const ultimo = Object.entries(hechos(p)).sort((a, b) => b[1] - a[1])[0], yaHoy = ultimo && hoyEs(ultimo[1]) && !(mio.dia === i && mio.paso);
     const avance = el('div', { class: 'avance', role: 'img', 'aria-label': `${n} de ${total} días leídos` }, el('i', { style: `--p:${n / total}` }));
@@ -61,17 +62,44 @@ export function crearPlan(A) {
           : [boton(sigueAhi ? `Seguir en el paso ${mio.paso + 1} de 4` : 'Empezar la lectura', () => abrirDia(i), 'btn btn-pri btn-ancho', null, 'arrow-right'),
             el('p', { class: 'ayuda dato', text: `${cita(d.r)} · ${min} ${min === 1 ? 'minuto' : 'minutos'} de lectura` })]);
     }
-    const donde = A.donde(), MK = A.marcador(), m = MK.en();
+    const donde = A.donde(), MK = A.marcador(), m = MK.en(), sola = arribaSola(p);
     await MK.sumarPlanes(hechosPlanes()); const n66 = MK.total(), devo = await A.devocional().fila(fila, ir).catch(() => null);
-    return [arriba, el('h2', { class: 'tema-est', text: 'También puedes' }), el('ul', { class: 'lista lista-est' }, devo,
-      fila('heart', '¿Cómo estás hoy?', 'Tres pasajes según lo que estés viviendo', () => ir('animo')),
-      m ? fila('bookmark-simple', `Seguir en ${MK.cita(m)}`, 'Ahí dejaste tu marcador', () => MK.abrir())
+    const propio = sola && await sigueLeyendo(m, donde), visto = await A.devocional().hoyListo().catch(() => false);
+    // Tres a la vista: lo que dejó empezado y lo que vino a buscar. Lo demás, a un toque.
+    const quiere = A.guardado.leer(INICIO, null), filas = [
+      [propio ? 0 : m || leyo(donde) ? 90 : 45, m ? fila('bookmark-simple', `Seguir en ${MK.cita(m)}`, 'Ahí dejaste tu marcador', () => MK.abrir())
         : donde ? fila('book-open', `Seguir en ${A.refLarga(donde.lib, donde.c, donde.v)}`, 'Donde ibas leyendo por tu cuenta', () => A.seguirLeyendo())
-        : fila('book-open', 'Leer por tu cuenta', 'Escoge un libro y un capítulo', () => A.escogerLugar()),
-      fila('chart-bar', 'Dónde voy en la Biblia', n66 ? `${MK.cuenta(n66)} leídos` : 'Tu marcador y los capítulos que ya leíste', () => ir('mapa')),
-      fila('question', 'Una pregunta para pensar', 'Un detalle del texto que no cuadra a primera vista', () => A.preguntaDelDia()), A.recordatorio().fila(fila),
-      i === null ? null : fila('list', 'Cambiar de plan', `${P.length} planes, de 5 a 16 días`, () => ir('planes')),
-      A.filaInstalar(fila)), A.estadoSinInternet()];
+        : fila('book-open', 'Leer por tu cuenta', 'Escoge un libro y un capítulo', () => A.escogerLugar())],
+      [propio ? 70 : 0, fila('sun-horizon', 'Leer con un plan', `${p.t}: día 1 de ${total}, unos minutos`, () => ir('planes'))],
+      [visto ? 30 : 80, devo], [quiere === 'animo' ? 85 : 60, fila('heart', '¿Cómo estás hoy?', 'Tres pasajes según lo que estés viviendo', () => ir('animo'))],
+      [quiere === 'estudio' ? 85 : 50, fila('question', 'Una pregunta para pensar', 'Un detalle del texto que no cuadra a primera vista', () => A.preguntaDelDia())],
+      [40, fila('chart-bar', 'Dónde voy en la Biblia', n66 ? `${MK.cuenta(n66)} leídos` : 'Tu marcador y los capítulos que ya leíste', () => ir('mapa'))],
+      [i === null || propio ? 0 : 20, fila('list', 'Cambiar de plan', `${P.length} planes, de 5 a 16 días`, () => ir('planes'))],
+      [15, A.recordatorio().fila(fila)], [10, A.filaInstalar(fila)]].filter(([n, f]) => n && f).sort((a, b) => b[0] - a[0]).map(([, f]) => f);
+    const resto = el('details', { class: 'plegable mas-hoy', open: masAbierto, ontoggle: (e) => { masAbierto = e.target.open; A.vigilarFin(); } }, el('summary', {}, el('span', {}, el('strong', { text: 'Más para hacer' }), el('small', { text: 'Tu avance, los planes y el recordatorio' })), icono('caret-down')), el('ul', { class: 'lista lista-est' }, filas.slice(3)));
+    return [propio || arriba, el('h2', { class: 'tema-est', text: 'También puedes' }), el('ul', { class: 'lista lista-est' }, filas.slice(0, 3)), resto, A.estadoSinInternet()];
+  }
+  // Quien nunca ha tocado un plan pero ya va leyendo por su cuenta ve primero su lectura.
+  const arribaSola = (p) => mio.dia === null && !Object.values(mio.hechos).some((h) => Object.keys(h).length) && p.id === 'luz';
+  const leyo = (d) => !!d && (d.lib !== 'MRK' || d.c > 1 || d.v > 3); // Marcos 1 es donde abre la app: asomarse no cuenta
+  async function sigueLeyendo(m, donde) {
+    const x = m || (leyo(donde) ? donde : null); if (!x) return null;
+    const ver = A.baseDe(x.lib), l = A.libro(x.lib), t = (await A.legibles([await A.verso(ver, x.lib, x.c, x.v)], ver))[0]; if (!t) return null;
+    return [el('p', { class: 'paso', text: m ? 'Tu marcador' : 'Donde ibas' }), el('h1', { class: 'titulo', text: l.c > 1 ? `${l.n} ${x.c}` : l.n }),
+      l.c > 1 ? el('div', { class: 'avance', role: 'img', 'aria-label': `Capítulo ${x.c} de ${l.c}` }, el('i', { style: `--p:${x.c / l.c}` })) : null,
+      el('figure', { class: 'lema-dia' }, el('blockquote', { text: t }), el('figcaption', { text: A.refLarga(x.lib, x.c, x.v) })),
+      boton('Seguir leyendo', () => (m ? A.marcador().abrir() : A.seguirLeyendo()), 'btn btn-pri btn-ancho', null, 'arrow-right')];
+  }
+  // Primera vez: una sola pregunta. Lo que responda ordena la pantalla de Hoy y se puede saltar.
+  function bienvenida() {
+    const va = (k, fn) => () => { A.guardado.poner(INICIO, k); fn(); };
+    return [el('h1', { class: 'titulo', text: '¿Qué quieres hacer primero?' }), el('p', { class: 'parrafo', text: `${A.NOMBRE} es una Biblia para leer y estudiar, gratis y sin cuenta.` }),
+      el('ul', { class: 'lista lista-est' }, fila('sun-horizon', 'Leer un poquito cada día', 'Una lectura corta, paso a paso', va('plan', () => abrirDia(0, 0))),
+        fila('heart', 'Buscar ánimo para lo que vivo', 'Tres pasajes según cómo estés', va('animo', () => ir('animo'))),
+        fila('book-open', 'Leer un libro de la Biblia', 'Escoges el libro y el capítulo', va('leer', () => { ir('hoy'); A.escogerLugar(); })),
+        fila('magnifying-glass', 'Encontrar un pasaje', 'Por cita, historia, tema o palabra', va('buscar', () => A.irVista('buscar'))),
+        fila('signpost', 'Estudiar a fondo', 'Preguntas, originales y versiones lado a lado', va('estudio', () => A.irVista('razonar')))),
+      boton('Ver todo', va('todo', () => ir('hoy')), 'btn btn-txt')];
   }
   function listaPlanes() {
     return [el('button', { class: 'btn btn-txt', type: 'button', onclick: () => ir('hoy') }, icono('arrow-left'), 'Hoy'), el('h1', { class: 'titulo', text: 'Escoge un plan' }),
@@ -120,6 +148,7 @@ export function crearPlan(A) {
       el('p', { class: 'parrafo', text: s === null ? 'Llegaste hasta el final. Puedes escoger otro plan cuando quieras.' : `El día ${s + 1} te espera: ${p.dias[s].t}.` }),
       s === null ? boton('Escoger otro plan', () => ir('planes'), 'btn btn-pri btn-ancho', null, 'arrow-right') : boton('Volver a Hoy', () => ir('hoy'), 'btn btn-pri btn-ancho'),
       s === null ? null : boton(`Seguir con el día ${s + 1}`, () => abrirDia(s, 0), 'btn btn-sec btn-ancho', null, 'arrow-right'),
+      A.recordatorio().hay() ? A.filaInstalar((...x) => el('ul', { class: 'lista lista-est' }, fila(...x))) : s === null ? null : el('ul', { class: 'lista lista-est' }, fila('bell', '¿Te avisamos mañana?', 'Lo pone tu calendario, a la hora que quieras', () => A.recordatorio().abrir())),
       mas.length || d.est ? [el('h2', { class: 'tema-est', text: 'Si quieres ir más hondo' }), el('ul', { class: 'lista lista-est' },
         d.est ? fila('book-open-text', d.estT, 'Estudio guiado', () => A.abrirEstudio(d.est, volver)) : null,
         mas.slice(0, 3).map((q) => fila('question', q.t, null, () => A.abrirPregunta(q.id, volver))))] : null];

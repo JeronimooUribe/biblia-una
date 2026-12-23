@@ -630,3 +630,21 @@ button.senal { min-height: 44px; border-radius: 22px; }
 .trae { margin: 8px 0 16px; padding-left: 20px; } .trae li { margin: 4px 0; }
 input[type="time"] { width: 100%; min-height: 48px; padding: 8px 12px; border: 1px solid var(--tinta-2); border-radius: var(--r2); background: var(--papel); font-size: 1.125rem; }
 .lista .cuerpo { white-space: pre-line; }
+
+/* Buscar: lo que la persona quiso decir */
+.hallazgo { margin: 16px 0 24px; }
+.hallazgo h2 { margin: 0 0 8px; font: 600 1.25rem/1.75rem var(--txt); }
+.hallazgo > .cuerpo { margin: 0 0 16px; font: 400 calc(var(--tam) * 1)/1.6 var(--txt); }
+.hallazgo .btn + .btn { margin-top: 8px; }
+.hallazgo .lista { margin: 0; }
+.fichas .opcion { font-weight: 500; }
+#buscarArriba .plegable + .plegable { margin-top: 0; border-top: 0; }
+#buscarEstado .tema-est { margin-top: 8px; }
+.saltos { margin: 16px 0 0; }
+.saltos .opcion { justify-content: center; min-height: 44px; text-align: center; }
+.v.aqui { background: var(--amar-200); border-radius: 4px; }
+.v { transition: background-color .4s; }
+@media (prefers-reduced-motion: reduce) { .v { transition: none; } }
+.filtro-vers { margin: 0 0 16px; border-top: 0; }
+.filtro-vers summary { min-height: 48px; }
+.mas-hoy { margin-top: 0; border-top: 0; }

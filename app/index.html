@@ -81,13 +81,14 @@
 
     <section class="vista" id="vista-buscar" hidden>
       <div class="hoja hoja-plana">
-        <h1 class="titulo">Buscar en los textos</h1>
-        <label class="etq" for="q">Palabra o frase</label>
+        <h1 class="titulo">¿Qué buscas?</h1>
+        <label class="etq" for="q">Una cita, una historia, un tema o una palabra</label>
         <div class="campo-buscar">
           <i class="ph-bold ph-magnifying-glass" aria-hidden="true"></i>
-          <input id="q" type="search" placeholder="Ej.: discípulos" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+          <input id="q" type="search" placeholder="Ej.: Juan 3 16 o ansiedad" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
           <button type="button" id="qBorrar" class="btn-icono" aria-label="Borrar búsqueda" hidden><i class="ph-bold ph-x" aria-hidden="true"></i></button>
         </div>
+        <div id="buscarArriba"></div>
         <div id="buscarEstado" class="estado" role="status"></div>
         <ol id="resultados" class="lista"></ol>
         <button type="button" id="masResultados" class="btn btn-sec btn-ancho" hidden>Cargar más resultados</button>
@@ -166,8 +167,8 @@
     <label class="fila-sw"><span><strong>Segunda traducción</strong><small id="swCompAyuda">Otra versión para comparar</small></span><input type="checkbox" role="switch" id="swComp"></label>
     <label class="fila-sw"><span><strong>Referencias cruzadas</strong><small>El texto de los pasajes que hablan de lo mismo</small></span><input type="checkbox" role="switch" id="swRef"></label>
     <label class="fila-sw"><span><strong>Hilo del argumento</strong><small>Los «porque», «por tanto» y «para que» del original</small></span><input type="checkbox" role="switch" id="swHilo"></label>
-    <label class="etq" for="rngRef">Referencias por versículo: <output id="refVal"></output></label>
-    <input type="range" id="rngRef" min="1" max="8" step="1">
+    <div id="zonaRef"><label class="etq" for="rngRef">Referencias por versículo: <output id="refVal"></output></label>
+    <input type="range" id="rngRef" min="1" max="8" step="1"></div>
     <fieldset class="grupo" id="grupoComp">
       <legend>Segunda traducción</legend>
       <div id="radiosComp" class="radios"></div>

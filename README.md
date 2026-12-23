@@ -11,7 +11,7 @@ otras traducciones, referencias cruzadas, estudios guiados, herramientas para ra
 | Carpeta / archivo | Qué es |
 |---|---|
 | `app/` | La app completa (HTML, CSS y JS sin compilar). Es lo que se publica. |
-| `app/js/app.js` | Toda la pantalla: hoja, panel de estudio, buscador, notas, ajustes. |
+| `app/js/app.js` | Toda la pantalla: hoja, panel de estudio, notas, ajustes. |
 | `app/js/plan.js` | Pantalla «Hoy»: plan guiado, cada día en 4 pasos (Lee, Mira, Piensa, Llévate un versículo). |
 | `app/js/compartir.js` | Compartir un versículo como imagen o como texto con enlace. |
 | `app/js/aparato.js` | Instalar en el celular y guardar los 66 libros para leer sin internet. |
@@ -24,6 +24,9 @@ otras traducciones, referencias cruzadas, estudios guiados, herramientas para ra
 | `devocionales/devocionales.json` | Los 31 devocionales. Se editan aquí y se pasan a la app con `node herramientas/armar-devocionales.mjs`; con `--videos` revisa además que cada video siga en YouTube. |
 | `app/js/animo.js`, `devocionales/animo.json` | «¿Cómo estás hoy?»: 10 estados, 3 pasajes cada uno y una oración. No guarda lo que la persona escoge. |
 | `app/js/recordatorio.js` | Recordatorio diario en el calendario de la persona (Google Calendar o archivo .ics). |
+| `app/js/buscador.js` | Entiende lo que se escribe: cita, historia, tema, palabra mal escrita. Sin pantalla. Prueba: `herramientas/buscador.test.mjs`. |
+| `app/js/buscar.js` | La pantalla de Buscar. Lo buscado no se guarda. |
+| `buscar/lugares.txt` | Historias y temas del buscador. Se revisan y pasan a `app/data/lugares.json` con `herramientas/armar-lugares.mjs`. |
 | `app/js/respaldo.js` | Copia en un archivo y recuperarla sumando. Al crear una clave nueva de datos de la persona, agregarla a `CLAVES` y a `juntar`. Prueba: `herramientas/respaldo.test.mjs`. |
 | `app/js/razonar.js` | Sección Razonar: preguntas con botones, choques entre textos, un hecho en varios evangelios, hilo del argumento. |
 | `app/js/pasaje.js` | «Estudia un pasaje tú»: 7 pasos sobre los versículos que uno escoja. |
@@ -52,7 +55,7 @@ otras traducciones, referencias cruzadas, estudios guiados, herramientas para ra
 
 1. Probar en el PC: servidor `biblia-una` (puerto 4610) → http://localhost:4610
 2. Si cambian las fuentes o las traducciones: `node herramientas/armar-datos.mjs`
-3. Pruebas: `node herramientas/numeracion.test.mjs`, `pronunciacion-hebreo.test.mjs`, `pronunciacion-griego.test.mjs`, `armar-partes.test.mjs`, `stendal.test.mjs`, `razonar.test.mjs`, `respaldo.test.mjs`, `node herramientas/armar-planes.mjs --probar` y `node herramientas/armar-devocionales.mjs --probar`.
+3. Pruebas: `node herramientas/numeracion.test.mjs`, `pronunciacion-hebreo.test.mjs`, `pronunciacion-griego.test.mjs`, `armar-partes.test.mjs`, `stendal.test.mjs`, `razonar.test.mjs`, `respaldo.test.mjs`, `buscador.test.mjs`, `node herramientas/armar-lugares.mjs --probar`, `node herramientas/armar-planes.mjs --probar` y `node herramientas/armar-devocionales.mjs --probar`.
 4. Al publicar cambios: subir `VERSION` en `app/sw.js` para que los teléfonos reciban lo nuevo.
 5. Publicar: correr en el PC las pruebas que usan `fuentes/` (`armar-partes.test.mjs`, `stendal.test.mjs`), hacer commit y `git push`. GitHub corre las demás pruebas y, si pasan, publica en https://jeronimoouribe.github.io/biblia-una/ (1 a 3 minutos).
 6. Si cambia el servidor de la IA (`api/` o `app/js/reglas-ia.js`): `node herramientas/ia-servidor.test.mjs` y luego `netlify deploy --prod --site una-biblia-ia --dir api/public`. Cada publicación ahí gasta 15 de los 300 créditos gratis del mes.

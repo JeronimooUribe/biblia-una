@@ -14,6 +14,8 @@ import { crearDevocional } from './devocional.js';
 import { crearAnimo } from './animo.js';
 import { crearRecordatorio } from './recordatorio.js';
 import { crearRespaldo } from './respaldo.js';
+import { crearBuscar } from './buscar.js';
+import { entenderCita, buscarLibro } from './buscador.js';
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -49,6 +51,7 @@ const S = Object.assign(
   guardado.leer(PREFS, {}),
 );
 S.vers = null;
+const ESTRENO = [PREFS, NOTAS, 'una:plan', 'una:marcador', 'una:devocional', 'una:razonar'].every((k) => guardado.leer(k, null) === null); // primera vez en este aparato
 let notas = guardado.leer(NOTAS, {}), relojAviso;
 const guardarPrefs = () => guardado.poner(PREFS, { libro: S.libro, cap: S.cap, donde: S.donde, base: S.base, comp: S.comp, capas: S.capas, nRef: S.nRef, marcar: S.marcar, vistaVers: S.vistaVers, letras: S.letras, voz: S.voz, tam: S.tam, tema: S.tema, tab: S.tab });
 const guardarNotas = () => guardado.poner(NOTAS, notas);
@@ -277,7 +280,7 @@ function vigilarLugar() {
     for (const e of ee) e.isIntersecting ? visibles.add(+e.target.dataset.v) : visibles.delete(+e.target.dataset.v);
     if (!visibles.size) return;
     const v = Math.min(...visibles); clearTimeout(relojLugar);
-    relojLugar = setTimeout(() => { if (pila.length || (S.donde?.lib === lib && S.donde.c === c && S.donde.v === v)) return; S.donde = { lib, c, v }; guardarPrefs(); }, 400);
+    relojLugar = setTimeout(() => { if ((pila.length && !pila[pila.length - 1].lee) || (S.donde?.lib === lib && S.donde.c === c && S.donde.v === v)) return; S.donde = { lib, c, v }; guardarPrefs(); }, 400);
   }, { rootMargin: '-72px 0px -55% 0px' });
   $$('.v', hoja).forEach((n) => ojoLugar.observe(n));
 }
@@ -323,6 +326,10 @@ function saltar(lib, c, v) {
 }
 // Ir a leer desde otra parte de la app: arriba queda el botón para volver justo ahí.
 function irDesde(txt, fn, lib, c, v) { pila.push({ txt, fn }); ir(lib, c, v, { deHistoria: true }); pintarVolver(); }
+// Abre para leer, con el versículo señalado un momento y sin tapar la hoja con el panel.
+const senalar = (v) => { irAlPunto(v); const n = $(`#v${v}`, hoja); if (n && v > 1) { n.classList.add('aqui'); setTimeout(() => n.classList.remove('aqui'), 2600); } };
+function leerDesde(txt, fn, lib, c, v, lee) { pila.push({ txt, fn, lee }); // lee: vino a leer, así que cuenta como «donde ibas»
+  const p = ir(lib, c, null, { deHistoria: true }); pintarVolver(); return p.then(() => senalar(v)); }
 function pintarVolver() {
   const caja = $('#volver'), a = pila[pila.length - 1];
   caja.hidden = !a;
@@ -353,7 +360,7 @@ function mostrarVista(v) {
   for (const b of $$('#nav button')) { if (b.dataset.vista === (v === 'estudios' ? 'razonar' : v)) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); }
   $('#barra').dataset.vista = v;
   if (v !== 'leer') { cerrarEstudio(); $('#bajar').hidden = true; }
-  if (v === 'buscar') setTimeout(() => $('#q').focus(), 50);
+  if (v === 'buscar') BU.entrar();
   if (v === 'notas') { $('#copiaFila').replaceChildren(RP.fila()); pintarNotas(); }
   if (v === 'hoy') { try { history.replaceState(history.state, '', location.pathname + location.search); } catch { /* marco sin historial */ } PL.pintar(); }
   if (v === 'estudios') pintarEstudios();
@@ -671,6 +678,7 @@ async function apariciones(st, aqui) {
 const marcado = (base, t) => cambios(base, t).map(([s, m, falta]) => (falta ? el('small', { class: 'falta', text: ` [no trae: ${falta}] ` }) : m ? el('mark', { class: 'cambia', text: s }) : s));
 // Al volver a pintar el panel, el foco regresa al mismo control.
 const repintar = (cual) => { const y = cuerpo.scrollTop; pintarEstudio().then(() => { cuerpo.scrollTop = y; $(cual, cuerpo)?.focus({ preventScroll: true }); }); };
+let filtroAbierto = false;
 async function tabVersiones(lib, c, v, base) {
   const ul = el('ul', { class: 'lista' }), enBase = await verso(base, lib, c, v), idiomaBase = version(base).idioma;
   // Se puede ver solo lo que está en español, o solo los textos originales y antiguos.
@@ -693,7 +701,7 @@ async function tabVersiones(lib, c, v, base) {
       suena,
       antiguo && S.letras === 'es' ? null : el('div', { class: 'cuerpo', lang: x.idioma, dir: x.dir || 'ltr' }, S.marcar && x.id !== base && x.idioma === idiomaBase && enBase ? marcado(enBase, tt[i]) : tt[i])));
   });
-  const marcas = ul.children.length ? el('div', {}, filtros, !enBase || !vs.some((x, i) => tt[i] && x.id !== base && x.idioma === idiomaBase) ? null : el('label', { class: 'fila-sw' }, el('span', {}, el('strong', { text: 'Marcar lo que cambia' }), el('small', { text: `Frente a: ${version(base).n}. Entre corchetes, lo que ella trae y esta no.` })), el('input', { type: 'checkbox', role: 'switch', checked: S.marcar, onchange: (e) => { S.marcar = e.target.checked; guardarPrefs(); repintar('.fila-sw input'); } }))) : null;
+  const marcas = ul.children.length ? el('details', { class: 'plegable filtro-vers', open: filtroAbierto, ontoggle: (e) => { filtroAbierto = e.target.open; } }, el('summary', {}, el('span', {}, el('strong', { text: 'Escoger cuáles ver' }), el('small', { text: `${CUALES[cual][0]}${S.marcar ? ' · con lo que cambia marcado' : ''}` })), icono('caret-down')), filtros, !enBase || !vs.some((x, i) => tt[i] && x.id !== base && x.idioma === idiomaBase) ? null : el('label', { class: 'fila-sw' }, el('span', {}, el('strong', { text: 'Marcar lo que cambia' }), el('small', { text: `Frente a: ${version(base).n}. Entre corchetes, lo que ella trae y esta no.` })), el('input', { type: 'checkbox', role: 'switch', checked: S.marcar, onchange: (e) => { S.marcar = e.target.checked; guardarPrefs(); repintar('.fila-sw input'); } }))) : null;
   if (ul.children.length && !sin.length) return el('div', {}, marcas, ul);
   if (ul.children.length) return el('div', {}, marcas, el('div', { class: 'caja caja-info' }, icono('info'), el('span', { text: `No lo trae${sin.length > 1 ? 'n' : ''} aparte: ${sin.join(', ')}. Puede faltar en ese texto o ir unido al versículo de al lado.` })), ul);
   return el('div', {}, filtros, el('div', { class: 'vacio' }, el('p', { text: cual === 'todas' ? 'No hay otras traducciones de este versículo.' : 'Ninguna de estas trae el versículo. Toca «Todas».' })));
@@ -912,56 +920,6 @@ function aviso(texto, accion, fn) {
 
 /* ---------- Buscar ---------- */
 const sinTildes = (s) => { let o = ''; for (const ch of s) o += ch.normalize('NFD')[0].toLowerCase(); return o; };
-let indice = null, cargandoIndice = null, hallados = [], mostrados = 0, qActual = '';
-async function cargarIndice(alAvanzar) {
-  if (indice) return indice;
-  if (!cargandoIndice) cargandoIndice = (async () => {
-    const filas = []; let hechos = 0;
-    const libs = IDX.libros; // los libros que la traducción elegida no trae se buscan en la que sí
-    await Promise.all(libs.map(async (l, orden) => {
-      const ver = baseDe(l.id), T = await textoLibro(ver, l.id);
-      const mias = [];
-      T.forEach((cap, ci) => cap.forEach((t, vi) => { if (t) mias.push({ lib: l.id, c: ci + 1, v: vi + 1, t, n: sinTildes(t), ver }); }));
-      filas[orden] = mias; alAvanzar?.(++hechos / libs.length);
-    }));
-    indice = filas.flat(); return indice;
-  })().catch((e) => { cargandoIndice = null; throw e; });
-  return cargandoIndice;
-}
-let relojQ;
-$('#q').addEventListener('input', () => { $('#qBorrar').hidden = !$('#q').value; clearTimeout(relojQ); relojQ = setTimeout(buscar, 300); });
-$('#qBorrar').addEventListener('click', () => { $('#q').value = ''; $('#qBorrar').hidden = true; buscar(); $('#q').focus(); });
-$('#masResultados').addEventListener('click', () => pintarResultados(true));
-async function buscar() {
-  const q = sinTildes($('#q').value.trim());
-  const est = $('#buscarEstado'), ol = $('#resultados');
-  qActual = q; $('#masResultados').hidden = true;
-  if (q.length < 3) { ol.replaceChildren(); est.textContent = q ? 'Escribe al menos 3 letras.' : ''; return; }
-  if (!indice) {
-    const barra = el('i');
-    est.replaceChildren('Preparando todos los libros para buscar…', el('div', { class: 'progreso' }, barra));
-    try { await cargarIndice((p) => barra.style.setProperty('--p', p)); }
-    catch { est.replaceChildren(cajaError('No se pudo preparar la búsqueda. Revisa la conexión.', 'Reintentar', buscar)); return; }
-    if (qActual !== q) return;
-  }
-  hallados = indice.filter((f) => f.n.includes(q));
-  if (!hallados.length && q.includes(' ')) { const pp = q.split(/\s+/); hallados = indice.filter((f) => pp.every((p) => f.n.includes(p))); }
-  mostrados = 0; ol.replaceChildren();
-  if (!hallados.length) { est.replaceChildren(el('span', {}, 'Ningún versículo contiene ', el('strong', { text: `«${$('#q').value.trim()}»` }), '. Prueba con una sola palabra o sin la terminación.')); return; }
-  est.replaceChildren(el('strong', { text: hallados.length.toLocaleString('es-CO') }), hallados.length === 1 ? ' versículo' : ' versículos', ((m) => (m ? `: ${(hallados.length - m).toLocaleString('es-CO')} en la ${version(S.base).n} y ${m.toLocaleString('es-CO')} en libros que ella no trae` : ` en la ${version(S.base).n}`))(hallados.filter((f) => f.ver !== S.base).length));
-  pintarResultados();
-}
-function pintarResultados() {
-  const ol = $('#resultados'), q = qActual;
-  for (const f of hallados.slice(mostrados, mostrados + 40)) {
-    const i = f.n.indexOf(q), cuerpoR = el('div', { class: 'cuerpo' });
-    if (i >= 0) cuerpoR.append(f.t.slice(0, i), el('mark', { text: f.t.slice(i, i + q.length) }), f.t.slice(i + q.length)); else cuerpoR.textContent = f.t;
-    ol.append(el('li', {}, el('button', { class: 'fila-btn', type: 'button', onclick: () => ir(f.lib, f.c, f.v) },
-      el('div', { class: 'cab' }, el('span', { text: refLarga(f.lib, f.c, f.v) }), f.ver !== S.base ? el('small', { text: version(f.ver).n }) : null), cuerpoR)));
-  }
-  mostrados = Math.min(mostrados + 40, hallados.length);
-  $('#masResultados').hidden = mostrados >= hallados.length;
-}
 
 /* ---------- Paneles ---------- */
 let panelAbierto = null, focoPrevio = null, alElegir = null; // alElegir: qué hacer con el capítulo escogido si no es para leer
@@ -982,21 +940,24 @@ document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { if (pane
 
 function abrirLugar() { abrirPanel('#panelLugar'); pasoLibro(); }
 function elegirLugar(fn) { abrirLugar(); alElegir = fn; }
-function irElegido(lib, c) { const fn = alElegir; cerrarPanel(); if (fn) fn(lib, c); else ir(lib, c); }
+function irElegido(lib, c, v) { const fn = alElegir; cerrarPanel(); if (fn) fn(lib, c); else ir(lib, c).then(() => v && senalar(v)); }
 function pasoLibro() {
   $('#lugarPaso').textContent = 'Paso 1 de 2'; $('#lugarTit').textContent = 'Elige el libro'; $('#lugarAtras').hidden = true;
-  const campo = el('input', { id: 'qLibro', type: 'search', placeholder: 'Ej.: Salmos', autocomplete: 'off', spellcheck: 'false' });
-  const zona = el('div');
+  const campo = el('input', { id: 'qLibro', type: 'search', placeholder: 'Ej.: Salmos o Juan 3:16', autocomplete: 'off', spellcheck: 'false', enterkeyhint: 'go' });
+  const zona = el('div'); let directo = null;
+  const saltos = el('div', { class: 'opciones cortas saltos', role: 'group', 'aria-label': 'Saltar a' }, [['AT', 'Antiguo'], ['NT', 'Nuevo'], ['dc', 'Otros libros']].map(([t, n]) => el('button', { class: 'opcion', type: 'button', text: n, onclick: () => $(`#lug-${t}`)?.scrollIntoView({ block: 'start' }) })));
   const pintar = () => {
-    const q = sinTildes(campo.value.trim());
+    const q = sinTildes(campo.value.trim()), dicha = q && entenderCita(campo.value, IDX.libros), cerca = q ? (dicha ? libro(dicha.lib) : buscarLibro(q, IDX.libros, { suelto: true })) : null;
+    directo = dicha?.c && !dicha.sobra ? () => irElegido(dicha.lib, dicha.c, dicha.v) : cerca ? () => pasoCapitulo(cerca) : null;
     const grupos = [['Antiguo Testamento', 'AT'], ['Nuevo Testamento', 'NT'], ['Deuterocanónicos y apócrifos del Antiguo Testamento', 'dc'], ['Libros judíos antiguos', 'ps'], ['Libros judíos de la Edad Media o después', 'jm'], ['Padres apostólicos', 'pa'], ['Otros escritos cristianos antiguos', 'na']].map(([tit, t]) => {
-      const ls = IDX.libros.filter((l) => (l.g || l.t) === t && (!q || sinTildes(l.n).includes(q)));
-      return ls.length ? [el('h3', { class: 'sub', text: tit }), el('div', { class: 'rejilla' }, ls.map((l) => el('button', { type: 'button', class: l.id === S.libro ? 'actual' : '', text: l.n, onclick: () => pasoCapitulo(l) })))] : null;
+      const ls = IDX.libros.filter((l) => (l.g || l.t) === t && (!q || sinTildes(l.n).includes(q) || l === cerca));
+      return ls.length ? [el('h3', { class: 'sub', id: `lug-${t}`, text: tit }), el('div', { class: 'rejilla' }, ls.map((l) => el('button', { type: 'button', class: l.id === S.libro ? 'actual' : '', text: l.n, onclick: () => pasoCapitulo(l) })))] : null;
     }).filter(Boolean);
-    zona.replaceChildren(...(grupos.length ? grupos.flat() : [el('p', { class: 'estado', text: 'Ningún libro se llama así. Borra y prueba con otra parte del nombre.' })]));
+    zona.replaceChildren(...(!q ? [saltos] : dicha?.c ? [dicha.sobra ? el('p', { class: 'estado', text: `${cerca.n} llega hasta el ${cerca.c}.` }) : el('button', { class: 'btn btn-pri btn-ancho', style: 'margin-top:16px', type: 'button', onclick: directo }, `Ir a ${dicha.v && !alElegir ? refLarga(dicha.lib, dicha.c, dicha.v) : `${cerca.n} ${dicha.c}`}`, icono('arrow-right'))] : []), ...(grupos.length ? grupos.flat() : [el('p', { class: 'estado', text: 'Ningún libro se llama así. Borra y prueba con otra parte del nombre.' })]));
   };
   campo.addEventListener('input', pintar);
-  $('#lugarCuerpo').replaceChildren(el('label', { class: 'etq', for: 'qLibro', style: 'margin-top:0', text: 'Buscar libro' }),
+  campo.addEventListener('keydown', (e) => { if (e.key === 'Enter' && directo) { e.preventDefault(); directo(); } });
+  $('#lugarCuerpo').replaceChildren(el('label', { class: 'etq', for: 'qLibro', style: 'margin-top:0', text: 'Libro o cita' }),
     el('div', { class: 'campo-buscar' }, icono('magnifying-glass'), campo), zona);
   pintar(); $('#lugarCuerpo').scrollTop = 0;
 }
@@ -1010,9 +971,9 @@ function pasoCapitulo(l) {
 $('#btnLugar').addEventListener('click', abrirLugar);
 $('#lugarAtras').addEventListener('click', pasoLibro);
 
-function contarCapas() { $('#btnCapas').dataset.activas = Object.values(S.capas).filter(Boolean).length; }
+function contarCapas() { $('#zonaRef').hidden = !S.capas.ref; $('#grupoComp').hidden = !S.capas.comp; $('#btnCapas').dataset.activas = Object.values(S.capas).filter(Boolean).length; }
 function ponerBase(id) {
-  S.base = id; $('#baseVal').textContent = version(id).n; indice = null; cargandoIndice = null; guardarPrefs();
+  S.base = id; $('#baseVal').textContent = version(id).n; guardarPrefs(); BU.olvidar();
   const r = $(`#radiosBase input[value="${id}"]`); if (r) r.checked = true;
   if (vistaActual === 'leer') pintarCapitulo().then(() => irAlPunto(S.donde?.v)); else pintada = '';
   if (S.vers) pintarEstudio();
@@ -1054,18 +1015,19 @@ const A = { $, el, icono, S, guardado, traer, estudios, libro, version, tieneLib
   encenderHilo: (lib, c) => { S.capas.hilo = true; $('#swHilo').checked = true; contarCapas(); irDesde('El hilo del argumento', () => R.ver({ v: 'hilo' }), lib, c, null); },
   abrirEstudio: (id, desde, cita) => (cita || !desde?.txt ? abrirEstudioEn(id, desde, cita) : abrirEstudioEn(id, desde)), abrirPasaje: (o) => MP.abrir(o), abrirNotas: () => mostrarVista('notas'),
   abrirEstudios: () => { estActual = null; mostrarVista('estudios'); },
-  botonLeer, asomar, abrirPanel, cerrarPanel, ponerBase, seguirLeyendo, escogerLugar: abrirLugar, donde: () => S.donde,
+  botonLeer, asomar, abrirPanel, cerrarPanel, ponerBase, seguirLeyendo, escogerLugar: (l) => { abrirLugar(); if (l?.id) pasoCapitulo(l); }, donde: () => S.donde,
   compartir: (...x) => COMP.abrir(...x), enviarTexto: (t) => COMP.enviar(t), enlaceDe, marcador: () => MK, devocional: () => DV, animo: () => AN, recordatorio: () => RC,
   panelExtra(titulo, nodos) { $('#extraTit').textContent = titulo; $('#extraCuerpo').replaceChildren(...nodos.flat(Infinity).filter(Boolean)); abrirPanel('#panelExtra'); $('#extraCuerpo').scrollTop = 0; },
   bajar: (f) => COMP.bajar(f), entregar: (f) => COMP.entregar(f), repintarHoy: () => { if (vistaActual === 'hoy' && PL.enRaiz()) PL.pintar(); }, repintarNotas: () => $('#copiaFila').replaceChildren(RP.fila()),
   NOMBRE, volverA: (x) => { PL.en(x); mostrarVista('hoy'); },
-  irA: (lib, c, v) => ir(lib, c).then(() => irAlPunto(v)),
+  irA: (lib, c, v) => ir(lib, c).then(() => senalar(v)), leerDesde, estreno: () => ESTRENO && !S.donde,
+  irVista: (v) => $(`#nav [data-vista="${v}"]`).click(),
   abrirPregunta: (id, volver) => R.abrir({ tipo: 'pregunta', id }, volver),
   preguntasDe: async (lib, c, a, b) => (await estudios()).hitos.filter((h) => h.e.startsWith('pregunta:')).map((h) => ({ id: h.e.slice(9), t: h.t, x: partirRef(h.r) })).filter(({ x }) => x.lib === lib && x.c === c && x.v >= a && x.v <= b),
   // Una distinta cada día, la misma para todos: sirve para conversarla.
   preguntaDelDia: async () => { const volver = { txt: 'Volver a Hoy', fn: () => mostrarVista('hoy') }; try { const q = (await estudios()).hitos.filter((h) => h.e.startsWith('pregunta:')); const hoy = new Date(); R.abrir({ tipo: 'pregunta', id: q[Math.floor(Date.UTC(hoy.getFullYear(), hoy.getMonth(), hoy.getDate()) / 864e5) * 31 % q.length].e.slice(9) }, volver); } catch { aviso('No se pudo abrir la pregunta. Revisa la conexión.'); } },
   filaInstalar: (hacer) => AP.fila(hacer), estadoSinInternet: () => AP.estado() };
-const R = crearRazonar(A), MP = crearPasaje(A, R), MK = crearMarcador(A), DV = crearDevocional(A), AN = crearAnimo(A), RC = crearRecordatorio(A), RP = crearRespaldo(A), PL = crearPlan(A), COMP = crearCompartir(A), AP = crearAparato(A);
+const R = crearRazonar(A), MP = crearPasaje(A, R), MK = crearMarcador(A), DV = crearDevocional(A), AN = crearAnimo(A), RC = crearRecordatorio(A), RP = crearRespaldo(A), PL = crearPlan(A), COMP = crearCompartir(A), AP = crearAparato(A), BU = crearBuscar(A);
 AP.alCambiar(() => { if (vistaActual === 'hoy' && PL.enRaiz()) PL.pintar(); });
 
 /* ---------- Botón Atrás del teléfono: cierra lo abierto, retrocede y termina en Hoy ---------- */

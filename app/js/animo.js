@@ -26,5 +26,5 @@ export function crearAnimo(A) {
       el('div', { class: 'pila' }, boton('Leer el capítulo completo', () => A.irDesde('¿Cómo estás hoy?', () => A.volverA('animoVer'), y.lib, y.c, y.v), 'btn btn-sec btn-ancho', 'book-open'), boton('Compartir', () => A.compartir(y.lib, y.c, y.v), 'btn btn-sec btn-ancho', 'share-network')),
       pie('Seguir', () => mover(paso + 1))];
   }
-  return { elegir, ver, atras: () => { if (!paso) return false; paso--; return true; } };
+  return { elegir, ver, ayuda, atras: () => { if (!paso) return false; paso--; return true; } };
 }

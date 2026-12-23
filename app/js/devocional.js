@@ -57,5 +57,5 @@ export function crearDevocional(A) {
       el('ul', { class: 'lista lista-est' }, D.map((_, k) => (h - k + D.length) % D.length).map((i, k) => el('li', {}, el('button', { class: 'fila-btn con-icono', type: 'button', onclick: () => { abrir(i); ir('devo'); } }, el('span', { class: 'fila-txt' }, el('strong', { text: D[i].t }), el('small', { text: `${k ? '' : 'Hoy · '}${cita(D[i].r)}${mio.hechos[i] ? ' · Leído' : ''}` })), icono('caret-right')))))];
   }
   const atras = () => { if (!mio.paso) return false; mio.paso--; guardar(); return true; };
-  return { fila, pantalla, lista, atras };
+  return { fila, hoyListo: async () => { await traer(); return listo(deHoy()); }, pantalla, lista, atras };
 }

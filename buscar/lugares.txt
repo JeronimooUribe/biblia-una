@@ -1,0 +1,134 @@
+# Lo que la gente busca con sus palabras. Se pasa a la app con: node herramientas/armar-lugares.mjs
+# Historias: Título | cita | otras formas de decirlo
+[historias]
+La creación | GEN.1.1-31 | creacion, el principio, en el principio, siete dias, origen del mundo
+Adán y Eva | GEN.2.7-25 | adan, eva, eden, paraiso, costilla
+La serpiente y el fruto | GEN.3.1-24 | manzana, fruto prohibido, serpiente, pecado original, la caida, arbol del conocimiento
+Caín y Abel | GEN.4.1-16 | cain, abel, primer asesinato
+El arca de Noé | GEN.6.9-22 | noe, diluvio, arca, animales de dos en dos
+El arcoíris | GEN.9.8-17 | arcoiris, arco en las nubes, pacto con noe
+La torre de Babel | GEN.11.1-9 | babel, idiomas, lenguas confundidas
+El llamado de Abraham | GEN.12.1-9 | abraham, abram, deja tu tierra
+Abraham e Isaac | GEN.22.1-19 | sacrificio de isaac, isaac, prueba de abraham
+La escalera de Jacob | GEN.28.10-22 | jacob, escalera al cielo, sueno de jacob
+Jacob lucha con Dios | GEN.32.22-32 | lucha con el angel, israel nombre
+José vendido por sus hermanos | GEN.37.12-36 | jose el sonador, tunica de colores, hermanos de jose
+José perdona a sus hermanos | GEN.45.1-15 | jose se da a conocer, perdon de jose
+Moisés en el río | EXO.2.1-10 | moises bebe, canasta, nilo, hija del faraon
+La zarza ardiente | EXO.3.1-15 | zarza, yo soy el que soy, arbusto en llamas
+La Pascua | EXO.12.1-28 | pascua, cordero en los dinteles, salida de egipto
+El mar se abre | EXO.14.10-31 | mar rojo, moises abre el mar, faraon
+El maná | EXO.16.1-36 | mana, pan del cielo, codornices
+Los diez mandamientos | EXO.20.1-17 | 10 mandamientos, mandamientos, no mataras, no robaras, tablas de la ley
+El becerro de oro | EXO.32.1-35 | becerro, idolo de oro
+El pacto en el Sinaí | EXO.24.1-18 | antiguo pacto, sangre del pacto, sinai
+Escucha, Israel | DEU.6.4-9 | shema, amaras al señor, oye israel
+Los muros de Jericó | JOS.6.1-27 | jerico, trompetas, murallas
+Sansón y Dalila | JDG.16.4-31 | sanson, dalila, fuerza en el pelo
+Gedeón y los trescientos | JDG.7.1-25 | gedeon, 300 hombres
+Rut y Noemí | RUT.1.1-22 | noemi, tu pueblo sera mi pueblo, adonde vayas ire
+El llamado de Samuel | 1SA.3.1-21 | samuel, habla que tu siervo escucha
+David y Goliat | 1SA.17.1-58 | goliat, david contra el gigante, gigante, honda, piedra
+David y Betsabé | 2SA.11.1-27 | betsabe, urias, adulterio de david
+La sabiduría de Salomón | 1KI.3.16-28 | salomon, dos madres, partir el niño
+Elías y los profetas de Baal | 1KI.18.20-40 | elias, baal, fuego del cielo, carmelo
+Elías en el desierto | 1KI.19.1-18 | silbo apacible, depresion de elias, voz suave
+Elías sube al cielo | 2KI.2.1-14 | carro de fuego, eliseo
+Ester, para un momento como este | EST.4.1-17 | ester, reina ester, mardoqueo
+Job lo pierde todo | JOB.1.1-22 | job, sufrimiento de job, dios dio dios quito
+El Señor es mi pastor | PSA.23.1-6 | salmo 23, valle de sombra, pastor, nada me faltara
+Bajo la sombra del Altísimo | PSA.91.1-16 | salmo 91, al abrigo del altisimo, proteccion, caeran a tu lado mil
+¿De dónde vendrá mi ayuda? | PSA.121.1-8 | salmo 121, alzare mis ojos a los montes
+La mujer ejemplar | PRO.31.10-31 | mujer virtuosa, proverbios 31, elogio de la mujer
+Todo tiene su tiempo | ECC.3.1-15 | tiempo para todo, tiempo de nacer, tiempo de morir
+El siervo que sufre | ISA.53.1-12 | isaias 53, varon de dolores, siervo sufriente
+Los que esperan al Señor | ISA.40.27-31 | alas como aguilas, nuevas fuerzas
+Los huesos secos | EZK.37.1-14 | valle de huesos, huesos secos
+El horno de fuego | DAN.3.1-30 | sadrac, mesac, abednego, horno ardiente
+Daniel en el foso de los leones | DAN.6.1-28 | daniel, leones, foso
+Jonás y el gran pez | JON.1.1-17 | jonas, ballena, ninive, gran pez
+Un pacto nuevo | JER.31.31-34 | nuevo pacto, jeremias 31
+El anuncio a María | LUK.1.26-38 | maria, gabriel, anunciacion, virgen
+El nacimiento de Jesús | LUK.2.1-20 | navidad, pesebre, belen, pastores, nacimiento
+Los sabios de Oriente | MAT.2.1-12 | reyes magos, magos, estrella de belen, oro incienso y mirra
+El bautismo de Jesús | MAT.3.13-17 | bautismo, juan el bautista, paloma, jordan
+Las tentaciones de Jesús | MAT.4.1-11 | tentacion en el desierto, cuarenta dias, piedras en pan
+El sermón del monte | MAT.5.1-12 | bienaventuranzas, bienaventurados, dichosos, felices los
+El Padre Nuestro | MAT.6.9-13 | padrenuestro, padre nuestro, oracion de jesus, como orar
+No se preocupen por el mañana | MAT.6.25-34 | lirios del campo, aves del cielo, no os afaneis
+La regla de oro | MAT.7.12-12 | regla de oro, trata a los demas
+La casa sobre la roca | MAT.7.24-29 | casa en la arena, roca, dos casas
+Las bodas de Caná | JHN.2.1-12 | cana, agua en vino, primer milagro, boda
+De tal manera amó Dios al mundo | JHN.3.16-16 | porque de tal manera, tanto amo dios al mundo, dio a su hijo unico
+Nicodemo y nacer de nuevo | JHN.3.1-15 | nicodemo, nacer de nuevo
+La mujer samaritana | JHN.4.1-42 | samaritana, pozo, agua viva
+Jesús calma la tormenta | MRK.4.35-41 | tempestad, tormenta, barca, viento
+La mujer que tocó el manto | MRK.5.25-34 | flujo de sangre, manto, hemorragia
+La hija de Jairo | MRK.5.35-43 | jairo, talita cumi, niña levantate
+Jesús camina sobre el agua | MAT.14.22-33 | camina sobre el mar, pedro se hunde, sobre las aguas
+Los panes y los peces | JHN.6.1-15 | multiplicacion de los panes, cinco mil, cinco panes, dos peces
+La mujer sorprendida en adulterio | JHN.8.1-11 | primera piedra, adultera, el que este sin pecado, tire la primera piedra
+El buen samaritano | LUK.10.25-37 | samaritano, quien es mi projimo, buen samaritano
+Marta y María | LUK.10.38-42 | marta, afanada, la mejor parte
+La oveja perdida | LUK.15.1-7 | oveja, cien ovejas, noventa y nueve
+El hijo pródigo | LUK.15.11-32 | hijo prodigo, padre misericordioso, hijo perdido, hermano mayor
+El sembrador | MRK.4.1-20 | parabola del sembrador, semilla, buena tierra
+Los talentos | MAT.25.14-30 | talentos, parabola de los talentos, siervo negligente
+El juicio de las ovejas y las cabras | MAT.25.31-46 | ovejas y cabritos, tuve hambre, juicio final, mas pequeños
+El siervo que no perdonó | MAT.18.21-35 | setenta veces siete, cuantas veces perdonar
+Zaqueo | LUK.19.1-10 | zaqueo, arbol sicomoro, cobrador de impuestos
+El joven rico | MRK.10.17-31 | joven rico, camello, ojo de una aguja
+La resurrección de Lázaro | JHN.11.1-44 | lazaro, jesus lloro, sal fuera, resurreccion y la vida
+El buen pastor | JHN.10.1-18 | buen pastor, conozco a mis ovejas
+Jesús entra a Jerusalén | MAT.21.1-11 | domingo de ramos, ramos, hosanna, burro, entrada triunfal
+Jesús lava los pies | JHN.13.1-17 | lavatorio, lava los pies
+La última cena | LUK.22.7-20 | ultima cena, santa cena, comunion, eucaristia, esto es mi cuerpo
+Camino, verdad y vida | JHN.14.1-14 | yo soy el camino, muchas moradas, casa de mi padre
+La vid y las ramas | JHN.15.1-17 | vid verdadera, pampanos, permanezcan en mi
+Getsemaní | MAT.26.36-46 | getsemani, huerto, no se haga mi voluntad, aparta de mi esta copa
+Pedro niega a Jesús | LUK.22.54-62 | negacion de pedro, canta el gallo, gallo
+La crucifixión | LUK.23.26-49 | crucifixion, la cruz, muerte de jesus, viernes santo, ladron en la cruz, calvario
+La resurrección de Jesús | JHN.20.1-18 | resurreccion, tumba vacia, domingo de pascua, maria magdalena, semana santa
+La duda de Tomás | JHN.20.24-29 | tomas, ver para creer, heridas
+El camino a Emaús | LUK.24.13-35 | emaus, discipulos de emaus
+Vayan y hagan discípulos | MAT.28.16-20 | gran comision, id y haced discipulos, bautizandolos
+Pentecostés | ACT.2.1-41 | pentecostes, lenguas de fuego, espiritu santo desciende
+La muerte de Esteban | ACT.7.54-60 | esteban, primer martir, apedreado
+La conversión de Saulo | ACT.9.1-19 | conversion de pablo, saulo, damasco, camino de damasco
+Pablo y Silas en la cárcel | ACT.16.16-40 | silas, carcelero, terremoto carcel
+Nada nos separará | ROM.8.31-39 | quien nos separara, mas que vencedores, si dios es por nosotros
+El amor es paciente | 1CO.13.1-13 | himno al amor, amor es paciente, sin amor nada soy, matrimonio lectura, boda lectura
+El fruto del Espíritu | GAL.5.16-26 | frutos del espiritu, fruto del espiritu, obras de la carne
+La armadura de Dios | EPH.6.10-20 | armadura, escudo de la fe, espada del espiritu, casco de salvacion
+Todo lo puedo en Cristo | PHP.4.10-20 | todo lo puedo, cristo que me fortalece
+Qué es la fe | HEB.11.1-40 | que es la fe, heroes de la fe, certeza de lo que se espera
+Las cartas a las siete iglesias | REV.2.1-29 | siete iglesias, efeso
+Estoy a la puerta y llamo | REV.3.14-22 | tibio, laodicea, la puerta y llamo
+La bestia y el 666 | REV.13.1-18 | 666, marca de la bestia, anticristo, bestia
+Cielo nuevo y tierra nueva | REV.21.1-8 | nueva jerusalen, cielo nuevo, fin del mundo, no habra mas llanto
+# Temas: Nombre | citas | otras formas de decirlo
+[temas]
+Ansiedad | PHP.4.6-7 1PE.5.7 MAT.6.34 PSA.94.19 | ansioso, ansiosa, nervios, angustia, angustiado, preocupacion, preocupado, preocupada, preocupaciones, estres, estresado, afan
+Tristeza | PSA.34.18 PSA.42.5 MAT.5.4 JHN.16.33 | triste, depresion, deprimido, deprimida, llorar, desanimo, desanimado
+Miedo | ISA.41.10 PSA.56.3 2TI.1.7 JOS.1.9 | temor, tengo miedo, asustado, no temas, valor, valentia
+Perdón | EPH.4.32 COL.3.13 MAT.6.14-15 1JN.1.9 | perdonar, perdoname, rencor, arrepentimiento, arrepentirse, culpa
+Fe y dudas | MRK.9.24 HEB.11.1 ROM.10.17 JHN.20.29 | dudas, dudar, creer, falta de fe, incredulidad
+Esperanza | ROM.15.13 JER.29.11 LAM.3.22-23 ROM.8.28 | futuro, planes de bien, animo, no rendirse
+Amor | 1JN.4.7-8 1CO.13.4-7 ROM.5.8 JHN.13.34-35 | amar, amor de dios, amor al projimo
+Pareja y matrimonio | GEN.2.24 EPH.5.21-25 1CO.13.4-7 ECC.4.9-12 | matrimonio, esposo, esposa, pareja, noviazgo, novios, casarse, boda
+Familia e hijos | PRO.22.6 EPH.6.1-4 PSA.127.3-5 DEU.6.6-7 | familia, hijos, padres, papa, mama, crianza, honra a tu padre
+Amistad | PRO.17.17 ECC.4.9-10 JHN.15.13 PRO.27.17 | amigos, amigo, amistades, compañeros
+Dinero y trabajo | 1TI.6.10 MAT.6.24 PRO.13.11 COL.3.23-24 | dinero, plata, deudas, trabajo, empleo, riqueza, pobreza, negocio, codicia
+Enfermedad y sanidad | JAS.5.14-15 PSA.41.3 2CO.12.9 PSA.103.2-3 | enfermo, enferma, enfermedad, sanidad, sanacion, salud, hospital, cirugia
+Duelo | JHN.11.25-26 1TH.4.13-14 REV.21.4 PSA.23.4 | muerte de un ser querido, murio, fallecio, luto, funeral, difunto, velorio
+Rabia | EPH.4.26-27 JAS.1.19-20 PRO.15.1 PRO.29.11 | ira, enojo, enojado, bravo, furia, mal genio
+Tentación | 1CO.10.13 JAS.1.13-15 MAT.26.41 HEB.4.15-16 | tentaciones, vicio, adiccion, pornografia, alcohol, drogas, caer
+Orgullo y humildad | PHP.2.3-4 PRO.16.18 JAS.4.6 MIC.6.8 | humildad, humilde, orgullo, orgulloso, soberbia, ego
+Decisiones y guía | PRO.3.5-6 JAS.1.5 PSA.32.8 PRO.15.22 | decidir, decision, voluntad de dios, sabiduria, que hacer, guia, direccion, proposito
+Descanso | MAT.11.28-30 PSA.4.8 EXO.33.14 MRK.6.31 | cansado, cansada, dormir, no puedo dormir, insomnio, agotado, fuerzas, paz, noche
+Soledad | PSA.139.7-10 DEU.31.8 HEB.13.5 PSA.68.5-6 | solo, sola, abandonado, nadie me quiere, rechazado
+Gratitud | 1TH.5.18 PSA.103.1-2 PSA.107.1 COL.3.17 | gracias, agradecer, agradecimiento, accion de gracias, cumpleaños
+Orar | MAT.6.6 JAS.5.16 1JN.5.14 ROM.8.26 | oracion, orar, rezar, como orar, pedir a dios
+Justicia y pobres | MIC.6.8 ISA.1.17 PRO.31.8-9 AMO.5.24 | justicia, pobres, injusticia, ayudar, necesitados
+Salvación | EPH.2.8-9 ROM.10.9-10 JHN.3.16 ACT.16.30-31 | salvacion, ser salvo, vida eterna, ir al cielo, gracia
+Estudio y exámenes | PRO.2.6 COL.3.23-24 JAS.1.5 PRO.16.3 | examen, examenes, estudiar, universidad, colegio, concentracion
